@@ -6,7 +6,7 @@
  * http://www.eclipse.org/legal/epl-v20.html
  *
  * Contributors:
- *   Obeo - initial API and implementation 
+ *   Obeo - initial API and implementation
  *******************************************************************************/
 package org.eclipse.ocl.emf.validation.validity.ui.actions;
 
@@ -26,26 +26,27 @@ import org.eclipse.ui.part.EditorPart;
 
 public class ShowValidityViewHandler extends AbstractHandler {
 
+	@Override
 	public Object execute(ExecutionEvent event) throws ExecutionException {
 		Object applicationContext = event.getApplicationContext();
 		Object editorPart = HandlerUtil.getVariable(applicationContext, ISources.ACTIVE_EDITOR_NAME);
 		Object shell = HandlerUtil.getVariable(applicationContext, ISources.ACTIVE_SHELL_NAME);
 		if (!(shell instanceof Shell) || !(editorPart instanceof EditorPart)) {
 			return null;
-		} 
-		
+		}
+
 		EditorPart editorPartInstance = (EditorPart) editorPart;
 		IWorkbenchPartSite site = editorPartInstance.getSite();
-		updateValidityView(site, true, true);
-			
+		updateValidityView(site, true, false);
+
 		return null;
 	}
-	
+
 	/**
 	 * Finds an opened validity view, opening a new one if it is not opened and <code>openAsNeeded</code> is
 	 * <code>true</code>, then update its content according to the current site's selection and optionally
 	 * re-run the validation.
-	 * 
+	 *
 	 * @param site The workbench site which validity view should be refreshed.
 	 * @param openAsNeeded If <code>true</code>, we will try and open the validity view in case in is not currently displayed.
 	 * @param runValidation If <code>true</code>, we will relaunch the validation on the new content of the view.
@@ -62,14 +63,14 @@ public class ShowValidityViewHandler extends AbstractHandler {
 		} else {
 			return;
 		}
-		
+
 		IWorkbenchPart part = site.getPart();
 		IViewReference validityViewReference = site.getPage().findViewReference(ValidityView.ID, null);
 		IViewPart viewPart = validityViewReference.getView(true);
 		if (viewPart instanceof ValidityView) {
 			ValidityView validityView = (ValidityView) viewPart;
 			validityView.selectionChanged(part, site.getSelectionProvider().getSelection());
-			
+
 			if (runValidation) {
 				RunValidityAction runValidationAction = new RunValidityAction(validityView, null);
 				runValidationAction.run();
@@ -77,7 +78,7 @@ public class ShowValidityViewHandler extends AbstractHandler {
 		}
 		viewPart.setFocus();
 	}
-	
+
 	private boolean isValidityViewOpen(IViewReference[] openViews) {
 		for(IViewReference view : openViews){
 			if (ValidityView.ID.equals(view.getId())){
