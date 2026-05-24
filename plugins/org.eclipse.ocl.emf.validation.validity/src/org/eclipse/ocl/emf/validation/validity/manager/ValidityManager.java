@@ -168,7 +168,20 @@ public class ValidityManager
 	private @Nullable Object lastInput = null;
 	private boolean ignoreConstraintlessValidatableNodes = true;
 
+	/**
+	 * The severities to be hidden in validatables / constraints panes.
+	 */
 	private final @NonNull SeveritiesVisibilityFilter severitiesVisibilityFilter = new SeveritiesVisibilityFilter();
+
+	/**
+	 * Whether metamodels of models should be deselected.
+	 */
+	private boolean deselectMetamodels = true;
+
+	/**
+	 * Whether multiple samed-named constraints (typically OCLinECore EAnnotation and CGed) should be pruned to the best (typically CGed).
+	 */
+	private boolean deselectMultipleConstraints = true;
 
 	public ValidityManager() {
 		adapterFactory = new ComposedAdapterFactory(ComposedAdapterFactory.Descriptor.Registry.INSTANCE);
@@ -248,6 +261,26 @@ public class ValidityManager
 	public /*synchronized*/ @Nullable ResultSet createResultSet(@Nullable IProgressMonitor monitor) {
 		ValidityModel model2 = model;
 		return model2 != null ? model2.createResultSet(monitor) : null;
+	}
+
+	public void deselectMetamodels(boolean deSelect) {
+		if (deselectMetamodels != deSelect) {
+			deselectMetamodels = deSelect;
+			ValidityModel model = getModel();
+			if (model != null) {
+				model.deselectMetamodels(deSelect);
+			}
+		}
+	}
+
+	public void deselectMultipleConstraints(boolean deSelect) {
+		if (deselectMultipleConstraints != deSelect) {
+			deselectMultipleConstraints = deSelect;
+			ValidityModel model = getModel();
+			if (model != null) {
+				model.deselectMultipleConstraints(deSelect);
+			}
+		}
 	}
 
 	public void dispose() {
@@ -510,6 +543,14 @@ public class ValidityManager
 			}
 		}
 		return results;
+	}
+
+	public boolean isDeselectMetamodels() {
+		return deselectMetamodels;
+	}
+
+	public boolean isDeselectMultipleConstraints() {
+		return deselectMultipleConstraints;
 	}
 
 	public boolean isIgnoreConstraintlessValidatableNodes() {
