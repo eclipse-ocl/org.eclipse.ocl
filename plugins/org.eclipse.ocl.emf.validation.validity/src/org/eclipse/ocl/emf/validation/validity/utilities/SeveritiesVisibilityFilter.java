@@ -31,6 +31,10 @@ public class SeveritiesVisibilityFilter implements IVisibilityFilter
 	//	System.out.println("addFilteredSeverity " + NameUtil.debugSimpleName(this) + " " + Integer.toHexString(rejectedSeverities));
 	}
 
+	public boolean isEmpty() {
+		return rejectedSeverities == 0;
+	}
+
 	@Override
 	public boolean isVisible(@NonNull AbstractNode node) {
 		Result worstResultForNode = node.getWorstResult();
@@ -56,6 +60,6 @@ public class SeveritiesVisibilityFilter implements IVisibilityFilter
 	public boolean removeFilteredSeverity(@NonNull Severity severity) {
 		rejectedSeverities &= ~(1 << severity.getValue());
 	//	System.out.println("removeFilteredSeverity " + NameUtil.debugSimpleName(this) + " " + Integer.toHexString(rejectedSeverities));
-		return rejectedSeverities == 0;
+		return isEmpty();
 	}
 }
