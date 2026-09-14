@@ -27,12 +27,14 @@ Export-Package: org.eclipse.ocl.codegen,
  org.eclipse.ocl.codegen.genmodel,
  org.eclipse.ocl.codegen.java,
  org.eclipse.ocl.codegen.java.iteration,
+ org.eclipse.ocl.codegen.java.operation,
  org.eclipse.ocl.codegen.java.types,
  org.eclipse.ocl.codegen.library,
  org.eclipse.ocl.codegen.model,
  org.eclipse.ocl.codegen.oclinecore,
  org.eclipse.ocl.codegen.oclinjunit,
- org.eclipse.ocl.codegen.utilities
+ org.eclipse.ocl.codegen.utilities,
+ org.eclipse.ocl.codegen.ecore.templates.model
 Bundle-Vendor: %providerName
 Bundle-Localization: plugin
 Import-Package: com.google.common.collect,
