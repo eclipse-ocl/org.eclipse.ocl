@@ -35,6 +35,7 @@ import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.InvalidType;
 import org.eclipse.ocl.pivot.LambdaType;
 import org.eclipse.ocl.pivot.MapType;
+import org.eclipse.ocl.pivot.Model;
 import org.eclipse.ocl.pivot.NormalizedTemplateParameter;
 import org.eclipse.ocl.pivot.PrimitiveType;
 import org.eclipse.ocl.pivot.TemplateArgument;
@@ -42,6 +43,7 @@ import org.eclipse.ocl.pivot.TemplateParameter;
 import org.eclipse.ocl.pivot.TemplateableElement;
 import org.eclipse.ocl.pivot.TupleType;
 import org.eclipse.ocl.pivot.Type;
+import org.eclipse.ocl.pivot.TypedElement;
 import org.eclipse.ocl.pivot.VoidType;
 import org.eclipse.ocl.pivot.internal.library.CompleteStandardLibrary;
 import org.eclipse.ocl.pivot.internal.manager.TemplateParameterization;
@@ -66,7 +68,6 @@ public class AS2EcoreTypeRefVisitor extends AbstractExtendingVisitor<EObject, AS
 	protected final @NonNull CompleteModel completeModel;
 	protected final @NonNull CompleteStandardLibrary standardLibrary;
 
-	private boolean isRequired = false;
 	private @Nullable Element asScope = null;
 
 	public AS2EcoreTypeRefVisitor(@NonNull AS2Ecore context) {
@@ -143,20 +144,6 @@ public class AS2EcoreTypeRefVisitor extends AbstractExtendingVisitor<EObject, AS
 		return (v == null) ? null : v.accept(this);
 	}
 
-	/**
-	 * @since 7.0
-	 */
-	public EObject safeVisit(@Nullable Visitable v, boolean isRequired) {
-		boolean savedIsRequired = isRequired;
-		try {
-			this.isRequired = isRequired;
-			return safeVisit(v);
-		}
-		finally {
-			this.isRequired = savedIsRequired;
-		}
-	}
-
 	public <T extends EObject> void safeVisitAll(List<T> eObjects, List<? extends Element> pivotObjects) {
 		for (Element pivotObject : pivotObjects) {
 			@SuppressWarnings("unchecked")
@@ -165,20 +152,6 @@ public class AS2EcoreTypeRefVisitor extends AbstractExtendingVisitor<EObject, AS
 				eObjects.add(eObject);
 			}
 			// else error
-		}
-	}
-
-	/**
-	 * @since 7.0
-	 */
-	public <T extends EObject> void safeVisitAll(List<T> eObjects, List<? extends Element> pivotObjects, boolean isRequired) {
-		boolean savedIsRequired = isRequired;
-		try {
-			this.isRequired = isRequired;
-			safeVisitAll(eObjects, pivotObjects);
-		}
-		finally {
-			this.isRequired = savedIsRequired;
 		}
 	}
 
@@ -359,8 +332,8 @@ public class AS2EcoreTypeRefVisitor extends AbstractExtendingVisitor<EObject, AS
 	}
 
 	@Override
-	public EObject visitPrimitiveType(@NonNull PrimitiveType pivotType) {
-		EDataType eClassifier = context.getCreated(EDataType.class, pivotType);
+	public EObject visitPrimitiveType(@NonNull PrimitiveType asType) {
+		EDataType eClassifier = context.getCreated(EDataType.class, asType);
 		if (eClassifier != null) {
 			return eClassifier;
 		}
@@ -374,17 +347,17 @@ public class AS2EcoreTypeRefVisitor extends AbstractExtendingVisitor<EObject, AS
 	//	}
 		String uri = context.getPrimitiveTypesUriPrefix();
 		if (uri != null) {
-			URI proxyURI = URI.createURI(uri + pivotType.getName());
+			URI proxyURI = URI.createURI(uri + asType.getName());
 			eClassifier = EcoreFactory.eINSTANCE.createEDataType();
 			((InternalEObject) eClassifier).eSetProxyURI(proxyURI);
-			context.putCreated(pivotType, eClassifier);
+			context.putCreated(asType, eClassifier);
 			return eClassifier;
 		}
-		CompleteClass completeClass = completeModel.getCompleteClass(pivotType);
+		CompleteClass completeClass = completeModel.getCompleteClass(asType);
 		List<org.eclipse.ocl.pivot.Class> partialClasses = completeClass.getPartialClasses();
 		for (org.eclipse.ocl.pivot.Class aType : partialClasses) {
 			if (!(aType instanceof PrimitiveType)) {		// FIXME This loop appears to be unnecessary
-				eClassifier = context.getCreated(EDataType.class, pivotType);
+				eClassifier = context.getCreated(EDataType.class, asType);
 				if (eClassifier != null) {
 					return eClassifier;
 				}
@@ -395,7 +368,7 @@ public class AS2EcoreTypeRefVisitor extends AbstractExtendingVisitor<EObject, AS
 				return EcorePackage.Literals.ESTRING;
 			}
 			else if (aType == standardLibrary.getBooleanType()) {
-				return isRequired ? EcorePackage.Literals.EBOOLEAN : EcorePackage.Literals.EBOOLEAN_OBJECT;
+				return EcorePackage.Literals.EBOOLEAN;		// !isRequired diverts to EBOOLEAN_OBJECT in visitTypedElement
 			}
 			else if (aType == standardLibrary.getIntegerType()) {
 				return EcorePackage.Literals.EBIG_INTEGER;
@@ -407,7 +380,7 @@ public class AS2EcoreTypeRefVisitor extends AbstractExtendingVisitor<EObject, AS
 				return EcorePackage.Literals.EBIG_INTEGER;
 			}
 		}
-		throw new IllegalArgumentException("Unsupported primitive type '" + pivotType + "' in AS2Ecore TypeRef pass");
+		throw new IllegalArgumentException("Unsupported primitive type '" + asType + "' in AS2Ecore TypeRef pass");
 	}
 
 	/**
@@ -460,6 +433,25 @@ public class AS2EcoreTypeRefVisitor extends AbstractExtendingVisitor<EObject, AS
 				return eClassifier;
 			}
 			return OCLstdlibPackage.Literals.OCL_TUPLE;
+		}
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	@Override
+	public EObject visitTypedElement(@NonNull TypedElement asTypedElement) {
+		Type asType = asTypedElement.getType();
+		if (asType == null) {
+			return null;
+		}
+		Model asModel = PivotUtil.basicGetContainingModel(asTypedElement);
+		asType = completeModel.getPrimaryType(asType, asModel);
+		if (asType == standardLibrary.getBooleanType()) {
+			return asTypedElement.isIsRequired() ? EcorePackage.Literals.EBOOLEAN : EcorePackage.Literals.EBOOLEAN_OBJECT;
+		}
+		else {
+			return safeVisit(asType);
 		}
 	}
 

@@ -141,7 +141,16 @@ public interface CompleteClass extends NamedElement
 	@NonNull MetamodelManager getMetamodelManager();
 	@Nullable Iterable<@NonNull Operation> getOperationOverloads(@NonNull Operation pivotOperation);
 	@NonNull Iterable<@NonNull Operation> getOperations(@Nullable FeatureFilter featureFilter, @Nullable String name);
+	/**
+	 * Return the most important partial class in theCompleteClass. A partial class with a non-null esObject is preferred.
+	 */
 	org.eclipse.ocl.pivot.@NonNull Class getPrimaryClass();
+
+	/**
+	 * Return the most important partial class in theCompleteClass. A partial class within asModel else a non-null esObject is preferred.
+	 * @since 7.0
+	 */
+	org.eclipse.ocl.pivot.@NonNull Class getPrimaryClass(@Nullable Model asModel);
 	/**
 	 * @since 7.0
 	 */

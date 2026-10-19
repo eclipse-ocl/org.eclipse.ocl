@@ -52,7 +52,9 @@ import org.eclipse.ocl.pivot.VoidType;
 import org.eclipse.ocl.pivot.ids.CollectionTypeId;
 import org.eclipse.ocl.pivot.ids.IdManager;
 import org.eclipse.ocl.pivot.ids.TypeId;
+import org.eclipse.ocl.pivot.internal.TypedElementImpl;
 import org.eclipse.ocl.pivot.internal.delegate.DelegateInstaller;
+import org.eclipse.ocl.pivot.internal.ecore.es2as.ExternalEcore2AS;
 import org.eclipse.ocl.pivot.internal.library.CompleteStandardLibrary;
 import org.eclipse.ocl.pivot.internal.manager.TemplateParameterization;
 import org.eclipse.ocl.pivot.internal.utilities.PivotConstantsInternal;
@@ -70,17 +72,6 @@ import org.eclipse.ocl.pivot.values.UnlimitedNaturalValue;
 
 public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, AS2Ecore>
 {
-	protected static class OptionalType
-	{
-		public final @Nullable Type type;
-		public final boolean isRequired;
-
-		public OptionalType(@Nullable Type type, boolean isRequired) {
-			this.type = type;
-			this.isRequired = isRequired;
-		}
-	}
-
 	private static final Logger logger = Logger.getLogger(AS2EcoreReferenceVisitor.class);
 
 	protected final @NonNull AS2EcoreTypeRefVisitor typeRefVisitor;				// Optional
@@ -95,8 +86,11 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 		standardLibrary = context.getStandardLibrary();
 	}
 
-	protected @Nullable OptionalType addPropertyRedefinitionEAnnotations(@NonNull EStructuralFeature eStructuralFeature, @NonNull Property pivotProperty) {
-		@Nullable OptionalType optionalType = null;
+	/**
+	 * @since 7.0
+	 */
+	protected @Nullable TypedElement addPropertyRedefinitionEAnnotations(@NonNull EStructuralFeature eStructuralFeature, @NonNull Property pivotProperty) {
+		@Nullable TypedElement optionalType = null;
 		Type redefiningType = pivotProperty.getType();
 		EAnnotation eRedefinesAnnotation = null;
 		String changedEType = null;
@@ -145,14 +139,18 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 				//
 				if (!(redefiningType instanceof CollectionType)) {
 					if (!(redefinedType instanceof CollectionType)) {
-						optionalType = new OptionalType(redefinedElementType, redefinedProperty.isIsRequired());
+						optionalType = new TypedElementImpl() {};
+						optionalType.setType(redefinedElementType);
+						optionalType.setIsRequired(redefinedProperty.isIsRequired());
 					}
 					else if (redefiningType != null) {
 						CollectionType redefinedCollectionType = (CollectionType)redefinedType;
 						CollectionTypeId genericCollectionTypeId = IdManager.getCollectionTypeId(redefinedCollectionType.isOrdered(), redefinedCollectionType.isUnique());
 						CollectionTypeArguments typeArguments = standardLibrary.createCollectionTypeArguments(genericCollectionTypeId, redefiningType, redefinedCollectionType.isIsNullFree(),
 							redefinedCollectionType.getLowerValue(), redefinedCollectionType.getUpperValue());
-						optionalType = new OptionalType(standardLibrary.getCollectionType(typeArguments), redefinedProperty.isIsRequired());
+						optionalType = new TypedElementImpl() {};
+						optionalType.setType(standardLibrary.getCollectionType(typeArguments));
+						optionalType.setIsRequired(redefinedProperty.isIsRequired());
 					}
 				}
 			}
@@ -276,7 +274,10 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 			eKeyType = eTypeParameter;
 		}
 		else {
-			eKeyType = typeRefVisitor.safeVisit(keyType, keysAreNullFree);
+			TypedElement keyTyping = new TypedElementImpl() {};	// XXX temporary rework
+			keyTyping.setType(keyType);
+			keyTyping.setIsRequired(keysAreNullFree);
+			eKeyType = typeRefVisitor.safeVisit(keyTyping);
 		}
 		//
 		//	Create V ETypeParameter if required
@@ -289,7 +290,10 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 			eValueType = eTypeParameter;
 		}
 		else {
-			eValueType = typeRefVisitor.safeVisit(valueType, valuesAreNullFree);
+			TypedElement valueTyping = new TypedElementImpl() {};	// XXX temporary rework
+			valueTyping.setType(valueType);
+			valueTyping.setIsRequired(valuesAreNullFree);
+			eValueType = typeRefVisitor.safeVisit(valueTyping);
 		}
 		//
 		//	Create key EStructuralFeature
@@ -348,7 +352,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 	public <T extends EClassifier> void safeVisitAll(Class<?> javaClass, List<EGenericType> eGenericTypes, List<T> eTypes, List<? extends Type> asTypes) {
 		if (asTypes.size() > 0) {
 			List<EObject> eClasses = new ArrayList<EObject>(asTypes.size());
-			typeRefVisitor.safeVisitAll(eClasses, asTypes, false);
+			typeRefVisitor.safeVisitAll(eClasses, asTypes);
 			eTypes.clear();
 			eGenericTypes.clear();
 			for (EObject superEClass : eClasses) {
@@ -383,7 +387,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 					// assert Object.class.getName().equals(superClass.getInstanceClassName());
 				}
 				else {
-					EObject superEClass = typeRefVisitor.safeVisit(superClass, false);
+					EObject superEClass = typeRefVisitor.safeVisit(superClass);
 					if (superEClass instanceof EGenericType) {
 						eGenericTypes.add((EGenericType)superEClass);
 					}
@@ -398,32 +402,25 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 		}
 	}
 
-	private void setEType(@NonNull ETypedElement eTypedElement, @NonNull Type pivotType, boolean isRequired) {
-		assert !(pivotType instanceof EntryType) && !(pivotType instanceof MapType);
-		/*	if (pivotType instanceof MapType) {
-			org.eclipse.ocl.pivot.Class entryClass = ((MapType)pivotType).getEntryClass();
-			if (entryClass != null) {
-				setEType(eTypedElement, entryClass, isRequired);
-				eTypedElement.setOrdered(true);		// sic; Ecore idiom
-				eTypedElement.setUnique(true);
-				eTypedElement.setLowerBound(0);
-				eTypedElement.setUpperBound(-1);
-			}
-			else {
-				for (EObject eContainer = eTypedElement; eContainer != null; eContainer = eContainer.eContainer()) {
-					if (eContainer instanceof EPackage) {
-						EClass entryEClass = getEntryEClass((EPackage)eContainer, (MapType)pivotType);
-						eTypedElement.setEType(entryEClass);
-						break;
-					}
-				}
-				eTypedElement.setUpperBound(-1);
-			}
-			return;
-		} */
-		EObject eObject = typeRefVisitor.safeVisit(pivotType, isRequired);
+	private void setEType(@NonNull ETypedElement eTypedElement, @NonNull TypedElement asTypedElement) {
+		EObject eObject = typeRefVisitor.safeVisit(asTypedElement);
+		assert eObject != null;
+		EMap<String, String> eDetails = null;
+		if (eObject instanceof EAnnotation) {
+			EAnnotation eAnnotation = (EAnnotation)eObject;
+			assert eAnnotation.eContainer() == null;
+			assert eAnnotation.getReferences().size() == 1;
+			eObject = eAnnotation.getReferences().get(0);
+			eDetails = eAnnotation.getDetails();
+		}
 		if (eObject instanceof EGenericType) {
-			eTypedElement.setEGenericType((EGenericType)eObject);
+			EGenericType eGenericType = (EGenericType)eObject;
+			if (eDetails != null) {					// XXX use values
+				boolean isNullFree = ExternalEcore2AS.getCollectionIsNullFreeDetail(eDetails);
+				IntegerValue lowerValue = ExternalEcore2AS.getCollectionLowerValueDetail(eDetails);
+				UnlimitedNaturalValue upperValue = ExternalEcore2AS.getCollectionUpperValueDetail(eDetails);
+			}
+			eTypedElement.setEGenericType(eGenericType);
 		}
 		else if (eObject instanceof EClassifier) {
 			eTypedElement.setEType((EClassifier)eObject);
@@ -434,16 +431,16 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 			eTypedElement.setEGenericType(eGenericType);
 		}
 		else {
-			@SuppressWarnings("unused")
-			EObject eObject2 = typeRefVisitor.safeVisit(pivotType, false);
-			//			throw new IllegalArgumentException("Unsupported pivot type '" + pivotType + "' in AS2Ecore Reference pass");
+			throw new IllegalArgumentException("Unsupported pivot type '" + asTypedElement + "' in AS2Ecore Reference pass");
 		}
 	}
 
 	/**
 	 * @since 7.0
 	 */
-	protected void setETypeAndMultiplicity(@NonNull ETypedElement eTypedElement, @NonNull TypedElement pivotTypedElement, @Nullable Type pivotType, boolean isRequired) {
+	protected void setETypeAndMultiplicity(@NonNull ETypedElement eTypedElement, final @NonNull TypedElement asTypedElement) {
+		final @Nullable Type pivotType = asTypedElement.getType();
+		final boolean isRequired =  asTypedElement.isIsRequired();
 		if ((pivotType == null) || (pivotType instanceof VoidType)) {				// Occurs for Operation return type
 			eTypedElement.setLowerBound(0);
 			eTypedElement.setUpperBound(1);
@@ -453,7 +450,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 		else if ((pivotType instanceof CollectionType) && (((CollectionType)pivotType).getGeneric() != standardLibrary.getCollectionType())) {		// Collection(T) cannot be distinguished from concrete Ecore collections
 			CollectionType collectionType = (CollectionType)pivotType;
 			Type elementType = collectionType.getElementType();
-			EObject eObject = typeRefVisitor.safeVisit(elementType, false);
+			EObject eObject = typeRefVisitor.safeVisit(elementType);
 			if (eObject instanceof EGenericType) {
 				EGenericType eGenericType = (EGenericType)eObject;
 				eTypedElement.setEGenericType(eGenericType);
@@ -499,7 +496,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 					break;
 				}
 			}
-			boolean defaultIsNullFree = context.getDefaultIsNullFree(pivotTypedElement);
+			boolean defaultIsNullFree = context.getDefaultIsNullFree(asTypedElement);
 			if (collectionType.isIsNullFree() != defaultIsNullFree) {
 				if (rootEAnnotation == null) {
 					rootEAnnotation = EcoreFactory.eINSTANCE.createEAnnotation();
@@ -529,7 +526,10 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 			MapType mapType = (MapType)pivotType;
 			org.eclipse.ocl.pivot.Class entryClass = mapType.getEntryClass();
 			if (entryClass != null) {
-				setEType(eTypedElement, entryClass, isRequired);
+				TypedElement entryTyping = new TypedElementImpl() {};	// XXX temporary rework
+				entryTyping.setType(entryClass);
+				entryTyping.setIsRequired(isRequired);
+				setEType(eTypedElement, entryTyping);
 			}
 			else {
 				for (EObject eContainer = eTypedElement; eContainer != null; eContainer = eContainer.eContainer()) {
@@ -539,7 +539,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 							eTypedElement.setEType(entryEClass);
 						}
 						else {
-							TemplateParameterization templateParameterization = TemplateParameterization.getTemplateParameterization(pivotTypedElement);
+							TemplateParameterization templateParameterization = TemplateParameterization.getTemplateParameterization(asTypedElement);
 							EGenericType eGenericType = EcoreFactory.eINSTANCE.createEGenericType();
 							eGenericType.setEClassifier(entryEClass);
 							for (TemplateArgument templateArgument : mapType.getOwnedTemplateArguments()) {
@@ -575,7 +575,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 			}
 			eTypedElement.setUnique(true);
 			eTypedElement.setOrdered(true);		// Ecore default
-			setEType(eTypedElement, pivotType, isRequired);
+			setEType(eTypedElement, asTypedElement);
 		}
 	}
 
@@ -752,18 +752,16 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 				}
 			}
 		}
-		Type pivotType = pivotProperty.getType();
-		boolean pivotIsRequired = pivotProperty.isIsRequired();
+		TypedElement resolvedTyping = pivotProperty;
 		if (!addPropertyRenameEAnnotations(eStructuralFeature, pivotProperty)) {
-			OptionalType optionalType = addPropertyRedefinitionEAnnotations(eStructuralFeature, pivotProperty);
-			if (optionalType != null) {
-				pivotType = optionalType.type;
-				pivotIsRequired = optionalType.isRequired;
+			TypedElement redefinedTyping = addPropertyRedefinitionEAnnotations(eStructuralFeature, pivotProperty);
+			if (redefinedTyping != null) {
+				resolvedTyping = redefinedTyping;
 			}
 		}
 		Element savedAsScope = typeRefVisitor.pushScope(pivotProperty);
 		try {
-			setETypeAndMultiplicity(eStructuralFeature, pivotProperty, pivotType, pivotIsRequired);
+			setETypeAndMultiplicity(eStructuralFeature, resolvedTyping);
 		}
 		finally {
 			typeRefVisitor.popScope(savedAsScope);
@@ -794,17 +792,17 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 	}
 
 	@Override
-	public EObject visitTypedElement(@NonNull TypedElement pivotTypedElement) {
-		ETypedElement eTypedElement = getCreated(ETypedElement.class, pivotTypedElement);
+	public EObject visitTypedElement(@NonNull TypedElement asTypedElement) {
+		ETypedElement eTypedElement = getCreated(ETypedElement.class, asTypedElement);
 		if (eTypedElement != null) {
-			Type pivotType = pivotTypedElement.getType();
+			Type pivotType = asTypedElement.getType();
 			if (pivotType == null) {
 				return null;				// Occurs for Operation return type
 			}
 			//			setEType(eTypedElement, pivotType);
-			Element savedASScope = typeRefVisitor.pushScope(pivotTypedElement);
+			Element savedASScope = typeRefVisitor.pushScope(asTypedElement);
 			try {
-				setETypeAndMultiplicity(eTypedElement, pivotTypedElement, pivotType, pivotTypedElement.isIsRequired());
+				setETypeAndMultiplicity(eTypedElement, asTypedElement);
 			}
 			finally {
 				typeRefVisitor.popScope(savedASScope);

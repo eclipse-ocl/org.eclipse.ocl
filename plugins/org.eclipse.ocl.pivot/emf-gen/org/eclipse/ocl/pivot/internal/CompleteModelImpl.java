@@ -1422,23 +1422,19 @@ public class CompleteModelImpl extends NamedElementImpl implements CompleteModel
 
 	// FIXME ASBH This should probably disappear
 	@Override
-	public @NonNull Type getPrimaryType(@NonNull Type type) {
-		if (/*(type instanceof Type) &&*/ !isTypeServeable(type)) {
-			return type;			// FIXME bad cast
+	public @NonNull Type getPrimaryType(@NonNull Type asType) {
+		return getPrimaryType(asType, null);
+	}
+
+	@Override
+	public @NonNull Type getPrimaryType(@NonNull Type asType, @Nullable Model asModel) {
+		if (!isTypeServeable(asType)) {
+			return asType;			// FIXME bad cast
 		}
-		org.eclipse.ocl.pivot.Class asClass = (org.eclipse.ocl.pivot.@Nullable Class)type;
+		org.eclipse.ocl.pivot.Class asClass = (org.eclipse.ocl.pivot.@Nullable Class)asType;
 		CompleteClass completeClass = getCompleteClass(asClass);
 		assert completeClass.getPartialClasses().contains(asClass);		// XXX redundant
-	//	CompleteClass completeClass = completeModel.getCompleteClass(type);
-	//	assert completeClass.getPartialClasses().contains(type);
-		return completeClass.getPrimaryClass();
-		//		TypeTracker typeTracker = packageManager.findTypeTracker(pivotType);
-		//		if (typeTracker != null) {
-		//			return typeTracker.getPrimaryType();
-		//		}
-		//		else {
-		//			return pivotType;
-		//		}
+		return completeClass.getPrimaryClass(asModel);
 	}
 
 	@Override

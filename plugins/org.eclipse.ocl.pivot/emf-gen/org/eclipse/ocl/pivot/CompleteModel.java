@@ -325,9 +325,16 @@ public interface CompleteModel extends NamedElement
 
 	// FIXME ASBH This should probably disappear
 	/**
+	 * Return the most important partial type of asType's CompleteClass. A partial type with a non-null esObject is preferred.
 	 * @since 7.0
 	 */
-	@NonNull Type getPrimaryType(@NonNull Type type);
+	@NonNull Type getPrimaryType(@NonNull Type asType);
+
+	/**
+	 * Return the most important partial type of asType's CompleteClass. A partial type within asModel else a non-null esObject is preferred.
+	 * @since 7.0
+	 */
+	@NonNull Type getPrimaryType(@NonNull Type asType, @NonNull Model asModel);
 
 	@Deprecated org.eclipse.ocl.pivot.@Nullable Package getRootPackage(@NonNull String completeURIorName);
 

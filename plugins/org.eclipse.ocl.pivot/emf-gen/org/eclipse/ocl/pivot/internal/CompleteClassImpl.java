@@ -33,6 +33,7 @@ import org.eclipse.ocl.pivot.CompletePackage;
 import org.eclipse.ocl.pivot.DataType;
 import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.ElementExtension;
+import org.eclipse.ocl.pivot.Model;
 import org.eclipse.ocl.pivot.Operation;
 import org.eclipse.ocl.pivot.PivotPackage;
 import org.eclipse.ocl.pivot.Property;
@@ -585,7 +586,19 @@ public class CompleteClassImpl extends NamedElementImpl implements CompleteClass
 
 	@Override
 	public org.eclipse.ocl.pivot.@NonNull Class getPrimaryClass() {
+		return getPrimaryClass(null);
+	}
+
+	@Override
+	public org.eclipse.ocl.pivot.@NonNull Class getPrimaryClass(@Nullable Model asModel) {
 		Iterable<org.eclipse.ocl.pivot.@NonNull Class> partialClasses = PivotUtil.getPartialClasses(this);
+		if (asModel != null) {
+			for (org.eclipse.ocl.pivot.@NonNull Class partialClass : partialClasses) {
+				if (PivotUtil.getContainingModel(partialClass) == asModel) {
+					return partialClass;
+				}
+			}
+		}
 		for (org.eclipse.ocl.pivot.@NonNull Class partialClass : partialClasses) {
 			if (partialClass.getESObject() != null) {
 				return partialClass;
