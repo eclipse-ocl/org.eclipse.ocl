@@ -17,10 +17,12 @@ import java.util.Map;
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.ocl.pivot.EntryType;
+import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.StandardLibrary;
 import org.eclipse.ocl.pivot.Type;
 import org.eclipse.ocl.pivot.manager.EntryTypeManager;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
+import org.eclipse.ocl.pivot.values.EntryTypeArguments;
 import org.eclipse.ocl.pivot.values.MapTypeArguments;
 import org.eclipse.ocl.pivot.values.TemplateArguments;
 
@@ -44,7 +46,7 @@ public abstract class AbstractEntryTypeManager implements EntryTypeManager
 	// a SingletonScope needs to use the IdResolver to convert the TemplateParameterId to its type which seemed reluctant
 	// to work, and failing to GC within the scope of this CompleteClass is not a disaster. May change once CompleteClass goes.
 	//
-	private @NonNull /*WeakHash*/Map<@NonNull MapTypeArguments, @NonNull WeakReference<@Nullable EntryType>> entryTypes = new /*Weak*/HashMap<>();		// Keys are not singletons;
+	private @NonNull /*WeakHash*/Map<@NonNull EntryTypeArguments, @NonNull WeakReference<@Nullable EntryType>> entryTypes = new /*Weak*/HashMap<>();		// Keys are not singletons;
 
 	private @Nullable Map<@NonNull EntryType, @NonNull Map<org.eclipse.ocl.pivot.@NonNull Class, @NonNull EntryType>> entryType2entryClass2entryEntryType = null;
 
@@ -53,7 +55,8 @@ public abstract class AbstractEntryTypeManager implements EntryTypeManager
 	}
 
 	@Override
-	public @Nullable EntryType basicGetEntryType(@NonNull MapTypeArguments typeArguments) {
+	public @Nullable EntryType basicGetEntryType(@NonNull EntryTypeArguments typeArguments) {
+		assert !(typeArguments instanceof MapTypeArguments);
 		synchronized (entryTypes) {
 			WeakReference<@Nullable EntryType> weakReference = entryTypes.get(typeArguments);
 			if (weakReference != null) {
@@ -104,7 +107,7 @@ public abstract class AbstractEntryTypeManager implements EntryTypeManager
 		}
 	}
 
-	protected @NonNull EntryType createEntryType(@NonNull MapTypeArguments typeArguments) {
+	protected @NonNull EntryType createEntryType(@NonNull EntryTypeArguments typeArguments) {
 		Type keyType = typeArguments.getKeyType();
 		Type primaryKeyType = standardLibrary.getPrimaryType(keyType);
 		boolean keysAreNullFree = typeArguments.isKeysAreNullFree();
@@ -147,12 +150,25 @@ public abstract class AbstractEntryTypeManager implements EntryTypeManager
 		if ((commonKeyType == rightKeyType) && (commonValueType == rightValueType) && (commonKeysAreNullFree == rightKeysAreNullFree) && (commonValuesAreNullFree == rightValuesAreNullFree)) {
 			return rightEntryType;
 		}
-		MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(commonKeyType, commonKeysAreNullFree, commonValueType, commonValuesAreNullFree);
+		EntryTypeArguments typeArguments = standardLibrary.createEntryTypeArguments(commonKeyType, commonKeysAreNullFree, commonValueType, commonValuesAreNullFree);
 		return getEntryType(typeArguments);
 	}
 
 	@Override
-	public @NonNull EntryType getEntryType(@NonNull MapTypeArguments typeArguments) {
+	public @NonNull EntryType getEntryType(@NonNull MapType mapType) {
+		Type keyType = PivotUtil.getKeyType(mapType);
+		boolean isKeysAreNullFree = mapType.isKeysAreNullFree();
+		Type valueType = PivotUtil.getValueType(mapType);
+		boolean isValuesAreNullFree = mapType.isValuesAreNullFree();
+		EntryTypeArguments typeArguments = standardLibrary.createEntryTypeArguments(keyType, isKeysAreNullFree, valueType, isValuesAreNullFree);
+		EntryType entryType = getEntryType(typeArguments);
+		mapType.setEntryClass(entryType);
+		return entryType;
+	}
+
+	@Override
+	public @NonNull EntryType getEntryType(@NonNull EntryTypeArguments typeArguments) {
+		assert !(typeArguments instanceof MapTypeArguments);
 		synchronized (entryTypes) {
 			WeakReference<@Nullable EntryType> weakReference = entryTypes.get(typeArguments);
 			if (weakReference != null) {
@@ -208,7 +224,7 @@ public abstract class AbstractEntryTypeManager implements EntryTypeManager
 		Type valueType = PivotUtil.getValueType(asEntryType);
 		boolean keysAreNullFree = asEntryType.isKeysAreNullFree();
 		boolean valuesAreNullFree = asEntryType.isValuesAreNullFree();
-		MapTypeArguments entryTypeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
+		EntryTypeArguments entryTypeArguments = standardLibrary.createEntryTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
 		WeakReference<@Nullable EntryType> ref = entryTypes.get(entryTypeArguments);
 		EntryType old = ref != null ? ref.get() : null;
 		if (old == null) {

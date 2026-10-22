@@ -59,6 +59,7 @@ import org.eclipse.ocl.pivot.utilities.PivotTemplateArgumentVisitor;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.pivot.utilities.ValueUtil;
 import org.eclipse.ocl.pivot.values.CollectionTypeArguments;
+import org.eclipse.ocl.pivot.values.EntryTypeArguments;
 import org.eclipse.ocl.pivot.values.IntegerValue;
 import org.eclipse.ocl.pivot.values.LambdaTypeArguments;
 import org.eclipse.ocl.pivot.values.MapTypeArguments;
@@ -153,6 +154,13 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 	 * @since 7.0
 	 */
 	protected abstract @NonNull CollectionTypeManager createCollectionTypeManager();
+
+	@Override
+	public @NonNull EntryTypeArguments createEntryTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
+		Type primaryKeyType = getPrimaryType(keyType);
+		Type primaryValueType = getPrimaryType(valueType);
+		return new EntryTypeArguments(this, primaryKeyType, keysAreNullFree, primaryValueType, valuesAreNullFree);
+	}
 
 	/**
 	 * @since 7.0

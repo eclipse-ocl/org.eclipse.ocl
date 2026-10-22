@@ -34,6 +34,7 @@ import org.eclipse.ocl.pivot.manager.SpecializedTypeManager;
 import org.eclipse.ocl.pivot.manager.TupleTypeManager;
 import org.eclipse.ocl.pivot.messages.StatusCodes;
 import org.eclipse.ocl.pivot.values.CollectionTypeArguments;
+import org.eclipse.ocl.pivot.values.EntryTypeArguments;
 import org.eclipse.ocl.pivot.values.IntegerValue;
 import org.eclipse.ocl.pivot.values.LambdaTypeArguments;
 import org.eclipse.ocl.pivot.values.MapTypeArguments;
@@ -125,6 +126,11 @@ public interface StandardLibrary
 	 */
 	@NonNull CollectionTypeArguments createCollectionTypeArguments(@NonNull CollectionTypeId genericCollectionTypeId, @NonNull Type pivotType,
 			boolean isNullFree, IntegerValue lowerValue, UnlimitedNaturalValue upperValue);
+
+	/**
+	 * @since 7.0
+	 */
+	@NonNull EntryTypeArguments createEntryTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree);
 
 	/**
 	 * @since 7.0

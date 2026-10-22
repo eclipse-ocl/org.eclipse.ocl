@@ -13,7 +13,8 @@ package org.eclipse.ocl.pivot.manager;
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.ocl.pivot.EntryType;
-import org.eclipse.ocl.pivot.values.MapTypeArguments;
+import org.eclipse.ocl.pivot.MapType;
+import org.eclipse.ocl.pivot.values.EntryTypeArguments;
 import org.eclipse.ocl.pivot.values.TemplateArguments;
 
 /**
@@ -26,7 +27,7 @@ public interface EntryTypeManager
 	/**
 	 * Return the entry type characterized by the typeArguments if it exists else null.
 	 */
-	@Nullable EntryType basicGetEntryType(@NonNull MapTypeArguments typeArguments);
+	@Nullable EntryType basicGetEntryType(@NonNull EntryTypeArguments typeArguments);
 
 	boolean conformsToEntryType(@NonNull EntryType leftType, @Nullable TemplateArguments leftTemplateArguments,
 			@NonNull EntryType rightType, @Nullable TemplateArguments rightTemplateArguments, boolean enforceNullity);
@@ -36,10 +37,12 @@ public interface EntryTypeManager
 	@NonNull EntryType getCommonEntryType(@NonNull EntryType leftEntryType, @Nullable TemplateArguments leftTemplateArguments,
 			@NonNull EntryType rightEntryType, @Nullable TemplateArguments rightTemplateArguments);
 
+	@NonNull EntryType getEntryType(@NonNull MapType mapType);
+
 	/**
 	 * Return, and if necessary create, the entry type characterized by the typeArguments.
 	 */
-	@NonNull EntryType getEntryType(@NonNull MapTypeArguments typeArguments);
+	@NonNull EntryType getEntryType(@NonNull EntryTypeArguments typeArguments);
 
 	boolean isEqualToEntryType(@NonNull EntryType leftEntryType, @NonNull EntryType rightEntryType);
 
