@@ -338,7 +338,7 @@ public interface StandardLibrary
 	/**
 	 * @since 7.0
 	 */
-	@NonNull MapType getMapEntryType(@NonNull EntryType entryType);
+	@NonNull MapType getMapType(@NonNull EntryType entryType);
 
 	/**
 	 * @since 7.0

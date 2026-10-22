@@ -460,7 +460,7 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 				for (EStructuralFeature  eStructuralFeature : ((EClass)eClassifier).getEStructuralFeatures()) {
 					doSwitch(eStructuralFeature);
 				}
-				pivotType =  standardLibrary.getMapEntryType(entryType);
+				pivotType =  standardLibrary.getMapType(entryType);
 			}
 			else {
 				pivotType = converter.getASType(eType);			// May be null for proxy
@@ -498,7 +498,7 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 							if (valueProperty2.getType() == null) {
 								return getOclInvalidProperty();			// Retry later once type defined
 							}
-							pivotType = standardLibrary.getMapEntryType((EntryType)pivotType);
+							pivotType = standardLibrary.getMapType((EntryType)pivotType);
 						}
 						else {
 							boolean isNullFree = Ecore2AS.isNullFree(eTypedElement);

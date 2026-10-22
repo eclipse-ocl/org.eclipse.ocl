@@ -38,9 +38,9 @@ public interface MapTypeManager
 			@NonNull MapType rightMapType, @Nullable TemplateArguments rightTemplateArguments);
 
 	/**
-	 * Return, and if necessary create, the map entry type characterized by the typeArguments and entryClass.
+	 * Return, and if necessary create, the map entry type characterized by the entryType.
 	 */
-	@NonNull MapType getMapEntryType(@NonNull EntryType entryType);
+	@NonNull MapType getMapType(@NonNull EntryType entryType);
 
 	/**
 	 * Return, and if necessary create, the map type characterized by the typeArguments.

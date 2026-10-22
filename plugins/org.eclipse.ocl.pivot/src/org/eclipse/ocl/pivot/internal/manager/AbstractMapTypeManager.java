@@ -164,7 +164,7 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 	}
 
 	@Override
-	public @NonNull MapType getMapEntryType(@NonNull EntryType entryType) {
+	public @NonNull MapType getMapType(@NonNull EntryType entryType) {
 		assert !entryType.eIsProxy();
 		synchronized (mapTypes) {
 			Iterable<@NonNull Property> ownedProperties = PivotUtil.getOwnedProperties(entryType);

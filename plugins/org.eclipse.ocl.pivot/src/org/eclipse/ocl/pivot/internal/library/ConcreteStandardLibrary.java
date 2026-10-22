@@ -485,8 +485,8 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 	 * @since 7.0
 	 */
 	@Override
-	public @NonNull MapType getMapEntryType(@NonNull EntryType entryType) {
-		return getMapTypeManager().getMapEntryType(entryType);
+	public @NonNull MapType getMapType(@NonNull EntryType entryType) {
+		return getMapTypeManager().getMapType(entryType);
 	}
 
 	/**

@@ -653,9 +653,9 @@ public class CompleteStandardLibrary extends ConcreteStandardLibrary
 	 * @since 7.0
 	 */
 	@Override
-	public @NonNull MapType getMapEntryType(@NonNull EntryType entryType) {
+	public @NonNull MapType getMapType(@NonNull EntryType entryType) {
 		assert !entryType.eIsProxy();
-		return super.getMapEntryType(entryType);
+		return super.getMapType(entryType);
 	}
 
 	@Override

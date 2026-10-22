@@ -19,6 +19,7 @@ import org.eclipse.ocl.pivot.CompleteModel;
 import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.LambdaType;
+import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.NamedElement;
 import org.eclipse.ocl.pivot.Namespace;
 import org.eclipse.ocl.pivot.Parameter;
@@ -158,7 +159,7 @@ public class BaseCSPreOrderVisitor extends AbstractExtendingBaseCSVisitor<Contin
 					EntryType entryType = (EntryType)pivotType;
 					if (java.util.Map.Entry.class.getName().equals(entryType.getInstanceClassName())) {
 						StandardLibrary standardLibrary = context.getStandardLibrary();
-						org.eclipse.ocl.pivot.@NonNull Class mapType = standardLibrary.getMapEntryType(entryType);
+						@NonNull MapType mapType = standardLibrary.getMapType(entryType);
 						List<Property> asProperties = entryType.getOwnedProperties();
 						Property keyProperty = NameUtil.getNameable(asProperties, PivotConstants.ENTRY_KEY_NAME);
 						if (keyProperty == null) {

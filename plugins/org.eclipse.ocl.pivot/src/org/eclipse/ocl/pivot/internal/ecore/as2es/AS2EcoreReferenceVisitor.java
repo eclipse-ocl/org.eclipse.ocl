@@ -40,6 +40,7 @@ import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.DataType;
 import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.EntryType;
+import org.eclipse.ocl.pivot.KeyValueType;
 import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.NormalizedTemplateParameter;
 import org.eclipse.ocl.pivot.Operation;
@@ -208,7 +209,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 		return context.getCreated(requiredClass, pivotElement, true);
 	}
 
-	private @NonNull EClass getEntryEClass(@NonNull EPackage ePackage, @NonNull MapType pivotType) {
+	private @NonNull EClass getEntryEClass(@NonNull EPackage ePackage, @NonNull KeyValueType pivotType) {
 		Type keyType = PivotUtil.getKeyType(pivotType);
 		Type valueType = PivotUtil.getValueType(pivotType);
 		boolean keysAreNullFree = pivotType.isKeysAreNullFree();
@@ -423,7 +424,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 	 */
 	protected void setETypeAndMultiplicity(@NonNull ETypedElement eTypedElement, final @NonNull TypedElement asTypedElement) {
 		final @Nullable Type pivotType = asTypedElement.getType();
-		final boolean isRequired =  asTypedElement.isIsRequired();
+		final boolean isRequired = asTypedElement.isIsRequired();
 		if ((pivotType == null) || (pivotType instanceof VoidType)) {				// Occurs for Operation return type
 			eTypedElement.setLowerBound(0);
 			eTypedElement.setUpperBound(1);
