@@ -10,12 +10,11 @@
  *******************************************************************************/
 package org.eclipse.ocl.pivot.values;
 
-import java.util.NoSuchElementException;
-
 import org.eclipse.jdt.annotation.NonNull;
+import org.eclipse.jdt.annotation.Nullable;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.StandardLibrary;
 import org.eclipse.ocl.pivot.Type;
-import org.eclipse.ocl.pivot.utilities.PivotUtil;
 
 /**
  * MapTypeArguments aggregates the template parameter specialization of a MapType providing a single identity
@@ -23,96 +22,32 @@ import org.eclipse.ocl.pivot.utilities.PivotUtil;
  *
  * @since 7.0
  */
-public class MapTypeArguments implements Iterable<@NonNull Type>
+public class MapTypeArguments extends EntryTypeArguments
 {
-	protected class Iterator implements java.util.Iterator<@NonNull Type>
-	{
-		private int position = 0;
+	private final @Nullable EntryType entryType;		// non-null for Map<EntryType>, null for Map<Key,Value>
 
-		@Override
-		public boolean hasNext() {
-			return position < 2;
-		}
-
-		@Override
-		public @NonNull Type next() {
-			switch (position++) {
-				case 0: return keyType;
-				case 1: return valueType;
-			}
-			throw new NoSuchElementException();
-		}
-
-		@Override
-		public void remove() {
-			throw new UnsupportedOperationException();
-		}
-	}
-
-	private final int hashCode;				// XXX ?? leverage MapTypeId
-	private final @NonNull Type keyType;
-	private final boolean keysAreNullFree;
-	private final @NonNull Type valueType;
-	private final boolean valuesAreNullFree;
-
-	public MapTypeArguments(@NonNull StandardLibrary standardLibrary, @NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
-		this.hashCode = 5*keyType.hashCode() + (keysAreNullFree ? 9876 : 0) + 7*valueType.hashCode() + (valuesAreNullFree ? 5432 : 0);
-		this.keyType = keyType;
-		this.keysAreNullFree = keysAreNullFree;
-		this.valueType = valueType;
-		this.valuesAreNullFree = valuesAreNullFree;
-		assert PivotUtil.assertIsNormalizedType(standardLibrary, keyType);
-		assert PivotUtil.assertIsNormalizedType(standardLibrary, valueType);
+	public MapTypeArguments(@NonNull StandardLibrary standardLibrary, @NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType) {
+		super(standardLibrary, keyType, keysAreNullFree, valueType, valuesAreNullFree, entryType);
+		this.entryType = entryType;
 	}
 
 	@Override
 	public boolean equals(Object o) {
+		if (!super.equals(o)) {
+			return false;
+		}
 		if (!(o instanceof MapTypeArguments)) {
 			return false;
 		}
 		MapTypeArguments that = (MapTypeArguments)o;
-		if (this.hashCode != that.hashCode){
-			return false;
-		}
-		if (this.keysAreNullFree != that.keysAreNullFree) {
-			return false;
-		}
-		if (this.valuesAreNullFree != that.valuesAreNullFree) {
-			return false;
-		}
-		if (!this.keyType.equals(that.keyType)) {
-			return false;
-		}
-		if (!this.valueType.equals(that.valueType)) {
+		if (this.entryType != that.entryType){
 			return false;
 		}
 		return true;
 	}
 
-	public @NonNull Type getKeyType() {
-		return keyType;
-	}
-
-	public @NonNull Type getValueType() {
-		return valueType;
-	}
-
-	@Override
-	public int hashCode() {
-		return hashCode;
-	}
-
-	public boolean isKeysAreNullFree() {
-		return keysAreNullFree;
-	}
-
-	public boolean isValuesAreNullFree() {
-		return valuesAreNullFree;
-	}
-
-	@Override
-	public @NonNull Iterator iterator() {
-		return new Iterator();
+	public @Nullable EntryType getEntryType() {
+		return entryType;
 	}
 
 	@Override
@@ -126,6 +61,8 @@ public class MapTypeArguments implements Iterable<@NonNull Type>
 		s.append(valueType);
 		s.append(',');
 		s.append(valuesAreNullFree);
+		s.append(',');
+		s.append(entryType);
 		s.append(')');
 		return s.toString();
 	}

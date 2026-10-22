@@ -187,10 +187,10 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 	protected abstract @NonNull LambdaTypeManager createLambdaTypeManager();
 
 	@Override
-	public @NonNull MapTypeArguments createMapTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
+	public @NonNull MapTypeArguments createMapTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType) {
 		Type primaryKeyType = getPrimaryType(keyType);
 		Type primaryValueType = getPrimaryType(valueType);
-		return new MapTypeArguments(this, primaryKeyType, keysAreNullFree, primaryValueType, valuesAreNullFree);
+		return new MapTypeArguments(this, primaryKeyType, keysAreNullFree, primaryValueType, valuesAreNullFree, entryType);
 	}
 
 	/**
@@ -485,8 +485,8 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 	 * @since 7.0
 	 */
 	@Override
-	public @NonNull MapType getMapType(@NonNull Type keyType, boolean keyValuesAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
-		MapTypeArguments typeArguments = createMapTypeArguments(keyType, keyValuesAreNullFree, valueType, valuesAreNullFree);
+	public @NonNull MapType getMapType(@NonNull Type keyType, boolean keyValuesAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType) {
+		MapTypeArguments typeArguments = createMapTypeArguments(keyType, keyValuesAreNullFree, valueType, valuesAreNullFree, entryType);
 		return getMapType(typeArguments);
 	}
 

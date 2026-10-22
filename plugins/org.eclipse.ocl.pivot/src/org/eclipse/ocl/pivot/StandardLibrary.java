@@ -134,7 +134,15 @@ public interface StandardLibrary
 	/**
 	 * @since 7.0
 	 */
-	@NonNull MapTypeArguments createMapTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree);
+	@Deprecated
+	default @NonNull MapTypeArguments createMapTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
+		return createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, null);	// XXX temporary
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	@NonNull MapTypeArguments createMapTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType);
 
 	/**
 	 * Obtains the generic instance of the BagType metatype, named
@@ -334,7 +342,15 @@ public interface StandardLibrary
 	/**
 	 * @since 7.0
 	 */
-	@NonNull MapType getMapType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree);
+	@Deprecated
+	default @NonNull MapType getMapType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
+		return getMapType(keyType, keysAreNullFree, valueType, valuesAreNullFree, null);	// XXX temporary
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	@NonNull MapType getMapType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType);
 
 	/**
 	 * @since 7.0
