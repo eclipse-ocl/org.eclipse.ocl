@@ -162,7 +162,7 @@ public abstract class AbstractEntryTypeManager implements EntryTypeManager
 		boolean isValuesAreNullFree = mapType.isValuesAreNullFree();
 		EntryTypeArguments typeArguments = standardLibrary.createEntryTypeArguments(keyType, isKeysAreNullFree, valueType, isValuesAreNullFree);
 		EntryType entryType = getEntryType(typeArguments);
-		mapType.setEntryClass(entryType);
+		mapType.setEntryType(entryType);
 		return entryType;
 	}
 

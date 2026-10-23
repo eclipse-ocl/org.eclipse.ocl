@@ -592,7 +592,7 @@
   <eClassifiers xsi:type="ecore:EClass" name="MapType" eSuperTypes="#//KeyValueType #//IterableType">
     <eStructuralFeatures xsi:type="ecore:EReference" name="entryType" eType="#//EntryType">
       <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
-        <details key="documentation" value="A type for an entry that may allow an external syntax serialization as a set-of-entryClass."/>
+        <details key="documentation" value="The EntryType of the entries. A null entryType awaits lazy creation of an implicit entry type as an orphan. An explicit entry type has a user package."/>
       </eAnnotations>
     </eStructuralFeatures>
   </eClassifiers>

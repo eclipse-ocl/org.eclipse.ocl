@@ -1035,7 +1035,7 @@ public class PivotUtil implements PivotConstants
 	/**
 	 * @since 7.0
 	 */
-	public static @NonNull MapType createMapEntryType(@NonNull MapType specializedMapType, @NonNull EntryType entryClass) {
+	public static @NonNull MapType createMapEntryType(@NonNull MapType specializedMapType, @NonNull EntryType entryType) {
 		assert specializedMapType.getEntryType() == null;
 		MapType genericMapType = getGenericElement(specializedMapType);
 		assert specializedMapType != genericMapType;
@@ -1045,7 +1045,7 @@ public class PivotUtil implements PivotConstants
 		boolean valuesAreNullFree = specializedMapType.isValuesAreNullFree();
 
 		MapType mapEntryType = createMapType(genericMapType, keyType, keysAreNullFree, valueType, valuesAreNullFree);
-		mapEntryType.setEntryType(entryClass);
+		mapEntryType.setEntryType(entryType);
 	//	mapEntryType.setBehavioralClass(mapType);		// XXX superClasses
 		return mapEntryType;
 	}

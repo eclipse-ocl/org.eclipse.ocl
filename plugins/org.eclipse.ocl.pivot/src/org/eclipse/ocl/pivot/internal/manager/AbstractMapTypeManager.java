@@ -109,7 +109,7 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 		}
 	}
 
-	protected @NonNull MapType createMapType(@NonNull MapTypeArguments typeArguments, org.eclipse.ocl.pivot.@Nullable EntryType entryType) {
+	protected @NonNull MapType createMapType(@NonNull MapTypeArguments typeArguments, @Nullable EntryType entryType) {
 		Type keyType = typeArguments.getKeyType();
 		Type primaryKeyType = standardLibrary.getPrimaryType(keyType);
 		boolean keysAreNullFree = typeArguments.isKeysAreNullFree();

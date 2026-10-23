@@ -44,7 +44,11 @@ import org.eclipse.ocl.pivot.util.Visitor;
  * The following features are implemented:
  * </p>
  * <ul>
+<<<<<<< ewillink/2442
  *   <li>{@link org.eclipse.ocl.pivot.internal.MapTypeImpl#getEntryType <em>Entry Type</em>}</li>
+=======
+ *   <li>{@link org.eclipse.ocl.pivot.internal.MapTypeImpl#getEntryType <em>Entry Class</em>}</li>
+>>>>>>> b1adeed 0+0 Refactor MapType.entryClass to entryType
  * </ul>
  *
  * @generated
@@ -123,6 +127,7 @@ public class MapTypeImpl extends KeyValueTypeImpl implements MapType
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
+	@Override
 	public EntryType basicGetEntryType()
 	{
 		return entryType;
