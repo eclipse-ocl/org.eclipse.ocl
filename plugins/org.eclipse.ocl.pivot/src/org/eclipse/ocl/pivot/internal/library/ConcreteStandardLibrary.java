@@ -615,7 +615,8 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 			MapType mapType = (MapType)type;
 			Type keyType = getSpecializedType(ClassUtil.requireNonNull(mapType.getKeyType()), substitutions);
 			Type valueType = getSpecializedType(ClassUtil.requireNonNull(mapType.getValueType()), substitutions);
-			return getMapType(keyType, mapType.isKeysAreNullFree(), valueType, mapType.isValuesAreNullFree());
+			MapTypeArguments mapTypeArguments = createMapTypeArguments(keyType, mapType.isKeysAreNullFree(), valueType, mapType.isValuesAreNullFree(), null);
+			return getMapType(mapTypeArguments);
 		}
 		else if (type instanceof TupleType) {
 			return getTupleTypeManager().getTupleType((TupleType) type, substitutions);

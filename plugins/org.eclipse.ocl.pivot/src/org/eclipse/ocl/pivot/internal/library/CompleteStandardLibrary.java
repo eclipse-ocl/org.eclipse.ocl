@@ -667,19 +667,6 @@ public class CompleteStandardLibrary extends ConcreteStandardLibrary
 		return mapType2;
 	}
 
-	/**
-	 * @since 7.0
-	 */
-	@Override
-	public @NonNull MapType getMapType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
-		MapType mapType = getMapType();
-		assert mapType == PivotUtil.getGenericElement(mapType);
-		if ((keyType == mapType.getKeyType()) && (valueType == mapType.getValueType())) {
-			return mapType;		// XXX ??? never happens now that NormalizedTemplatedParameter in use
-		}
-		return super.getMapType(keyType, keysAreNullFree, valueType, valuesAreNullFree);
-	}
-
 	@Override
 	public org.eclipse.ocl.pivot.Package getNsURIPackage(@NonNull String nsURI) {
 		CompletePackage completePackage = completeModel.basicGetCompletePackageForURI(nsURI);

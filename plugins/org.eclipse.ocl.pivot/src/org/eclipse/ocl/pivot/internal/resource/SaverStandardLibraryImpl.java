@@ -34,6 +34,7 @@ import org.eclipse.ocl.pivot.BooleanType;
 import org.eclipse.ocl.pivot.Class;
 import org.eclipse.ocl.pivot.CollectionType;
 import org.eclipse.ocl.pivot.Element;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.InvalidType;
 import org.eclipse.ocl.pivot.LambdaParameter;
 import org.eclipse.ocl.pivot.LambdaType;
@@ -70,6 +71,7 @@ import org.eclipse.ocl.pivot.utilities.NameUtil;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.pivot.utilities.TreeIterable;
 import org.eclipse.ocl.pivot.values.IntegerValue;
+import org.eclipse.ocl.pivot.values.MapTypeArguments;
 import org.eclipse.ocl.pivot.values.UnlimitedNaturalValue;
 
 /**
@@ -700,7 +702,10 @@ public class SaverStandardLibraryImpl extends PartialStandardLibrary implements 
 		Type valueType = localizeElement(PivotUtil.getValueType(asMapType));
 		boolean keysAreNullFree = asMapType.isKeysAreNullFree();
 		boolean valuesAreNullFree = asMapType.isValuesAreNullFree();
-		MapType localMapType = getMapType(keyType, keysAreNullFree, valueType, valuesAreNullFree);
+		EntryType asEntryType = asMapType.getEntryType();
+		EntryType localEntryType = asEntryType != null ? localizeElement(asEntryType) : null;
+		MapTypeArguments typeArguments = createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, localEntryType);
+		MapType localMapType = getMapType(typeArguments);
 		resolveSuperClasses(localMapType, genericMapType);
 		assert localMapType.eContainer() != null;
 		putLocal(asMapType, localMapType);

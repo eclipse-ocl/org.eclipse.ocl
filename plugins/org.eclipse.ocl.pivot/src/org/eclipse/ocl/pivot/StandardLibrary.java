@@ -348,14 +348,6 @@ public interface StandardLibrary
 	/**
 	 * @since 7.0
 	 */
-	@Deprecated
-	default @NonNull MapType getMapType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
-		return getMapType(keyType, keysAreNullFree, valueType, valuesAreNullFree, null);	// XXX temporary
-	}
-
-	/**
-	 * @since 7.0
-	 */
 	@NonNull MapType getMapType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType);
 
 	/**

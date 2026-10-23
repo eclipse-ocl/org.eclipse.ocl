@@ -22,6 +22,7 @@ import org.eclipse.emf.ecore.EReference;
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.ocl.pivot.CollectionType;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.Property;
 import org.eclipse.ocl.pivot.TemplateParameter;
@@ -32,6 +33,7 @@ import org.eclipse.ocl.pivot.ids.PartId;
 import org.eclipse.ocl.pivot.internal.ModelImpl;
 import org.eclipse.ocl.pivot.internal.library.PartialStandardLibrary;
 import org.eclipse.ocl.pivot.internal.manager.Orphanage;
+import org.eclipse.ocl.pivot.values.MapTypeArguments;
 
 import com.google.common.collect.Lists;
 
@@ -148,8 +150,9 @@ public abstract class AbstractTables
 			return library.getLambdaTypeManager().getLambdaType(context, parameterList, result, null);
 		}
 
-		public @NonNull MapType getMapType(org.eclipse.ocl.pivot.@NonNull Class genericType, @NonNull Type keyType, boolean keyValuesAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
-			return library.getMapType(keyType, keyValuesAreNullFree, valueType, valuesAreNullFree);
+		public @NonNull MapType getMapType(org.eclipse.ocl.pivot.@NonNull Class genericType, @NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType) {
+			MapTypeArguments typeArguments = library.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, entryType);
+			return library.getMapType(typeArguments);
 		}
 
 		public org.eclipse.ocl.pivot.@NonNull Package getOrphanage() {

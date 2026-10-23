@@ -59,6 +59,7 @@ import org.eclipse.ocl.pivot.utilities.ClassUtil;
 import org.eclipse.ocl.pivot.utilities.EnvironmentFactory;
 import org.eclipse.ocl.pivot.utilities.NameUtil;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
+import org.eclipse.ocl.pivot.values.MapTypeArguments;
 import org.eclipse.ocl.pivot.values.TemplateArguments;
 
 /**
@@ -500,7 +501,8 @@ public /*abstract*/ class TemplateArgumentVisitor extends AbstractExtendingVisit
 			MapType unspecializedMapType = PivotUtil.getGenericElement(mapType);
 			assert unspecializedMapType == standardLibrary.getMapType();
 			// Ignore the entryClass.
-			return standardLibrary.getMapType(specializedKeyType, keysAreNullFree, specializedValueType, valuesAreNullFree);
+			MapTypeArguments typeArguments =  standardLibrary.createMapTypeArguments(specializedKeyType, keysAreNullFree, specializedValueType, valuesAreNullFree, null);
+			return standardLibrary.getMapType(typeArguments);
 		}
 		else if (type instanceof PrimitiveType) {
 			return type;
