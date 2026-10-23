@@ -269,7 +269,7 @@ public class PivotUtil implements PivotConstants
 	/**
 	 * @since 7.0
 	 */
-	public static boolean assertIsNormalizedType(@NonNull StandardLibrary standardLibrary, /*@NonNull*/ Type asType) {
+	public static boolean assertIsNormalizedType(@NonNull StandardLibrary standardLibrary, @NonNull Type asType) {
 		if (asType instanceof NormalizedTemplateParameter) {
 			EObject eContainer1 = asType.eContainer();
 			EObject eContainer2 = eContainer1 != null ? eContainer1.eContainer() : null;
@@ -1035,36 +1035,19 @@ public class PivotUtil implements PivotConstants
 	/**
 	 * @since 7.0
 	 */
-	public static @NonNull MapType createMapEntryType(@NonNull MapType specializedMapType, @NonNull EntryType entryType) {
-		assert specializedMapType.getEntryType() == null;
-		MapType genericMapType = getGenericElement(specializedMapType);
-		assert specializedMapType != genericMapType;
-		Type keyType = getKeyType(specializedMapType);
-		boolean keysAreNullFree = specializedMapType.isKeysAreNullFree();
-		Type valueType = getValueType(specializedMapType);
-		boolean valuesAreNullFree = specializedMapType.isValuesAreNullFree();
-
-		MapType mapEntryType = createMapType(genericMapType, keyType, keysAreNullFree, valueType, valuesAreNullFree);
-		mapEntryType.setEntryType(entryType);
-	//	mapEntryType.setBehavioralClass(mapType);		// XXX superClasses
-		return mapEntryType;
-	}
-
-	/**
-	 * @since 7.0
-	 */
-	public static @NonNull MapType createMapType(@NonNull MapType genericMapType, @NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
+	public static @NonNull MapType createMapType(@NonNull MapType genericMapType, @NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType) {
 		assert genericMapType.getEntryType() == null;
 		assert getGenericElement(genericMapType) == genericMapType;
 		//
 		MapType specializedMapType = PivotFactory.eINSTANCE.createMapType();
-		specializedMapType.setName(TypeId.MAP_NAME);
+		specializedMapType.setName(genericMapType.getName()/*TypeId.MAP_NAME*/);
 		specializedMapType.setGeneric(genericMapType);
+		specializedMapType.setEntryType(entryType);
 		List<@NonNull TemplateArgument> templateArguments = getOwnedTemplateArgumentsList(specializedMapType, true);
 		templateArguments.add(createTemplateArgument(keyType, keysAreNullFree));
 		templateArguments.add(createTemplateArgument(valueType, valuesAreNullFree));
-		assert specializedMapType.getKeyType() == keyType;
-		assert specializedMapType.getValueType() == valueType;
+		assert specializedMapType.getKeyType() == keyType;		// XXX redundant
+		assert specializedMapType.getValueType() == valueType;	// XXX redundant
 		// NB no superClasses
 		return specializedMapType;
 	}
@@ -3129,13 +3112,6 @@ public class PivotUtil implements PivotConstants
 	 */
 	public static @NonNull Type getValueType(@NonNull KeyValueType entryType) {
 		return ClassUtil.requireNonNull(entryType.getValueType());
-	}
-
-	/**
-	 * @since 1.7
-	 */
-	public static @NonNull Type getValueType(@NonNull MapType mapType) {
-		return ClassUtil.requireNonNull(mapType.getValueType());
 	}
 
 	/**

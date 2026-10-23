@@ -41,15 +41,15 @@ public class LambdaTypeArguments
 		List<@NonNull TypedElement> parametersList = new ArrayList<>();
 		for (@NonNull TypedElement parameter : parameters) {
 			hash *= 3;
-			Type parameterType = standardLibrary.getPrimaryType(parameter.getType());
+			Type parameterType = standardLibrary.getPrimaryType(PivotUtil.getType(parameter));
 			assert PivotUtil.assertIsNormalizedType(standardLibrary, parameterType);
 			hash += 11*(parameterType.hashCode() + PivotUtil.getName(parameter).hashCode() + (parameter.isIsRequired() ? 1 : 0));
 			parametersList.add(parameter);
 		}
-		Type contextType = standardLibrary.getPrimaryType(context.getType());
+		Type contextType = standardLibrary.getPrimaryType(PivotUtil.getType(context));
 		assert PivotUtil.assertIsNormalizedType(standardLibrary, contextType);
 		hash += 5*(contextType.hashCode() + PivotUtil.getName(context).hashCode() + (context.isIsRequired() ? 1 : 0));
-		Type resultType = standardLibrary.getPrimaryType(result.getType());
+		Type resultType = standardLibrary.getPrimaryType(PivotUtil.getType(result));
 		assert PivotUtil.assertIsNormalizedType(standardLibrary, resultType);
 		hash += 7*(resultType.hashCode() + PivotUtil.getName(result).hashCode() + (result.isIsRequired() ? 1 : 0));
 		this.hashCode = hash;

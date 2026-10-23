@@ -109,22 +109,34 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 		}
 	}
 
-	protected @NonNull MapType createMapType(@NonNull MapTypeArguments typeArguments, @Nullable EntryType entryType) {
+	protected @NonNull MapType createMapType(@NonNull MapTypeArguments typeArguments, @Nullable EntryType overrideEntryType) {
 		Type keyType = typeArguments.getKeyType();
 		Type primaryKeyType = standardLibrary.getPrimaryType(keyType);
+		assert primaryKeyType == keyType;
 		boolean keysAreNullFree = typeArguments.isKeysAreNullFree();
 		Type valueType = typeArguments.getValueType();
 		Type primaryValueType = standardLibrary.getPrimaryType(valueType);
+		assert primaryValueType == valueType;
 		boolean valuesAreNullFree = typeArguments.isValuesAreNullFree();
-		MapType genericMapType = standardLibrary.getMapType();
-		MapType mapType;
-		if (entryType == null) {
-			mapType = PivotUtil.createMapType(genericMapType, primaryKeyType, keysAreNullFree, primaryValueType, valuesAreNullFree);
+		EntryType entryType = typeArguments.getEntryType();
+		Type primaryEntryType = entryType != null ? standardLibrary.getPrimaryType(entryType) : null;
+		assert primaryEntryType == entryType;
+		EntryType primaryOverrideEntryType = overrideEntryType != null ? (EntryType)standardLibrary.getPrimaryType(overrideEntryType) : null;
+		assert primaryOverrideEntryType == overrideEntryType;
+		MapType genericMapType;
+		if (primaryOverrideEntryType == null) {
+			// typeArguments.getEntryType() may be non-null for a new specialization
+			genericMapType = standardLibrary.getMapType();
 		}
 		else {
-			MapType specializedMapType = getMapType(typeArguments);
-			mapType = PivotUtil.createMapEntryType(specializedMapType, entryType);
+			assert primaryOverrideEntryType == typeArguments.getEntryType();
+		//	MapType specializedMapType = getMapType(typeArguments);
+		//	assert specializedMapType.getEntryType() == null;
+		//	genericMapType = PivotUtil.getGenericElement(specializedMapType);
+		//	assert specializedMapType != genericMapType;
+			genericMapType = standardLibrary.getMapType();
 		}
+		MapType mapType = PivotUtil.createMapType(genericMapType, primaryKeyType, keysAreNullFree, primaryValueType, valuesAreNullFree, primaryOverrideEntryType);
 		standardLibrary.resolveSuperClasses(mapType, genericMapType);
 		standardLibrary.addOrphanClass(mapType);
 		return mapType;
@@ -159,22 +171,22 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 		if ((commonKeyType == rightKeyType) && (commonValueType == rightValueType) && (commonKeysAreNullFree == rightKeysAreNullFree) && (commonValuesAreNullFree == rightValuesAreNullFree)) {
 			return rightMapType;
 		}
-		MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(commonKeyType, commonKeysAreNullFree, commonValueType, commonValuesAreNullFree);
+		MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(commonKeyType, commonKeysAreNullFree, commonValueType, commonValuesAreNullFree, null);
 		return getMapType(typeArguments);
 	}
 
 	@Override
 	public @NonNull MapType getMapType(@NonNull EntryType entryType) {
 		assert !entryType.eIsProxy();
+		Iterable<@NonNull Property> ownedProperties = PivotUtil.getOwnedProperties(entryType);
+		Property keyProperty = ClassUtil.requireNonNull(NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_KEY_NAME));
+		Property valueProperty = ClassUtil.requireNonNull(NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_VALUE_NAME));
+		Type keyType = PivotUtil.getType(keyProperty);
+		boolean keysAreNullFree = keyProperty.isIsRequired();
+		Type valueType = PivotUtil.getType(valueProperty);
+		boolean valuesAreNullFree = valueProperty.isIsRequired();
+		MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, entryType);
 		synchronized (mapTypes) {
-			Iterable<@NonNull Property> ownedProperties = PivotUtil.getOwnedProperties(entryType);
-			Property keyProperty = ClassUtil.requireNonNull(NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_KEY_NAME));
-			Property valueProperty = ClassUtil.requireNonNull(NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_VALUE_NAME));
-			Type keyType = PivotUtil.getType(keyProperty);
-			boolean keysAreNullFree = keyProperty.isIsRequired();
-			Type valueType = PivotUtil.getType(valueProperty);
-			boolean valuesAreNullFree = valueProperty.isIsRequired();
-			MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
 			MapType mapType = getMapType(typeArguments);
 			Map<@NonNull MapType, @NonNull Map<org.eclipse.ocl.pivot.@NonNull Class, @NonNull MapType>> mapType2entryClass2mapEntryType2 = mapType2entryClass2mapEntryType;
 			if (mapType2entryClass2mapEntryType2 == null) {
@@ -187,7 +199,7 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 			}
 			MapType mapEntryType = entryClass2mapEntryType.get(entryType);
 			if (mapEntryType == null) {
-				mapEntryType = createMapType(typeArguments, entryType);
+				mapEntryType = createMapType(typeArguments, typeArguments.getEntryType());
 				entryClass2mapEntryType.put(entryType, mapEntryType);
 			}
 			return mapEntryType;
@@ -247,11 +259,12 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 
 	@Override
 	public void load(@NonNull MapType asMapType) {
+		EntryType entryType = asMapType.getEntryType();
 		Type keyType = PivotUtil.getKeyType(asMapType);
 		Type valueType = PivotUtil.getValueType(asMapType);
 		boolean keysAreNullFree = asMapType.isKeysAreNullFree();
 		boolean valuesAreNullFree = asMapType.isValuesAreNullFree();
-		MapTypeArguments mapTypeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
+		MapTypeArguments mapTypeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, entryType);
 		WeakReference<@Nullable MapType> ref = mapTypes.get(mapTypeArguments);
 		MapType old = ref != null ? ref.get() : null;
 		if (old == null) {

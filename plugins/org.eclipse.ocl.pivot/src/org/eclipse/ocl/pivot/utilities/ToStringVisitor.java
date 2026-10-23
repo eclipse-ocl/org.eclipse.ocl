@@ -40,6 +40,7 @@ import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.Detail;
 import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.ElementExtension;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.EnumLiteralExp;
 import org.eclipse.ocl.pivot.EnumerationLiteral;
 import org.eclipse.ocl.pivot.ExpressionInOCL;
@@ -60,6 +61,7 @@ import org.eclipse.ocl.pivot.LambdaType;
 import org.eclipse.ocl.pivot.LetExp;
 import org.eclipse.ocl.pivot.MapLiteralExp;
 import org.eclipse.ocl.pivot.MapLiteralPart;
+import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.MessageExp;
 import org.eclipse.ocl.pivot.Model;
 import org.eclipse.ocl.pivot.NamedElement;
@@ -984,6 +986,11 @@ public class ToStringVisitor extends AbstractExtendingVisitor<@Nullable String, 
 		List<@NonNull TemplateArgument> templateArguments = object.basicGetOwnedTemplateArguments();
 		//	appendTemplateBindings(ownedBindings, null);		// FIXME show Map key/value-multiplicities
 		if (templateArguments != null) {
+			EntryType entryType = (object instanceof MapType) ? ((MapType)object).getEntryType() : null;
+			if (entryType != null) {
+				append("(");
+				appendName(entryType);
+			}
 			append("(");
 			String prefix = ""; //$NON-NLS-1$
 			int index = 0;
@@ -1000,6 +1007,9 @@ public class ToStringVisitor extends AbstractExtendingVisitor<@Nullable String, 
 				index++;
 			}
 			append(")");
+			if (entryType != null) {
+				append(")");
+			}
 		}
 		appendTemplateParameters(object);
 		return null;

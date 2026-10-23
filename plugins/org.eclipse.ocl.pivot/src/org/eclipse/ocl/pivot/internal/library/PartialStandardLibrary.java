@@ -119,6 +119,7 @@ import org.eclipse.ocl.pivot.utilities.PivotConstants;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.pivot.utilities.ThreadLocalExecutor;
 import org.eclipse.ocl.pivot.values.CollectionTypeArguments;
+import org.eclipse.ocl.pivot.values.EntryTypeArguments;
 import org.eclipse.ocl.pivot.values.MapTypeArguments;
 import org.eclipse.ocl.pivot.values.TemplateArguments;
 
@@ -1376,7 +1377,7 @@ public class PartialStandardLibrary extends ConcreteStandardLibrary
 							Type keyArgument = superSpecializedTemplateArguments.get(0).getActual();
 							Type valueArgument = superSpecializedTemplateArguments.get(1).getActual();
 							if ((keyArgument != null) && (valueArgument != null)) {
-								MapTypeArguments typeArguments = createMapTypeArguments(keyArgument, specializedEntry.isKeysAreNullFree(), valueArgument, specializedEntry.isValuesAreNullFree());
+								EntryTypeArguments typeArguments = createEntryTypeArguments(keyArgument, specializedEntry.isKeysAreNullFree(), valueArgument, specializedEntry.isValuesAreNullFree());
 								org.eclipse.ocl.pivot.Class specializedSuperClass = getEntryType(typeArguments);
 								specializedClass.getSuperClasses().add(specializedSuperClass);
 							}
@@ -1388,7 +1389,7 @@ public class PartialStandardLibrary extends ConcreteStandardLibrary
 							Type keyArgument = superSpecializedTemplateArguments.get(0).getActual();
 							Type valueArgument = superSpecializedTemplateArguments.get(1).getActual();
 							if ((keyArgument != null) && (valueArgument != null)) {
-								MapTypeArguments typeArguments = createMapTypeArguments(keyArgument, specializedMap.isKeysAreNullFree(), valueArgument, specializedMap.isValuesAreNullFree());
+								MapTypeArguments typeArguments = createMapTypeArguments(keyArgument, specializedMap.isKeysAreNullFree(), valueArgument, specializedMap.isValuesAreNullFree(), null);
 								org.eclipse.ocl.pivot.Class specializedSuperClass = getMapType(typeArguments);
 								specializedClass.getSuperClasses().add(specializedSuperClass);
 							}

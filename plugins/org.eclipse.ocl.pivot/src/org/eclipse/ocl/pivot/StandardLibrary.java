@@ -140,14 +140,6 @@ public interface StandardLibrary
 	/**
 	 * @since 7.0
 	 */
-	@Deprecated
-	default @NonNull MapTypeArguments createMapTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
-		return createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, null);	// XXX temporary
-	}
-
-	/**
-	 * @since 7.0
-	 */
 	@NonNull MapTypeArguments createMapTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType);
 
 	/**
@@ -247,7 +239,7 @@ public interface StandardLibrary
 	/**
 	 * @since 7.0
 	 */
-	@NonNull EntryType getEntryType(@NonNull MapTypeArguments typeArguments);
+	@NonNull EntryType getEntryType(@NonNull EntryTypeArguments typeArguments);
 
 	/**
 	 * @since 7.0
@@ -338,11 +330,6 @@ public interface StandardLibrary
 	/**
 	 * @since 7.0
 	 */
-	@NonNull MapType getMapType(@NonNull EntryType entryType);
-
-	/**
-	 * @since 7.0
-	 */
 	@NonNull MapType getMapType();
 
 	/**
@@ -354,6 +341,11 @@ public interface StandardLibrary
 	 * @since 7.0
 	 */
 	@NonNull MapType getMapType(@NonNull MapTypeArguments typeArguments);
+
+	/**
+	 * @since 7.0
+	 */
+	@NonNull MapType getMapType(@NonNull EntryType entryType);
 
 	/**
 	 * @since 7.0

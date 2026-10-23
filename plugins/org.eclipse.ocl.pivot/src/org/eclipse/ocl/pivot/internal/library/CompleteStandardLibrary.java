@@ -84,6 +84,7 @@ import org.eclipse.ocl.pivot.utilities.NameUtil;
 import org.eclipse.ocl.pivot.utilities.PivotConstants;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.pivot.values.CollectionTypeArguments;
+import org.eclipse.ocl.pivot.values.EntryTypeArguments;
 import org.eclipse.ocl.pivot.values.IntegerValue;
 import org.eclipse.ocl.pivot.values.MapTypeArguments;
 import org.eclipse.ocl.pivot.values.TemplateArguments;
@@ -648,15 +649,6 @@ public class CompleteStandardLibrary extends ConcreteStandardLibrary
 	}
 
 	public @NonNull List<@NonNull Library> getLibraries() { return asLibraries; }
-
-	/**
-	 * @since 7.0
-	 */
-	@Override
-	public @NonNull MapType getMapType(@NonNull EntryType entryType) {
-		assert !entryType.eIsProxy();
-		return super.getMapType(entryType);
-	}
 
 	@Override
 	public @NonNull MapType getMapType() {
@@ -1245,7 +1237,7 @@ public class CompleteStandardLibrary extends ConcreteStandardLibrary
 						Type keyArgument = superSpecializedTemplateArguments.get(0).getActual();
 						Type valueArgument = superSpecializedTemplateArguments.get(1).getActual();
 						if ((keyArgument != null) && (valueArgument != null)) {
-							MapTypeArguments typeArguments = createMapTypeArguments(keyArgument, specializedEntry.isKeysAreNullFree(), valueArgument, specializedEntry.isValuesAreNullFree());
+							EntryTypeArguments typeArguments = createEntryTypeArguments(keyArgument, specializedEntry.isKeysAreNullFree(), valueArgument, specializedEntry.isValuesAreNullFree());
 							org.eclipse.ocl.pivot.Class specializedSuperClass = getEntryType(typeArguments);
 							specializedClass.getSuperClasses().add(specializedSuperClass);
 						}
@@ -1257,7 +1249,7 @@ public class CompleteStandardLibrary extends ConcreteStandardLibrary
 						Type keyArgument = superSpecializedTemplateArguments.get(0).getActual();
 						Type valueArgument = superSpecializedTemplateArguments.get(1).getActual();
 						if ((keyArgument != null) && (valueArgument != null)) {
-							MapTypeArguments typeArguments = createMapTypeArguments(keyArgument, specializedMap.isKeysAreNullFree(), valueArgument, specializedMap.isValuesAreNullFree());
+							MapTypeArguments typeArguments = createMapTypeArguments(keyArgument, specializedMap.isKeysAreNullFree(), valueArgument, specializedMap.isValuesAreNullFree(), null);
 							org.eclipse.ocl.pivot.Class specializedSuperClass = getMapType(typeArguments);
 							specializedClass.getSuperClasses().add(specializedSuperClass);
 						}
