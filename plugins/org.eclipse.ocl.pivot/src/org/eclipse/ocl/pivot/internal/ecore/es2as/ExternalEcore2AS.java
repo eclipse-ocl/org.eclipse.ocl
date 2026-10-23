@@ -37,6 +37,7 @@ import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.EOperation;
 import org.eclipse.emf.ecore.EPackage;
 import org.eclipse.emf.ecore.EParameter;
+import org.eclipse.emf.ecore.EReference;
 import org.eclipse.emf.ecore.EStructuralFeature;
 import org.eclipse.emf.ecore.ETypeParameter;
 import org.eclipse.emf.ecore.ETypedElement;
@@ -102,6 +103,94 @@ import org.eclipse.ocl.pivot.values.UnlimitedNaturalValue;
  */
 public class ExternalEcore2AS extends Ecore2AS
 {
+	/**
+	 * EGenericTypeDepthComparator supports sorting the EGenericType elements into simplest-to-resolve (i.e. shallowest)
+	 * first, ensuring that specialization arguments are resolved before the specialization.
+	 */
+	protected static class EGenericTypeDepthComparator implements Comparator<@NonNull EGenericType>
+	{
+		public static @NonNull List<@NonNull EGenericType> sort(@NonNull List<@NonNull EGenericType> theGenericTypes) {
+			Map<@NonNull EGenericType, @NonNull Integer> eGenericType2depth = new HashMap<>();
+			for (EGenericType eGenericType : theGenericTypes) {
+				int depth = 0;
+				for (EObject eContainer = eGenericType; (eContainer = eContainer.eContainer()) instanceof EGenericType; ) {
+					depth++;
+				}
+				eGenericType2depth.put(eGenericType, Integer.valueOf(depth));
+			}
+			@NonNull List<@NonNull EGenericType> sortedEGenericTypes = new ArrayList<>(theGenericTypes);
+			Collections.sort(sortedEGenericTypes, new EGenericTypeDepthComparator(eGenericType2depth));
+			return sortedEGenericTypes;
+		}
+
+		private @NonNull Map<@NonNull EGenericType, @NonNull Integer> eGenericType2depth;
+
+		private EGenericTypeDepthComparator(@NonNull Map<@NonNull EGenericType, @NonNull Integer> eGenericType2depth) {
+			this.eGenericType2depth = eGenericType2depth;
+		}
+
+		@Override
+		public int compare(@NonNull EGenericType o1, @NonNull EGenericType o2) {
+			Integer i1 = eGenericType2depth.get(o1);
+			Integer i2 = eGenericType2depth.get(o2);
+			assert i1 != null;
+			assert i2 != null;
+			int d1 = i1.intValue();
+			int d2 = i2.intValue();
+			return d2 - d1;			// Shallowest first
+		}
+	}
+
+	// Problem, must resolve K and V AS in Entry(key:K, value:V) before Entry AS
+	//
+	// EClass then EDataDtype then rest then EReference-to-specialization
+	//
+	protected static class ReferencedComparator implements Comparator<@NonNull EObject>
+	{
+		public static @NonNull List<@NonNull EObject> sort(@NonNull Collection<@NonNull EObject> someReferencers) {
+			List<@NonNull EObject> sortedReferencers = new ArrayList<>(someReferencers);
+			@NonNull Map<@NonNull EObject, @NonNull Integer> referencer2metric = new HashMap<>();
+			for (@NonNull EObject eObject : someReferencers) {
+				int metric = 0;
+				if (eObject instanceof EClass) {
+					metric = +3;
+				}
+				else if (eObject instanceof EDataType) {
+					metric = +2;
+				}
+				else if (eObject instanceof EReference) {
+					EReference eReference = (EReference)eObject;
+					EGenericType eGenericType = eReference.getEGenericType();
+					if ((eGenericType != null) && (eGenericType.getETypeArguments().size() > 0)) {				// regular specialization
+						metric = -2;
+					}
+					else if (eReference.getEType().getInstanceClass() == java.util.Map.Entry.class) {			// implicit specialization e.g. EStringToStringMapEntry
+						metric = -2;
+					}
+				}
+				referencer2metric.put(eObject, Integer.valueOf(metric));
+			}
+			Collections.sort(sortedReferencers, new ReferencedComparator(referencer2metric));
+			return sortedReferencers;
+		}
+
+		private final @NonNull Map<@NonNull EObject, @NonNull Integer> referencer2metric;
+
+		private ReferencedComparator(@NonNull Map<@NonNull EObject, @NonNull Integer> referencer2metric) {
+			this.referencer2metric = referencer2metric;
+		}
+
+		@Override
+		public int compare(@NonNull EObject o1, @NonNull EObject o2) {
+			Integer i1 = referencer2metric.get(o1);
+			Integer i2 = referencer2metric.get(o2);
+			assert i1 != null;
+			assert i2 != null;
+			int d1 = i1.intValue();
+			int d2 = i2.intValue();
+			return d2 - d1;			// Shallowest first
+		}
+	}
 	/**
 	 * @since 7.0
 	 */
@@ -1095,42 +1184,17 @@ public class ExternalEcore2AS extends Ecore2AS
 	 */
 	protected void resolveReferences() {
 		Ecore2ASReferenceSwitch referencePass = new Ecore2ASReferenceSwitch(this);
-		List<@NonNull EObject> theReferencers = new ArrayList<>(referencers);
-		Collections.sort(theReferencers, new Comparator<@NonNull EObject>()	// EClass first to get super classes before use
-		{
-			@Override
-			public int compare(@NonNull EObject o1, @NonNull EObject o2) {
-				boolean c1 = o1 instanceof EClass;
-				boolean c2 = o2 instanceof EClass;
-				boolean d1 = o1 instanceof EDataType;
-				boolean d2 = o2 instanceof EDataType;
-				if (c1 && !c2) {
-					return -1;
-				}
-				else if (!c1 && c2) {
-					return +1;
-				}
-				else if (c1 == c2) {
-					return 0;
-				}
-				if (d1 && !d2) {
-					return -1;
-				}
-				else if (!d1 && d2) {
-					return +1;
-				}
-				return 0;
-			}
-		});
+		Collection<@NonNull EObject> theReferencers = referencers;
 		while (theReferencers != null) {
 			List<@NonNull EObject> moreReferencers = null;
-			for (EObject eObject : theReferencers) {
+			List<@NonNull EObject> sortedReferencers = ReferencedComparator.sort(theReferencers);
+			for (EObject eObject : sortedReferencers) {
 				Object asElement = referencePass.doInPackageSwitch(eObject);
 				if (asElement == referencePass) {
 					if (moreReferencers == null) {
 						moreReferencers = new UniqueList<>();
 					}
-					moreReferencers.add(eObject);
+					assert false; moreReferencers.add(eObject);		// XXX obsolete ???
 				}
 			}
 			if ((moreReferencers == null) || (moreReferencers.size() < theReferencers.size())) {		// Avoid infinite loop
@@ -1149,7 +1213,8 @@ public class ExternalEcore2AS extends Ecore2AS
 	 */
 	protected void resolveSpecializations() {
 		assert genericTypes != null;
-		for (@NonNull EGenericType eGenericType : genericTypes) {
+		List<@NonNull EGenericType> sortedGenericTypes = EGenericTypeDepthComparator.sort(genericTypes);
+		for (@NonNull EGenericType eGenericType : sortedGenericTypes) {
 			resolveType(eGenericType);
 		}
 		genericTypes = null;
