@@ -564,7 +564,7 @@ public class AS2CSConversion extends AbstractConversion implements PivotConstant
 		}
 	}
 
-	public void refreshQualifiers(List<String> qualifiers, String string, boolean polarity) {
+	public void refreshQualifiers(@NonNull List<@NonNull String> qualifiers, @NonNull String string, boolean polarity) {
 		for (String qualifier : qualifiers) {
 			if (qualifier.equals(string)) {
 				if (!polarity) {
@@ -610,12 +610,13 @@ public class AS2CSConversion extends AbstractConversion implements PivotConstant
 	// FIXME BUG 496148 this is biased to use of e.g. {ordered} for OCLinEcore
 	public <@NonNull T extends StructuralFeatureCS> T refreshStructuralFeature(@NonNull Class<T> csClass, /*@NonNull */EClass csEClass, @NonNull Property object) {
 		T csElement = refreshTypedElement(csClass, csEClass, object);
-		refreshQualifiers(csElement.getQualifiers(), "derived", object.isIsDerived());
-		refreshQualifiers(csElement.getQualifiers(), "readonly", object.isIsReadOnly());
-		refreshQualifiers(csElement.getQualifiers(), "static", object.isIsStatic());
-		refreshQualifiers(csElement.getQualifiers(), "transient", object.isIsTransient());
-		refreshQualifiers(csElement.getQualifiers(), "unsettable", object.isIsUnsettable());
-		refreshQualifiers(csElement.getQualifiers(), "volatile", object.isIsVolatile());
+		List<@NonNull String> qualifiers = ClassUtil.nullFree(csElement.getQualifiers());
+		refreshQualifiers(qualifiers, "derived", object.isIsDerived());
+		refreshQualifiers(qualifiers, "readonly", object.isIsReadOnly());
+		refreshQualifiers(qualifiers, "static", object.isIsStatic());
+		refreshQualifiers(qualifiers, "transient", object.isIsTransient());
+		refreshQualifiers(qualifiers, "unsettable", object.isIsUnsettable());
+		refreshQualifiers(qualifiers, "volatile", object.isIsVolatile());
 		csElement.setDefault(object.getDefaultValueString());
 		return csElement;
 	}
@@ -669,10 +670,9 @@ public class AS2CSConversion extends AbstractConversion implements PivotConstant
 				isNullFree = true; //no null-entries // object.isIsRequired();
 				lower = 0;
 				upper = -1;
-				//	List<@NonNull String> qualifiers = ClassUtil.nullFree(csElement.getQualifiers());
-				//	refreshQualifiers(qualifiers, "composes", object.isIsComposite());
-				//	refreshQualifiers(qualifiers, "ordered", "!ordered", Boolean.TRUE);		// sic; Ecore idiom
-				//	refreshQualifiers(qualifiers, "unique", "!unique", Boolean.TRUE);
+				List<@NonNull String> qualifiers = ClassUtil.nullFree(csElement.getQualifiers());
+				refreshQualifiers(qualifiers, "ordered", "!ordered", Boolean.TRUE);		// sic; Ecore idiom
+				refreshQualifiers(qualifiers, "unique", "!unique", Boolean.TRUE);
 			}
 			else if ((type instanceof CollectionType) && (((CollectionType)type).getGeneric() != standardLibrary.getCollectionType())) {
 				CollectionType collectionType = (CollectionType)type;

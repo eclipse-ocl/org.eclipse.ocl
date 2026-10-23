@@ -94,7 +94,7 @@ public class TemplateParameterization implements IndexableIterable<@NonNull Temp
 		return templateParameters;
 	}
 
-	public static Type denormalize(@NonNull NormalizedTemplateParameter normalizedTemplateParameter, @NonNull Element context) {
+	public static @NonNull Type denormalize(@NonNull NormalizedTemplateParameter normalizedTemplateParameter, @NonNull Element context) {
 		TemplateParameterization templateParameterization = getTemplateParameterization(context);
 		return templateParameterization.get(normalizedTemplateParameter.getIndex());
 	}

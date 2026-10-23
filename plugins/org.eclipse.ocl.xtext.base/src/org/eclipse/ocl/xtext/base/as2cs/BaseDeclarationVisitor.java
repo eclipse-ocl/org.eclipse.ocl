@@ -279,7 +279,8 @@ public class BaseDeclarationVisitor extends AbstractExtendingVisitor<ElementCS, 
 		}
 		else if (type instanceof DataType) {
 			AttributeCS csAttribute = context.refreshStructuralFeature(AttributeCS.class, BaseCSPackage.Literals.ATTRIBUTE_CS, object);
-			context.refreshQualifiers(csAttribute.getQualifiers(), "id", object.isIsID());
+			List<@NonNull String> qualifiers = ClassUtil.nullFree(csAttribute.getQualifiers());
+			context.refreshQualifiers(qualifiers, "id", object.isIsID());
 			csElement = csAttribute;
 		}
 		else {
