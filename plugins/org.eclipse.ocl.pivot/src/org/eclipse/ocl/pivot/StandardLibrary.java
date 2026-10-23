@@ -234,12 +234,12 @@ public interface StandardLibrary
 	/**
 	 * @since 7.0
 	 */
-	@NonNull EntryType getEntryType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree);
+	@NonNull EntryType getEntryType(@NonNull EntryTypeArguments typeArguments);
 
 	/**
 	 * @since 7.0
 	 */
-	@NonNull EntryType getEntryType(@NonNull EntryTypeArguments typeArguments);
+	@NonNull EntryType getEntryType(@NonNull MapType mapType);
 
 	/**
 	 * @since 7.0
@@ -328,16 +328,22 @@ public interface StandardLibrary
 			@Nullable TemplateArguments bindings);
 
 	/**
+	 * Return the generic MapType.
+	 *
 	 * @since 7.0
 	 */
 	@NonNull MapType getMapType();
 
 	/**
+	 * Return and if necessary create the MapType for entryType.
+	 *
 	 * @since 7.0
 	 */
-	@NonNull MapType getMapType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType);
+//	@NonNull MapType getMapType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType);
 
 	/**
+	 * Return and if necessary create the MapType for typeArguments.
+	 *
 	 * @since 7.0
 	 */
 	@NonNull MapType getMapType(@NonNull MapTypeArguments typeArguments);

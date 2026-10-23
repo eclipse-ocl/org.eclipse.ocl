@@ -332,12 +332,12 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 
 	/**
 	 * @since 7.0
-	 */
+	 *
 	@Override
 	public @NonNull EntryType getEntryType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
 		EntryTypeArguments typeArguments = createEntryTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
 		return getEntryType(typeArguments);
-	}
+	} */
 
 	/**
 	 * @since 7.0
@@ -345,6 +345,14 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 	@Override
 	public @NonNull EntryType getEntryType(@NonNull EntryTypeArguments typeArguments) {
 		return getEntryTypeManager().getEntryType(typeArguments);
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	@Override
+	public @NonNull EntryType getEntryType(@NonNull MapType mapType) {
+		return getEntryTypeManager().getEntryType(mapType);
 	}
 
 	/**
@@ -480,15 +488,6 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 	@Override
 	public org.eclipse.ocl.pivot.@NonNull Class getLibraryClass(@NonNull String className) {
 		return ClassUtil.requireNonNull(basicGetLibraryClass(className));
-	}
-
-	/**
-	 * @since 7.0
-	 */
-	@Override
-	public @NonNull MapType getMapType(@NonNull Type keyType, boolean keyValuesAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType) {
-		MapTypeArguments typeArguments = createMapTypeArguments(keyType, keyValuesAreNullFree, valueType, valuesAreNullFree, entryType);
-		return getMapType(typeArguments);
 	}
 
 	/**

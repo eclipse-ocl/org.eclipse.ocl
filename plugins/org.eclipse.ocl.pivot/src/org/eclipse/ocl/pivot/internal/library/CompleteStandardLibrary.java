@@ -589,24 +589,6 @@ public class CompleteStandardLibrary extends ConcreteStandardLibrary
 		return entryType2;
 	}
 
-	/**
-	 * @since 7.0
-	 */
-	@Override
-	public @NonNull EntryType getEntryType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
-		EntryType entryType = getEntryType();
-		assert entryType == PivotUtil.getGenericElement(entryType);
-	//	if ((keyType == entryType.getKeyType()) && (valueType == entryType.getValueType())) {
-	//		return entryType;		// XXX ??? never happens now that NormalizedTemplatedParameter in use
-	//	}
-		if ((keyType instanceof NormalizedTemplateParameter) && (((NormalizedTemplateParameter)keyType).getIndex() == 0)
-		 && (valueType instanceof NormalizedTemplateParameter) && (((NormalizedTemplateParameter)valueType).getIndex() == 1)
-		 && (keysAreNullFree == entryType.isKeysAreNullFree()) && (valuesAreNullFree == entryType.isValuesAreNullFree())) {
-			return entryType;	// XXX should not happen; rarely happens since Entry is not nullFree
-		}
-		return super.getEntryType(keyType, keysAreNullFree, valueType, valuesAreNullFree);
-	}
-
 	@Override
 	public org.eclipse.ocl.pivot.@NonNull Class getEnumerationType() {
 		org.eclipse.ocl.pivot.Class enumerationType2 = enumerationType;

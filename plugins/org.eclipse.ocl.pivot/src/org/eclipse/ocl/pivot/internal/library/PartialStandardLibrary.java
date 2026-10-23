@@ -1176,7 +1176,8 @@ public class PartialStandardLibrary extends ConcreteStandardLibrary
 			EntryType entryType = (EntryType)type;
 			Type keyType = getSpecializedType(ClassUtil.requireNonNull(entryType.getKeyType()), substitutions);
 			Type valueType = getSpecializedType(ClassUtil.requireNonNull(entryType.getValueType()), substitutions);
-			return getEntryType(keyType, entryType.isKeysAreNullFree(), valueType, entryType.isValuesAreNullFree());
+			EntryTypeArguments typeArguments = createEntryTypeArguments(keyType, entryType.isKeysAreNullFree(), valueType, entryType.isValuesAreNullFree());
+			return getEntryType(typeArguments);
 		}
 		else if (type instanceof MapType) {
 			MapType mapType = (MapType)type;
