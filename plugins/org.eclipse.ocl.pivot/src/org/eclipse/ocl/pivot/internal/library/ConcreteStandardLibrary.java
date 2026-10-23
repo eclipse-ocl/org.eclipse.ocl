@@ -332,15 +332,6 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 
 	/**
 	 * @since 7.0
-	 *
-	@Override
-	public @NonNull EntryType getEntryType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
-		EntryTypeArguments typeArguments = createEntryTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
-		return getEntryType(typeArguments);
-	} */
-
-	/**
-	 * @since 7.0
 	 */
 	@Override
 	public @NonNull EntryType getEntryType(@NonNull EntryTypeArguments typeArguments) {
