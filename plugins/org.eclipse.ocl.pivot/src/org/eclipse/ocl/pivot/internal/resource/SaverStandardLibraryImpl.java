@@ -70,6 +70,7 @@ import org.eclipse.ocl.pivot.utilities.ASSaverNormalizeVisitor;
 import org.eclipse.ocl.pivot.utilities.NameUtil;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.pivot.utilities.TreeIterable;
+import org.eclipse.ocl.pivot.values.EntryTypeArguments;
 import org.eclipse.ocl.pivot.values.IntegerValue;
 import org.eclipse.ocl.pivot.values.MapTypeArguments;
 import org.eclipse.ocl.pivot.values.UnlimitedNaturalValue;
@@ -653,6 +654,9 @@ public class SaverStandardLibraryImpl extends PartialStandardLibrary implements 
 		if (asReferencedElement instanceof CollectionType) {
 			return (T)localizeCollectionType((CollectionType)asReferencedElement);
 		}
+		else if (asReferencedElement instanceof EntryType) {
+			return (T)localizeEntryType((EntryType)asReferencedElement);
+		}
 		else if (asReferencedElement instanceof LambdaType) {
 			return (T)localizeLambdaType((LambdaType)asReferencedElement);
 		}
@@ -694,6 +698,21 @@ public class SaverStandardLibraryImpl extends PartialStandardLibrary implements 
 		throw new UnsupportedOperationException();
 	}
 
+	protected @NonNull EntryType localizeEntryType(@NonNull EntryType asEntryType) {
+		// parent package is localized by the EntryTypeManager
+		// attributes are localized here along with the class
+		EntryType genericEntryType = PivotUtil.getGenericElement(asEntryType);
+		Type keyType = localizeElement(PivotUtil.getKeyType(asEntryType));
+		Type valueType = localizeElement(PivotUtil.getValueType(asEntryType));
+		boolean keysAreNullFree = asEntryType.isKeysAreNullFree();
+		boolean valuesAreNullFree = asEntryType.isValuesAreNullFree();
+		EntryTypeArguments typeArguments = createEntryTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
+		EntryType localEntryType = getEntryType(typeArguments);
+		assert localEntryType.eContainer() != null;
+		putLocal(asEntryType, localEntryType);
+		return localEntryType;
+	}
+
 	protected @NonNull MapType localizeMapType(@NonNull MapType asMapType) {
 		// parent package is localized by the MapTypeManager
 		// attributes are localized here along with the class
@@ -706,7 +725,6 @@ public class SaverStandardLibraryImpl extends PartialStandardLibrary implements 
 		EntryType localEntryType = asEntryType != null ? localizeElement(asEntryType) : null;
 		MapTypeArguments typeArguments = createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, localEntryType);
 		MapType localMapType = getMapType(typeArguments);
-		resolveSuperClasses(localMapType, genericMapType);
 		assert localMapType.eContainer() != null;
 		putLocal(asMapType, localMapType);
 		return localMapType;
