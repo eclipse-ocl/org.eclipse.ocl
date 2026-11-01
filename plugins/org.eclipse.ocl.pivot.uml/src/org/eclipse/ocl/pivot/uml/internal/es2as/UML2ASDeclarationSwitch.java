@@ -29,6 +29,7 @@ import org.eclipse.emf.ecore.util.FeatureMap;
 import org.eclipse.emf.ecore.util.FeatureMap.Entry;
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
+import org.eclipse.ocl.pivot.Annotation;
 import org.eclipse.ocl.pivot.AssociationClass;
 import org.eclipse.ocl.pivot.BooleanType;
 import org.eclipse.ocl.pivot.Comment;
@@ -67,6 +68,7 @@ import org.eclipse.ocl.pivot.TemplateableElement;
 import org.eclipse.ocl.pivot.Transition;
 import org.eclipse.ocl.pivot.Type;
 import org.eclipse.ocl.pivot.TypedElement;
+import org.eclipse.ocl.pivot.internal.ecore.annotations.EAnnotationConverter;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.AbstractExternal2AS;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.Ecore2ASDeclarationSwitch;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.External2ASDeclarationSwitch;
@@ -563,9 +565,10 @@ public class UML2ASDeclarationSwitch extends UMLSwitch<Object> implements Extern
 	public void copyAnnotatedElement(@NonNull NamedElement pivotElement, @NonNull EModelElement eModelElement) {
 		List<Element> asAnnotations = pivotElement.getOwnedAnnotations();
 		for (@NonNull EAnnotation eAnnotation : ClassUtil.nullFree(eModelElement.getEAnnotations())) {
-			Element pivotAnnotation = (Element) doSwitch(eAnnotation);
-			if (pivotAnnotation != null) {
-				asAnnotations.add(pivotAnnotation);
+			EAnnotationConverter eAnnotationConverter = EAnnotationConverter.getEAnnotationConverter(eAnnotation);
+			Annotation asAnnotation = eAnnotationConverter.convertEAnnotation(this, eAnnotation, pivotElement);
+			if (asAnnotation != null) {
+				asAnnotations.add(asAnnotation);
 			}
 		}
 	}
@@ -843,7 +846,8 @@ public class UML2ASDeclarationSwitch extends UMLSwitch<Object> implements Extern
 	}
 
 	protected void copyProperty(@NonNull Property pivotElement, org.eclipse.uml2.uml.@NonNull Property umlProperty, List<EAnnotation> excludedAnnotations) {
-		copyTypedElement(pivotElement, umlProperty, excludedAnnotations);		pivotElement.setIsReadOnly(umlProperty.isReadOnly());
+		copyTypedElement(pivotElement, umlProperty, excludedAnnotations);
+		pivotElement.setIsReadOnly(umlProperty.isReadOnly());
 		pivotElement.setIsDerived(umlProperty.isDerived());
 		//		pivotElement.setIsTransient(umlProperty.isTransient());
 		//		pivotElement.setIsUnsettable(umlProperty.isUnsettable());

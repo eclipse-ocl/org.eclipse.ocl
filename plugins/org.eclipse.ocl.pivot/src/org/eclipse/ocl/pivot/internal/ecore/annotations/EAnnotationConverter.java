@@ -23,6 +23,7 @@ import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.Detail;
 import org.eclipse.ocl.pivot.NamedElement;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.AbstractExternal2AS;
+import org.eclipse.ocl.pivot.internal.ecore.es2as.External2ASDeclarationSwitch;
 
 /**
  * EAnnotationConverter defines the basic behaviour for EAnnotation-source-specific functionalities for use
@@ -81,11 +82,7 @@ public interface EAnnotationConverter
 
 	public void convertDetail(@NonNull Detail asDetail, @NonNull EAnnotation eAnnotation);
 
-	/**
-	 * Create the PAnnotation to support the Pivot aspects of an EAnnotation.
-	 * Returns null if suppressed.
-	 */
-	public @Nullable Annotation createAnnotation(@NonNull AbstractExternal2AS converter, @NonNull EAnnotation eAnnotation);
+	public @Nullable Annotation convertEAnnotation(@NonNull External2ASDeclarationSwitch external2asDeclarationSwitch, @NonNull EAnnotation eAnnotation, @NonNull NamedElement pivotElement);
 
 	/**
 	 * Convert the Pivot-supported details of eAnnotation to their Pivot counterparts in asElement.
@@ -98,9 +95,19 @@ public interface EAnnotationConverter
 	 * Return null if the detail was converted by convertEAnnotationDetails().
 	 */
 	public @Nullable Detail convertEDetail(@NonNull Entry<String, String> eDetail);
+	/**
+	 * Create the PAnnotation to support the Pivot aspects of an EAnnotation.
+	 * Returns null if suppressed.
+	 */
+	public @Nullable Annotation createAnnotation(@NonNull AbstractExternal2AS converter, @NonNull EAnnotation eAnnotation);
 
 	public @Nullable String getSource();
 
 	public @Nullable List<@NonNull Constraint> refreshEAnnotation(@NonNull EAnnotation eAnnotation, @NonNull EMap<String, String> oclAnnotationDetails,
 			Map<String, Constraint> newConstraintMap);
+
+	/**
+	 * Return true if a conversion call is needed during the resolve-referencxes pass.
+	 */
+	public boolean usesReferences(@NonNull EAnnotation eAnnotation);
 }

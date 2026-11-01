@@ -30,6 +30,7 @@ import org.eclipse.ocl.pivot.Detail;
 import org.eclipse.ocl.pivot.NamedElement;
 import org.eclipse.ocl.pivot.PivotFactory;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.AbstractExternal2AS;
+import org.eclipse.ocl.pivot.internal.ecore.es2as.External2ASDeclarationSwitch;
 import org.eclipse.ocl.pivot.util.DerivedConstants;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.pivot.utilities.StringUtil;
@@ -117,6 +118,43 @@ public abstract class AbstractEAnnotationConverter implements EAnnotationConvert
 	}
 
 	@Override
+	public @Nullable Annotation convertEAnnotation(@NonNull External2ASDeclarationSwitch external2asDeclarationSwitch, @NonNull EAnnotation eAnnotation, @NonNull NamedElement pivotElement) {
+		AbstractExternal2AS converter = external2asDeclarationSwitch.getConverter();
+		Annotation asAnnotation = createAnnotation(converter, eAnnotation);
+		if (asAnnotation == null) {
+			return null;
+		}
+		try {
+			if (!convertEAnnotationDetails(eAnnotation, pivotElement)) {
+				return null;
+			}
+		} catch (XMIException e) {
+			converter.error(e);
+		}
+		String source = eAnnotation.getSource();
+		EMap<String, String> details = eAnnotation.getDetails();
+		assert details != null;
+		asAnnotation.setName(source);
+		converter.addMapping(eAnnotation, asAnnotation);
+		external2asDeclarationSwitch.copyAnnotatedElement(asAnnotation, eAnnotation);			// nested EAnnotations
+		external2asDeclarationSwitch.doSwitchAll(asAnnotation.getOwnedContents(), eAnnotation.getContents(), null);
+		if (details.size() > 0) {
+			List<Detail> asDetails = asAnnotation.getOwnedDetails();
+			for (Map.Entry<String, String> entry : details) {
+				assert entry != null;
+				Detail asDetail = convertEDetail(entry);
+				if (asDetail != null) {
+					asDetails.add(asDetail);	// FIXME refreshList
+				}
+			}
+		}
+		if (usesReferences(eAnnotation)) {
+			converter.queueReference(eAnnotation);
+		}
+		return asAnnotation;
+	}
+
+	@Override
 	public boolean convertEAnnotationDetails(@NonNull EAnnotation eAnnotation, @NonNull NamedElement asElement) throws XMIException {
 		throw new UnsupportedOperationException("Unsupported " + getClass().getName() + ".convertEAnnotationDetails() for " + this);
 	}
@@ -145,6 +183,11 @@ public abstract class AbstractEAnnotationConverter implements EAnnotationConvert
 	@Override
 	public @NonNull String toString() {
 		return String.valueOf(source);
+	}
+
+	@Override
+	public boolean usesReferences(@NonNull EAnnotation eAnnotation) {
+		return eAnnotation.getReferences().isEmpty();
 	}
 
 	static {
