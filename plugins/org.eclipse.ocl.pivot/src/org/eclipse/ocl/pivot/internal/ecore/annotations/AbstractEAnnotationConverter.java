@@ -131,10 +131,7 @@ public abstract class AbstractEAnnotationConverter implements EAnnotationConvert
 	protected void convertAnnotationReferences(@NonNull AS2Ecore context, @NonNull Annotation pivotAnnotation, @NonNull EAnnotation eAnnotation) {
 		for (Element pivotReference : pivotAnnotation.getReferences()) {
 			if (pivotReference != null) {
-				EObject target = context.getCreated(EObject.class, pivotReference);
-				if (target == null) {
-					target = pivotReference.getESObject();
-				}
+				EObject target = context.getCreated(EObject.class, pivotReference, true);
 				if (target != null) {
 					eAnnotation.getReferences().add(target);
 				}

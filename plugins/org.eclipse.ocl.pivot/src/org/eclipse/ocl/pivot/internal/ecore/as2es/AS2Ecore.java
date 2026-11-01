@@ -507,12 +507,22 @@ public class AS2Ecore extends AbstractConversion
 	 * @since 7.0
 	 */
 	public <T extends EObject> @Nullable T getCreated(@NonNull Class<T> requiredClass, @NonNull Element pivotElement) {
+		return getCreated(requiredClass, pivotElement, false);
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	public <T extends EObject> @Nullable T getCreated(@NonNull Class<T> requiredClass, @NonNull Element pivotElement, boolean fallBackOnESObject) {
 		EObject eObject = createMap.get(pivotElement);
 		// System.out.println("Get " + NameUtil.debugSimpleName(pivotElement) + " " + pivotElement);
 		if (eObject == null) {
 			Element primaryElement = completeModel.getPrimaryElement(pivotElement);
 			if (pivotElement != primaryElement) {
 				eObject = createMap.get(primaryElement);
+			}
+			if ((eObject == null) && fallBackOnESObject && (primaryElement instanceof PivotObjectImpl)) {
+				eObject = ((PivotObjectImpl)primaryElement).getESObject();
 			}
 		}
 		if (eObject == null) {

@@ -59,7 +59,6 @@ import org.eclipse.ocl.pivot.internal.ecore.es2as.ExternalEcore2AS;
 import org.eclipse.ocl.pivot.internal.library.CompleteStandardLibrary;
 import org.eclipse.ocl.pivot.internal.manager.TemplateParameterization;
 import org.eclipse.ocl.pivot.internal.utilities.PivotConstantsInternal;
-import org.eclipse.ocl.pivot.internal.utilities.PivotObjectImpl;
 import org.eclipse.ocl.pivot.util.AbstractExtendingVisitor;
 import org.eclipse.ocl.pivot.util.Visitable;
 import org.eclipse.ocl.pivot.utilities.ClassUtil;
@@ -205,25 +204,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 	}
 
 	private <T extends EObject> @Nullable T getCreated(@NonNull Class<T> requiredClass, @NonNull Element pivotElement) {
-		@Nullable T eModelElement = context.getCreated(requiredClass, pivotElement);
-		if (eModelElement != null) {
-			return eModelElement;
-		}
-		Element primaryElement = context.getCompleteModel().getPrimaryElement(pivotElement);
-		if (!(primaryElement instanceof PivotObjectImpl)) {
-			return null;
-		}
-		EObject eObject = ((PivotObjectImpl)primaryElement).getESObject();
-		if (eObject == null) {
-			return null;
-		}
-		if (!requiredClass.isAssignableFrom(eObject.getClass())) {
-			logger.error("Ecore " + eObject.getClass().getName() + "' element is not a '" + requiredClass.getName() + "'"); //$NON-NLS-1$
-			return null;
-		}
-		@SuppressWarnings("unchecked")
-		T castElement = (T) eObject;
-		return castElement;
+		return context.getCreated(requiredClass, pivotElement, true);
 	}
 
 	private @NonNull EClass getEntryEClass(@NonNull EPackage ePackage, @NonNull MapType pivotType) {
