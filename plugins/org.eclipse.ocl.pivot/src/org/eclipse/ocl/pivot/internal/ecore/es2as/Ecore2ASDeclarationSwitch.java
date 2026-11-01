@@ -108,7 +108,7 @@ import org.eclipse.ocl.pivot.values.UnlimitedNaturalValue;
 /**
  * @since 7.0
  */
-public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object>
+public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements External2ASDeclarationSwitch
 {
 	protected final @NonNull AbstractExternal2AS converter;
 	protected final @NonNull EnvironmentFactory environmentFactory;
@@ -794,6 +794,14 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object>
 		for (EObject eObject : eObjects) {
 			doSwitch(eObject);
 		}
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	@Override
+	public @NonNull AbstractExternal2AS getConverter() {
+		return converter;
 	}
 
 	/**

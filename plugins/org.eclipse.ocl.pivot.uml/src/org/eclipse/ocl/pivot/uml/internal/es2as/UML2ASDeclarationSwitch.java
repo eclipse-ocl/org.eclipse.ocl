@@ -68,7 +68,9 @@ import org.eclipse.ocl.pivot.TemplateableElement;
 import org.eclipse.ocl.pivot.Transition;
 import org.eclipse.ocl.pivot.Type;
 import org.eclipse.ocl.pivot.TypedElement;
+import org.eclipse.ocl.pivot.internal.ecore.es2as.AbstractExternal2AS;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.Ecore2ASDeclarationSwitch;
+import org.eclipse.ocl.pivot.internal.ecore.es2as.External2ASDeclarationSwitch;
 import org.eclipse.ocl.pivot.internal.library.CompleteStandardLibrary;
 import org.eclipse.ocl.pivot.utilities.EnvironmentFactory;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
@@ -80,7 +82,7 @@ import org.eclipse.uml2.uml.resource.UMLResource;
 import org.eclipse.uml2.uml.util.UMLSwitch;
 import org.eclipse.uml2.uml.util.UMLUtil;
 
-public class UML2ASDeclarationSwitch extends UMLSwitch<Object>
+public class UML2ASDeclarationSwitch extends UMLSwitch<Object> implements External2ASDeclarationSwitch
 {
 	@SuppressWarnings("null")
 	private static final @NonNull Logger logger = Logger.getLogger(UML2ASDeclarationSwitch.class);
@@ -1003,6 +1005,11 @@ public class UML2ASDeclarationSwitch extends UMLSwitch<Object>
 		for (EObject eObject : eObjects) {
 			doSwitch(eObject);
 		}
+	}
+
+	@Override
+	public @NonNull AbstractExternal2AS getConverter() {
+		return converter;
 	}
 
 	protected org.eclipse.uml2.uml.Profile getEcoreProfile(EObject eObject) {
