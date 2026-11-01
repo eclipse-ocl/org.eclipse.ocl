@@ -15,6 +15,7 @@ import java.util.Map.Entry;
 
 import org.eclipse.emf.common.util.EMap;
 import org.eclipse.emf.ecore.EAnnotation;
+import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.xmi.XMIException;
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
@@ -22,8 +23,11 @@ import org.eclipse.ocl.pivot.Annotation;
 import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.Detail;
 import org.eclipse.ocl.pivot.NamedElement;
+import org.eclipse.ocl.pivot.internal.ecore.as2es.AS2Ecore;
+import org.eclipse.ocl.pivot.internal.ecore.as2es.AS2EcoreDeclarationVisitor;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.AbstractExternal2AS;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.External2ASDeclarationSwitch;
+import org.eclipse.ocl.pivot.internal.ecore.es2as.ExternalEcore2AS;
 
 /**
  * EAnnotationConverter defines the basic behaviour for EAnnotation-source-specific functionalities for use
@@ -38,13 +42,14 @@ public interface EAnnotationConverter
 	 * Register a default copy-unchanged handler for the EAnnotation source. This suppresses the diagnostic message
 	 * that would otherwise accompany the aut-registration of a default copy for an unknown source.
 	 */
-	public static void addDefaultEAnnotationConverter(String source) {
+	public static @NonNull EAnnotationConverter addDefaultEAnnotationConverter(String source) {
 		EAnnotationConverter eAnnotationConverter = AbstractEAnnotationConverter.basicGetEAnnotationConverter(source);
 		if (eAnnotationConverter == null) {
 			eAnnotationConverter = new AbstractEAnnotationConverter.DefaultEAnnotationConverter(source);
 			AbstractEAnnotationConverter.addEAnnotationConverter(source, eAnnotationConverter);
 		}
 		assert eAnnotationConverter instanceof AbstractEAnnotationConverter.DefaultEAnnotationConverter : "Conflicting DefaultEAnnotationConverter '" + source + "'";
+		return eAnnotationConverter;
 	}
 
 	/**
@@ -80,7 +85,9 @@ public interface EAnnotationConverter
 		return AbstractEAnnotationConverter.getEAnnotationConverter(source);
 	}
 
-	public void convertDetail(@NonNull Detail asDetail, @NonNull EAnnotation eAnnotation);
+	public @Nullable EObject convertAnnotation(@NonNull AS2Ecore context, @NonNull Annotation pivotAnnotation);
+
+	public void convertDetail(@NonNull AS2EcoreDeclarationVisitor as2EcoreDeclarationVisitor, @NonNull Detail asDetail, @NonNull EAnnotation eAnnotation);
 
 	public @Nullable Annotation convertEAnnotation(@NonNull External2ASDeclarationSwitch external2asDeclarationSwitch, @NonNull EAnnotation eAnnotation, @NonNull NamedElement pivotElement);
 
@@ -95,6 +102,8 @@ public interface EAnnotationConverter
 	 * Return null if the detail was converted by convertEAnnotationDetails().
 	 */
 	public @Nullable Detail convertEDetail(@NonNull Entry<String, String> eDetail);
+
+	public void convertReferences(@NonNull ExternalEcore2AS ecore2as, @NonNull Annotation asAnnotation, @NonNull EAnnotation eAnnotation);
 
 	/**
 	 * Create the PAnnotation to support the Pivot aspects of an EAnnotation.

@@ -15,9 +15,11 @@ import java.util.Map;
 import java.util.Map.Entry;
 
 import org.apache.log4j.Logger;
+import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.common.util.EMap;
 import org.eclipse.emf.ecore.EAnnotation;
 import org.eclipse.emf.ecore.EModelElement;
+import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.EcoreFactory;
 import org.eclipse.emf.ecore.util.ExtendedMetaData;
 import org.eclipse.emf.ecore.xmi.XMIException;
@@ -27,11 +29,16 @@ import org.eclipse.ocl.common.OCLConstants;
 import org.eclipse.ocl.pivot.Annotation;
 import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.Detail;
+import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.NamedElement;
 import org.eclipse.ocl.pivot.PivotFactory;
+import org.eclipse.ocl.pivot.internal.ecore.as2es.AS2Ecore;
+import org.eclipse.ocl.pivot.internal.ecore.as2es.AS2EcoreDeclarationVisitor;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.AbstractExternal2AS;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.External2ASDeclarationSwitch;
+import org.eclipse.ocl.pivot.internal.ecore.es2as.ExternalEcore2AS;
 import org.eclipse.ocl.pivot.util.DerivedConstants;
+import org.eclipse.ocl.pivot.utilities.ClassUtil;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.pivot.utilities.StringUtil;
 
@@ -112,7 +119,29 @@ public abstract class AbstractEAnnotationConverter implements EAnnotationConvert
 	}
 
 	@Override
-	public void convertDetail(@NonNull Detail asDetail, @NonNull EAnnotation eAnnotation) {
+	public @Nullable EObject convertAnnotation(@NonNull AS2Ecore context, @NonNull Annotation pivotAnnotation) {
+		EAnnotation eAnnotation = context.getCreatedOrESObject(EAnnotation.class, pivotAnnotation);
+		if (eAnnotation == null) {
+			return null;
+		}
+		eAnnotation.getReferences().clear();
+		convertAnnotationReferences(context, pivotAnnotation, eAnnotation);
+		return eAnnotation;
+	}
+
+	protected void convertAnnotationReferences(@NonNull AS2Ecore context, @NonNull Annotation pivotAnnotation, @NonNull EAnnotation eAnnotation) {
+		for (Element pivotReference : pivotAnnotation.getReferences()) {
+			if (pivotReference != null) {
+				EObject target = context.getCreatedOrESObject(EObject.class, pivotReference);
+				if (target != null) {
+					eAnnotation.getReferences().add(target);
+				}
+			}
+		}
+	}
+
+	@Override
+	public void convertDetail(@NonNull AS2EcoreDeclarationVisitor as2EcoreDeclarationVisitor, @NonNull Detail asDetail, @NonNull EAnnotation eAnnotation) {
 		String value = StringUtil.splice(asDetail.getValues(), "");
 		eAnnotation.getDetails().put(asDetail.getName(), value);
 	}
@@ -157,6 +186,22 @@ public abstract class AbstractEAnnotationConverter implements EAnnotationConvert
 	@Override
 	public boolean convertEAnnotationDetails(@NonNull EAnnotation eAnnotation, @NonNull NamedElement asElement) throws XMIException {
 		throw new UnsupportedOperationException("Unsupported " + getClass().getName() + ".convertEAnnotationDetails() for " + this);
+	}
+
+	@Override
+	public void convertReferences(@NonNull ExternalEcore2AS ecore2as, @NonNull Annotation asAnnotation, @NonNull EAnnotation eAnnotation) {
+		EList<EObject> eReferences = eAnnotation.getReferences();
+		if (!eReferences.isEmpty()) {
+			List<@NonNull Element> asReferences = ClassUtil.nullFree(asAnnotation.getReferences());
+			for (EObject eReference : eReferences) {
+				if ((eReference != null) && ecore2as.checkProxy(eReference)) {
+					Element asReference = ecore2as.getASElement(Element.class, eReference);
+					if (asReference != null) {
+						asReferences.add(asReference);
+					}
+				}
+			}
+		}
 	}
 
 	protected @NonNull EAnnotation getEAnnotation(@NonNull EModelElement eModelElement) {

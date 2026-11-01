@@ -25,6 +25,7 @@ import org.eclipse.ocl.pivot.Detail;
 import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.NamedElement;
 import org.eclipse.ocl.pivot.PivotFactory;
+import org.eclipse.ocl.pivot.internal.ecore.as2es.AS2EcoreDeclarationVisitor;
 import org.eclipse.ocl.pivot.internal.utilities.PivotConstantsInternal;
 import org.eclipse.ocl.pivot.utilities.NameUtil;
 import org.eclipse.ocl.pivot.utilities.StringUtil;
@@ -87,9 +88,9 @@ public class EMF_GenModel_EAnnotationConverter extends AbstractEAnnotationConver
 	}
 
 	@Override
-	public void convertDetail(@NonNull Detail asDetail, @NonNull EAnnotation eAnnotation) {
+	public void convertDetail(@NonNull AS2EcoreDeclarationVisitor as2EcoreDeclarationVisitor, @NonNull Detail asDetail, @NonNull EAnnotation eAnnotation) {
 		if (!PivotConstantsInternal.DOCUMENTATION_ANNOTATION_KEY.equals(asDetail.getName())	) {	// Documentation and comments are merged by comment handling
-			super.convertDetail(asDetail, eAnnotation);
+			super.convertDetail(as2EcoreDeclarationVisitor, asDetail, eAnnotation);
 		}
 	}
 

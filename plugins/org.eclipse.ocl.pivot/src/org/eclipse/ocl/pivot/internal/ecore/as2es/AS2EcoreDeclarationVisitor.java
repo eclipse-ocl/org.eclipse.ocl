@@ -305,7 +305,7 @@ extends AbstractExtendingVisitor<Object, AS2Ecore>
 		EAnnotationConverter eAnnotationConverter = EAnnotationConverter.getEAnnotationConverter(pivotAnnotation.getName());
 		for (Detail asDetail : pivotAnnotation.getOwnedDetails()) {
 			assert asDetail != null;
-			eAnnotationConverter.convertDetail(asDetail, eAnnotation);
+			eAnnotationConverter.convertDetail(this, asDetail, eAnnotation);
 		}
 	}
 
