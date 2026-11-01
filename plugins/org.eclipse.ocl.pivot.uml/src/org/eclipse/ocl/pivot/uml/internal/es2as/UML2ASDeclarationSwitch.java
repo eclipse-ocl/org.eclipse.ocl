@@ -71,6 +71,7 @@ import org.eclipse.ocl.pivot.internal.ecore.es2as.AbstractExternal2AS;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.Ecore2ASDeclarationSwitch;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.External2ASDeclarationSwitch;
 import org.eclipse.ocl.pivot.internal.library.CompleteStandardLibrary;
+import org.eclipse.ocl.pivot.utilities.ClassUtil;
 import org.eclipse.ocl.pivot.utilities.EnvironmentFactory;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.pivot.values.IntegerValue;
@@ -555,15 +556,16 @@ public class UML2ASDeclarationSwitch extends UMLSwitch<Object> implements Extern
 		return pivotElement;
 	}
 
-	protected void copyAnnotatedElement(@NonNull NamedElement pivotElement,
-			@NonNull EModelElement umlElement, @Nullable List<EAnnotation> excludedAnnotations) {
-		List<Element> pivotAnnotations = pivotElement.getOwnedAnnotations();
-		for (EAnnotation eAnnotation : umlElement.getEAnnotations()) {
-			if ((excludedAnnotations == null) || !excludedAnnotations.contains(eAnnotation)) {
-				Element pivotAnnotation = (Element) doSwitch(eAnnotation);
-				if (pivotAnnotation != null) {
-					pivotAnnotations.add(pivotAnnotation);
-				}
+	/**
+	 * @since 7.0
+	 */
+	@Override
+	public void copyAnnotatedElement(@NonNull NamedElement pivotElement, @NonNull EModelElement eModelElement) {
+		List<Element> asAnnotations = pivotElement.getOwnedAnnotations();
+		for (@NonNull EAnnotation eAnnotation : ClassUtil.nullFree(eModelElement.getEAnnotations())) {
+			Element pivotAnnotation = (Element) doSwitch(eAnnotation);
+			if (pivotAnnotation != null) {
+				asAnnotations.add(pivotAnnotation);
 			}
 		}
 	}
@@ -683,7 +685,7 @@ public class UML2ASDeclarationSwitch extends UMLSwitch<Object> implements Extern
 	protected void copyNamedElement(@NonNull NamedElement pivotElement, org.eclipse.uml2.uml.@NonNull NamedElement umlNamedElement) {
 		converter.copyModelElement(pivotElement, umlNamedElement);
 		pivotElement.setName(getName(umlNamedElement));
-		copyAnnotatedElement(pivotElement, umlNamedElement, null);
+		copyAnnotatedElement(pivotElement, umlNamedElement);
 		copyComments(pivotElement, umlNamedElement);
 	}
 

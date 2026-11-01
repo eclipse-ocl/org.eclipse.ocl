@@ -712,7 +712,8 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 	 *
 	 * @since 7.0
 	 */
-	protected void copyAnnotatedElement(@NonNull NamedElement pivotElement, @NonNull EModelElement eModelElement) {
+	@Override
+	public void copyAnnotatedElement(@NonNull NamedElement pivotElement, @NonNull EModelElement eModelElement) {
 		List<Element> asAnnotations = pivotElement.getOwnedAnnotations();
 		for (@NonNull EAnnotation eAnnotation : ClassUtil.nullFree(eModelElement.getEAnnotations())) {
 			EAnnotationConverter eAnnotationConverter = EAnnotationConverter.getEAnnotationConverter(eAnnotation);

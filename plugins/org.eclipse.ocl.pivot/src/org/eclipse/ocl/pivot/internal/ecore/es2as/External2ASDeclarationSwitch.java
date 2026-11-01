@@ -12,10 +12,12 @@ package org.eclipse.ocl.pivot.internal.ecore.es2as;
 
 import java.util.List;
 
+import org.eclipse.emf.ecore.EModelElement;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.ocl.pivot.Element;
+import org.eclipse.ocl.pivot.NamedElement;
 import org.eclipse.ocl.pivot.internal.utilities.AbstractConversion;
 
 /**
@@ -24,7 +26,7 @@ import org.eclipse.ocl.pivot.internal.utilities.AbstractConversion;
  */
 public interface External2ASDeclarationSwitch
 {
-//	void copyAnnotatedElement(@NonNull NamedElement pivotElement, @NonNull EModelElement eModelElement);
+	void copyAnnotatedElement(@NonNull NamedElement pivotElement, @NonNull EModelElement eModelElement);
 
 	<T extends Element, V extends EObject> void doSwitchAll(/*@NonNull*/ List<T> pivotObjects, /*@NonNull*/ List<V> eObjects, AbstractConversion.@Nullable Predicate<V> predicate);
 
