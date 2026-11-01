@@ -158,6 +158,11 @@ public class CS2ASConversion extends AbstractBase2ASConversion
 	private Map<String, org.eclipse.ocl.pivot.Package> oldPackagesByQualifiedName = null;	// WIP lose this since using nsURIs
 
 	/**
+	 * Extra Annotations to be incorporated in AS e.g. an ECORE_MAP_ANNOTATION_SOURCE.
+	 */
+	private @Nullable Map<@NonNull NamedElement, @NonNull List<@NonNull Annotation>> namedElement2annotations = null;
+
+	/**
 	 * The handler for any generated diagnostics. If null (which is deprecated) diagnostics are inserted
 	 * directly into the resource errors list.
 	 */
@@ -174,6 +179,19 @@ public class CS2ASConversion extends AbstractBase2ASConversion
 		this.left2RightVisitor = (BaseCSLeft2RightVisitor)converter.createLeft2RightVisitor(this);
 		this.postOrderVisitor = converter.createPostOrderVisitor(this);
 		this.preOrderVisitor = converter.createPreOrderVisitor(this);
+	}
+
+	public void addAnnotation(@NonNull NamedElement asNamedElement, @NonNull Annotation asAnnotation) {
+		Map<@NonNull NamedElement, @NonNull List<@NonNull Annotation>> namedElement2annotations2 = namedElement2annotations;
+		if (namedElement2annotations2 == null) {
+			namedElement2annotations2 = namedElement2annotations = new HashMap<>();
+		}
+		List<@NonNull Annotation> annotations = namedElement2annotations2.get(asNamedElement);
+		if (annotations == null) {
+			annotations = new ArrayList<>();
+			namedElement2annotations2.put(asNamedElement, annotations);
+		}
+		annotations.add(asAnnotation);
 	}
 
 	public @NonNull OCLExpression addBadExpressionError(@NonNull ModelElementCS csElement, /*@NonNull*/ String message, Object... bindings) {
@@ -557,6 +575,14 @@ public class CS2ASConversion extends AbstractBase2ASConversion
 		}
 	}
 
+	public @Nullable List<@NonNull Annotation> getAnnotations(@NonNull NamedElement asNamedElement) {
+		Map<@NonNull NamedElement, @NonNull List<@NonNull Annotation>> namedElement2annotations2 = namedElement2annotations;
+		if (namedElement2annotations2 == null) {
+			return null;
+		}
+		return namedElement2annotations2.get(asNamedElement);
+	}
+
 	public final @NonNull CS2AS getConverter() {
 		return converter;
 	}
@@ -731,10 +757,23 @@ public class CS2ASConversion extends AbstractBase2ASConversion
 	}
 
 	public void handleVisitNamedElement(@NonNull NamedElementCS csNamedElement, @NonNull NamedElement pivotElement) {
-		List<Element> pivotAnnotations = pivotElement.getOwnedAnnotations();
 		List<AnnotationElementCS> csAnnotations = csNamedElement.getOwnedAnnotations();
-		//		if ((csAnnotations.size() <= 1) && (pivotAnnotations.size() <= 1)) {
-		refreshPivotList(Annotation.class, pivotAnnotations, csAnnotations);
+		List<@NonNull Annotation> extraAnnotations = getAnnotations(pivotElement);
+		if (extraAnnotations == null) {
+			List<Element> pivotAnnotations = pivotElement.getOwnedAnnotations();
+			refreshPivotList(Annotation.class, pivotAnnotations, csAnnotations);
+		}
+		else if (csAnnotations.isEmpty()) {
+			List<@NonNull Element> pivotAnnotations = pivotElement.getOwnedAnnotations();
+			PivotUtil.refreshList(pivotAnnotations, true, extraAnnotations);
+		}
+		else {
+			List<@NonNull Element> pivotAnnotations = new ArrayList<>();
+			List<@NonNull Annotation> newPivotElements = getNewPivotElements(Annotation.class, csAnnotations);
+			pivotAnnotations.addAll(newPivotElements);
+			Iterables.addAll(pivotAnnotations, extraAnnotations);
+			PivotUtil.refreshList(pivotElement.getOwnedAnnotations(), true, pivotAnnotations);
+		}
 		/*		}
 		else {
 			HashSet<String> names = new HashSet<>();
