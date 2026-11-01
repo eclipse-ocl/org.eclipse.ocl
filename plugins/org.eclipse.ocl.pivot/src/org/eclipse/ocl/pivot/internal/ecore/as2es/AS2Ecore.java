@@ -528,31 +528,6 @@ public class AS2Ecore extends AbstractConversion
 	}
 
 	/**
-	 * @since 7.0				XXX unify with getCreated
-	 */
-	public <T extends EObject> @Nullable T getCreatedOrESObject(@NonNull Class<T> requiredClass, @NonNull Element pivotElement) {
-		@Nullable T eModelElement = getCreated(requiredClass, pivotElement);
-		if (eModelElement != null) {
-			return eModelElement;
-		}
-		Element primaryElement = getCompleteModel().getPrimaryElement(pivotElement);
-		if (!(primaryElement instanceof PivotObjectImpl)) {
-			return null;
-		}
-		EObject eObject = ((PivotObjectImpl)primaryElement).getESObject();
-		if (eObject == null) {
-			return null;
-		}
-		if (!requiredClass.isAssignableFrom(eObject.getClass())) {
-			logger.error("Ecore " + eObject.getClass().getName() + "' element is not a '" + requiredClass.getName() + "'"); //$NON-NLS-1$
-			return null;
-		}
-		@SuppressWarnings("unchecked")
-		T castElement = (T) eObject;
-		return castElement;
-	}
-
-	/**
 	 * @since 7.0
 	 */
 	public boolean getDefaultIsNullFree(@NonNull Element pivotTypedElement) {

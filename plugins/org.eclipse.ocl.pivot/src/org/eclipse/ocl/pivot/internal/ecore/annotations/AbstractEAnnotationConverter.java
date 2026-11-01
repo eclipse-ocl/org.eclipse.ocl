@@ -120,7 +120,7 @@ public abstract class AbstractEAnnotationConverter implements EAnnotationConvert
 
 	@Override
 	public @Nullable EObject convertAnnotation(@NonNull AS2Ecore context, @NonNull Annotation pivotAnnotation) {
-		EAnnotation eAnnotation = context.getCreatedOrESObject(EAnnotation.class, pivotAnnotation);
+		EAnnotation eAnnotation = context.getCreated(EAnnotation.class, pivotAnnotation);
 		if (eAnnotation == null) {
 			return null;
 		}
@@ -132,7 +132,7 @@ public abstract class AbstractEAnnotationConverter implements EAnnotationConvert
 	protected void convertAnnotationReferences(@NonNull AS2Ecore context, @NonNull Annotation pivotAnnotation, @NonNull EAnnotation eAnnotation) {
 		for (Element pivotReference : pivotAnnotation.getReferences()) {
 			if (pivotReference != null) {
-				EObject target = context.getCreatedOrESObject(EObject.class, pivotReference);
+				EObject target = context.getCreated(EObject.class, pivotReference);
 				if (target != null) {
 					eAnnotation.getReferences().add(target);
 				}
