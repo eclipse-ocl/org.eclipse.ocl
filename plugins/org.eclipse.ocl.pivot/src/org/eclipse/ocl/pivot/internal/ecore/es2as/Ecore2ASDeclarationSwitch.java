@@ -42,7 +42,6 @@ import org.eclipse.emf.ecore.EcorePackage;
 import org.eclipse.emf.ecore.impl.EStringToStringMapEntryImpl;
 import org.eclipse.emf.ecore.util.EcoreSwitch;
 import org.eclipse.emf.ecore.util.EcoreUtil;
-import org.eclipse.emf.ecore.xmi.XMIException;
 import org.eclipse.emf.ecore.xmi.impl.EMOFExtendedMetaData;
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
@@ -664,15 +663,9 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 		List<Element> asAnnotations = pivotElement.getOwnedAnnotations();
 		for (@NonNull EAnnotation eAnnotation : ClassUtil.nullFree(eModelElement.getEAnnotations())) {
 			EAnnotationConverter eAnnotationConverter = EAnnotationConverter.getEAnnotationConverter(eAnnotation);
-			try {
-				if (eAnnotationConverter.convertEAnnotationDetails(eAnnotation, pivotElement)) {
-					Annotation asAnnotation = (Annotation)doSwitch(eAnnotation);
-					if (asAnnotation != null) {
-						asAnnotations.add(asAnnotation);
-					}
-				}
-			} catch (XMIException e) {
-				converter.error(e);
+			Annotation asAnnotation = eAnnotationConverter.convertEAnnotation(this, eAnnotation, pivotElement);
+			if (asAnnotation != null) {
+				asAnnotations.add(asAnnotation);
 			}
 		}
 	}
