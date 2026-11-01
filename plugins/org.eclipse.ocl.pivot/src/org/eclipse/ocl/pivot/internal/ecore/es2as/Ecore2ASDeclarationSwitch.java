@@ -134,7 +134,7 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 			asAnnotation.setName(source);
 			converter.addMapping(eObject, asAnnotation);
 			copyAnnotatedElement(asAnnotation, eObject);
-			doSwitchAll(asAnnotation.getOwnedContents(), eObject.getContents());
+			doSwitchAll(asAnnotation.getOwnedContents(), eObject.getContents(), null);
 			if (details.size() > 0) {
 				List<Detail> asDetails = asAnnotation.getOwnedDetails();
 				for (Map.Entry<String, String> entry : details) {
@@ -235,7 +235,7 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 		List<Constraint> pivotInvariants = pivotElement.getOwnedInvariants();
 		convertEOperations(eClass.getEOperations(), pivotOperations, pivotInvariants);
 		List<Property> pivotProperties = pivotElement.getOwnedProperties();
-		doSwitchAll(pivotProperties, eClass.getEStructuralFeatures());
+		doSwitchAll(pivotProperties, eClass.getEStructuralFeatures(), null);
 		if (duplicatesAnnotation != null) {
 			for (EObject eContent : duplicatesAnnotation.getContents()) {
 				if (eContent instanceof EOperation) {
@@ -360,7 +360,7 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 		}
 		pivotElement.setName(newName);
 		copyDataTypeOrEnum(pivotElement, eObject2);
-		doSwitchAll(pivotElement.getOwnedLiterals(), eObject2.getELiterals());
+		doSwitchAll(pivotElement.getOwnedLiterals(), eObject2.getELiterals(), null);
 		return pivotElement;
 	}
 
@@ -490,7 +490,7 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 		converter.addMapping(ePackage, pivotElement);
 		//		copyNamedElement(pivotElement, eObject2);
 		copyAnnotatedElement(pivotElement, ePackage);
-		doSwitchAll(pivotElement.getOwnedPackages(), ePackage.getESubpackages());
+		doSwitchAll(pivotElement.getOwnedPackages(), ePackage.getESubpackages(), null);
 		//		doSwitchAll(pivotElement.getOwnedClasses(), eObject2.getEClassifiers());
 		List<org.eclipse.ocl.pivot.@NonNull Class> newList = new ArrayList<>();
 		for (EClassifier eClassifier : ePackage.getEClassifiers()) {
@@ -701,7 +701,7 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 	 */
 	protected void copyTemplateParameters(@NonNull TemplateableElement pivotElement, @NonNull List<ETypeParameter> eTypeParameters) {
 		if (!eTypeParameters.isEmpty()) {
-			doSwitchAll(PivotUtil.getOwnedTemplateParametersList(pivotElement, true), eTypeParameters);
+			doSwitchAll(PivotUtil.getOwnedTemplateParametersList(pivotElement, true), eTypeParameters, null);
 		}
 	}
 
@@ -780,7 +780,8 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 		return doSwitch(classifierID, eObject);
 	}
 
-	public <T extends Element> void doSwitchAll(List<T> pivotObjects, List<? extends EObject> eObjects) {
+	@Override
+	public <T extends Element, V extends EObject> void doSwitchAll(/*@NonNull*/ List<T> pivotObjects, /*@NonNull*/ List<V> eObjects, Ecore2AS.@Nullable Predicate<V> predicate) {
 		List<T> newList = new ArrayList<>();
 		for (EObject eObject : eObjects) {
 			@SuppressWarnings("unchecked")

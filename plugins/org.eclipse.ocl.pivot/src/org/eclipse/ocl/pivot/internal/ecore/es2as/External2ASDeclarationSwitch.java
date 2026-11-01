@@ -10,7 +10,13 @@
  *******************************************************************************/
 package org.eclipse.ocl.pivot.internal.ecore.es2as;
 
+import java.util.List;
+
+import org.eclipse.emf.ecore.EObject;
 import org.eclipse.jdt.annotation.NonNull;
+import org.eclipse.jdt.annotation.Nullable;
+import org.eclipse.ocl.pivot.Element;
+import org.eclipse.ocl.pivot.internal.utilities.AbstractConversion;
 
 /**
  * External2ASDeclarationSwitch abstract the disjoint Ecore2ASDeclarationSwitch and UML2ASDeclarationSwitch
@@ -20,7 +26,7 @@ public interface External2ASDeclarationSwitch
 {
 //	void copyAnnotatedElement(@NonNull NamedElement pivotElement, @NonNull EModelElement eModelElement);
 
-//	<T extends Element, V extends EObject> void doSwitchAll(/*@NonNull*/ List<T> pivotObjects, /*@NonNull*/ List<V> eObjects, AbstractConversion.@Nullable Predicate<V> predicate);
+	<T extends Element, V extends EObject> void doSwitchAll(/*@NonNull*/ List<T> pivotObjects, /*@NonNull*/ List<V> eObjects, AbstractConversion.@Nullable Predicate<V> predicate);
 
 	@NonNull AbstractExternal2AS getConverter();
 }

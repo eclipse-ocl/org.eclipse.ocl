@@ -12,7 +12,6 @@
 package org.eclipse.ocl.pivot.uml.internal.es2as;
 
 import java.util.ArrayList;
-import java.util.Collection;
 import java.util.List;
 
 import org.apache.log4j.Logger;
@@ -985,7 +984,8 @@ public class UML2ASDeclarationSwitch extends UMLSwitch<Object> implements Extern
 		}
 	}
 
-	public <T extends Element, V extends EObject> void doSwitchAll(/*@NonNull*/ Collection<T> pivotObjects, /*@NonNull*/ List<V> eObjects, UML2AS.@Nullable Predicate<V> predicate) {
+	@Override
+	public <T extends Element, V extends EObject> void doSwitchAll(/*@NonNull*/ List<T> pivotObjects, /*@NonNull*/ List<V> eObjects, UML2AS.@Nullable Predicate<V> predicate) {
 		assert pivotObjects != null;
 		assert eObjects != null;
 		eObjects.size();
