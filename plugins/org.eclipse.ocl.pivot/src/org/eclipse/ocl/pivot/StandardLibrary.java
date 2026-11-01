@@ -334,17 +334,17 @@ public interface StandardLibrary
 	/**
 	 * @since 7.0
 	 */
-	@NonNull MapTypeManager getMapTypeManager();
-
-	/**
-	 * @since 7.0
-	 */
 	@NonNull MapType getMapType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree);
 
 	/**
 	 * @since 7.0
 	 */
 	@NonNull MapType getMapType(@NonNull MapTypeArguments typeArguments);
+
+	/**
+	 * @since 7.0
+	 */
+	@NonNull MapTypeManager getMapTypeManager();
 
 	org.eclipse.ocl.pivot.Package getNsURIPackage(@NonNull String nsURI);
 
