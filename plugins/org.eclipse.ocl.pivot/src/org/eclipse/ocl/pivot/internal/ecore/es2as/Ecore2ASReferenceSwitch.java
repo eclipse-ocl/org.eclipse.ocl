@@ -52,6 +52,7 @@ import org.eclipse.ocl.pivot.Type;
 import org.eclipse.ocl.pivot.TypedElement;
 import org.eclipse.ocl.pivot.ids.CollectionTypeId;
 import org.eclipse.ocl.pivot.ids.IdManager;
+import org.eclipse.ocl.pivot.internal.ecore.annotations.EAnnotationConverter;
 import org.eclipse.ocl.pivot.internal.library.CompleteStandardLibrary;
 import org.eclipse.ocl.pivot.internal.library.JavaCompareToOperation;
 import org.eclipse.ocl.pivot.internal.manager.PrecedenceManager;
@@ -98,12 +99,13 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 	@Override
 	public Object caseEAnnotation(EAnnotation eAnnotation) {
 		assert eAnnotation != null;
-		Annotation pivotElement = converter.getCreated(Annotation.class, eAnnotation);
-		if (pivotElement == null) {
+		Annotation asAnnotation = converter.getCreated(Annotation.class, eAnnotation);
+		if (asAnnotation == null) {
 			return this;
 		}
-		doSwitchAll(Element.class, ClassUtil.<Element>nullFree(pivotElement.getReferences()), eAnnotation.getReferences());
-		return pivotElement;
+		EAnnotationConverter eAnnotationConverter = EAnnotationConverter.getEAnnotationConverter(eAnnotation);
+		eAnnotationConverter.convertReferences(converter, asAnnotation, eAnnotation);
+		return asAnnotation;
 	}
 
 	@Override
