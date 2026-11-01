@@ -653,6 +653,31 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 	}
 
 	/**
+	 * Convert all eModelElement EAnnotations to pivotElement Annotations.
+	 * Documentation EAnnotations are converted to Comments rather than Annotations.
+	 * Import EAnnotations are excluded here and processed at the root.
+	 *
+	 * @since 7.0
+	 */
+	@Override
+	public void copyAnnotatedElement(@NonNull NamedElement pivotElement, @NonNull EModelElement eModelElement) {
+		List<Element> asAnnotations = pivotElement.getOwnedAnnotations();
+		for (@NonNull EAnnotation eAnnotation : ClassUtil.nullFree(eModelElement.getEAnnotations())) {
+			EAnnotationConverter eAnnotationConverter = EAnnotationConverter.getEAnnotationConverter(eAnnotation);
+			try {
+				if (eAnnotationConverter.convertEAnnotationDetails(eAnnotation, pivotElement)) {
+					Annotation asAnnotation = (Annotation)doSwitch(eAnnotation);
+					if (asAnnotation != null) {
+						asAnnotations.add(asAnnotation);
+					}
+				}
+			} catch (XMIException e) {
+				converter.error(e);
+			}
+		}
+	}
+
+	/**
 	 * @since 7.0
 	 */
 	protected void copyClassifier(org.eclipse.ocl.pivot.@NonNull Class pivotElement, @NonNull EClassifier eClassifier) {
@@ -696,40 +721,6 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 		}
 	}
 
-	/**
-	 * @since 7.0
-	 */
-	protected void copyTemplateParameters(@NonNull TemplateableElement pivotElement, @NonNull List<ETypeParameter> eTypeParameters) {
-		if (!eTypeParameters.isEmpty()) {
-			doSwitchAll(PivotUtil.getOwnedTemplateParametersList(pivotElement, true), eTypeParameters, null);
-		}
-	}
-
-	/**
-	 * Convert all eModelElement EAnnotations to pivotElement Annotations.
-	 * Documentation EAnnotations are converted to Comments rather than Annotations.
-	 * Import EAnnotations are excluded here and processed at the root.
-	 *
-	 * @since 7.0
-	 */
-	@Override
-	public void copyAnnotatedElement(@NonNull NamedElement pivotElement, @NonNull EModelElement eModelElement) {
-		List<Element> asAnnotations = pivotElement.getOwnedAnnotations();
-		for (@NonNull EAnnotation eAnnotation : ClassUtil.nullFree(eModelElement.getEAnnotations())) {
-			EAnnotationConverter eAnnotationConverter = EAnnotationConverter.getEAnnotationConverter(eAnnotation);
-			try {
-				if (eAnnotationConverter.convertEAnnotationDetails(eAnnotation, pivotElement)) {
-					Annotation asAnnotation = (Annotation)doSwitch(eAnnotation);
-					if (asAnnotation != null) {
-						asAnnotations.add(asAnnotation);
-					}
-				}
-			} catch (XMIException e) {
-				converter.error(e);
-			}
-		}
-	}
-
 	protected void copyNamedElement(@NonNull NamedElement pivotElement, @NonNull ENamedElement eNamedElement) {
 		converter.addMapping(eNamedElement, pivotElement);
 		String name = technology.getOriginalName(eNamedElement);
@@ -765,6 +756,15 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 		if (eGenericType != null) {
 			doInPackageSwitch(eGenericType);
 			converter.queueReference(eTypedElement);
+		}
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	protected void copyTemplateParameters(@NonNull TemplateableElement pivotElement, @NonNull List<ETypeParameter> eTypeParameters) {
+		if (!eTypeParameters.isEmpty()) {
+			doSwitchAll(PivotUtil.getOwnedTemplateParametersList(pivotElement, true), eTypeParameters, null);
 		}
 	}
 

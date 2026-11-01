@@ -95,6 +95,7 @@ public interface EAnnotationConverter
 	 * Return null if the detail was converted by convertEAnnotationDetails().
 	 */
 	public @Nullable Detail convertEDetail(@NonNull Entry<String, String> eDetail);
+
 	/**
 	 * Create the PAnnotation to support the Pivot aspects of an EAnnotation.
 	 * Returns null if suppressed.

@@ -865,7 +865,7 @@ public class UML2ASDeclarationSwitch extends UMLSwitch<Object> implements Extern
 		doSwitchAll(pivotElement.getOwnedRegions(), umlState.getRegions(), null);
 	}
 
-	protected void copyTemplateSignature(TemplateableElement pivotElement, org.eclipse.uml2.uml.TemplateSignature umlTemplateSignature) {
+	protected void copyTemplateSignature(@NonNull TemplateableElement pivotElement, org.eclipse.uml2.uml.TemplateSignature umlTemplateSignature) {
 		if (umlTemplateSignature != null) {
 			List<org.eclipse.uml2.uml.TemplateParameter> umlTemplateParameters = umlTemplateSignature.getOwnedParameters();
 			if (!umlTemplateParameters.isEmpty()) {
