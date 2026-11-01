@@ -57,6 +57,7 @@ import org.eclipse.ocl.pivot.CompleteModel;
 import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.DataType;
 import org.eclipse.ocl.pivot.Element;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.Enumeration;
 import org.eclipse.ocl.pivot.EnumerationLiteral;
 import org.eclipse.ocl.pivot.ExpressionInOCL;
@@ -188,7 +189,13 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 			pivotElement = converter.refreshElement(CollectionType.class, PivotPackage.Literals.COLLECTION_TYPE, eClass);
 		}
 		else {
-			pivotElement = converter.refreshElement(org.eclipse.ocl.pivot.Class.class, PivotPackage.Literals.CLASS, eClass);
+			Class<?> instanceClass = eClass.getInstanceClass();
+			if ((instanceClass != null) && java.util.Map.Entry.class.isAssignableFrom(instanceClass)) {
+				pivotElement = converter.refreshElement(EntryType.class, PivotPackage.Literals.ENTRY_TYPE, eClass);
+			}
+			else {
+				pivotElement = converter.refreshElement(org.eclipse.ocl.pivot.Class.class, PivotPackage.Literals.CLASS, eClass);
+			}
 		}
 		String oldName = pivotElement.getName();
 		boolean nameChange = (oldName != newName) || ((oldName != null) && !oldName.equals(newName));

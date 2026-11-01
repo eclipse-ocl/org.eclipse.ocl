@@ -31,6 +31,8 @@ import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.EOperation;
 import org.eclipse.emf.ecore.EPackage;
 import org.eclipse.emf.ecore.EParameter;
+import org.eclipse.emf.ecore.ETypeParameter;
+import org.eclipse.emf.ecore.ETypedElement;
 import org.eclipse.emf.ecore.EcoreFactory;
 import org.eclipse.emf.ecore.EcorePackage;
 import org.eclipse.emf.ecore.resource.Resource;
@@ -351,6 +353,33 @@ public class AS2Ecore extends AbstractConversion
 		return false;
 	}
 
+	/**
+	 * Return the normalization of eType from EGenericType or EClassifier to EGenericType.
+	 *
+	 * @since 7.0
+	 */
+	public static @Nullable EGenericType getEGenericType(@Nullable EObject eType) {
+		if (eType == null) {
+			return null;
+		}
+		else if (eType instanceof EGenericType) {
+			return (EGenericType)eType;
+		}
+		else if (eType instanceof EClassifier) {
+			EGenericType eGenericType = EcoreFactory.eINSTANCE.createEGenericType();
+			eGenericType.setEClassifier((EClassifier)eType);
+			return eGenericType;
+		}
+		else if (eType instanceof ETypeParameter) {
+			EGenericType eGenericType = EcoreFactory.eINSTANCE.createEGenericType();
+			eGenericType.setETypeParameter((ETypeParameter)eType);
+			return eGenericType;
+		}
+		else {
+			throw new UnsupportedOperationException("EClassifier or EGenericType required");
+		}
+	}
+
 	public static @Nullable String getExportDelegateURI(@Nullable Map<@NonNull String, @Nullable Object> options) {
 		String exportDelegateURI = options != null ? (String)options.get(OCLConstants.OCL_DELEGATE_URI) : null;
 		return exportDelegateURI != null ? exportDelegateURI : OCLinEcoreOptions.EXPORT_DELEGATION_URI.getPreferredValue();
@@ -381,6 +410,29 @@ public class AS2Ecore extends AbstractConversion
 
 	public static boolean isBooleanInvariants(@NonNull Map<@NonNull String, @Nullable Object> options) {
 		return Boolean.valueOf(String.valueOf(options.get(OPTION_BOOLEAN_INVARIANTS)));
+	}
+
+	/**
+	 * Assign eType appropriately wrapped to be the EGenericTYpe/EClassifier of ETYpedElement.
+	 *
+	 * @since 7.0
+	 */
+	public static void setEType(@NonNull ETypedElement eTypedElement, @Nullable EObject eType) {
+		if (eType == null) {
+			eTypedElement.setEType(null);
+		}
+		else if (eType instanceof EGenericType) {
+			eTypedElement.setEGenericType((EGenericType)eType);		// XXX ?? unwrap redundant EGenericType
+		}
+		else if (eType instanceof EClassifier) {
+			eTypedElement.setEType((EClassifier)eType);
+		}
+		else if (eType instanceof ETypeParameter) {
+			eTypedElement.setEGenericType(getEGenericType(eType));
+		}
+		else {
+			throw new UnsupportedOperationException("EClassifier or EGenericType required");
+		}
 	}
 
 	protected final @NonNull URI ecoreURI;

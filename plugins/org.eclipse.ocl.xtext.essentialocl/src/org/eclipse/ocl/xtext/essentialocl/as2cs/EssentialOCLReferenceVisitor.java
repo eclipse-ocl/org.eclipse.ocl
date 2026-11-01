@@ -14,6 +14,7 @@ import org.apache.log4j.Logger;
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.ocl.pivot.AnyType;
 import org.eclipse.ocl.pivot.CollectionType;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.InvalidType;
 import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.NormalizedTemplateParameter;
@@ -88,6 +89,11 @@ public class EssentialOCLReferenceVisitor extends BaseReferenceVisitor
 		MultiplicityCS csMultiplicity = context.createMultiplicityCS(lower, upper, isNullFree);
 		csRef.setOwnedCollectionMultiplicity(csMultiplicity);
 		return csRef;
+	}
+
+	@Override
+	public ElementCS visitEntryType(@NonNull EntryType object) {
+		return super.visitClass(object);						// XXX Fix to OCLinEcore Class irregularity
 	}
 
 	@Override

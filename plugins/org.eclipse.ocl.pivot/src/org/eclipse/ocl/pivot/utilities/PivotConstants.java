@@ -25,6 +25,7 @@ import org.eclipse.ocl.pivot.TemplateParameter;
 import org.eclipse.ocl.pivot.Type;
 import org.eclipse.ocl.pivot.ids.CompletePackageId;
 import org.eclipse.ocl.pivot.ids.IdManager;
+import org.eclipse.ocl.pivot.internal.ClassImpl;
 import org.eclipse.ocl.pivot.values.IntegerValue;
 import org.eclipse.ocl.pivot.values.UnlimitedNaturalValue;
 
@@ -335,6 +336,13 @@ public interface PivotConstants
 	 * @since 7.0
 	 */
 	static final @NonNull UnlimitedNaturalValue DEFAULT_UPPER_BOUND = ValueUtil.UNLIMITED_VALUE;
+
+	/**
+	 * UNSPECIFIED_TYPE may be used as the default/unspecified value of a keyType/entryType of a KeyValueType.
+	 *
+	 * @since 7.0
+	 */
+	static final @NonNull Type UNSPECIFIED_TYPE = new ClassImpl() {};
 
 	static final @NonNull String AGGREGATE_NAVIGATION_OPERATOR = "->";
 	static final @NonNull String SAFE_AGGREGATE_NAVIGATION_OPERATOR = "?->";

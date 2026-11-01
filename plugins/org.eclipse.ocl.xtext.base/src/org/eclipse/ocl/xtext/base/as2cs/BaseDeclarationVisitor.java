@@ -22,6 +22,7 @@ import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.DataType;
 import org.eclipse.ocl.pivot.Detail;
 import org.eclipse.ocl.pivot.Element;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.EnumerationLiteral;
 import org.eclipse.ocl.pivot.ExpressionInOCL;
 import org.eclipse.ocl.pivot.Import;
@@ -163,6 +164,11 @@ public class BaseDeclarationVisitor extends AbstractExtendingVisitor<ElementCS, 
 		values.clear();
 		values.addAll(object.getValues());
 		return csElement;
+	}
+
+	@Override
+	public ElementCS visitEntryType(@NonNull EntryType object) {
+		return visitClass(object);
 	}
 
 	@Override

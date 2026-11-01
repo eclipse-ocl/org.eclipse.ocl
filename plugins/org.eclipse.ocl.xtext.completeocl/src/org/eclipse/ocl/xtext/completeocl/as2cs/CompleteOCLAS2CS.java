@@ -50,6 +50,7 @@ public class CompleteOCLAS2CS extends EssentialOCLAS2CS
 				PivotPackage.Literals.CLASS,
 				PivotPackage.Literals.CONSTRAINT,
 				PivotPackage.Literals.DATA_TYPE,
+				PivotPackage.Literals.ENTRY_TYPE,
 				PivotPackage.Literals.OPERATION,
 				PivotPackage.Literals.PACKAGE,
 				PivotPackage.Literals.PARAMETER,

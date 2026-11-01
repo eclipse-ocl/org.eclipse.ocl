@@ -57,6 +57,7 @@ import org.eclipse.ocl.pivot.internal.delegate.DelegateInstaller;
 import org.eclipse.ocl.pivot.internal.ecore.annotations.EAnnotationConverter;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.ExternalEcore2AS;
 import org.eclipse.ocl.pivot.internal.library.CompleteStandardLibrary;
+import org.eclipse.ocl.pivot.internal.manager.Orphanage;
 import org.eclipse.ocl.pivot.internal.manager.TemplateParameterization;
 import org.eclipse.ocl.pivot.internal.utilities.PivotConstantsInternal;
 import org.eclipse.ocl.pivot.util.AbstractExtendingVisitor;
@@ -491,14 +492,9 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 				eTypedElement.getEAnnotations().remove(rootEAnnotation);
 			}
 		}
-		else if (pivotType instanceof EntryType) {
-			for (EObject eContainer = eTypedElement; eContainer != null; eContainer = eContainer.eContainer()) {
-				if (eContainer instanceof EPackage) {
-					EClass entryEClass = getEntryEClass((EPackage)eContainer, (MapType)pivotType);
-					eTypedElement.setEType(entryEClass);
-					break;
-				}
-			}
+		else if ((pivotType instanceof EntryType) && Orphanage.isOrphan(pivotType)) {
+			EObject eType = typeRefVisitor.safeVisit(pivotType);
+			AS2Ecore.setEType(eTypedElement, eType);
 			eTypedElement.setOrdered(true);		// sic; Ecore idiom is OrderedSet(Entry(K,V)[*|1])[1]
 			eTypedElement.setUnique(true);
 			eTypedElement.setLowerBound(0);

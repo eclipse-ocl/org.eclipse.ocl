@@ -29,6 +29,7 @@ import org.eclipse.ocl.pivot.Annotation;
 import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.DataType;
 import org.eclipse.ocl.pivot.Detail;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.EnumerationLiteral;
 import org.eclipse.ocl.pivot.ExpressionInOCL;
 import org.eclipse.ocl.pivot.Import;
@@ -49,6 +50,7 @@ import org.eclipse.ocl.pivot.ids.PackageId;
 import org.eclipse.ocl.pivot.internal.library.CompleteStandardLibrary;
 import org.eclipse.ocl.pivot.internal.scoping.EnvironmentView;
 import org.eclipse.ocl.pivot.internal.scoping.ScopeFilter;
+import org.eclipse.ocl.pivot.utilities.NameUtil;
 import org.eclipse.ocl.pivot.utilities.PivotConstants;
 import org.eclipse.ocl.pivot.utilities.PivotHelper;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
@@ -549,8 +551,18 @@ public class BaseCSContainmentVisitor extends AbstractExtendingBaseCSVisitor<Con
 
 	@Override
 	public Continuation<?> visitStructuredClassCS(@NonNull StructuredClassCS csElement) {
-		@SuppressWarnings("null") @NonNull EClass eClass = PivotPackage.Literals.CLASS;
-		org.eclipse.ocl.pivot.Class pivotElement = refreshNamedElement(org.eclipse.ocl.pivot.Class.class, eClass, csElement);
+		Class<? extends org.eclipse.ocl.pivot.@NonNull Class> asClass = org.eclipse.ocl.pivot.Class.class;
+		EClass eClass = PivotPackage.Literals.CLASS;
+		if (java.util.Map.Entry.class.getName().equals(csElement.getInstanceClassName())) {
+			List<StructuralFeatureCS> ownedProperties = csElement.getOwnedProperties();
+			if ((ownedProperties.size() == 2)
+			 && (NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_KEY_NAME) != null)
+			 && (NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_VALUE_NAME) != null)) {
+				asClass = EntryType.class;
+				eClass = PivotPackage.Literals.ENTRY_TYPE;
+			}
+		}
+		org.eclipse.ocl.pivot.Class pivotElement = refreshNamedElement(asClass, eClass, csElement);
 		refreshClass(pivotElement, csElement);
 		return null;
 	}

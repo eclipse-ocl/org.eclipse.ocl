@@ -13,6 +13,7 @@ package org.eclipse.ocl.pivot.uml.internal.es2as;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
 
 import org.apache.log4j.Logger;
 import org.eclipse.emf.common.util.URI;
@@ -41,6 +42,7 @@ import org.eclipse.ocl.pivot.DynamicElement;
 import org.eclipse.ocl.pivot.DynamicType;
 import org.eclipse.ocl.pivot.DynamicValueSpecification;
 import org.eclipse.ocl.pivot.Element;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.Enumeration;
 import org.eclipse.ocl.pivot.EnumerationLiteral;
 import org.eclipse.ocl.pivot.ExpressionInOCL;
@@ -146,7 +148,17 @@ public class UML2ASDeclarationSwitch extends UMLSwitch<Object> implements Extern
 	@Override
 	public org.eclipse.ocl.pivot.Class caseClass(org.eclipse.uml2.uml.Class umlClass) {
 		assert umlClass != null;
-		org.eclipse.ocl.pivot.Class pivotElement = converter.refreshElement(org.eclipse.ocl.pivot.Class.class, PivotPackage.Literals.CLASS, umlClass);
+		EClass eClass = PivotPackage.Literals.CLASS;
+		Class<? extends org.eclipse.ocl.pivot.@NonNull Class> asClass = org.eclipse.ocl.pivot.Class.class;
+		org.eclipse.uml2.uml.Stereotype ecoreStereotype = umlClass.getAppliedStereotype("Ecore::EClass");
+		if (ecoreStereotype != null) {
+			Object object = umlClass.getValue(ecoreStereotype, "instanceClassName");
+			if (Map.Entry.class.getName().equals(object)) {
+				eClass = PivotPackage.Literals.ENTRY_TYPE;
+				asClass = EntryType.class;
+			}
+		}
+		org.eclipse.ocl.pivot.Class pivotElement = converter.refreshElement(asClass, eClass, umlClass);		// XXX EntryType
 		//		System.out.println("Class " + umlClass.getName() + " => " + ClassUtil.debugSimpleName(pivotElement));
 		copyClass(pivotElement, umlClass);
 		converter.queueReference(umlClass);		// superClasses

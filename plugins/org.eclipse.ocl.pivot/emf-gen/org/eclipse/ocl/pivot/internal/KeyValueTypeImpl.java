@@ -28,6 +28,9 @@ import org.eclipse.ocl.pivot.TemplateParameter;
 import org.eclipse.ocl.pivot.TemplateableElement;
 import org.eclipse.ocl.pivot.Type;
 import org.eclipse.ocl.pivot.WildcardType;
+import org.eclipse.ocl.pivot.internal.manager.Orphanage;
+import org.eclipse.ocl.pivot.utilities.NameUtil;
+import org.eclipse.ocl.pivot.utilities.PivotConstants;
 
 /**
  * <!-- begin-user-doc -->
@@ -115,11 +118,19 @@ public abstract class KeyValueTypeImpl extends DataTypeImpl implements KeyValueT
 	@Override
 	public Type getKeyType()
 	{
-		if (ownedTemplateParameters != null) {
+		if (basicGetOwnedTemplateParameters() != null) {
 			return ownedTemplateParameters.get(0);
 		}
-		else {
+		else if (basicGetOwnedTemplateArguments() != null) {
 			return ownedTemplateArguments.get(0).getActual();
+		}
+		else if (!Orphanage.isOrphan(this)) {			// e.g. EStringToStringMapEntry
+			Property keyProperty = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_KEY_NAME);
+			assert keyProperty != null;
+			return keyProperty.getType();
+		}
+		else {											// e.g. UML's inverse Stereotype to EStringToStringMapEntry
+			return PivotConstants.UNSPECIFIED_TYPE;
 		}
 	}
 
@@ -141,11 +152,19 @@ public abstract class KeyValueTypeImpl extends DataTypeImpl implements KeyValueT
 	@Override
 	public boolean isKeysAreNullFree()
 	{
-		if (ownedTemplateParameters != null) {
+		if (basicGetOwnedTemplateParameters() != null) {
 			return false;
 		}
-		else {
+		else if (basicGetOwnedTemplateArguments() != null) {
 			return ownedTemplateArguments.get(0).isActualIsRequired();
+		}
+		else if (!Orphanage.isOrphan(this)) {			// e.g. EStringToStringMapEntry
+			Property keyProperty = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_KEY_NAME);
+			assert keyProperty != null;
+			return keyProperty.isIsRequired();
+		}
+		else {											// e.g. UML's inverse Stereotype to EStringToStringMapEntry
+			return false;
 		}
 	}
 
@@ -169,11 +188,19 @@ public abstract class KeyValueTypeImpl extends DataTypeImpl implements KeyValueT
 	@Override
 	public Type getValueType()
 	{
-		if (ownedTemplateParameters != null) {
+		if (basicGetOwnedTemplateParameters() != null) {
 			return ownedTemplateParameters.get(1);
 		}
-		else {
+		else if (basicGetOwnedTemplateArguments() != null) {
 			return ownedTemplateArguments.get(1).getActual();
+		}
+		else if (!Orphanage.isOrphan(this)) {			// e.g. EStringToStringMapEntry
+			Property valueProperty = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_VALUE_NAME);
+			assert valueProperty != null;
+			return valueProperty.getType();
+		}
+		else {											// e.g. UML's inverse Stereotype to EStringToStringMapEntry
+			return PivotConstants.UNSPECIFIED_TYPE;
 		}
 	}
 
@@ -195,11 +222,19 @@ public abstract class KeyValueTypeImpl extends DataTypeImpl implements KeyValueT
 	@Override
 	public boolean isValuesAreNullFree()
 	{
-		if (ownedTemplateParameters != null) {
+		if (basicGetOwnedTemplateParameters() != null) {
 			return false;
 		}
-		else {
+		else if (basicGetOwnedTemplateArguments() != null) {
 			return ownedTemplateArguments.get(1).isActualIsRequired();
+		}
+		else if (!Orphanage.isOrphan(this)) {			// e.g. EStringToStringMapEntry
+			Property valueProperty = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_VALUE_NAME);
+			assert valueProperty != null;
+			return valueProperty.isIsRequired();
+		}
+		else {											// e.g. UML's inverse Stereotype to EStringToStringMapEntry
+			return false;
 		}
 	}
 

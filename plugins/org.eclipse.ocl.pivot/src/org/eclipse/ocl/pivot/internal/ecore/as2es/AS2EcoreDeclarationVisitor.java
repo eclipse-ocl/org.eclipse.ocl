@@ -613,7 +613,7 @@ extends AbstractExtendingVisitor<Object, AS2Ecore>
 	 * @since 7.0
 	 */
 	@Override
-	public EObject visitEntryType(@NonNull EntryType pivotEntryType) {
+	public EObject visitEntryType(@NonNull EntryType pivotEntryType) {			// XXX is this now regular
 		if (pivotEntryType.basicGetOwnedTemplateArguments() != null) {
 			return null;
 		}
@@ -623,9 +623,9 @@ extends AbstractExtendingVisitor<Object, AS2Ecore>
 		@SuppressWarnings("null")@NonNull List<EStructuralFeature> eStructuralFeatures = eClass.getEStructuralFeatures();
 		@SuppressWarnings("null")@NonNull Iterable<@NonNull Property> nonDuplicateProperties = Iterables.filter(pivotEntryType.getOwnedProperties(), nonDuplicatePropertiesFilter);
 		safeVisitAll(eStructuralFeatures, nonDuplicateProperties);
-		eClass.setInstanceClass(java.util.Map.Entry.class);
-		eClass.setAbstract(true);			// EntryValue class is irregular
-		eClass.setInterface(true);
+		eClass.setInstanceClassName(pivotEntryType.getInstanceClassName());
+		eClass.setAbstract(pivotEntryType.isIsAbstract());
+		eClass.setInterface(pivotEntryType.isIsInterface());
 		context.defer(pivotEntryType);		// Defer superclass resolution
 		return eClass;
 	}
