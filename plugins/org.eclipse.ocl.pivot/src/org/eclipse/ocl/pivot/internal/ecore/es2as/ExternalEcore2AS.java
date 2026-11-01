@@ -904,7 +904,6 @@ public class ExternalEcore2AS extends Ecore2AS
 		return castElement;
 	}
 
-
 	protected Type resolveDataType(@NonNull EGenericType eGenericType) {
 		assert eGenericType.getETypeArguments().isEmpty();
 		EClassifier eClassifier = eGenericType.getEClassifier();

@@ -132,6 +132,12 @@ public interface PivotConstants
 	static final @NonNull String CO_ECLASS_ANNOTATION_SOURCE = "http://www.eclipse.org/OCL/CoEClass";
 
 	/**
+	 * The annotated TypedElement/ETypedElement references a Type using the unbounded-collection-of-null-free-entries idiom.
+	 * @since 7.0
+	 */
+	static final @NonNull String ECORE_MAP_ANNOTATION_SOURCE = "http://www.eclipse.org/OCL/EcoreMap";
+
+	/**
 	 * Annotation detail identifying an implementing OCL expression.
 	 * @since 7.0
 	 */
@@ -349,6 +355,15 @@ public interface PivotConstants
 	static final @NonNull String MESSAGE_PART_NAME = "message";
 	static final @NonNull String SEVERITY_PART_NAME = "severity";
 	static final @NonNull String STATUS_PART_NAME = "status";
+
+	/**
+	 * @since 7.0
+	 */
+	static final @NonNull String ENTRY_KEY_NAME = "key";
+	/**
+	 * @since 7.0
+	 */
+	static final @NonNull String ENTRY_VALUE_NAME = "value";
 
 	/**
 	 * Stereotype applied to operation body conditions.

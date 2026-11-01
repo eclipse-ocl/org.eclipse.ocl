@@ -28,6 +28,7 @@ import org.eclipse.emf.ecore.InternalEObject;
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.ocl.pivot.AnyType;
+import org.eclipse.ocl.pivot.BooleanType;
 import org.eclipse.ocl.pivot.CollectionType;
 import org.eclipse.ocl.pivot.CompleteClass;
 import org.eclipse.ocl.pivot.CompleteModel;
@@ -447,7 +448,8 @@ public class AS2EcoreTypeRefVisitor extends AbstractExtendingVisitor<EObject, AS
 		}
 		Model asModel = PivotUtil.basicGetContainingModel(asTypedElement);
 		asType = completeModel.getPrimaryType(asType, asModel);
-		if (asType == standardLibrary.getBooleanType()) {
+		BooleanType booleanType = standardLibrary.getBooleanType();
+		if ((asType == booleanType) && (PivotUtil.basicGetContainingModel(booleanType) != asModel)) {
 			return asTypedElement.isIsRequired() ? EcorePackage.Literals.EBOOLEAN : EcorePackage.Literals.EBOOLEAN_OBJECT;
 		}
 		else {

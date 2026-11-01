@@ -287,7 +287,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 		else {
 			eKeyFeature = EcoreFactory.eINSTANCE.createEReference();
 		}
-		eKeyFeature.setName("key");
+		eKeyFeature.setName(PivotConstants.ENTRY_KEY_NAME);
 		if (eKeyType instanceof EClassifier) {
 			eKeyFeature.setEType((EClassifier)eKeyType);
 		}
@@ -309,7 +309,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 		else {
 			eValueFeature = EcoreFactory.eINSTANCE.createEReference();
 		}
-		eValueFeature.setName("value");
+		eValueFeature.setName(PivotConstants.ENTRY_VALUE_NAME);
 		if (eValueType instanceof EClassifier) {
 			eValueFeature.setEType((EClassifier)eValueType);
 		}

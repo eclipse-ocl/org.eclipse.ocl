@@ -23,6 +23,7 @@ import org.eclipse.ocl.pivot.Type;
 import org.eclipse.ocl.pivot.manager.MapTypeManager;
 import org.eclipse.ocl.pivot.utilities.ClassUtil;
 import org.eclipse.ocl.pivot.utilities.NameUtil;
+import org.eclipse.ocl.pivot.utilities.PivotConstants;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.pivot.values.MapTypeArguments;
 import org.eclipse.ocl.pivot.values.TemplateArguments;
@@ -166,8 +167,8 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 		assert !entryClass.eIsProxy();
 		synchronized (mapTypes) {
 			Iterable<@NonNull Property> ownedProperties = PivotUtil.getOwnedProperties(entryClass);
-			Property keyProperty = ClassUtil.requireNonNull(NameUtil.getNameable(ownedProperties, "key"));
-			Property valueProperty = ClassUtil.requireNonNull(NameUtil.getNameable(ownedProperties, "value"));
+			Property keyProperty = ClassUtil.requireNonNull(NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_KEY_NAME));
+			Property valueProperty = ClassUtil.requireNonNull(NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_VALUE_NAME));
 			Type keyType = PivotUtil.getType(keyProperty);
 			boolean keysAreNullFree = keyProperty.isIsRequired();
 			Type valueType = PivotUtil.getType(valueProperty);

@@ -487,8 +487,8 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 						isRequired = true;
 						if (converter.isEntryClass(eClassifier) && (lower == 0) && (upper != -1)) {
 							Iterable<@NonNull Property> ownedProperties = PivotUtil.getOwnedProperties((org.eclipse.ocl.pivot.Class)pivotType);
-							Property keyProperty1 = NameUtil.getNameable(ownedProperties, "key");
-							Property valueProperty1 = NameUtil.getNameable(ownedProperties, "value");
+							Property keyProperty1 = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_KEY_NAME);
+							Property valueProperty1 = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_VALUE_NAME);
 							Property keyProperty2 = ClassUtil.requireNonNull(keyProperty1);
 							Property valueProperty2 = ClassUtil.requireNonNull(valueProperty1);
 							if (keyProperty2.getType() == null) {
@@ -582,8 +582,8 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 	 * @since 1.7
 	 */
 	protected @Nullable Type getEcoreOnlyEntryClassMapType(@NonNull EClass eClass) {
-		EStructuralFeature keyFeature = eClass.getEStructuralFeature("key");
-		EStructuralFeature valueFeature = eClass.getEStructuralFeature("value");
+		EStructuralFeature keyFeature = eClass.getEStructuralFeature(PivotConstants.ENTRY_KEY_NAME);
+		EStructuralFeature valueFeature = eClass.getEStructuralFeature(PivotConstants.ENTRY_VALUE_NAME);
 		if (keyFeature == null) {
 			converter.error("Missing 'key' feature for map '" + eClass.getName() + "");
 		}
