@@ -54,6 +54,7 @@ import org.eclipse.ocl.pivot.ids.IdManager;
 import org.eclipse.ocl.pivot.ids.TypeId;
 import org.eclipse.ocl.pivot.internal.TypedElementImpl;
 import org.eclipse.ocl.pivot.internal.delegate.DelegateInstaller;
+import org.eclipse.ocl.pivot.internal.ecore.annotations.EAnnotationConverter;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.ExternalEcore2AS;
 import org.eclipse.ocl.pivot.internal.library.CompleteStandardLibrary;
 import org.eclipse.ocl.pivot.internal.manager.TemplateParameterization;
@@ -70,7 +71,7 @@ import org.eclipse.ocl.pivot.values.IntegerValue;
 import org.eclipse.ocl.pivot.values.InvalidValueException;
 import org.eclipse.ocl.pivot.values.UnlimitedNaturalValue;
 
-public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, AS2Ecore>
+public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, @NonNull AS2Ecore>
 {
 	private static final Logger logger = Logger.getLogger(AS2EcoreReferenceVisitor.class);
 
@@ -586,20 +587,9 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 
 	@Override
 	public EObject visitAnnotation(@NonNull Annotation pivotAnnotation) {
-		EAnnotation eAnnotation = getCreated(EAnnotation.class, pivotAnnotation);
-		if (eAnnotation == null) {
-			return null;
-		}
-		eAnnotation.getReferences().clear();
-		for (Element pivotReference : pivotAnnotation.getReferences()) {
-			if (pivotReference != null) {
-				EObject target = getCreated(EObject.class, pivotReference);
-				if (target != null) {
-					eAnnotation.getReferences().add(target);
-				}
-			}
-		}
-		return eAnnotation;
+		String name = pivotAnnotation.getName();
+		EAnnotationConverter eAnnotationConverter = EAnnotationConverter.getEAnnotationConverter(name);
+		return eAnnotationConverter.convertAnnotation(context, pivotAnnotation);
 	}
 
 	@Override

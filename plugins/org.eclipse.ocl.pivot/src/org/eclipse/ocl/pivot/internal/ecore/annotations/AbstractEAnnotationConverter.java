@@ -65,8 +65,7 @@ public abstract class AbstractEAnnotationConverter implements EAnnotationConvert
 		return source2handler.get(source);
 	}
 
-	@Override
-	public @Nullable Annotation createAnnotation(@NonNull AbstractExternal2AS converter, @NonNull EAnnotation eAnnotation) {
+	protected @Nullable Annotation createAnnotation(@NonNull AbstractExternal2AS converter, @NonNull EAnnotation eAnnotation) {
 		return PivotFactory.eINSTANCE.createAnnotation();			// XXX skip if just documentation
 	}
 
@@ -133,6 +132,9 @@ public abstract class AbstractEAnnotationConverter implements EAnnotationConvert
 		for (Element pivotReference : pivotAnnotation.getReferences()) {
 			if (pivotReference != null) {
 				EObject target = context.getCreated(EObject.class, pivotReference);
+				if (target == null) {
+					target = pivotReference.getESObject();
+				}
 				if (target != null) {
 					eAnnotation.getReferences().add(target);
 				}

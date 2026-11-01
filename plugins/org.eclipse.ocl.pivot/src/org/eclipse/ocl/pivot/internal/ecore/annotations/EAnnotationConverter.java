@@ -25,7 +25,6 @@ import org.eclipse.ocl.pivot.Detail;
 import org.eclipse.ocl.pivot.NamedElement;
 import org.eclipse.ocl.pivot.internal.ecore.as2es.AS2Ecore;
 import org.eclipse.ocl.pivot.internal.ecore.as2es.AS2EcoreDeclarationVisitor;
-import org.eclipse.ocl.pivot.internal.ecore.es2as.AbstractExternal2AS;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.External2ASDeclarationSwitch;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.ExternalEcore2AS;
 
@@ -106,10 +105,10 @@ public interface EAnnotationConverter
 	public void convertReferences(@NonNull ExternalEcore2AS ecore2as, @NonNull Annotation asAnnotation, @NonNull EAnnotation eAnnotation);
 
 	/**
-	 * Create the PAnnotation to support the Pivot aspects of an EAnnotation.
+	 * Create the AS Annotation to support the Pivot aspects of an EAnnotation.
 	 * Returns null if suppressed.
 	 */
-	public @Nullable Annotation createAnnotation(@NonNull AbstractExternal2AS converter, @NonNull EAnnotation eAnnotation);
+//	public @Nullable Annotation createAnnotation(@NonNull AbstractExternal2AS converter, @NonNull EAnnotation eAnnotation);
 
 	public @Nullable String getSource();
 
