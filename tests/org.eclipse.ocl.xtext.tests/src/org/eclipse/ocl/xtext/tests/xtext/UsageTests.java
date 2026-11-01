@@ -770,6 +770,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testBug370824() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug370824"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -795,6 +796,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testBug409650() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug409650"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -841,6 +843,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testBug415782() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug415782"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -874,6 +877,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testBug416421() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug416421"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -924,6 +928,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testBug458722() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug458722"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -973,6 +978,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testBug458723() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug458723"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -1016,6 +1022,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testBug458724() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug458724"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -1065,6 +1072,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testBug567919() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug567919"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -1159,6 +1167,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	 * Verify that the static profile in Bug570717.uml model can be generated and compiled.
 	 */
 	public void testBug570717_uml() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug570717_uml"});
 		setupUMLusage();
 		doTestRunnable(new TestRunnable() {
 			@Override
@@ -1216,6 +1225,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	 * Verify that the static profile in Bug570717.uml model can be generated and compiled.
 	 */
 	public void testBug570717a_uml() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug570717a_uml"});
 		setupUMLusage();
 		doTestRunnable(new TestRunnable() {
 			@Override
@@ -1250,6 +1260,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testBug570802() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug570802"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -1282,6 +1293,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	 * Verify that the static profile in Bug570891.uml model can be generated and compiled.
 	 */
 	public void testBug570891_uml() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug570891_uml"});
 	//	AbstractFlatClass.PROPERTIES.setState(true);
 		setupUMLusage();
 		if (OCLGenModelUtil.INSTANCE.hasDoubleOverrideBug547424()) {				// Avoid UML BUG 547424
@@ -1327,6 +1339,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	 * and that the 570892.uml model can then validate.
 	 */
 	public void testBug570892_uml() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug570892_uml"});
 		setupUMLusage();
 		doTestRunnable(new TestRunnable() {
 			@Override
@@ -1379,6 +1392,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	 * and that the Bug570894.uml model can then validate.
 	 */
 	public void testBug570894_uml() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug570894_uml"});
 		setupUMLusage();
 		doTestRunnable(new TestRunnable() {
 			@Override
@@ -1446,6 +1460,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	 * Verify that the static profile in Bug571407.profile.uml model can be generated and compiled.
 	 */
 	public void testBug571407_uml() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testBug571407_uml"});
 		setupUMLusage();
 		doTestRunnable(new TestRunnable() {
 			@Override
@@ -1510,7 +1525,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testCSE() throws Throwable {
-		// plugin version fails if _OCL_UsageTests__testCSE open; close it
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testCSE"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -1602,6 +1617,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testEcoreLists570717() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testEcoreLists570717"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -1747,6 +1763,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testEcoreTypes412736() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testEcoreTypes412736"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -1827,6 +1844,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testEnumTypes412685() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testEnumTypes412685"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -1876,6 +1894,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testEvaluators() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testEvaluators"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -2263,6 +2282,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testPivotMetamodelImport414855() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testPivotMetamodelImport414855"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {
@@ -2291,6 +2311,7 @@ public class UsageTests extends PivotTestSuite// XtextTestCase
 	}
 
 	public void testTemplateTypes471201() throws Throwable {
+		assertBadBundlesAreNotOnClasspath(new @NonNull String[]{"__OCL_UsageTests__testTemplateTypes471201"});
 		doTestRunnable(new TestRunnable() {
 			@Override
 			public void runWithThrowable() throws Exception {

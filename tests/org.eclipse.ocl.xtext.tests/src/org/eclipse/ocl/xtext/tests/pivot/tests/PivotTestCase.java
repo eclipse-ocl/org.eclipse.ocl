@@ -22,8 +22,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-import org.eclipse.core.runtime.Platform;
-import org.eclipse.emf.common.EMFPlugin;
 import org.eclipse.emf.common.util.BasicDiagnostic;
 import org.eclipse.emf.common.util.Diagnostic;
 import org.eclipse.emf.common.util.URI;
@@ -60,7 +58,6 @@ import org.eclipse.ocl.xtext.base.utilities.BaseCSResource;
 import org.eclipse.ocl.xtext.essentialocl.utilities.EssentialOCLCSResource;
 import org.eclipse.ocl.xtext.oclinecorecs.OCLinEcoreCSPackage;
 import org.eclipse.xtext.resource.XtextResource;
-import org.osgi.framework.Bundle;
 
 /**
  * Tests for OclAny operations.
@@ -173,16 +170,6 @@ public class PivotTestCase extends AbstractPivotTestCase
 			assertValidationDiagnostics("AS2Ecore invalid", ecoreResource, asValidationMessages);
 		}
 		return ecoreResource;
-	}
-
-	protected static void assertBadBundlesAreNotOnClasspath(@NonNull String @NonNull [] badBundles) {
-		if (EMFPlugin.IS_ECLIPSE_RUNNING) {
-			// Diagnose auto-generated test projects that contribute conflicting registrations causing confusing failures.
-			for (String badBundle : badBundles) {
-				Bundle bundle = Platform.getBundle(badBundle);
-				assertNull("Auto-generated " + badBundle + " bundle is on classpath; close it.", bundle);
-			}
-		}
 	}
 
 	public static void assertNoDiagnosticErrors(@NonNull String message, @NonNull XtextResource xtextResource) {
