@@ -187,7 +187,7 @@ public abstract class AbstractEAnnotationConverter implements EAnnotationConvert
 
 	@Override
 	public boolean usesReferences(@NonNull EAnnotation eAnnotation) {
-		return !eAnnotation.getReferences().isEmpty();
+		return eAnnotation.getReferences().size() > 0;
 	}
 
 	static {

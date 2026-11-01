@@ -56,7 +56,6 @@ import org.eclipse.ocl.pivot.CompleteClass;
 import org.eclipse.ocl.pivot.CompleteModel;
 import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.DataType;
-import org.eclipse.ocl.pivot.Detail;
 import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.Enumeration;
 import org.eclipse.ocl.pivot.EnumerationLiteral;
@@ -122,33 +121,8 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 	}
 
 	@Override
-	public Object caseEAnnotation(EAnnotation eObject) {
-		assert eObject != null;
-		EAnnotationConverter eAnnotationConverter = EAnnotationConverter.getEAnnotationConverter(eObject);
-		Annotation asAnnotation = eAnnotationConverter.createAnnotation(converter, eObject);
-		if (asAnnotation != null) {
-			String source = eObject.getSource();
-			EMap<String, String> details = eObject.getDetails();
-			assert details != null;
-			asAnnotation.setName(source);
-			converter.addMapping(eObject, asAnnotation);
-			copyAnnotatedElement(asAnnotation, eObject);
-			doSwitchAll(asAnnotation.getOwnedContents(), eObject.getContents(), null);
-			if (details.size() > 0) {
-				List<Detail> asDetails = asAnnotation.getOwnedDetails();
-				for (Map.Entry<String, String> entry : details) {
-					assert entry != null;
-					Detail asDetail = eAnnotationConverter.convertEDetail(entry);
-					if (asDetail != null) {
-						asDetails.add(asDetail);	// FIXME refreshList
-					}
-				}
-			}
-			if (!eObject.getReferences().isEmpty()) {
-				converter.queueReference(eObject);
-			}
-		}
-		return asAnnotation;
+	public Object caseEAnnotation(EAnnotation eAnnotation) {
+		return null;		// Drop through to unsupported. Should use EAnnotationConverter with parent context.
 	}
 
 	@Override
