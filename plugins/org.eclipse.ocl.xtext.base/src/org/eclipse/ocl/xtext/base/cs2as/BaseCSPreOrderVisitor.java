@@ -131,8 +131,8 @@ public class BaseCSPreOrderVisitor extends AbstractExtendingBaseCSVisitor<Contin
 				org.eclipse.ocl.pivot.Class pivotClass = (org.eclipse.ocl.pivot.Class)pivotType;
 				if (java.util.Map.Entry.class.getName().equals(pivotClass.getInstanceClassName())) {
 					List<Property> ownedProperties = pivotClass.getOwnedProperties();
-					Property keyProperty = NameUtil.getNameable(ownedProperties, "key");
-					Property valueProperty = NameUtil.getNameable(ownedProperties, "value");
+					Property keyProperty = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_KEY_NAME);
+					Property valueProperty = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_VALUE_NAME);
 					if ((keyProperty != null) && (valueProperty != null)) {
 						Type keyType = keyProperty.getType();
 						if (keyType == null) {
@@ -159,13 +159,13 @@ public class BaseCSPreOrderVisitor extends AbstractExtendingBaseCSVisitor<Contin
 						StandardLibrary standardLibrary = context.getStandardLibrary();
 						org.eclipse.ocl.pivot.@NonNull Class mapType = standardLibrary.getMapEntryType(entryClass);
 						List<Property> asProperties = entryClass.getOwnedProperties();
-						Property keyProperty = NameUtil.getNameable(asProperties, "key");
+						Property keyProperty = NameUtil.getNameable(asProperties, PivotConstants.ENTRY_KEY_NAME);
 						if (keyProperty == null) {
-							context.addError(csElement, PivotMessages.EntryClassMustMaveA0Property, "key");
+							context.addError(csElement, PivotMessages.EntryClassMustMaveA0Property, PivotConstants.ENTRY_KEY_NAME);
 						}
-						Property valueProperty = NameUtil.getNameable(asProperties, "value");
+						Property valueProperty = NameUtil.getNameable(asProperties, PivotConstants.ENTRY_VALUE_NAME);
 						if (valueProperty == null) {
-							context.addError(csElement, PivotMessages.EntryClassMustMaveA0Property, "value");
+							context.addError(csElement, PivotMessages.EntryClassMustMaveA0Property, PivotConstants.ENTRY_VALUE_NAME);
 						}
 						context.installPivotReference(csElement, mapType, BaseCSPackage.Literals.PIVOTABLE_ELEMENT_CS__PIVOT);
 						return null;
