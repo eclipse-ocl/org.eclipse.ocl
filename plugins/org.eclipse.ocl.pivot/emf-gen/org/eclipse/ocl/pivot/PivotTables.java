@@ -29,7 +29,7 @@ import org.eclipse.jdt.annotation.Nullable;
 // import org.eclipse.ocl.pivot.EnumerationLiteral;
 // import org.eclipse.ocl.pivot.Model;
 // import org.eclipse.ocl.pivot.Operation;
-// import org.eclipse.ocl.pivot.ParameterTypes;
+// import org.eclipse.ocl.pivot.ParameterDescriptor;
 // import org.eclipse.ocl.pivot.PivotPackage;
 // import org.eclipse.ocl.pivot.PivotTables;
 // import org.eclipse.ocl.pivot.Property;
@@ -47,7 +47,6 @@ import org.eclipse.ocl.pivot.ids.TupleTypeId;
 import org.eclipse.ocl.pivot.ids.TypeId;
 import org.eclipse.ocl.pivot.internal.library.PartialStandardLibrary;
 import org.eclipse.ocl.pivot.internal.plugin.CompletePackageIdRegistryReader;
-import org.eclipse.ocl.pivot.internal.resource.BuiltInASResourceFactory;
 import org.eclipse.ocl.pivot.oclstdlib.OCLstdlibTables;
 import org.eclipse.ocl.pivot.types.TemplateParameters;
 import org.eclipse.ocl.pivot.utilities.AbstractTables;
@@ -374,146 +373,146 @@ public class PivotTables extends AbstractTables
 			TypeParameters.init();
 		}
 
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Annotation = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ANNOTATION, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _AnyType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ANY_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _AssociationClass = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ASSOCIATION_CLASS, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _AssociationClassCallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ASSOCIATION_CLASS_CALL_EXP, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Annotation = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ANNOTATION, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _AnyType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ANY_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _AssociationClass = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ASSOCIATION_CLASS, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _AssociationClassCallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ASSOCIATION_CLASS_CALL_EXP, null, null, 0);
 		public static final @NonNull Enumeration _AssociativityKind = LIBRARY.createEnumeration(PivotPackage.Literals.ASSOCIATIVITY_KIND);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _BagType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.BAG_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Behavior = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.BEHAVIOR, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _BooleanLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.BOOLEAN_LITERAL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _BooleanType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.BOOLEAN_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _CallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.CALL_EXP, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _CallOperationAction = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.CALL_OPERATION_ACTION, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Class = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.CLASS, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _CollectionItem = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COLLECTION_ITEM, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _BagType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.BAG_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Behavior = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.BEHAVIOR, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _BooleanLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.BOOLEAN_LITERAL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _BooleanType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.BOOLEAN_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _CallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.CALL_EXP, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _CallOperationAction = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.CALL_OPERATION_ACTION, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Class = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.CLASS, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _CollectionItem = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COLLECTION_ITEM, null, null, 0);
 		public static final @NonNull Enumeration _CollectionKind = LIBRARY.createEnumeration(PivotPackage.Literals.COLLECTION_KIND);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _CollectionLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COLLECTION_LITERAL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _CollectionLiteralPart = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COLLECTION_LITERAL_PART, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _CollectionRange = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COLLECTION_RANGE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _CollectionType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COLLECTION_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Comment = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COMMENT, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _CompleteClass = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COMPLETE_CLASS, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _CompleteModel = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COMPLETE_MODEL, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _CompletePackage = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COMPLETE_PACKAGE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _ConnectionPointReference = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.CONNECTION_POINT_REFERENCE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Constraint = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.CONSTRAINT, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _DataType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DATA_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Detail = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DETAIL, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _DynamicBehavior = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DYNAMIC_BEHAVIOR, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _DynamicElement = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DYNAMIC_ELEMENT, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _DynamicProperty = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DYNAMIC_PROPERTY, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _DynamicType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DYNAMIC_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _DynamicValueSpecification = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DYNAMIC_VALUE_SPECIFICATION, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _EcoreObject = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ECORE_OBJECT, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Element = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ELEMENT, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _ElementExtension = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ELEMENT_EXTENSION, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _ElementLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ELEMENT_LITERAL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _EntryType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ENTRY_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _EnumLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ENUM_LITERAL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Enumeration = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ENUMERATION, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _EnumerationLiteral = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ENUMERATION_LITERAL, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _ExpressionInOCL = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.EXPRESSION_IN_OCL, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Feature = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.FEATURE, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _FeatureCallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.FEATURE_CALL_EXP, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _FinalState = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.FINAL_STATE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _IfExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.IF_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Import = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.IMPORT, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _InstanceSpecification = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.INSTANCE_SPECIFICATION, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _IntegerLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.INTEGER_LITERAL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _InvalidLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.INVALID_LITERAL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _InvalidType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.INVALID_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _IterableType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ITERABLE_TYPE, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _IterateExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ITERATE_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Iteration = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ITERATION, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _IteratorExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ITERATOR_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _IteratorVariable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ITERATOR_VARIABLE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _KeyValueType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.KEY_VALUE_TYPE, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _LambdaParameter = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LAMBDA_PARAMETER, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _LambdaType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LAMBDA_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _LanguageExpression = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LANGUAGE_EXPRESSION, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _LetExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LET_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _LetVariable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LET_VARIABLE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Library = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LIBRARY, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _LibraryFeature = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LIBRARY_FEATURE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _LiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LITERAL_EXP, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _LoopExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LOOP_EXP, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _MapLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MAP_LITERAL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _MapLiteralPart = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MAP_LITERAL_PART, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _MapType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MAP_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _MessageExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MESSAGE_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _MessageType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MESSAGE_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Model = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MODEL, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _MorePivotable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MORE_PIVOTABLE, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Nameable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NAMEABLE, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _NamedElement = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NAMED_ELEMENT, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Namespace = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NAMESPACE, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _NavigationCallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NAVIGATION_CALL_EXP, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _NormalizedTemplateParameter = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NORMALIZED_TEMPLATE_PARAMETER, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _NullLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NULL_LITERAL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _NumericLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NUMERIC_LITERAL_EXP, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _OCLExpression = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.OCL_EXPRESSION, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Object = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.OBJECT, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Operation = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.OPERATION, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _OperationCallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.OPERATION_CALL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _OppositePropertyCallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.OPPOSITE_PROPERTY_CALL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _OrderedSetType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ORDERED_SET_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _OrphanCompletePackage = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ORPHAN_COMPLETE_PACKAGE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Package = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PACKAGE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Parameter = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PARAMETER, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _ParameterVariable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PARAMETER_VARIABLE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Pivotable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PIVOTABLE, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Precedence = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PRECEDENCE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _PrimitiveCompletePackage = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PRIMITIVE_COMPLETE_PACKAGE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _PrimitiveLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PRIMITIVE_LITERAL_EXP, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _PrimitiveType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PRIMITIVE_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Profile = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PROFILE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _ProfileApplication = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PROFILE_APPLICATION, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Property = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PROPERTY, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _PropertyCallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PROPERTY_CALL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Pseudostate = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PSEUDOSTATE, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _CollectionLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COLLECTION_LITERAL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _CollectionLiteralPart = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COLLECTION_LITERAL_PART, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _CollectionRange = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COLLECTION_RANGE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _CollectionType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COLLECTION_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Comment = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COMMENT, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _CompleteClass = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COMPLETE_CLASS, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _CompleteModel = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COMPLETE_MODEL, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _CompletePackage = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.COMPLETE_PACKAGE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _ConnectionPointReference = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.CONNECTION_POINT_REFERENCE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Constraint = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.CONSTRAINT, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _DataType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DATA_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Detail = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DETAIL, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _DynamicBehavior = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DYNAMIC_BEHAVIOR, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _DynamicElement = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DYNAMIC_ELEMENT, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _DynamicProperty = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DYNAMIC_PROPERTY, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _DynamicType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DYNAMIC_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _DynamicValueSpecification = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.DYNAMIC_VALUE_SPECIFICATION, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _EcoreObject = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ECORE_OBJECT, "org.eclipse.emf.ecore.EObject", null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Element = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ELEMENT, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _ElementExtension = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ELEMENT_EXTENSION, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _ElementLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ELEMENT_LITERAL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _EntryType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ENTRY_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _EnumLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ENUM_LITERAL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Enumeration = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ENUMERATION, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _EnumerationLiteral = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ENUMERATION_LITERAL, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _ExpressionInOCL = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.EXPRESSION_IN_OCL, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Feature = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.FEATURE, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _FeatureCallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.FEATURE_CALL_EXP, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _FinalState = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.FINAL_STATE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _IfExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.IF_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Import = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.IMPORT, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _InstanceSpecification = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.INSTANCE_SPECIFICATION, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _IntegerLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.INTEGER_LITERAL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _InvalidLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.INVALID_LITERAL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _InvalidType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.INVALID_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _IterableType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ITERABLE_TYPE, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _IterateExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ITERATE_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Iteration = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ITERATION, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _IteratorExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ITERATOR_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _IteratorVariable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ITERATOR_VARIABLE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _KeyValueType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.KEY_VALUE_TYPE, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _LambdaParameter = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LAMBDA_PARAMETER, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _LambdaType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LAMBDA_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _LanguageExpression = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LANGUAGE_EXPRESSION, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _LetExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LET_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _LetVariable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LET_VARIABLE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Library = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LIBRARY, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _LibraryFeature = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LIBRARY_FEATURE, "org.eclipse.ocl.pivot.library.LibraryFeature", null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _LiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LITERAL_EXP, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _LoopExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.LOOP_EXP, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _MapLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MAP_LITERAL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _MapLiteralPart = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MAP_LITERAL_PART, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _MapType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MAP_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _MessageExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MESSAGE_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _MessageType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MESSAGE_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Model = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MODEL, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _MorePivotable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.MORE_PIVOTABLE, "org.eclipse.ocl.pivot.utilities.MorePivotable", null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Nameable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NAMEABLE, "org.eclipse.ocl.pivot.utilities.Nameable", null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _NamedElement = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NAMED_ELEMENT, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Namespace = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NAMESPACE, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _NavigationCallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NAVIGATION_CALL_EXP, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _NormalizedTemplateParameter = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NORMALIZED_TEMPLATE_PARAMETER, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _NullLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NULL_LITERAL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _NumericLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.NUMERIC_LITERAL_EXP, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _OCLExpression = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.OCL_EXPRESSION, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Object = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.OBJECT, "java.lang.Object", null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Operation = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.OPERATION, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _OperationCallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.OPERATION_CALL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _OppositePropertyCallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.OPPOSITE_PROPERTY_CALL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _OrderedSetType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ORDERED_SET_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _OrphanCompletePackage = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.ORPHAN_COMPLETE_PACKAGE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Package = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PACKAGE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Parameter = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PARAMETER, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _ParameterVariable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PARAMETER_VARIABLE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Pivotable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PIVOTABLE, "org.eclipse.ocl.pivot.utilities.Pivotable", null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Precedence = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PRECEDENCE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _PrimitiveCompletePackage = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PRIMITIVE_COMPLETE_PACKAGE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _PrimitiveLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PRIMITIVE_LITERAL_EXP, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _PrimitiveType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PRIMITIVE_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Profile = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PROFILE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _ProfileApplication = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PROFILE_APPLICATION, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Property = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PROPERTY, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _PropertyCallExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PROPERTY_CALL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Pseudostate = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.PSEUDOSTATE, null, null, 0);
 		public static final @NonNull Enumeration _PseudostateKind = LIBRARY.createEnumeration(PivotPackage.Literals.PSEUDOSTATE_KIND);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _RealLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.REAL_LITERAL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _ReferringElement = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.REFERRING_ELEMENT, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Region = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.REGION, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _ResultVariable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.RESULT_VARIABLE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _SelfType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SELF_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _SendSignalAction = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SEND_SIGNAL_ACTION, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _SequenceType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SEQUENCE_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _SetType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SET_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _ShadowExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SHADOW_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _ShadowPart = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SHADOW_PART, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Signal = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SIGNAL, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Slot = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SLOT, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _State = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.STATE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _StateExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.STATE_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _StateMachine = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.STATE_MACHINE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Stereotype = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.STEREOTYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _StereotypeExtender = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.STEREOTYPE_EXTENDER, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _StringLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.STRING_LITERAL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _TemplateArgument = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TEMPLATE_ARGUMENT, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _TemplateParameter = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TEMPLATE_PARAMETER, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _TemplateableElement = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TEMPLATEABLE_ELEMENT, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Throwable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.THROWABLE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Transition = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TRANSITION, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _RealLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.REAL_LITERAL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _ReferringElement = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.REFERRING_ELEMENT, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Region = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.REGION, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _ResultVariable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.RESULT_VARIABLE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _SelfType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SELF_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _SendSignalAction = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SEND_SIGNAL_ACTION, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _SequenceType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SEQUENCE_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _SetType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SET_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _ShadowExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SHADOW_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _ShadowPart = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SHADOW_PART, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Signal = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SIGNAL, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Slot = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.SLOT, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _State = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.STATE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _StateExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.STATE_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _StateMachine = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.STATE_MACHINE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Stereotype = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.STEREOTYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _StereotypeExtender = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.STEREOTYPE_EXTENDER, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _StringLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.STRING_LITERAL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _TemplateArgument = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TEMPLATE_ARGUMENT, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _TemplateParameter = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TEMPLATE_PARAMETER, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _TemplateableElement = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TEMPLATEABLE_ELEMENT, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Throwable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.THROWABLE, "java.lang.Throwable", null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Transition = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TRANSITION, null, null, 0);
 		public static final @NonNull Enumeration _TransitionKind = LIBRARY.createEnumeration(PivotPackage.Literals.TRANSITION_KIND);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Trigger = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TRIGGER, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _TupleLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TUPLE_LITERAL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _TupleLiteralPart = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TUPLE_LITERAL_PART, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _TupleType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TUPLE_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Type = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TYPE, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _TypeExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TYPE_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _TypedElement = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TYPED_ELEMENT, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _UnlimitedNaturalLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.UNLIMITED_NATURAL_LITERAL_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _UnspecifiedValueExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.UNSPECIFIED_VALUE_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _ValueSpecification = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VALUE_SPECIFICATION, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Variable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VARIABLE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _VariableDeclaration = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VARIABLE_DECLARATION, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _VariableExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VARIABLE_EXP, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Vertex = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VERTEX, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _Visitable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VISITABLE, null, 0 | FlatClass.ABSTRACT);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _VoidType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VOID_TYPE, null, 0);
-		public static final org.eclipse.ocl.pivot.@NonNull Class _WildcardType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.WILDCARD_TYPE, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Trigger = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TRIGGER, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _TupleLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TUPLE_LITERAL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _TupleLiteralPart = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TUPLE_LITERAL_PART, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _TupleType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TUPLE_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Type = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TYPE, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _TypeExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TYPE_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _TypedElement = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.TYPED_ELEMENT, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _UnlimitedNaturalLiteralExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.UNLIMITED_NATURAL_LITERAL_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _UnspecifiedValueExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.UNSPECIFIED_VALUE_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _ValueSpecification = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VALUE_SPECIFICATION, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Variable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VARIABLE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _VariableDeclaration = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VARIABLE_DECLARATION, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _VariableExp = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VARIABLE_EXP, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Vertex = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VERTEX, null, null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _Visitable = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VISITABLE, "org.eclipse.ocl.pivot.util.Visitable", null, 0 | FlatClass.ABSTRACT);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _VoidType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.VOID_TYPE, null, null, 0);
+		public static final org.eclipse.ocl.pivot.@NonNull Class _WildcardType = LIBRARY.createClass(PivotPackage.Literals.CLASS, PivotPackage.Literals.WILDCARD_TYPE, null, null, 0);
 
 		/*
 		 * AS Class indexed by EClassifier.getClassifierID().
@@ -671,6 +670,14 @@ public class PivotTables extends AbstractTables
 		 */
 		static {
 			LIBRARY.initPackage(MODEL, PACKAGE, eClassifierID2asClass);
+			_EcoreObject.setInstanceClassName("org.eclipse.emf.ecore.EObject");
+			_LibraryFeature.setInstanceClassName("org.eclipse.ocl.pivot.library.LibraryFeature");
+			_MorePivotable.setInstanceClassName("org.eclipse.ocl.pivot.utilities.MorePivotable");
+			_Nameable.setInstanceClassName("org.eclipse.ocl.pivot.utilities.Nameable");
+			_Object.setInstanceClassName("java.lang.Object");
+			_Pivotable.setInstanceClassName("org.eclipse.ocl.pivot.utilities.Pivotable");
+			_Throwable.setInstanceClassName("java.lang.Throwable");
+			_Visitable.setInstanceClassName("org.eclipse.ocl.pivot.util.Visitable");
 			LIBRARY.addExtension(OCLstdlibTables.PACKAGE, PACKAGE);
 			Init.initEnd();
 		}
@@ -1891,14 +1898,21 @@ public class PivotTables extends AbstractTables
 			Fragments.init();
 		}
 
-		public static final @NonNull ParameterDescriptor [] _$$ = new @NonNull ParameterDescriptor[] {};
+		public static final @NonNull ParameterDescriptor __CallExp_T = new ParameterDescriptor(Types._CallExp, true, false);
+		public static final @NonNull ParameterDescriptor __Property_T = new ParameterDescriptor(Types._Property, true, false);
+		public static final @NonNull ParameterDescriptor __String_F = new ParameterDescriptor(OCLstdlibTables.Types._String, false, false);
+		public static final @NonNull ParameterDescriptor __String_T = new ParameterDescriptor(OCLstdlibTables.Types._String, true, false);
+		public static final @NonNull ParameterDescriptor __Type_F = new ParameterDescriptor(Types._Type, false, false);
+		public static final @NonNull ParameterDescriptor __Type_T = new ParameterDescriptor(Types._Type, true, false);
+		public static final @NonNull ParameterDescriptor __ValueSpecification_T = new ParameterDescriptor(Types._ValueSpecification, true, false);
 
-		public static final @NonNull ParameterTypes _CallExp___Type = new ParameterTypes(Types._CallExp, Types._Type);
-		public static final @NonNull ParameterTypes _Property = new ParameterTypes(Types._Property);
-		public static final @NonNull ParameterTypes _String = new ParameterTypes(OCLstdlibTables.Types._String);
-		public static final @NonNull ParameterTypes _Type = new ParameterTypes(Types._Type);
-		public static final @NonNull ParameterTypes _Type___String = new ParameterTypes(Types._Type, OCLstdlibTables.Types._String);
-		public static final @NonNull ParameterTypes _ValueSpecification = new ParameterTypes(Types._ValueSpecification);
+		public static final @NonNull ParameterDescriptor [] _$$ = new @NonNull ParameterDescriptor[] {};
+		public static final @NonNull ParameterDescriptor [] _CallExp_T___Type_T = new @NonNull ParameterDescriptor[] {__CallExp_T, __Type_T};
+		public static final @NonNull ParameterDescriptor [] _Property_T = new @NonNull ParameterDescriptor[] {__Property_T};
+		public static final @NonNull ParameterDescriptor [] _String_F = new @NonNull ParameterDescriptor[] {__String_F};
+		public static final @NonNull ParameterDescriptor [] _Type_F = new @NonNull ParameterDescriptor[] {__Type_F};
+		public static final @NonNull ParameterDescriptor [] _Type_T___String_T = new @NonNull ParameterDescriptor[] {__Type_T, __String_T};
+		public static final @NonNull ParameterDescriptor [] _ValueSpecification_T = new @NonNull ParameterDescriptor[] {__ValueSpecification_T};
 
 		static {
 			Init.initEnd();
@@ -2090,15 +2104,15 @@ public class PivotTables extends AbstractTables
 		public static final @NonNull Operation _Class__allInstances = LIBRARY.createOperation(Types._Class, "allInstances", null, Parameters._$$, MODEL.getCollectionType(OCLstdlibTables.Types._Set, OCLstdlibTables.Types._OclSelf, true),
 			0 | IsRequired, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.classifier.ClassifierAllInstancesOperation.INSTANCE);
 
-		public static final @NonNull Operation _CompleteModel__getOwnedCompletePackage = LIBRARY.createOperation(Types._CompleteModel, PivotPackage.Literals.COMPLETE_MODEL___GET_OWNED_COMPLETE_PACKAGE__STRING, Parameters._String.getParameterDescriptors(), Types._CompletePackage,
+		public static final @NonNull Operation _CompleteModel__getOwnedCompletePackage = LIBRARY.createOperation(Types._CompleteModel, PivotPackage.Literals.COMPLETE_MODEL___GET_OWNED_COMPLETE_PACKAGE__STRING, Parameters._String_F, Types._CompletePackage,
 			0, TemplateParameters.EMPTY_LIST, null);
 
-		public static final @NonNull Operation _CompletePackage__getOwnedCompleteClass = LIBRARY.createOperation(Types._CompletePackage, PivotPackage.Literals.COMPLETE_PACKAGE___GET_OWNED_COMPLETE_CLASS__STRING, Parameters._String.getParameterDescriptors(), Types._CompleteClass,
+		public static final @NonNull Operation _CompletePackage__getOwnedCompleteClass = LIBRARY.createOperation(Types._CompletePackage, PivotPackage.Literals.COMPLETE_PACKAGE___GET_OWNED_COMPLETE_CLASS__STRING, Parameters._String_F, Types._CompleteClass,
 			0, TemplateParameters.EMPTY_LIST, null);
 
 		public static final @NonNull Operation _Element__allOwnedElements = LIBRARY.createOperation(Types._Element, PivotPackage.Literals.ELEMENT___ALL_OWNED_ELEMENTS, Parameters._$$, MODEL.getCollectionType(OCLstdlibTables.Types._Set, Types._Element, true),
 			0 | IsRequired, TemplateParameters.EMPTY_LIST, null);
-		public static final @NonNull Operation _Element__getValue = LIBRARY.createOperation(Types._Element, PivotPackage.Literals.ELEMENT___GET_VALUE__TYPE_STRING, Parameters._Type___String.getParameterDescriptors(), Types._Element,
+		public static final @NonNull Operation _Element__getValue = LIBRARY.createOperation(Types._Element, PivotPackage.Literals.ELEMENT___GET_VALUE__TYPE_STRING, Parameters._Type_T___String_T, Types._Element,
 			1, TemplateParameters.EMPTY_LIST, null);
 
 		public static final @NonNull Operation _Enumeration__allInstances = LIBRARY.createOperation(Types._Enumeration, "allInstances", null, Parameters._$$, MODEL.getCollectionType(OCLstdlibTables.Types._Set, OCLstdlibTables.Types._OclSelf, true),
@@ -2115,7 +2129,7 @@ public class PivotTables extends AbstractTables
 		public static final @NonNull Operation _OperationCallExp__hasOclVoidOverload = LIBRARY.createOperation(Types._OperationCallExp, PivotPackage.Literals.OPERATION_CALL_EXP___HAS_OCL_VOID_OVERLOAD, Parameters._$$, OCLstdlibTables.Types._Boolean,
 			0 | IsRequired, TemplateParameters.EMPTY_LIST, null);
 
-		public static final @NonNull Operation _Property__isAttribute = LIBRARY.createOperation(Types._Property, PivotPackage.Literals.PROPERTY___IS_ATTRIBUTE__PROPERTY, Parameters._Property.getParameterDescriptors(), OCLstdlibTables.Types._Boolean,
+		public static final @NonNull Operation _Property__isAttribute = LIBRARY.createOperation(Types._Property, PivotPackage.Literals.PROPERTY___IS_ATTRIBUTE__PROPERTY, Parameters._Property_T, OCLstdlibTables.Types._Boolean,
 			0 | IsRequired, TemplateParameters.EMPTY_LIST, null);
 
 		public static final @NonNull Operation _PropertyCallExp__getSpecializedReferredPropertyOwningType = LIBRARY.createOperation(Types._PropertyCallExp, PivotPackage.Literals.PROPERTY_CALL_EXP___GET_SPECIALIZED_REFERRED_PROPERTY_OWNING_TYPE, Parameters._$$, Types._Type,
@@ -2126,13 +2140,13 @@ public class PivotTables extends AbstractTables
 		public static final @NonNull Operation _ReferringElement__getReferredElement = LIBRARY.createOperation(Types._ReferringElement, PivotPackage.Literals.REFERRING_ELEMENT___GET_REFERRED_ELEMENT, Parameters._$$, Types._Element,
 			0 | IsRequired, TemplateParameters.EMPTY_LIST, null);
 
-		public static final @NonNull Operation _SelfType__specializeIn = LIBRARY.createOperation(Types._SelfType, PivotPackage.Literals.SELF_TYPE___SPECIALIZE_IN__CALLEXP_TYPE, Parameters._CallExp___Type.getParameterDescriptors(), Types._Type,
+		public static final @NonNull Operation _SelfType__specializeIn = LIBRARY.createOperation(Types._SelfType, PivotPackage.Literals.SELF_TYPE___SPECIALIZE_IN__CALLEXP_TYPE, Parameters._CallExp_T___Type_T, Types._Type,
 			0 | IsRequired, TemplateParameters.EMPTY_LIST, null);
 
 		public static final @NonNull Operation _Stereotype__allInstances = LIBRARY.createOperation(Types._Stereotype, "allInstances", null, Parameters._$$, MODEL.getCollectionType(OCLstdlibTables.Types._Set, OCLstdlibTables.Types._OclSelf, true),
 			0 | IsRequired, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.classifier.ClassifierAllInstancesOperation.INSTANCE);
 
-		public static final @NonNull Operation _Type__conformsTo = LIBRARY.createOperation(Types._Type, "conformsTo", null, Parameters._Type.getParameterDescriptors(), OCLstdlibTables.Types._Boolean,
+		public static final @NonNull Operation _Type__conformsTo = LIBRARY.createOperation(Types._Type, "conformsTo", null, Parameters._Type_F, OCLstdlibTables.Types._Boolean,
 			0 | IsRequired, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.classifier.OclTypeConformsToOperation.INSTANCE);
 		public static final @NonNull Operation _Type__flattenedType = LIBRARY.createOperation(Types._Type, PivotPackage.Literals.TYPE___FLATTENED_TYPE, Parameters._$$, Types._Type,
 			1, TemplateParameters.EMPTY_LIST, null);
@@ -2140,10 +2154,10 @@ public class PivotTables extends AbstractTables
 			2, TemplateParameters.EMPTY_LIST, null);
 		public static final @NonNull Operation _Type__isTemplateParameter = LIBRARY.createOperation(Types._Type, PivotPackage.Literals.TYPE___IS_TEMPLATE_PARAMETER, Parameters._$$, Types._TemplateParameter,
 			3, TemplateParameters.EMPTY_LIST, null);
-		public static final @NonNull Operation _Type__specializeIn = LIBRARY.createOperation(Types._Type, PivotPackage.Literals.TYPE___SPECIALIZE_IN__CALLEXP_TYPE, Parameters._CallExp___Type.getParameterDescriptors(), Types._Type,
+		public static final @NonNull Operation _Type__specializeIn = LIBRARY.createOperation(Types._Type, PivotPackage.Literals.TYPE___SPECIALIZE_IN__CALLEXP_TYPE, Parameters._CallExp_T___Type_T, Types._Type,
 			4 | IsRequired, TemplateParameters.EMPTY_LIST, null);
 
-		public static final @NonNull Operation _TypedElement__CompatibleBody = LIBRARY.createOperation(Types._TypedElement, PivotPackage.Literals.TYPED_ELEMENT___COMPATIBLE_BODY__VALUESPECIFICATION, Parameters._ValueSpecification.getParameterDescriptors(), OCLstdlibTables.Types._Boolean,
+		public static final @NonNull Operation _TypedElement__CompatibleBody = LIBRARY.createOperation(Types._TypedElement, PivotPackage.Literals.TYPED_ELEMENT___COMPATIBLE_BODY__VALUESPECIFICATION, Parameters._ValueSpecification_T, OCLstdlibTables.Types._Boolean,
 			0 | IsRequired, TemplateParameters.EMPTY_LIST, null);
 
 		public static final @NonNull Operation _ValueSpecification__booleanValue = LIBRARY.createOperation(Types._ValueSpecification, PivotPackage.Literals.VALUE_SPECIFICATION___BOOLEAN_VALUE, Parameters._$$, OCLstdlibTables.Types._Boolean,
@@ -5058,13 +5072,13 @@ public class PivotTables extends AbstractTables
 			TypeFragments.init();
 		}
 
-		private static final @NonNull Operation @NonNull [] _Annotation__Annotation = {};
-		private static final @NonNull Operation @NonNull [] _Annotation__Element = {
+		private static final @NonNull Operation @NonNull [] _Annotation__Annotation /* Annotation */ = {};
+		private static final @NonNull Operation @NonNull [] _Annotation__Element /* Annotation */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Annotation__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Annotation__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Annotation__NamedElement /* Annotation */ = {};
+		private static final @NonNull Operation @NonNull [] _Annotation__OclAny /* Annotation */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5081,7 +5095,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Annotation__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Annotation__OclElement /* Annotation */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5095,17 +5109,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _AnyType__AnyType = {};
-		private static final @NonNull Operation @NonNull [] _AnyType__Class = {
+		private static final @NonNull Operation @NonNull [] _AnyType__AnyType /* AnyType */ = {};
+		private static final @NonNull Operation @NonNull [] _AnyType__Class /* AnyType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _AnyType__Element = {
+		private static final @NonNull Operation @NonNull [] _AnyType__Element /* AnyType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _AnyType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _AnyType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _AnyType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _AnyType__NamedElement /* AnyType */ = {};
+		private static final @NonNull Operation @NonNull [] _AnyType__Namespace /* AnyType */ = {};
+		private static final @NonNull Operation @NonNull [] _AnyType__OclAny /* AnyType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5122,7 +5136,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _AnyType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _AnyType__OclElement /* AnyType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5135,11 +5149,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _AnyType__OclType = {
+		private static final @NonNull Operation @NonNull [] _AnyType__OclType /* AnyType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _AnyType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _AnyType__Type = {
+		private static final @NonNull Operation @NonNull [] _AnyType__TemplateableElement /* AnyType */ = {};
+		private static final @NonNull Operation @NonNull [] _AnyType__Type /* AnyType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -5147,17 +5161,17 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _AssociationClass__AssociationClass = {};
-		private static final @NonNull Operation @NonNull [] _AssociationClass__Class = {
+		private static final @NonNull Operation @NonNull [] _AssociationClass__AssociationClass /* AssociationClass */ = {};
+		private static final @NonNull Operation @NonNull [] _AssociationClass__Class /* AssociationClass */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _AssociationClass__Element = {
+		private static final @NonNull Operation @NonNull [] _AssociationClass__Element /* AssociationClass */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _AssociationClass__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _AssociationClass__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _AssociationClass__OclAny = {
+		private static final @NonNull Operation @NonNull [] _AssociationClass__NamedElement /* AssociationClass */ = {};
+		private static final @NonNull Operation @NonNull [] _AssociationClass__Namespace /* AssociationClass */ = {};
+		private static final @NonNull Operation @NonNull [] _AssociationClass__OclAny /* AssociationClass */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5174,7 +5188,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _AssociationClass__OclElement = {
+		private static final @NonNull Operation @NonNull [] _AssociationClass__OclElement /* AssociationClass */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5187,11 +5201,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _AssociationClass__OclType = {
+		private static final @NonNull Operation @NonNull [] _AssociationClass__OclType /* AssociationClass */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _AssociationClass__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _AssociationClass__Type = {
+		private static final @NonNull Operation @NonNull [] _AssociationClass__TemplateableElement /* AssociationClass */ = {};
+		private static final @NonNull Operation @NonNull [] _AssociationClass__Type /* AssociationClass */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -5199,20 +5213,20 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__AssociationClassCallExp = {};
-		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__CallExp = {};
-		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__Element = {
+		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__AssociationClassCallExp /* AssociationClassCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__CallExp /* AssociationClassCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__Element /* AssociationClassCallExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__FeatureCallExp = {};
-		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__NavigationCallExp = {};
-		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__FeatureCallExp /* AssociationClassCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__NamedElement /* AssociationClassCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__NavigationCallExp /* AssociationClassCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__OCLExpression /* AssociationClassCallExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__OclAny /* AssociationClassCallExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5229,7 +5243,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__OclElement /* AssociationClassCallExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5242,12 +5256,12 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _AssociationClassCallExp__TypedElement /* AssociationClassCallExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _AssociativityKind__AssociativityKind = {};
-		private static final @NonNull Operation @NonNull [] _AssociativityKind__OclAny = {
+		private static final @NonNull Operation @NonNull [] _AssociativityKind__AssociativityKind /* AssociativityKind */ = {};
+		private static final @NonNull Operation @NonNull [] _AssociativityKind__OclAny /* AssociativityKind */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5264,7 +5278,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _AssociativityKind__OclElement = {
+		private static final @NonNull Operation @NonNull [] _AssociativityKind__OclElement /* AssociativityKind */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5277,25 +5291,25 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _AssociativityKind__OclEnumeration = {};
-		private static final @NonNull Operation @NonNull [] _AssociativityKind__OclType = {
+		private static final @NonNull Operation @NonNull [] _AssociativityKind__OclEnumeration /* AssociativityKind */ = {};
+		private static final @NonNull Operation @NonNull [] _AssociativityKind__OclType /* AssociativityKind */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _BagType__BagType = {};
-		private static final @NonNull Operation @NonNull [] _BagType__Class = {
+		private static final @NonNull Operation @NonNull [] _BagType__BagType /* BagType */ = {};
+		private static final @NonNull Operation @NonNull [] _BagType__Class /* BagType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _BagType__CollectionType = {};
-		private static final @NonNull Operation @NonNull [] _BagType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _BagType__Element = {
+		private static final @NonNull Operation @NonNull [] _BagType__CollectionType /* BagType */ = {};
+		private static final @NonNull Operation @NonNull [] _BagType__DataType /* BagType */ = {};
+		private static final @NonNull Operation @NonNull [] _BagType__Element /* BagType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _BagType__IterableType = {};
-		private static final @NonNull Operation @NonNull [] _BagType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _BagType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _BagType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _BagType__IterableType /* BagType */ = {};
+		private static final @NonNull Operation @NonNull [] _BagType__NamedElement /* BagType */ = {};
+		private static final @NonNull Operation @NonNull [] _BagType__Namespace /* BagType */ = {};
+		private static final @NonNull Operation @NonNull [] _BagType__OclAny /* BagType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5312,7 +5326,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _BagType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _BagType__OclElement /* BagType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5325,11 +5339,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _BagType__OclType = {
+		private static final @NonNull Operation @NonNull [] _BagType__OclType /* BagType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _BagType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _BagType__Type = {
+		private static final @NonNull Operation @NonNull [] _BagType__TemplateableElement /* BagType */ = {};
+		private static final @NonNull Operation @NonNull [] _BagType__Type /* BagType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -5337,17 +5351,17 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Behavior__Behavior = {};
-		private static final @NonNull Operation @NonNull [] _Behavior__Class = {
+		private static final @NonNull Operation @NonNull [] _Behavior__Behavior /* Behavior */ = {};
+		private static final @NonNull Operation @NonNull [] _Behavior__Class /* Behavior */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _Behavior__Element = {
+		private static final @NonNull Operation @NonNull [] _Behavior__Element /* Behavior */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Behavior__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Behavior__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Behavior__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Behavior__NamedElement /* Behavior */ = {};
+		private static final @NonNull Operation @NonNull [] _Behavior__Namespace /* Behavior */ = {};
+		private static final @NonNull Operation @NonNull [] _Behavior__OclAny /* Behavior */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5364,7 +5378,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Behavior__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Behavior__OclElement /* Behavior */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5377,11 +5391,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Behavior__OclType = {
+		private static final @NonNull Operation @NonNull [] _Behavior__OclType /* Behavior */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Behavior__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _Behavior__Type = {
+		private static final @NonNull Operation @NonNull [] _Behavior__TemplateableElement /* Behavior */ = {};
+		private static final @NonNull Operation @NonNull [] _Behavior__Type /* Behavior */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -5389,18 +5403,18 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__BooleanLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__BooleanLiteralExp /* BooleanLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__Element /* BooleanLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__LiteralExp /* BooleanLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__NamedElement /* BooleanLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__OCLExpression /* BooleanLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__OclAny /* BooleanLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5417,7 +5431,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__OclElement /* BooleanLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5430,25 +5444,25 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__PrimitiveLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__PrimitiveLiteralExp /* BooleanLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _BooleanLiteralExp__TypedElement /* BooleanLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _BooleanType__BooleanType = {
+		private static final @NonNull Operation @NonNull [] _BooleanType__BooleanType /* BooleanType */ = {
 			Operations._BooleanType__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _BooleanType__Class = {
+		private static final @NonNull Operation @NonNull [] _BooleanType__Class /* BooleanType */ = {
 			Operations._BooleanType__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _BooleanType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _BooleanType__Element = {
+		private static final @NonNull Operation @NonNull [] _BooleanType__DataType /* BooleanType */ = {};
+		private static final @NonNull Operation @NonNull [] _BooleanType__Element /* BooleanType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _BooleanType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _BooleanType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _BooleanType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _BooleanType__NamedElement /* BooleanType */ = {};
+		private static final @NonNull Operation @NonNull [] _BooleanType__Namespace /* BooleanType */ = {};
+		private static final @NonNull Operation @NonNull [] _BooleanType__OclAny /* BooleanType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5465,7 +5479,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _BooleanType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _BooleanType__OclElement /* BooleanType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5478,12 +5492,12 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _BooleanType__OclType = {
+		private static final @NonNull Operation @NonNull [] _BooleanType__OclType /* BooleanType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _BooleanType__PrimitiveType = {};
-		private static final @NonNull Operation @NonNull [] _BooleanType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _BooleanType__Type = {
+		private static final @NonNull Operation @NonNull [] _BooleanType__PrimitiveType /* BooleanType */ = {};
+		private static final @NonNull Operation @NonNull [] _BooleanType__TemplateableElement /* BooleanType */ = {};
+		private static final @NonNull Operation @NonNull [] _BooleanType__Type /* BooleanType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -5491,17 +5505,17 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _CallExp__CallExp = {};
-		private static final @NonNull Operation @NonNull [] _CallExp__Element = {
+		private static final @NonNull Operation @NonNull [] _CallExp__CallExp /* CallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _CallExp__Element /* CallExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CallExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _CallExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _CallExp__NamedElement /* CallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _CallExp__OCLExpression /* CallExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _CallExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _CallExp__OclAny /* CallExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5518,7 +5532,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _CallExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _CallExp__OclElement /* CallExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5531,17 +5545,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _CallExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _CallExp__TypedElement /* CallExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _CallOperationAction__CallOperationAction = {};
-		private static final @NonNull Operation @NonNull [] _CallOperationAction__Element = {
+		private static final @NonNull Operation @NonNull [] _CallOperationAction__CallOperationAction /* CallOperationAction */ = {};
+		private static final @NonNull Operation @NonNull [] _CallOperationAction__Element /* CallOperationAction */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CallOperationAction__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _CallOperationAction__OclAny = {
+		private static final @NonNull Operation @NonNull [] _CallOperationAction__NamedElement /* CallOperationAction */ = {};
+		private static final @NonNull Operation @NonNull [] _CallOperationAction__OclAny /* CallOperationAction */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5558,7 +5572,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _CallOperationAction__OclElement = {
+		private static final @NonNull Operation @NonNull [] _CallOperationAction__OclElement /* CallOperationAction */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5572,16 +5586,16 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Class__Class = {
+		private static final @NonNull Operation @NonNull [] _Class__Class /* Class */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _Class__Element = {
+		private static final @NonNull Operation @NonNull [] _Class__Element /* Class */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Class__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Class__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Class__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Class__NamedElement /* Class */ = {};
+		private static final @NonNull Operation @NonNull [] _Class__Namespace /* Class */ = {};
+		private static final @NonNull Operation @NonNull [] _Class__OclAny /* Class */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5598,7 +5612,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Class__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Class__OclElement /* Class */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5611,11 +5625,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Class__OclType = {
+		private static final @NonNull Operation @NonNull [] _Class__OclType /* Class */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Class__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _Class__Type = {
+		private static final @NonNull Operation @NonNull [] _Class__TemplateableElement /* Class */ = {};
+		private static final @NonNull Operation @NonNull [] _Class__Type /* Class */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -5623,14 +5637,14 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _CollectionItem__CollectionItem = {};
-		private static final @NonNull Operation @NonNull [] _CollectionItem__CollectionLiteralPart = {};
-		private static final @NonNull Operation @NonNull [] _CollectionItem__Element = {
+		private static final @NonNull Operation @NonNull [] _CollectionItem__CollectionItem /* CollectionItem */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionItem__CollectionLiteralPart /* CollectionItem */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionItem__Element /* CollectionItem */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionItem__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _CollectionItem__OclAny = {
+		private static final @NonNull Operation @NonNull [] _CollectionItem__NamedElement /* CollectionItem */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionItem__OclAny /* CollectionItem */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5647,7 +5661,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionItem__OclElement = {
+		private static final @NonNull Operation @NonNull [] _CollectionItem__OclElement /* CollectionItem */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5660,12 +5674,12 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionItem__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _CollectionItem__TypedElement /* CollectionItem */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _CollectionKind__CollectionKind = {};
-		private static final @NonNull Operation @NonNull [] _CollectionKind__OclAny = {
+		private static final @NonNull Operation @NonNull [] _CollectionKind__CollectionKind /* CollectionKind */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionKind__OclAny /* CollectionKind */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5682,7 +5696,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionKind__OclElement = {
+		private static final @NonNull Operation @NonNull [] _CollectionKind__OclElement /* CollectionKind */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5695,23 +5709,23 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionKind__OclEnumeration = {};
-		private static final @NonNull Operation @NonNull [] _CollectionKind__OclType = {
+		private static final @NonNull Operation @NonNull [] _CollectionKind__OclEnumeration /* CollectionKind */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionKind__OclType /* CollectionKind */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__CollectionLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__CollectionLiteralExp /* CollectionLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__Element /* CollectionLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__LiteralExp /* CollectionLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__NamedElement /* CollectionLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__OCLExpression /* CollectionLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__OclAny /* CollectionLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5728,7 +5742,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__OclElement /* CollectionLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5741,17 +5755,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralExp__TypedElement /* CollectionLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralPart__CollectionLiteralPart = {};
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralPart__Element = {
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralPart__CollectionLiteralPart /* CollectionLiteralPart */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralPart__Element /* CollectionLiteralPart */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralPart__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralPart__OclAny = {
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralPart__NamedElement /* CollectionLiteralPart */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralPart__OclAny /* CollectionLiteralPart */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5768,7 +5782,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralPart__OclElement = {
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralPart__OclElement /* CollectionLiteralPart */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5781,18 +5795,18 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionLiteralPart__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _CollectionLiteralPart__TypedElement /* CollectionLiteralPart */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _CollectionRange__CollectionRange = {};
-		private static final @NonNull Operation @NonNull [] _CollectionRange__CollectionLiteralPart = {};
-		private static final @NonNull Operation @NonNull [] _CollectionRange__Element = {
+		private static final @NonNull Operation @NonNull [] _CollectionRange__CollectionRange /* CollectionRange */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionRange__CollectionLiteralPart /* CollectionRange */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionRange__Element /* CollectionRange */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionRange__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _CollectionRange__OclAny = {
+		private static final @NonNull Operation @NonNull [] _CollectionRange__NamedElement /* CollectionRange */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionRange__OclAny /* CollectionRange */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5809,7 +5823,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionRange__OclElement = {
+		private static final @NonNull Operation @NonNull [] _CollectionRange__OclElement /* CollectionRange */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5822,23 +5836,23 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionRange__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _CollectionRange__TypedElement /* CollectionRange */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _CollectionType__CollectionType = {};
-		private static final @NonNull Operation @NonNull [] _CollectionType__Class = {
+		private static final @NonNull Operation @NonNull [] _CollectionType__CollectionType /* CollectionType */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionType__Class /* CollectionType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _CollectionType__Element = {
+		private static final @NonNull Operation @NonNull [] _CollectionType__DataType /* CollectionType */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionType__Element /* CollectionType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionType__IterableType = {};
-		private static final @NonNull Operation @NonNull [] _CollectionType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _CollectionType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _CollectionType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _CollectionType__IterableType /* CollectionType */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionType__NamedElement /* CollectionType */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionType__Namespace /* CollectionType */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionType__OclAny /* CollectionType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5855,7 +5869,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _CollectionType__OclElement /* CollectionType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5868,11 +5882,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionType__OclType = {
+		private static final @NonNull Operation @NonNull [] _CollectionType__OclType /* CollectionType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CollectionType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _CollectionType__Type = {
+		private static final @NonNull Operation @NonNull [] _CollectionType__TemplateableElement /* CollectionType */ = {};
+		private static final @NonNull Operation @NonNull [] _CollectionType__Type /* CollectionType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -5880,12 +5894,12 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Comment__Comment = {};
-		private static final @NonNull Operation @NonNull [] _Comment__Element = {
+		private static final @NonNull Operation @NonNull [] _Comment__Comment /* Comment */ = {};
+		private static final @NonNull Operation @NonNull [] _Comment__Element /* Comment */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Comment__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Comment__OclAny /* Comment */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5902,7 +5916,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Comment__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Comment__OclElement /* Comment */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5916,13 +5930,13 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _CompleteClass__CompleteClass = {};
-		private static final @NonNull Operation @NonNull [] _CompleteClass__Element = {
+		private static final @NonNull Operation @NonNull [] _CompleteClass__CompleteClass /* CompleteClass */ = {};
+		private static final @NonNull Operation @NonNull [] _CompleteClass__Element /* CompleteClass */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CompleteClass__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _CompleteClass__OclAny = {
+		private static final @NonNull Operation @NonNull [] _CompleteClass__NamedElement /* CompleteClass */ = {};
+		private static final @NonNull Operation @NonNull [] _CompleteClass__OclAny /* CompleteClass */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5939,7 +5953,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _CompleteClass__OclElement = {
+		private static final @NonNull Operation @NonNull [] _CompleteClass__OclElement /* CompleteClass */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5953,15 +5967,15 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _CompleteModel__CompleteModel = {
+		private static final @NonNull Operation @NonNull [] _CompleteModel__CompleteModel /* CompleteModel */ = {
 			Operations._CompleteModel__getOwnedCompletePackage /* getOwnedCompletePackage(String[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CompleteModel__Element = {
+		private static final @NonNull Operation @NonNull [] _CompleteModel__Element /* CompleteModel */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CompleteModel__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _CompleteModel__OclAny = {
+		private static final @NonNull Operation @NonNull [] _CompleteModel__NamedElement /* CompleteModel */ = {};
+		private static final @NonNull Operation @NonNull [] _CompleteModel__OclAny /* CompleteModel */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -5978,7 +5992,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _CompleteModel__OclElement = {
+		private static final @NonNull Operation @NonNull [] _CompleteModel__OclElement /* CompleteModel */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -5992,15 +6006,15 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _CompletePackage__CompletePackage = {
+		private static final @NonNull Operation @NonNull [] _CompletePackage__CompletePackage /* CompletePackage */ = {
 			Operations._CompletePackage__getOwnedCompleteClass /* getOwnedCompleteClass(String[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CompletePackage__Element = {
+		private static final @NonNull Operation @NonNull [] _CompletePackage__Element /* CompletePackage */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _CompletePackage__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _CompletePackage__OclAny = {
+		private static final @NonNull Operation @NonNull [] _CompletePackage__NamedElement /* CompletePackage */ = {};
+		private static final @NonNull Operation @NonNull [] _CompletePackage__OclAny /* CompletePackage */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6017,7 +6031,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _CompletePackage__OclElement = {
+		private static final @NonNull Operation @NonNull [] _CompletePackage__OclElement /* CompletePackage */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6031,13 +6045,13 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _ConnectionPointReference__ConnectionPointReference = {};
-		private static final @NonNull Operation @NonNull [] _ConnectionPointReference__Element = {
+		private static final @NonNull Operation @NonNull [] _ConnectionPointReference__ConnectionPointReference /* ConnectionPointReference */ = {};
+		private static final @NonNull Operation @NonNull [] _ConnectionPointReference__Element /* ConnectionPointReference */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ConnectionPointReference__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _ConnectionPointReference__OclAny = {
+		private static final @NonNull Operation @NonNull [] _ConnectionPointReference__NamedElement /* ConnectionPointReference */ = {};
+		private static final @NonNull Operation @NonNull [] _ConnectionPointReference__OclAny /* ConnectionPointReference */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6054,7 +6068,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _ConnectionPointReference__OclElement = {
+		private static final @NonNull Operation @NonNull [] _ConnectionPointReference__OclElement /* ConnectionPointReference */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6067,15 +6081,15 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _ConnectionPointReference__Vertex = {};
+		private static final @NonNull Operation @NonNull [] _ConnectionPointReference__Vertex /* ConnectionPointReference */ = {};
 
-		private static final @NonNull Operation @NonNull [] _Constraint__Constraint = {};
-		private static final @NonNull Operation @NonNull [] _Constraint__Element = {
+		private static final @NonNull Operation @NonNull [] _Constraint__Constraint /* Constraint */ = {};
+		private static final @NonNull Operation @NonNull [] _Constraint__Element /* Constraint */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Constraint__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Constraint__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Constraint__NamedElement /* Constraint */ = {};
+		private static final @NonNull Operation @NonNull [] _Constraint__OclAny /* Constraint */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6092,7 +6106,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Constraint__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Constraint__OclElement /* Constraint */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6106,17 +6120,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _DataType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _DataType__Class = {
+		private static final @NonNull Operation @NonNull [] _DataType__DataType /* DataType */ = {};
+		private static final @NonNull Operation @NonNull [] _DataType__Class /* DataType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _DataType__Element = {
+		private static final @NonNull Operation @NonNull [] _DataType__Element /* DataType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _DataType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _DataType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _DataType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _DataType__NamedElement /* DataType */ = {};
+		private static final @NonNull Operation @NonNull [] _DataType__Namespace /* DataType */ = {};
+		private static final @NonNull Operation @NonNull [] _DataType__OclAny /* DataType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6133,7 +6147,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _DataType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _DataType__OclElement /* DataType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6146,11 +6160,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _DataType__OclType = {
+		private static final @NonNull Operation @NonNull [] _DataType__OclType /* DataType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _DataType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _DataType__Type = {
+		private static final @NonNull Operation @NonNull [] _DataType__TemplateableElement /* DataType */ = {};
+		private static final @NonNull Operation @NonNull [] _DataType__Type /* DataType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -6158,13 +6172,13 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Detail__Detail = {};
-		private static final @NonNull Operation @NonNull [] _Detail__Element = {
+		private static final @NonNull Operation @NonNull [] _Detail__Detail /* Detail */ = {};
+		private static final @NonNull Operation @NonNull [] _Detail__Element /* Detail */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Detail__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Detail__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Detail__NamedElement /* Detail */ = {};
+		private static final @NonNull Operation @NonNull [] _Detail__OclAny /* Detail */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6181,7 +6195,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Detail__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Detail__OclElement /* Detail */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6195,20 +6209,20 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__DynamicBehavior = {};
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__Behavior = {};
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__Class = {
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__DynamicBehavior /* DynamicBehavior */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__Behavior /* DynamicBehavior */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__Class /* DynamicBehavior */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__DynamicElement = {};
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__DynamicType = {};
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__Element = {
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__DynamicElement /* DynamicBehavior */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__DynamicType /* DynamicBehavior */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__Element /* DynamicBehavior */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__OclAny = {
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__NamedElement /* DynamicBehavior */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__Namespace /* DynamicBehavior */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__OclAny /* DynamicBehavior */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6225,7 +6239,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__OclElement = {
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__OclElement /* DynamicBehavior */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6238,11 +6252,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__OclType = {
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__OclType /* DynamicBehavior */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _DynamicBehavior__Type = {
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__TemplateableElement /* DynamicBehavior */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicBehavior__Type /* DynamicBehavior */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -6250,12 +6264,12 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _DynamicElement__DynamicElement = {};
-		private static final @NonNull Operation @NonNull [] _DynamicElement__Element = {
+		private static final @NonNull Operation @NonNull [] _DynamicElement__DynamicElement /* DynamicElement */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicElement__Element /* DynamicElement */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicElement__OclAny = {
+		private static final @NonNull Operation @NonNull [] _DynamicElement__OclAny /* DynamicElement */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6272,7 +6286,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicElement__OclElement = {
+		private static final @NonNull Operation @NonNull [] _DynamicElement__OclElement /* DynamicElement */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6286,12 +6300,12 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _DynamicProperty__DynamicProperty = {};
-		private static final @NonNull Operation @NonNull [] _DynamicProperty__Element = {
+		private static final @NonNull Operation @NonNull [] _DynamicProperty__DynamicProperty /* DynamicProperty */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicProperty__Element /* DynamicProperty */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicProperty__OclAny = {
+		private static final @NonNull Operation @NonNull [] _DynamicProperty__OclAny /* DynamicProperty */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6308,7 +6322,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicProperty__OclElement = {
+		private static final @NonNull Operation @NonNull [] _DynamicProperty__OclElement /* DynamicProperty */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6322,18 +6336,18 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _DynamicType__DynamicType = {};
-		private static final @NonNull Operation @NonNull [] _DynamicType__Class = {
+		private static final @NonNull Operation @NonNull [] _DynamicType__DynamicType /* DynamicType */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicType__Class /* DynamicType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicType__DynamicElement = {};
-		private static final @NonNull Operation @NonNull [] _DynamicType__Element = {
+		private static final @NonNull Operation @NonNull [] _DynamicType__DynamicElement /* DynamicType */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicType__Element /* DynamicType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _DynamicType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _DynamicType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _DynamicType__NamedElement /* DynamicType */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicType__Namespace /* DynamicType */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicType__OclAny /* DynamicType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6350,7 +6364,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _DynamicType__OclElement /* DynamicType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6363,11 +6377,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicType__OclType = {
+		private static final @NonNull Operation @NonNull [] _DynamicType__OclType /* DynamicType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _DynamicType__Type = {
+		private static final @NonNull Operation @NonNull [] _DynamicType__TemplateableElement /* DynamicType */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicType__Type /* DynamicType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -6375,13 +6389,13 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__DynamicValueSpecification = {};
-		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__Element = {
+		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__DynamicValueSpecification /* DynamicValueSpecification */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__Element /* DynamicValueSpecification */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__OclAny = {
+		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__NamedElement /* DynamicValueSpecification */ = {};
+		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__OclAny /* DynamicValueSpecification */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6398,7 +6412,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__OclElement = {
+		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__OclElement /* DynamicValueSpecification */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6411,10 +6425,10 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__TypedElement /* DynamicValueSpecification */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__ValueSpecification = {
+		private static final @NonNull Operation @NonNull [] _DynamicValueSpecification__ValueSpecification /* DynamicValueSpecification */ = {
 			Operations._ValueSpecification__booleanValue /* booleanValue() */,
 			Operations._ValueSpecification__integerValue /* integerValue() */,
 			Operations._ValueSpecification__isComputable /* isComputable() */,
@@ -6423,8 +6437,8 @@ public class PivotTables extends AbstractTables
 			Operations._ValueSpecification__unlimitedValue /* unlimitedValue() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _EcoreObject__EcoreObject = {};
-		private static final @NonNull Operation @NonNull [] _EcoreObject__OclAny = {
+		private static final @NonNull Operation @NonNull [] _EcoreObject__EcoreObject /* EcoreObject */ = {};
+		private static final @NonNull Operation @NonNull [] _EcoreObject__OclAny /* EcoreObject */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6442,11 +6456,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Element__Element = {
+		private static final @NonNull Operation @NonNull [] _Element__Element /* Element */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Element__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Element__OclAny /* Element */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6463,7 +6477,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Element__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Element__OclElement /* Element */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6477,17 +6491,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _ElementExtension__ElementExtension = {};
-		private static final @NonNull Operation @NonNull [] _ElementExtension__Class = {
+		private static final @NonNull Operation @NonNull [] _ElementExtension__ElementExtension /* ElementExtension */ = {};
+		private static final @NonNull Operation @NonNull [] _ElementExtension__Class /* ElementExtension */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _ElementExtension__Element = {
+		private static final @NonNull Operation @NonNull [] _ElementExtension__Element /* ElementExtension */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ElementExtension__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _ElementExtension__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _ElementExtension__OclAny = {
+		private static final @NonNull Operation @NonNull [] _ElementExtension__NamedElement /* ElementExtension */ = {};
+		private static final @NonNull Operation @NonNull [] _ElementExtension__Namespace /* ElementExtension */ = {};
+		private static final @NonNull Operation @NonNull [] _ElementExtension__OclAny /* ElementExtension */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6504,7 +6518,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _ElementExtension__OclElement = {
+		private static final @NonNull Operation @NonNull [] _ElementExtension__OclElement /* ElementExtension */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6517,11 +6531,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _ElementExtension__OclType = {
+		private static final @NonNull Operation @NonNull [] _ElementExtension__OclType /* ElementExtension */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ElementExtension__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _ElementExtension__Type = {
+		private static final @NonNull Operation @NonNull [] _ElementExtension__TemplateableElement /* ElementExtension */ = {};
+		private static final @NonNull Operation @NonNull [] _ElementExtension__Type /* ElementExtension */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -6529,18 +6543,18 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__ElementLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__ElementLiteralExp /* ElementLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__Element /* ElementLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__LiteralExp /* ElementLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__NamedElement /* ElementLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__OCLExpression /* ElementLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__OclAny /* ElementLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6557,7 +6571,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__OclElement /* ElementLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6570,23 +6584,23 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _ElementLiteralExp__TypedElement /* ElementLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _EntryType__EntryType = {};
-		private static final @NonNull Operation @NonNull [] _EntryType__Class = {
+		private static final @NonNull Operation @NonNull [] _EntryType__EntryType /* EntryType */ = {};
+		private static final @NonNull Operation @NonNull [] _EntryType__Class /* EntryType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _EntryType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _EntryType__Element = {
+		private static final @NonNull Operation @NonNull [] _EntryType__DataType /* EntryType */ = {};
+		private static final @NonNull Operation @NonNull [] _EntryType__Element /* EntryType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _EntryType__KeyValueType = {};
-		private static final @NonNull Operation @NonNull [] _EntryType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _EntryType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _EntryType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _EntryType__KeyValueType /* EntryType */ = {};
+		private static final @NonNull Operation @NonNull [] _EntryType__NamedElement /* EntryType */ = {};
+		private static final @NonNull Operation @NonNull [] _EntryType__Namespace /* EntryType */ = {};
+		private static final @NonNull Operation @NonNull [] _EntryType__OclAny /* EntryType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6603,7 +6617,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _EntryType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _EntryType__OclElement /* EntryType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6616,11 +6630,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _EntryType__OclType = {
+		private static final @NonNull Operation @NonNull [] _EntryType__OclType /* EntryType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _EntryType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _EntryType__Type = {
+		private static final @NonNull Operation @NonNull [] _EntryType__TemplateableElement /* EntryType */ = {};
+		private static final @NonNull Operation @NonNull [] _EntryType__Type /* EntryType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -6628,18 +6642,18 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__EnumLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__EnumLiteralExp /* EnumLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__Element /* EnumLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__LiteralExp /* EnumLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__NamedElement /* EnumLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__OCLExpression /* EnumLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__OclAny /* EnumLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6656,7 +6670,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__OclElement /* EnumLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6669,24 +6683,24 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _EnumLiteralExp__TypedElement /* EnumLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Enumeration__Enumeration = {
+		private static final @NonNull Operation @NonNull [] _Enumeration__Enumeration /* Enumeration */ = {
 			Operations._Enumeration__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _Enumeration__Class = {
+		private static final @NonNull Operation @NonNull [] _Enumeration__Class /* Enumeration */ = {
 			Operations._Enumeration__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _Enumeration__DataType = {};
-		private static final @NonNull Operation @NonNull [] _Enumeration__Element = {
+		private static final @NonNull Operation @NonNull [] _Enumeration__DataType /* Enumeration */ = {};
+		private static final @NonNull Operation @NonNull [] _Enumeration__Element /* Enumeration */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Enumeration__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Enumeration__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Enumeration__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Enumeration__NamedElement /* Enumeration */ = {};
+		private static final @NonNull Operation @NonNull [] _Enumeration__Namespace /* Enumeration */ = {};
+		private static final @NonNull Operation @NonNull [] _Enumeration__OclAny /* Enumeration */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6703,7 +6717,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Enumeration__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Enumeration__OclElement /* Enumeration */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6716,11 +6730,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Enumeration__OclType = {
+		private static final @NonNull Operation @NonNull [] _Enumeration__OclType /* Enumeration */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Enumeration__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _Enumeration__Type = {
+		private static final @NonNull Operation @NonNull [] _Enumeration__TemplateableElement /* Enumeration */ = {};
+		private static final @NonNull Operation @NonNull [] _Enumeration__Type /* Enumeration */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -6728,14 +6742,14 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _EnumerationLiteral__EnumerationLiteral = {};
-		private static final @NonNull Operation @NonNull [] _EnumerationLiteral__Element = {
+		private static final @NonNull Operation @NonNull [] _EnumerationLiteral__EnumerationLiteral /* EnumerationLiteral */ = {};
+		private static final @NonNull Operation @NonNull [] _EnumerationLiteral__Element /* EnumerationLiteral */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _EnumerationLiteral__InstanceSpecification = {};
-		private static final @NonNull Operation @NonNull [] _EnumerationLiteral__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _EnumerationLiteral__OclAny = {
+		private static final @NonNull Operation @NonNull [] _EnumerationLiteral__InstanceSpecification /* EnumerationLiteral */ = {};
+		private static final @NonNull Operation @NonNull [] _EnumerationLiteral__NamedElement /* EnumerationLiteral */ = {};
+		private static final @NonNull Operation @NonNull [] _EnumerationLiteral__OclAny /* EnumerationLiteral */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6752,7 +6766,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _EnumerationLiteral__OclElement = {
+		private static final @NonNull Operation @NonNull [] _EnumerationLiteral__OclElement /* EnumerationLiteral */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6766,14 +6780,14 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__ExpressionInOCL = {};
-		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__Element = {
+		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__ExpressionInOCL /* ExpressionInOCL */ = {};
+		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__Element /* ExpressionInOCL */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__LanguageExpression = {};
-		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__OclAny = {
+		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__LanguageExpression /* ExpressionInOCL */ = {};
+		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__NamedElement /* ExpressionInOCL */ = {};
+		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__OclAny /* ExpressionInOCL */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6790,7 +6804,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__OclElement = {
+		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__OclElement /* ExpressionInOCL */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6803,10 +6817,10 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__TypedElement /* ExpressionInOCL */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__ValueSpecification = {
+		private static final @NonNull Operation @NonNull [] _ExpressionInOCL__ValueSpecification /* ExpressionInOCL */ = {
 			Operations._ValueSpecification__booleanValue /* booleanValue() */,
 			Operations._ValueSpecification__integerValue /* integerValue() */,
 			Operations._ValueSpecification__isComputable /* isComputable() */,
@@ -6815,13 +6829,13 @@ public class PivotTables extends AbstractTables
 			Operations._ValueSpecification__unlimitedValue /* unlimitedValue() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Feature__Feature = {};
-		private static final @NonNull Operation @NonNull [] _Feature__Element = {
+		private static final @NonNull Operation @NonNull [] _Feature__Feature /* Feature */ = {};
+		private static final @NonNull Operation @NonNull [] _Feature__Element /* Feature */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Feature__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Feature__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Feature__NamedElement /* Feature */ = {};
+		private static final @NonNull Operation @NonNull [] _Feature__OclAny /* Feature */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6838,7 +6852,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Feature__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Feature__OclElement /* Feature */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6851,22 +6865,22 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Feature__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _Feature__TypedElement /* Feature */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _FeatureCallExp__FeatureCallExp = {};
-		private static final @NonNull Operation @NonNull [] _FeatureCallExp__CallExp = {};
-		private static final @NonNull Operation @NonNull [] _FeatureCallExp__Element = {
+		private static final @NonNull Operation @NonNull [] _FeatureCallExp__FeatureCallExp /* FeatureCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _FeatureCallExp__CallExp /* FeatureCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _FeatureCallExp__Element /* FeatureCallExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _FeatureCallExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _FeatureCallExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _FeatureCallExp__NamedElement /* FeatureCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _FeatureCallExp__OCLExpression /* FeatureCallExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _FeatureCallExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _FeatureCallExp__OclAny /* FeatureCallExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6883,7 +6897,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _FeatureCallExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _FeatureCallExp__OclElement /* FeatureCallExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6896,18 +6910,18 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _FeatureCallExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _FeatureCallExp__TypedElement /* FeatureCallExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _FinalState__FinalState = {};
-		private static final @NonNull Operation @NonNull [] _FinalState__Element = {
+		private static final @NonNull Operation @NonNull [] _FinalState__FinalState /* FinalState */ = {};
+		private static final @NonNull Operation @NonNull [] _FinalState__Element /* FinalState */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _FinalState__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _FinalState__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _FinalState__OclAny = {
+		private static final @NonNull Operation @NonNull [] _FinalState__NamedElement /* FinalState */ = {};
+		private static final @NonNull Operation @NonNull [] _FinalState__Namespace /* FinalState */ = {};
+		private static final @NonNull Operation @NonNull [] _FinalState__OclAny /* FinalState */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6924,7 +6938,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _FinalState__OclElement = {
+		private static final @NonNull Operation @NonNull [] _FinalState__OclElement /* FinalState */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6937,21 +6951,21 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _FinalState__OclState = {};
-		private static final @NonNull Operation @NonNull [] _FinalState__State = {};
-		private static final @NonNull Operation @NonNull [] _FinalState__Vertex = {};
+		private static final @NonNull Operation @NonNull [] _FinalState__OclState /* FinalState */ = {};
+		private static final @NonNull Operation @NonNull [] _FinalState__State /* FinalState */ = {};
+		private static final @NonNull Operation @NonNull [] _FinalState__Vertex /* FinalState */ = {};
 
-		private static final @NonNull Operation @NonNull [] _IfExp__IfExp = {};
-		private static final @NonNull Operation @NonNull [] _IfExp__Element = {
+		private static final @NonNull Operation @NonNull [] _IfExp__IfExp /* IfExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IfExp__Element /* IfExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _IfExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _IfExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _IfExp__NamedElement /* IfExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IfExp__OCLExpression /* IfExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _IfExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _IfExp__OclAny /* IfExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -6968,7 +6982,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _IfExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _IfExp__OclElement /* IfExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -6981,17 +6995,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _IfExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _IfExp__TypedElement /* IfExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Import__Import = {};
-		private static final @NonNull Operation @NonNull [] _Import__Element = {
+		private static final @NonNull Operation @NonNull [] _Import__Import /* Import */ = {};
+		private static final @NonNull Operation @NonNull [] _Import__Element /* Import */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Import__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Import__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Import__NamedElement /* Import */ = {};
+		private static final @NonNull Operation @NonNull [] _Import__OclAny /* Import */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7008,7 +7022,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Import__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Import__OclElement /* Import */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7022,13 +7036,13 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _InstanceSpecification__InstanceSpecification = {};
-		private static final @NonNull Operation @NonNull [] _InstanceSpecification__Element = {
+		private static final @NonNull Operation @NonNull [] _InstanceSpecification__InstanceSpecification /* InstanceSpecification */ = {};
+		private static final @NonNull Operation @NonNull [] _InstanceSpecification__Element /* InstanceSpecification */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _InstanceSpecification__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _InstanceSpecification__OclAny = {
+		private static final @NonNull Operation @NonNull [] _InstanceSpecification__NamedElement /* InstanceSpecification */ = {};
+		private static final @NonNull Operation @NonNull [] _InstanceSpecification__OclAny /* InstanceSpecification */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7045,7 +7059,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _InstanceSpecification__OclElement = {
+		private static final @NonNull Operation @NonNull [] _InstanceSpecification__OclElement /* InstanceSpecification */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7059,19 +7073,19 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__IntegerLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__IntegerLiteralExp /* IntegerLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__Element /* IntegerLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__NumericLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__LiteralExp /* IntegerLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__NamedElement /* IntegerLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__NumericLiteralExp /* IntegerLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__OCLExpression /* IntegerLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__OclAny /* IntegerLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7088,7 +7102,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__OclElement /* IntegerLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7101,23 +7115,23 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__PrimitiveLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__PrimitiveLiteralExp /* IntegerLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IntegerLiteralExp__TypedElement /* IntegerLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__InvalidLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__InvalidLiteralExp /* InvalidLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__Element /* InvalidLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__LiteralExp /* InvalidLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__NamedElement /* InvalidLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__OCLExpression /* InvalidLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__OclAny /* InvalidLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7134,7 +7148,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__OclElement /* InvalidLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7147,23 +7161,23 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _InvalidLiteralExp__TypedElement /* InvalidLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _InvalidType__InvalidType = {
+		private static final @NonNull Operation @NonNull [] _InvalidType__InvalidType /* InvalidType */ = {
 			Operations._InvalidType__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _InvalidType__Class = {
+		private static final @NonNull Operation @NonNull [] _InvalidType__Class /* InvalidType */ = {
 			Operations._InvalidType__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _InvalidType__Element = {
+		private static final @NonNull Operation @NonNull [] _InvalidType__Element /* InvalidType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _InvalidType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _InvalidType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _InvalidType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _InvalidType__NamedElement /* InvalidType */ = {};
+		private static final @NonNull Operation @NonNull [] _InvalidType__Namespace /* InvalidType */ = {};
+		private static final @NonNull Operation @NonNull [] _InvalidType__OclAny /* InvalidType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7180,7 +7194,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _InvalidType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _InvalidType__OclElement /* InvalidType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7193,11 +7207,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _InvalidType__OclType = {
+		private static final @NonNull Operation @NonNull [] _InvalidType__OclType /* InvalidType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _InvalidType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _InvalidType__Type = {
+		private static final @NonNull Operation @NonNull [] _InvalidType__TemplateableElement /* InvalidType */ = {};
+		private static final @NonNull Operation @NonNull [] _InvalidType__Type /* InvalidType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -7205,18 +7219,18 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _IterableType__IterableType = {};
-		private static final @NonNull Operation @NonNull [] _IterableType__Class = {
+		private static final @NonNull Operation @NonNull [] _IterableType__IterableType /* IterableType */ = {};
+		private static final @NonNull Operation @NonNull [] _IterableType__Class /* IterableType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _IterableType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _IterableType__Element = {
+		private static final @NonNull Operation @NonNull [] _IterableType__DataType /* IterableType */ = {};
+		private static final @NonNull Operation @NonNull [] _IterableType__Element /* IterableType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _IterableType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _IterableType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _IterableType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _IterableType__NamedElement /* IterableType */ = {};
+		private static final @NonNull Operation @NonNull [] _IterableType__Namespace /* IterableType */ = {};
+		private static final @NonNull Operation @NonNull [] _IterableType__OclAny /* IterableType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7233,7 +7247,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _IterableType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _IterableType__OclElement /* IterableType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7246,11 +7260,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _IterableType__OclType = {
+		private static final @NonNull Operation @NonNull [] _IterableType__OclType /* IterableType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _IterableType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _IterableType__Type = {
+		private static final @NonNull Operation @NonNull [] _IterableType__TemplateableElement /* IterableType */ = {};
+		private static final @NonNull Operation @NonNull [] _IterableType__Type /* IterableType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -7258,19 +7272,19 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _IterateExp__IterateExp = {};
-		private static final @NonNull Operation @NonNull [] _IterateExp__CallExp = {};
-		private static final @NonNull Operation @NonNull [] _IterateExp__Element = {
+		private static final @NonNull Operation @NonNull [] _IterateExp__IterateExp /* IterateExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IterateExp__CallExp /* IterateExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IterateExp__Element /* IterateExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _IterateExp__LoopExp = {};
-		private static final @NonNull Operation @NonNull [] _IterateExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _IterateExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _IterateExp__LoopExp /* IterateExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IterateExp__NamedElement /* IterateExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IterateExp__OCLExpression /* IterateExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _IterateExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _IterateExp__OclAny /* IterateExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7287,7 +7301,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _IterateExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _IterateExp__OclElement /* IterateExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7300,22 +7314,22 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _IterateExp__ReferringElement = {
+		private static final @NonNull Operation @NonNull [] _IterateExp__ReferringElement /* IterateExp */ = {
 			Operations._ReferringElement__getReferredElement /* getReferredElement() */
 		};
-		private static final @NonNull Operation @NonNull [] _IterateExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _IterateExp__TypedElement /* IterateExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Iteration__Iteration = {};
-		private static final @NonNull Operation @NonNull [] _Iteration__Element = {
+		private static final @NonNull Operation @NonNull [] _Iteration__Iteration /* Iteration */ = {};
+		private static final @NonNull Operation @NonNull [] _Iteration__Element /* Iteration */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Iteration__Feature = {};
-		private static final @NonNull Operation @NonNull [] _Iteration__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Iteration__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Iteration__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Iteration__Feature /* Iteration */ = {};
+		private static final @NonNull Operation @NonNull [] _Iteration__NamedElement /* Iteration */ = {};
+		private static final @NonNull Operation @NonNull [] _Iteration__Namespace /* Iteration */ = {};
+		private static final @NonNull Operation @NonNull [] _Iteration__OclAny /* Iteration */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7332,7 +7346,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Iteration__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Iteration__OclElement /* Iteration */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7345,25 +7359,25 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Iteration__Operation = {};
-		private static final @NonNull Operation @NonNull [] _Iteration__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _Iteration__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _Iteration__Operation /* Iteration */ = {};
+		private static final @NonNull Operation @NonNull [] _Iteration__TemplateableElement /* Iteration */ = {};
+		private static final @NonNull Operation @NonNull [] _Iteration__TypedElement /* Iteration */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _IteratorExp__IteratorExp = {};
-		private static final @NonNull Operation @NonNull [] _IteratorExp__CallExp = {};
-		private static final @NonNull Operation @NonNull [] _IteratorExp__Element = {
+		private static final @NonNull Operation @NonNull [] _IteratorExp__IteratorExp /* IteratorExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IteratorExp__CallExp /* IteratorExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IteratorExp__Element /* IteratorExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _IteratorExp__LoopExp = {};
-		private static final @NonNull Operation @NonNull [] _IteratorExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _IteratorExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _IteratorExp__LoopExp /* IteratorExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IteratorExp__NamedElement /* IteratorExp */ = {};
+		private static final @NonNull Operation @NonNull [] _IteratorExp__OCLExpression /* IteratorExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _IteratorExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _IteratorExp__OclAny /* IteratorExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7380,7 +7394,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _IteratorExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _IteratorExp__OclElement /* IteratorExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7393,20 +7407,20 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _IteratorExp__ReferringElement = {
+		private static final @NonNull Operation @NonNull [] _IteratorExp__ReferringElement /* IteratorExp */ = {
 			Operations._ReferringElement__getReferredElement /* getReferredElement() */
 		};
-		private static final @NonNull Operation @NonNull [] _IteratorExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _IteratorExp__TypedElement /* IteratorExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _IteratorVariable__IteratorVariable = {};
-		private static final @NonNull Operation @NonNull [] _IteratorVariable__Element = {
+		private static final @NonNull Operation @NonNull [] _IteratorVariable__IteratorVariable /* IteratorVariable */ = {};
+		private static final @NonNull Operation @NonNull [] _IteratorVariable__Element /* IteratorVariable */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _IteratorVariable__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _IteratorVariable__OclAny = {
+		private static final @NonNull Operation @NonNull [] _IteratorVariable__NamedElement /* IteratorVariable */ = {};
+		private static final @NonNull Operation @NonNull [] _IteratorVariable__OclAny /* IteratorVariable */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7423,7 +7437,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _IteratorVariable__OclElement = {
+		private static final @NonNull Operation @NonNull [] _IteratorVariable__OclElement /* IteratorVariable */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7436,24 +7450,24 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _IteratorVariable__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _IteratorVariable__TypedElement /* IteratorVariable */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _IteratorVariable__Variable = {};
-		private static final @NonNull Operation @NonNull [] _IteratorVariable__VariableDeclaration = {};
+		private static final @NonNull Operation @NonNull [] _IteratorVariable__Variable /* IteratorVariable */ = {};
+		private static final @NonNull Operation @NonNull [] _IteratorVariable__VariableDeclaration /* IteratorVariable */ = {};
 
-		private static final @NonNull Operation @NonNull [] _KeyValueType__KeyValueType = {};
-		private static final @NonNull Operation @NonNull [] _KeyValueType__Class = {
+		private static final @NonNull Operation @NonNull [] _KeyValueType__KeyValueType /* KeyValueType */ = {};
+		private static final @NonNull Operation @NonNull [] _KeyValueType__Class /* KeyValueType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _KeyValueType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _KeyValueType__Element = {
+		private static final @NonNull Operation @NonNull [] _KeyValueType__DataType /* KeyValueType */ = {};
+		private static final @NonNull Operation @NonNull [] _KeyValueType__Element /* KeyValueType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _KeyValueType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _KeyValueType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _KeyValueType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _KeyValueType__NamedElement /* KeyValueType */ = {};
+		private static final @NonNull Operation @NonNull [] _KeyValueType__Namespace /* KeyValueType */ = {};
+		private static final @NonNull Operation @NonNull [] _KeyValueType__OclAny /* KeyValueType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7470,7 +7484,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _KeyValueType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _KeyValueType__OclElement /* KeyValueType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7483,11 +7497,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _KeyValueType__OclType = {
+		private static final @NonNull Operation @NonNull [] _KeyValueType__OclType /* KeyValueType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _KeyValueType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _KeyValueType__Type = {
+		private static final @NonNull Operation @NonNull [] _KeyValueType__TemplateableElement /* KeyValueType */ = {};
+		private static final @NonNull Operation @NonNull [] _KeyValueType__Type /* KeyValueType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -7495,13 +7509,13 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _LambdaParameter__LambdaParameter = {};
-		private static final @NonNull Operation @NonNull [] _LambdaParameter__Element = {
+		private static final @NonNull Operation @NonNull [] _LambdaParameter__LambdaParameter /* LambdaParameter */ = {};
+		private static final @NonNull Operation @NonNull [] _LambdaParameter__Element /* LambdaParameter */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _LambdaParameter__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _LambdaParameter__OclAny = {
+		private static final @NonNull Operation @NonNull [] _LambdaParameter__NamedElement /* LambdaParameter */ = {};
+		private static final @NonNull Operation @NonNull [] _LambdaParameter__OclAny /* LambdaParameter */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7518,7 +7532,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _LambdaParameter__OclElement = {
+		private static final @NonNull Operation @NonNull [] _LambdaParameter__OclElement /* LambdaParameter */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7531,24 +7545,24 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _LambdaParameter__Parameter = {};
-		private static final @NonNull Operation @NonNull [] _LambdaParameter__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _LambdaParameter__Parameter /* LambdaParameter */ = {};
+		private static final @NonNull Operation @NonNull [] _LambdaParameter__TypedElement /* LambdaParameter */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _LambdaParameter__VariableDeclaration = {};
+		private static final @NonNull Operation @NonNull [] _LambdaParameter__VariableDeclaration /* LambdaParameter */ = {};
 
-		private static final @NonNull Operation @NonNull [] _LambdaType__LambdaType = {};
-		private static final @NonNull Operation @NonNull [] _LambdaType__Class = {
+		private static final @NonNull Operation @NonNull [] _LambdaType__LambdaType /* LambdaType */ = {};
+		private static final @NonNull Operation @NonNull [] _LambdaType__Class /* LambdaType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _LambdaType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _LambdaType__Element = {
+		private static final @NonNull Operation @NonNull [] _LambdaType__DataType /* LambdaType */ = {};
+		private static final @NonNull Operation @NonNull [] _LambdaType__Element /* LambdaType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _LambdaType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _LambdaType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _LambdaType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _LambdaType__NamedElement /* LambdaType */ = {};
+		private static final @NonNull Operation @NonNull [] _LambdaType__Namespace /* LambdaType */ = {};
+		private static final @NonNull Operation @NonNull [] _LambdaType__OclAny /* LambdaType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7565,7 +7579,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _LambdaType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _LambdaType__OclElement /* LambdaType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7578,11 +7592,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _LambdaType__OclType = {
+		private static final @NonNull Operation @NonNull [] _LambdaType__OclType /* LambdaType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _LambdaType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _LambdaType__Type = {
+		private static final @NonNull Operation @NonNull [] _LambdaType__TemplateableElement /* LambdaType */ = {};
+		private static final @NonNull Operation @NonNull [] _LambdaType__Type /* LambdaType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -7590,13 +7604,13 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _LanguageExpression__LanguageExpression = {};
-		private static final @NonNull Operation @NonNull [] _LanguageExpression__Element = {
+		private static final @NonNull Operation @NonNull [] _LanguageExpression__LanguageExpression /* LanguageExpression */ = {};
+		private static final @NonNull Operation @NonNull [] _LanguageExpression__Element /* LanguageExpression */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _LanguageExpression__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _LanguageExpression__OclAny = {
+		private static final @NonNull Operation @NonNull [] _LanguageExpression__NamedElement /* LanguageExpression */ = {};
+		private static final @NonNull Operation @NonNull [] _LanguageExpression__OclAny /* LanguageExpression */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7613,7 +7627,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _LanguageExpression__OclElement = {
+		private static final @NonNull Operation @NonNull [] _LanguageExpression__OclElement /* LanguageExpression */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7626,10 +7640,10 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _LanguageExpression__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _LanguageExpression__TypedElement /* LanguageExpression */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _LanguageExpression__ValueSpecification = {
+		private static final @NonNull Operation @NonNull [] _LanguageExpression__ValueSpecification /* LanguageExpression */ = {
 			Operations._ValueSpecification__booleanValue /* booleanValue() */,
 			Operations._ValueSpecification__integerValue /* integerValue() */,
 			Operations._ValueSpecification__isComputable /* isComputable() */,
@@ -7638,17 +7652,17 @@ public class PivotTables extends AbstractTables
 			Operations._ValueSpecification__unlimitedValue /* unlimitedValue() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _LetExp__LetExp = {};
-		private static final @NonNull Operation @NonNull [] _LetExp__Element = {
+		private static final @NonNull Operation @NonNull [] _LetExp__LetExp /* LetExp */ = {};
+		private static final @NonNull Operation @NonNull [] _LetExp__Element /* LetExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _LetExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _LetExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _LetExp__NamedElement /* LetExp */ = {};
+		private static final @NonNull Operation @NonNull [] _LetExp__OCLExpression /* LetExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _LetExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _LetExp__OclAny /* LetExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7665,7 +7679,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _LetExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _LetExp__OclElement /* LetExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7678,17 +7692,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _LetExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _LetExp__TypedElement /* LetExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _LetVariable__LetVariable = {};
-		private static final @NonNull Operation @NonNull [] _LetVariable__Element = {
+		private static final @NonNull Operation @NonNull [] _LetVariable__LetVariable /* LetVariable */ = {};
+		private static final @NonNull Operation @NonNull [] _LetVariable__Element /* LetVariable */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _LetVariable__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _LetVariable__OclAny = {
+		private static final @NonNull Operation @NonNull [] _LetVariable__NamedElement /* LetVariable */ = {};
+		private static final @NonNull Operation @NonNull [] _LetVariable__OclAny /* LetVariable */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7705,7 +7719,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _LetVariable__OclElement = {
+		private static final @NonNull Operation @NonNull [] _LetVariable__OclElement /* LetVariable */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7718,20 +7732,20 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _LetVariable__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _LetVariable__TypedElement /* LetVariable */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _LetVariable__Variable = {};
-		private static final @NonNull Operation @NonNull [] _LetVariable__VariableDeclaration = {};
+		private static final @NonNull Operation @NonNull [] _LetVariable__Variable /* LetVariable */ = {};
+		private static final @NonNull Operation @NonNull [] _LetVariable__VariableDeclaration /* LetVariable */ = {};
 
-		private static final @NonNull Operation @NonNull [] _Library__Library = {};
-		private static final @NonNull Operation @NonNull [] _Library__Element = {
+		private static final @NonNull Operation @NonNull [] _Library__Library /* Library */ = {};
+		private static final @NonNull Operation @NonNull [] _Library__Element /* Library */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Library__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Library__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Library__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Library__NamedElement /* Library */ = {};
+		private static final @NonNull Operation @NonNull [] _Library__Namespace /* Library */ = {};
+		private static final @NonNull Operation @NonNull [] _Library__OclAny /* Library */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7748,7 +7762,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Library__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Library__OclElement /* Library */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7761,10 +7775,10 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Library__Package = {};
+		private static final @NonNull Operation @NonNull [] _Library__Package /* Library */ = {};
 
-		private static final @NonNull Operation @NonNull [] _LibraryFeature__LibraryFeature = {};
-		private static final @NonNull Operation @NonNull [] _LibraryFeature__OclAny = {
+		private static final @NonNull Operation @NonNull [] _LibraryFeature__LibraryFeature /* LibraryFeature */ = {};
+		private static final @NonNull Operation @NonNull [] _LibraryFeature__OclAny /* LibraryFeature */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7782,17 +7796,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _LiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _LiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _LiteralExp__LiteralExp /* LiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _LiteralExp__Element /* LiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _LiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _LiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _LiteralExp__NamedElement /* LiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _LiteralExp__OCLExpression /* LiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _LiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _LiteralExp__OclAny /* LiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7809,7 +7823,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _LiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _LiteralExp__OclElement /* LiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7822,22 +7836,22 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _LiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _LiteralExp__TypedElement /* LiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _LoopExp__LoopExp = {};
-		private static final @NonNull Operation @NonNull [] _LoopExp__CallExp = {};
-		private static final @NonNull Operation @NonNull [] _LoopExp__Element = {
+		private static final @NonNull Operation @NonNull [] _LoopExp__LoopExp /* LoopExp */ = {};
+		private static final @NonNull Operation @NonNull [] _LoopExp__CallExp /* LoopExp */ = {};
+		private static final @NonNull Operation @NonNull [] _LoopExp__Element /* LoopExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _LoopExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _LoopExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _LoopExp__NamedElement /* LoopExp */ = {};
+		private static final @NonNull Operation @NonNull [] _LoopExp__OCLExpression /* LoopExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _LoopExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _LoopExp__OclAny /* LoopExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7854,7 +7868,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _LoopExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _LoopExp__OclElement /* LoopExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7867,22 +7881,22 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _LoopExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _LoopExp__TypedElement /* LoopExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _MapLiteralExp__MapLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _MapLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _MapLiteralExp__MapLiteralExp /* MapLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _MapLiteralExp__Element /* MapLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _MapLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _MapLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _MapLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _MapLiteralExp__LiteralExp /* MapLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _MapLiteralExp__NamedElement /* MapLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _MapLiteralExp__OCLExpression /* MapLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _MapLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _MapLiteralExp__OclAny /* MapLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7899,7 +7913,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _MapLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _MapLiteralExp__OclElement /* MapLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7912,16 +7926,16 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _MapLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _MapLiteralExp__TypedElement /* MapLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _MapLiteralPart__MapLiteralPart = {};
-		private static final @NonNull Operation @NonNull [] _MapLiteralPart__Element = {
+		private static final @NonNull Operation @NonNull [] _MapLiteralPart__MapLiteralPart /* MapLiteralPart */ = {};
+		private static final @NonNull Operation @NonNull [] _MapLiteralPart__Element /* MapLiteralPart */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _MapLiteralPart__OclAny = {
+		private static final @NonNull Operation @NonNull [] _MapLiteralPart__OclAny /* MapLiteralPart */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7938,7 +7952,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _MapLiteralPart__OclElement = {
+		private static final @NonNull Operation @NonNull [] _MapLiteralPart__OclElement /* MapLiteralPart */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7952,20 +7966,20 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _MapType__MapType = {};
-		private static final @NonNull Operation @NonNull [] _MapType__Class = {
+		private static final @NonNull Operation @NonNull [] _MapType__MapType /* MapType */ = {};
+		private static final @NonNull Operation @NonNull [] _MapType__Class /* MapType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _MapType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _MapType__Element = {
+		private static final @NonNull Operation @NonNull [] _MapType__DataType /* MapType */ = {};
+		private static final @NonNull Operation @NonNull [] _MapType__Element /* MapType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _MapType__IterableType = {};
-		private static final @NonNull Operation @NonNull [] _MapType__KeyValueType = {};
-		private static final @NonNull Operation @NonNull [] _MapType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _MapType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _MapType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _MapType__IterableType /* MapType */ = {};
+		private static final @NonNull Operation @NonNull [] _MapType__KeyValueType /* MapType */ = {};
+		private static final @NonNull Operation @NonNull [] _MapType__NamedElement /* MapType */ = {};
+		private static final @NonNull Operation @NonNull [] _MapType__Namespace /* MapType */ = {};
+		private static final @NonNull Operation @NonNull [] _MapType__OclAny /* MapType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -7982,7 +7996,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _MapType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _MapType__OclElement /* MapType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -7995,11 +8009,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _MapType__OclType = {
+		private static final @NonNull Operation @NonNull [] _MapType__OclType /* MapType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _MapType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _MapType__Type = {
+		private static final @NonNull Operation @NonNull [] _MapType__TemplateableElement /* MapType */ = {};
+		private static final @NonNull Operation @NonNull [] _MapType__Type /* MapType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -8007,17 +8021,17 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _MessageExp__MessageExp = {};
-		private static final @NonNull Operation @NonNull [] _MessageExp__Element = {
+		private static final @NonNull Operation @NonNull [] _MessageExp__MessageExp /* MessageExp */ = {};
+		private static final @NonNull Operation @NonNull [] _MessageExp__Element /* MessageExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _MessageExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _MessageExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _MessageExp__NamedElement /* MessageExp */ = {};
+		private static final @NonNull Operation @NonNull [] _MessageExp__OCLExpression /* MessageExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _MessageExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _MessageExp__OclAny /* MessageExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8034,7 +8048,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _MessageExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _MessageExp__OclElement /* MessageExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8047,21 +8061,21 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _MessageExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _MessageExp__TypedElement /* MessageExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _MessageType__MessageType = {};
-		private static final @NonNull Operation @NonNull [] _MessageType__Class = {
+		private static final @NonNull Operation @NonNull [] _MessageType__MessageType /* MessageType */ = {};
+		private static final @NonNull Operation @NonNull [] _MessageType__Class /* MessageType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _MessageType__Element = {
+		private static final @NonNull Operation @NonNull [] _MessageType__Element /* MessageType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _MessageType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _MessageType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _MessageType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _MessageType__NamedElement /* MessageType */ = {};
+		private static final @NonNull Operation @NonNull [] _MessageType__Namespace /* MessageType */ = {};
+		private static final @NonNull Operation @NonNull [] _MessageType__OclAny /* MessageType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8078,7 +8092,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _MessageType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _MessageType__OclElement /* MessageType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8091,11 +8105,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _MessageType__OclType = {
+		private static final @NonNull Operation @NonNull [] _MessageType__OclType /* MessageType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _MessageType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _MessageType__Type = {
+		private static final @NonNull Operation @NonNull [] _MessageType__TemplateableElement /* MessageType */ = {};
+		private static final @NonNull Operation @NonNull [] _MessageType__Type /* MessageType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -8103,14 +8117,14 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Model__Model = {};
-		private static final @NonNull Operation @NonNull [] _Model__Element = {
+		private static final @NonNull Operation @NonNull [] _Model__Model /* Model */ = {};
+		private static final @NonNull Operation @NonNull [] _Model__Element /* Model */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Model__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Model__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Model__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Model__NamedElement /* Model */ = {};
+		private static final @NonNull Operation @NonNull [] _Model__Namespace /* Model */ = {};
+		private static final @NonNull Operation @NonNull [] _Model__OclAny /* Model */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8127,7 +8141,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Model__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Model__OclElement /* Model */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8141,8 +8155,8 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _MorePivotable__MorePivotable = {};
-		private static final @NonNull Operation @NonNull [] _MorePivotable__OclAny = {
+		private static final @NonNull Operation @NonNull [] _MorePivotable__MorePivotable /* MorePivotable */ = {};
+		private static final @NonNull Operation @NonNull [] _MorePivotable__OclAny /* MorePivotable */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8159,7 +8173,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _MorePivotable__OclElement = {
+		private static final @NonNull Operation @NonNull [] _MorePivotable__OclElement /* MorePivotable */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8173,8 +8187,8 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Nameable__Nameable = {};
-		private static final @NonNull Operation @NonNull [] _Nameable__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Nameable__Nameable /* Nameable */ = {};
+		private static final @NonNull Operation @NonNull [] _Nameable__OclAny /* Nameable */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8191,7 +8205,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Nameable__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Nameable__OclElement /* Nameable */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8205,12 +8219,12 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _NamedElement__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _NamedElement__Element = {
+		private static final @NonNull Operation @NonNull [] _NamedElement__NamedElement /* NamedElement */ = {};
+		private static final @NonNull Operation @NonNull [] _NamedElement__Element /* NamedElement */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _NamedElement__OclAny = {
+		private static final @NonNull Operation @NonNull [] _NamedElement__OclAny /* NamedElement */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8227,7 +8241,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _NamedElement__OclElement = {
+		private static final @NonNull Operation @NonNull [] _NamedElement__OclElement /* NamedElement */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8241,13 +8255,13 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Namespace__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Namespace__Element = {
+		private static final @NonNull Operation @NonNull [] _Namespace__Namespace /* Namespace */ = {};
+		private static final @NonNull Operation @NonNull [] _Namespace__Element /* Namespace */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Namespace__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Namespace__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Namespace__NamedElement /* Namespace */ = {};
+		private static final @NonNull Operation @NonNull [] _Namespace__OclAny /* Namespace */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8264,7 +8278,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Namespace__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Namespace__OclElement /* Namespace */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8278,19 +8292,19 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _NavigationCallExp__NavigationCallExp = {};
-		private static final @NonNull Operation @NonNull [] _NavigationCallExp__CallExp = {};
-		private static final @NonNull Operation @NonNull [] _NavigationCallExp__Element = {
+		private static final @NonNull Operation @NonNull [] _NavigationCallExp__NavigationCallExp /* NavigationCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _NavigationCallExp__CallExp /* NavigationCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _NavigationCallExp__Element /* NavigationCallExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _NavigationCallExp__FeatureCallExp = {};
-		private static final @NonNull Operation @NonNull [] _NavigationCallExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _NavigationCallExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _NavigationCallExp__FeatureCallExp /* NavigationCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _NavigationCallExp__NamedElement /* NavigationCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _NavigationCallExp__OCLExpression /* NavigationCallExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _NavigationCallExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _NavigationCallExp__OclAny /* NavigationCallExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8307,7 +8321,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _NavigationCallExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _NavigationCallExp__OclElement /* NavigationCallExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8320,17 +8334,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _NavigationCallExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _NavigationCallExp__TypedElement /* NavigationCallExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__NormalizedTemplateParameter = {};
-		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__Element = {
+		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__NormalizedTemplateParameter /* NormalizedTemplateParameter */ = {};
+		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__Element /* NormalizedTemplateParameter */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__OclAny = {
+		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__NamedElement /* NormalizedTemplateParameter */ = {};
+		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__OclAny /* NormalizedTemplateParameter */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8347,7 +8361,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__OclElement = {
+		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__OclElement /* NormalizedTemplateParameter */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8360,11 +8374,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__OclType = {
+		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__OclType /* NormalizedTemplateParameter */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__TemplateParameter = {};
-		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__Type = {
+		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__TemplateParameter /* NormalizedTemplateParameter */ = {};
+		private static final @NonNull Operation @NonNull [] _NormalizedTemplateParameter__Type /* NormalizedTemplateParameter */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -8372,18 +8386,18 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _NullLiteralExp__NullLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _NullLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _NullLiteralExp__NullLiteralExp /* NullLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _NullLiteralExp__Element /* NullLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _NullLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _NullLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _NullLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _NullLiteralExp__LiteralExp /* NullLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _NullLiteralExp__NamedElement /* NullLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _NullLiteralExp__OCLExpression /* NullLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _NullLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _NullLiteralExp__OclAny /* NullLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8400,7 +8414,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _NullLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _NullLiteralExp__OclElement /* NullLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8413,23 +8427,23 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _NullLiteralExp__PrimitiveLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _NullLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _NullLiteralExp__PrimitiveLiteralExp /* NullLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _NullLiteralExp__TypedElement /* NullLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__NumericLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__NumericLiteralExp /* NumericLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__Element /* NumericLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__LiteralExp /* NumericLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__NamedElement /* NumericLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__OCLExpression /* NumericLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__OclAny /* NumericLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8446,7 +8460,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__OclElement /* NumericLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8459,21 +8473,21 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__PrimitiveLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__PrimitiveLiteralExp /* NumericLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _NumericLiteralExp__TypedElement /* NumericLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _OCLExpression__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _OCLExpression__OCLExpression /* OCLExpression */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _OCLExpression__Element = {
+		private static final @NonNull Operation @NonNull [] _OCLExpression__Element /* OCLExpression */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _OCLExpression__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _OCLExpression__OclAny = {
+		private static final @NonNull Operation @NonNull [] _OCLExpression__NamedElement /* OCLExpression */ = {};
+		private static final @NonNull Operation @NonNull [] _OCLExpression__OclAny /* OCLExpression */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8490,7 +8504,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _OCLExpression__OclElement = {
+		private static final @NonNull Operation @NonNull [] _OCLExpression__OclElement /* OCLExpression */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8503,12 +8517,12 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _OCLExpression__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _OCLExpression__TypedElement /* OCLExpression */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Object__Object = {};
-		private static final @NonNull Operation @NonNull [] _Object__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Object__Object /* Object */ = {};
+		private static final @NonNull Operation @NonNull [] _Object__OclAny /* Object */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8526,15 +8540,15 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Operation__Operation = {};
-		private static final @NonNull Operation @NonNull [] _Operation__Element = {
+		private static final @NonNull Operation @NonNull [] _Operation__Operation /* Operation */ = {};
+		private static final @NonNull Operation @NonNull [] _Operation__Element /* Operation */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Operation__Feature = {};
-		private static final @NonNull Operation @NonNull [] _Operation__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Operation__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Operation__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Operation__Feature /* Operation */ = {};
+		private static final @NonNull Operation @NonNull [] _Operation__NamedElement /* Operation */ = {};
+		private static final @NonNull Operation @NonNull [] _Operation__Namespace /* Operation */ = {};
+		private static final @NonNull Operation @NonNull [] _Operation__OclAny /* Operation */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8551,7 +8565,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Operation__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Operation__OclElement /* Operation */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8564,26 +8578,26 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Operation__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _Operation__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _Operation__TemplateableElement /* Operation */ = {};
+		private static final @NonNull Operation @NonNull [] _Operation__TypedElement /* Operation */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _OperationCallExp__OperationCallExp = {
+		private static final @NonNull Operation @NonNull [] _OperationCallExp__OperationCallExp /* OperationCallExp */ = {
 			Operations._OperationCallExp__hasOclVoidOverload /* hasOclVoidOverload() */
 		};
-		private static final @NonNull Operation @NonNull [] _OperationCallExp__CallExp = {};
-		private static final @NonNull Operation @NonNull [] _OperationCallExp__Element = {
+		private static final @NonNull Operation @NonNull [] _OperationCallExp__CallExp /* OperationCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _OperationCallExp__Element /* OperationCallExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _OperationCallExp__FeatureCallExp = {};
-		private static final @NonNull Operation @NonNull [] _OperationCallExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _OperationCallExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _OperationCallExp__FeatureCallExp /* OperationCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _OperationCallExp__NamedElement /* OperationCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _OperationCallExp__OCLExpression /* OperationCallExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _OperationCallExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _OperationCallExp__OclAny /* OperationCallExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8600,7 +8614,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _OperationCallExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _OperationCallExp__OclElement /* OperationCallExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8613,27 +8627,27 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _OperationCallExp__ReferringElement = {
+		private static final @NonNull Operation @NonNull [] _OperationCallExp__ReferringElement /* OperationCallExp */ = {
 			Operations._ReferringElement__getReferredElement /* getReferredElement() */
 		};
-		private static final @NonNull Operation @NonNull [] _OperationCallExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _OperationCallExp__TypedElement /* OperationCallExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__OppositePropertyCallExp = {};
-		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__CallExp = {};
-		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__Element = {
+		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__OppositePropertyCallExp /* OppositePropertyCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__CallExp /* OppositePropertyCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__Element /* OppositePropertyCallExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__FeatureCallExp = {};
-		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__NavigationCallExp = {};
-		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__FeatureCallExp /* OppositePropertyCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__NamedElement /* OppositePropertyCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__NavigationCallExp /* OppositePropertyCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__OCLExpression /* OppositePropertyCallExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__OclAny /* OppositePropertyCallExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8650,7 +8664,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__OclElement /* OppositePropertyCallExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8663,24 +8677,24 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _OppositePropertyCallExp__TypedElement /* OppositePropertyCallExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__OrderedSetType = {};
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__Class = {
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__OrderedSetType /* OrderedSetType */ = {};
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__Class /* OrderedSetType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__CollectionType = {};
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__Element = {
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__CollectionType /* OrderedSetType */ = {};
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__DataType /* OrderedSetType */ = {};
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__Element /* OrderedSetType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__IterableType = {};
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__IterableType /* OrderedSetType */ = {};
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__NamedElement /* OrderedSetType */ = {};
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__Namespace /* OrderedSetType */ = {};
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__OclAny /* OrderedSetType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8697,7 +8711,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__OclElement /* OrderedSetType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8710,11 +8724,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__OclType = {
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__OclType /* OrderedSetType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _OrderedSetType__Type = {
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__TemplateableElement /* OrderedSetType */ = {};
+		private static final @NonNull Operation @NonNull [] _OrderedSetType__Type /* OrderedSetType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -8722,16 +8736,16 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _OrphanCompletePackage__OrphanCompletePackage = {};
-		private static final @NonNull Operation @NonNull [] _OrphanCompletePackage__CompletePackage = {
+		private static final @NonNull Operation @NonNull [] _OrphanCompletePackage__OrphanCompletePackage /* OrphanCompletePackage */ = {};
+		private static final @NonNull Operation @NonNull [] _OrphanCompletePackage__CompletePackage /* OrphanCompletePackage */ = {
 			Operations._CompletePackage__getOwnedCompleteClass /* getOwnedCompleteClass(String[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _OrphanCompletePackage__Element = {
+		private static final @NonNull Operation @NonNull [] _OrphanCompletePackage__Element /* OrphanCompletePackage */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _OrphanCompletePackage__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _OrphanCompletePackage__OclAny = {
+		private static final @NonNull Operation @NonNull [] _OrphanCompletePackage__NamedElement /* OrphanCompletePackage */ = {};
+		private static final @NonNull Operation @NonNull [] _OrphanCompletePackage__OclAny /* OrphanCompletePackage */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8748,7 +8762,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _OrphanCompletePackage__OclElement = {
+		private static final @NonNull Operation @NonNull [] _OrphanCompletePackage__OclElement /* OrphanCompletePackage */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8762,14 +8776,14 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Package__Package = {};
-		private static final @NonNull Operation @NonNull [] _Package__Element = {
+		private static final @NonNull Operation @NonNull [] _Package__Package /* Package */ = {};
+		private static final @NonNull Operation @NonNull [] _Package__Element /* Package */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Package__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Package__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Package__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Package__NamedElement /* Package */ = {};
+		private static final @NonNull Operation @NonNull [] _Package__Namespace /* Package */ = {};
+		private static final @NonNull Operation @NonNull [] _Package__OclAny /* Package */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8786,7 +8800,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Package__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Package__OclElement /* Package */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8800,13 +8814,13 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Parameter__Parameter = {};
-		private static final @NonNull Operation @NonNull [] _Parameter__Element = {
+		private static final @NonNull Operation @NonNull [] _Parameter__Parameter /* Parameter */ = {};
+		private static final @NonNull Operation @NonNull [] _Parameter__Element /* Parameter */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Parameter__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Parameter__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Parameter__NamedElement /* Parameter */ = {};
+		private static final @NonNull Operation @NonNull [] _Parameter__OclAny /* Parameter */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8823,7 +8837,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Parameter__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Parameter__OclElement /* Parameter */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8836,18 +8850,18 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Parameter__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _Parameter__TypedElement /* Parameter */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Parameter__VariableDeclaration = {};
+		private static final @NonNull Operation @NonNull [] _Parameter__VariableDeclaration /* Parameter */ = {};
 
-		private static final @NonNull Operation @NonNull [] _ParameterVariable__ParameterVariable = {};
-		private static final @NonNull Operation @NonNull [] _ParameterVariable__Element = {
+		private static final @NonNull Operation @NonNull [] _ParameterVariable__ParameterVariable /* ParameterVariable */ = {};
+		private static final @NonNull Operation @NonNull [] _ParameterVariable__Element /* ParameterVariable */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ParameterVariable__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _ParameterVariable__OclAny = {
+		private static final @NonNull Operation @NonNull [] _ParameterVariable__NamedElement /* ParameterVariable */ = {};
+		private static final @NonNull Operation @NonNull [] _ParameterVariable__OclAny /* ParameterVariable */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8864,7 +8878,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _ParameterVariable__OclElement = {
+		private static final @NonNull Operation @NonNull [] _ParameterVariable__OclElement /* ParameterVariable */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8877,14 +8891,14 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _ParameterVariable__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _ParameterVariable__TypedElement /* ParameterVariable */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ParameterVariable__Variable = {};
-		private static final @NonNull Operation @NonNull [] _ParameterVariable__VariableDeclaration = {};
+		private static final @NonNull Operation @NonNull [] _ParameterVariable__Variable /* ParameterVariable */ = {};
+		private static final @NonNull Operation @NonNull [] _ParameterVariable__VariableDeclaration /* ParameterVariable */ = {};
 
-		private static final @NonNull Operation @NonNull [] _Pivotable__Pivotable = {};
-		private static final @NonNull Operation @NonNull [] _Pivotable__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Pivotable__Pivotable /* Pivotable */ = {};
+		private static final @NonNull Operation @NonNull [] _Pivotable__OclAny /* Pivotable */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8901,7 +8915,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Pivotable__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Pivotable__OclElement /* Pivotable */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8915,13 +8929,13 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Precedence__Precedence = {};
-		private static final @NonNull Operation @NonNull [] _Precedence__Element = {
+		private static final @NonNull Operation @NonNull [] _Precedence__Precedence /* Precedence */ = {};
+		private static final @NonNull Operation @NonNull [] _Precedence__Element /* Precedence */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Precedence__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Precedence__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Precedence__NamedElement /* Precedence */ = {};
+		private static final @NonNull Operation @NonNull [] _Precedence__OclAny /* Precedence */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8938,7 +8952,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Precedence__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Precedence__OclElement /* Precedence */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8952,16 +8966,16 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _PrimitiveCompletePackage__PrimitiveCompletePackage = {};
-		private static final @NonNull Operation @NonNull [] _PrimitiveCompletePackage__CompletePackage = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveCompletePackage__PrimitiveCompletePackage /* PrimitiveCompletePackage */ = {};
+		private static final @NonNull Operation @NonNull [] _PrimitiveCompletePackage__CompletePackage /* PrimitiveCompletePackage */ = {
 			Operations._CompletePackage__getOwnedCompleteClass /* getOwnedCompleteClass(String[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _PrimitiveCompletePackage__Element = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveCompletePackage__Element /* PrimitiveCompletePackage */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _PrimitiveCompletePackage__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _PrimitiveCompletePackage__OclAny = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveCompletePackage__NamedElement /* PrimitiveCompletePackage */ = {};
+		private static final @NonNull Operation @NonNull [] _PrimitiveCompletePackage__OclAny /* PrimitiveCompletePackage */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -8978,7 +8992,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _PrimitiveCompletePackage__OclElement = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveCompletePackage__OclElement /* PrimitiveCompletePackage */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -8992,18 +9006,18 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__PrimitiveLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__PrimitiveLiteralExp /* PrimitiveLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__Element /* PrimitiveLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__LiteralExp /* PrimitiveLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__NamedElement /* PrimitiveLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__OCLExpression /* PrimitiveLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__OclAny /* PrimitiveLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9020,7 +9034,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__OclElement /* PrimitiveLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9033,22 +9047,22 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveLiteralExp__TypedElement /* PrimitiveLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _PrimitiveType__PrimitiveType = {};
-		private static final @NonNull Operation @NonNull [] _PrimitiveType__Class = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveType__PrimitiveType /* PrimitiveType */ = {};
+		private static final @NonNull Operation @NonNull [] _PrimitiveType__Class /* PrimitiveType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _PrimitiveType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _PrimitiveType__Element = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveType__DataType /* PrimitiveType */ = {};
+		private static final @NonNull Operation @NonNull [] _PrimitiveType__Element /* PrimitiveType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _PrimitiveType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _PrimitiveType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _PrimitiveType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveType__NamedElement /* PrimitiveType */ = {};
+		private static final @NonNull Operation @NonNull [] _PrimitiveType__Namespace /* PrimitiveType */ = {};
+		private static final @NonNull Operation @NonNull [] _PrimitiveType__OclAny /* PrimitiveType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9065,7 +9079,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _PrimitiveType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveType__OclElement /* PrimitiveType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9078,11 +9092,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _PrimitiveType__OclType = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveType__OclType /* PrimitiveType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _PrimitiveType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _PrimitiveType__Type = {
+		private static final @NonNull Operation @NonNull [] _PrimitiveType__TemplateableElement /* PrimitiveType */ = {};
+		private static final @NonNull Operation @NonNull [] _PrimitiveType__Type /* PrimitiveType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -9090,14 +9104,14 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Profile__Profile = {};
-		private static final @NonNull Operation @NonNull [] _Profile__Element = {
+		private static final @NonNull Operation @NonNull [] _Profile__Profile /* Profile */ = {};
+		private static final @NonNull Operation @NonNull [] _Profile__Element /* Profile */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Profile__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Profile__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Profile__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Profile__NamedElement /* Profile */ = {};
+		private static final @NonNull Operation @NonNull [] _Profile__Namespace /* Profile */ = {};
+		private static final @NonNull Operation @NonNull [] _Profile__OclAny /* Profile */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9114,7 +9128,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Profile__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Profile__OclElement /* Profile */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9127,14 +9141,14 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Profile__Package = {};
+		private static final @NonNull Operation @NonNull [] _Profile__Package /* Profile */ = {};
 
-		private static final @NonNull Operation @NonNull [] _ProfileApplication__ProfileApplication = {};
-		private static final @NonNull Operation @NonNull [] _ProfileApplication__Element = {
+		private static final @NonNull Operation @NonNull [] _ProfileApplication__ProfileApplication /* ProfileApplication */ = {};
+		private static final @NonNull Operation @NonNull [] _ProfileApplication__Element /* ProfileApplication */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ProfileApplication__OclAny = {
+		private static final @NonNull Operation @NonNull [] _ProfileApplication__OclAny /* ProfileApplication */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9151,7 +9165,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _ProfileApplication__OclElement = {
+		private static final @NonNull Operation @NonNull [] _ProfileApplication__OclElement /* ProfileApplication */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9165,16 +9179,16 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Property__Property = {
+		private static final @NonNull Operation @NonNull [] _Property__Property /* Property */ = {
 			Operations._Property__isAttribute /* isAttribute(Property[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Property__Element = {
+		private static final @NonNull Operation @NonNull [] _Property__Element /* Property */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Property__Feature = {};
-		private static final @NonNull Operation @NonNull [] _Property__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Property__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Property__Feature /* Property */ = {};
+		private static final @NonNull Operation @NonNull [] _Property__NamedElement /* Property */ = {};
+		private static final @NonNull Operation @NonNull [] _Property__OclAny /* Property */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9191,7 +9205,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Property__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Property__OclElement /* Property */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9204,27 +9218,27 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Property__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _Property__TypedElement /* Property */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _PropertyCallExp__PropertyCallExp = {
+		private static final @NonNull Operation @NonNull [] _PropertyCallExp__PropertyCallExp /* PropertyCallExp */ = {
 			Operations._PropertyCallExp__getSpecializedReferredPropertyOwningType /* getSpecializedReferredPropertyOwningType() */,
 			Operations._PropertyCallExp__getSpecializedReferredPropertyType /* getSpecializedReferredPropertyType() */
 		};
-		private static final @NonNull Operation @NonNull [] _PropertyCallExp__CallExp = {};
-		private static final @NonNull Operation @NonNull [] _PropertyCallExp__Element = {
+		private static final @NonNull Operation @NonNull [] _PropertyCallExp__CallExp /* PropertyCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _PropertyCallExp__Element /* PropertyCallExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _PropertyCallExp__FeatureCallExp = {};
-		private static final @NonNull Operation @NonNull [] _PropertyCallExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _PropertyCallExp__NavigationCallExp = {};
-		private static final @NonNull Operation @NonNull [] _PropertyCallExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _PropertyCallExp__FeatureCallExp /* PropertyCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _PropertyCallExp__NamedElement /* PropertyCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _PropertyCallExp__NavigationCallExp /* PropertyCallExp */ = {};
+		private static final @NonNull Operation @NonNull [] _PropertyCallExp__OCLExpression /* PropertyCallExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _PropertyCallExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _PropertyCallExp__OclAny /* PropertyCallExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9241,7 +9255,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _PropertyCallExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _PropertyCallExp__OclElement /* PropertyCallExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9254,20 +9268,20 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _PropertyCallExp__ReferringElement = {
+		private static final @NonNull Operation @NonNull [] _PropertyCallExp__ReferringElement /* PropertyCallExp */ = {
 			Operations._ReferringElement__getReferredElement /* getReferredElement() */
 		};
-		private static final @NonNull Operation @NonNull [] _PropertyCallExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _PropertyCallExp__TypedElement /* PropertyCallExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Pseudostate__Pseudostate = {};
-		private static final @NonNull Operation @NonNull [] _Pseudostate__Element = {
+		private static final @NonNull Operation @NonNull [] _Pseudostate__Pseudostate /* Pseudostate */ = {};
+		private static final @NonNull Operation @NonNull [] _Pseudostate__Element /* Pseudostate */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Pseudostate__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Pseudostate__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Pseudostate__NamedElement /* Pseudostate */ = {};
+		private static final @NonNull Operation @NonNull [] _Pseudostate__OclAny /* Pseudostate */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9284,7 +9298,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Pseudostate__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Pseudostate__OclElement /* Pseudostate */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9297,10 +9311,10 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Pseudostate__Vertex = {};
+		private static final @NonNull Operation @NonNull [] _Pseudostate__Vertex /* Pseudostate */ = {};
 
-		private static final @NonNull Operation @NonNull [] _PseudostateKind__PseudostateKind = {};
-		private static final @NonNull Operation @NonNull [] _PseudostateKind__OclAny = {
+		private static final @NonNull Operation @NonNull [] _PseudostateKind__PseudostateKind /* PseudostateKind */ = {};
+		private static final @NonNull Operation @NonNull [] _PseudostateKind__OclAny /* PseudostateKind */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9317,7 +9331,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _PseudostateKind__OclElement = {
+		private static final @NonNull Operation @NonNull [] _PseudostateKind__OclElement /* PseudostateKind */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9330,24 +9344,24 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _PseudostateKind__OclEnumeration = {};
-		private static final @NonNull Operation @NonNull [] _PseudostateKind__OclType = {
+		private static final @NonNull Operation @NonNull [] _PseudostateKind__OclEnumeration /* PseudostateKind */ = {};
+		private static final @NonNull Operation @NonNull [] _PseudostateKind__OclType /* PseudostateKind */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _RealLiteralExp__RealLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _RealLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _RealLiteralExp__RealLiteralExp /* RealLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _RealLiteralExp__Element /* RealLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _RealLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _RealLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _RealLiteralExp__NumericLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _RealLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _RealLiteralExp__LiteralExp /* RealLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _RealLiteralExp__NamedElement /* RealLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _RealLiteralExp__NumericLiteralExp /* RealLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _RealLiteralExp__OCLExpression /* RealLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _RealLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _RealLiteralExp__OclAny /* RealLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9364,7 +9378,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _RealLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _RealLiteralExp__OclElement /* RealLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9377,15 +9391,15 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _RealLiteralExp__PrimitiveLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _RealLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _RealLiteralExp__PrimitiveLiteralExp /* RealLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _RealLiteralExp__TypedElement /* RealLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _ReferringElement__ReferringElement = {
+		private static final @NonNull Operation @NonNull [] _ReferringElement__ReferringElement /* ReferringElement */ = {
 			Operations._ReferringElement__getReferredElement /* getReferredElement() */
 		};
-		private static final @NonNull Operation @NonNull [] _ReferringElement__OclAny = {
+		private static final @NonNull Operation @NonNull [] _ReferringElement__OclAny /* ReferringElement */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9402,7 +9416,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _ReferringElement__OclElement = {
+		private static final @NonNull Operation @NonNull [] _ReferringElement__OclElement /* ReferringElement */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9416,14 +9430,14 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Region__Region = {};
-		private static final @NonNull Operation @NonNull [] _Region__Element = {
+		private static final @NonNull Operation @NonNull [] _Region__Region /* Region */ = {};
+		private static final @NonNull Operation @NonNull [] _Region__Element /* Region */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Region__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Region__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Region__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Region__NamedElement /* Region */ = {};
+		private static final @NonNull Operation @NonNull [] _Region__Namespace /* Region */ = {};
+		private static final @NonNull Operation @NonNull [] _Region__OclAny /* Region */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9440,7 +9454,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Region__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Region__OclElement /* Region */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9454,13 +9468,13 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _ResultVariable__ResultVariable = {};
-		private static final @NonNull Operation @NonNull [] _ResultVariable__Element = {
+		private static final @NonNull Operation @NonNull [] _ResultVariable__ResultVariable /* ResultVariable */ = {};
+		private static final @NonNull Operation @NonNull [] _ResultVariable__Element /* ResultVariable */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ResultVariable__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _ResultVariable__OclAny = {
+		private static final @NonNull Operation @NonNull [] _ResultVariable__NamedElement /* ResultVariable */ = {};
+		private static final @NonNull Operation @NonNull [] _ResultVariable__OclAny /* ResultVariable */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9477,7 +9491,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _ResultVariable__OclElement = {
+		private static final @NonNull Operation @NonNull [] _ResultVariable__OclElement /* ResultVariable */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9490,25 +9504,25 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _ResultVariable__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _ResultVariable__TypedElement /* ResultVariable */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ResultVariable__Variable = {};
-		private static final @NonNull Operation @NonNull [] _ResultVariable__VariableDeclaration = {};
+		private static final @NonNull Operation @NonNull [] _ResultVariable__Variable /* ResultVariable */ = {};
+		private static final @NonNull Operation @NonNull [] _ResultVariable__VariableDeclaration /* ResultVariable */ = {};
 
-		private static final @NonNull Operation @NonNull [] _SelfType__SelfType = {
+		private static final @NonNull Operation @NonNull [] _SelfType__SelfType /* SelfType */ = {
 			Operations._SelfType__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _SelfType__Class = {
+		private static final @NonNull Operation @NonNull [] _SelfType__Class /* SelfType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _SelfType__Element = {
+		private static final @NonNull Operation @NonNull [] _SelfType__Element /* SelfType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _SelfType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _SelfType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _SelfType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _SelfType__NamedElement /* SelfType */ = {};
+		private static final @NonNull Operation @NonNull [] _SelfType__Namespace /* SelfType */ = {};
+		private static final @NonNull Operation @NonNull [] _SelfType__OclAny /* SelfType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9525,7 +9539,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _SelfType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _SelfType__OclElement /* SelfType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9538,11 +9552,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _SelfType__OclType = {
+		private static final @NonNull Operation @NonNull [] _SelfType__OclType /* SelfType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _SelfType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _SelfType__Type = {
+		private static final @NonNull Operation @NonNull [] _SelfType__TemplateableElement /* SelfType */ = {};
+		private static final @NonNull Operation @NonNull [] _SelfType__Type /* SelfType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -9550,13 +9564,13 @@ public class PivotTables extends AbstractTables
 			Operations._SelfType__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _SendSignalAction__SendSignalAction = {};
-		private static final @NonNull Operation @NonNull [] _SendSignalAction__Element = {
+		private static final @NonNull Operation @NonNull [] _SendSignalAction__SendSignalAction /* SendSignalAction */ = {};
+		private static final @NonNull Operation @NonNull [] _SendSignalAction__Element /* SendSignalAction */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _SendSignalAction__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _SendSignalAction__OclAny = {
+		private static final @NonNull Operation @NonNull [] _SendSignalAction__NamedElement /* SendSignalAction */ = {};
+		private static final @NonNull Operation @NonNull [] _SendSignalAction__OclAny /* SendSignalAction */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9573,7 +9587,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _SendSignalAction__OclElement = {
+		private static final @NonNull Operation @NonNull [] _SendSignalAction__OclElement /* SendSignalAction */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9587,20 +9601,20 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _SequenceType__SequenceType = {};
-		private static final @NonNull Operation @NonNull [] _SequenceType__Class = {
+		private static final @NonNull Operation @NonNull [] _SequenceType__SequenceType /* SequenceType */ = {};
+		private static final @NonNull Operation @NonNull [] _SequenceType__Class /* SequenceType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _SequenceType__CollectionType = {};
-		private static final @NonNull Operation @NonNull [] _SequenceType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _SequenceType__Element = {
+		private static final @NonNull Operation @NonNull [] _SequenceType__CollectionType /* SequenceType */ = {};
+		private static final @NonNull Operation @NonNull [] _SequenceType__DataType /* SequenceType */ = {};
+		private static final @NonNull Operation @NonNull [] _SequenceType__Element /* SequenceType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _SequenceType__IterableType = {};
-		private static final @NonNull Operation @NonNull [] _SequenceType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _SequenceType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _SequenceType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _SequenceType__IterableType /* SequenceType */ = {};
+		private static final @NonNull Operation @NonNull [] _SequenceType__NamedElement /* SequenceType */ = {};
+		private static final @NonNull Operation @NonNull [] _SequenceType__Namespace /* SequenceType */ = {};
+		private static final @NonNull Operation @NonNull [] _SequenceType__OclAny /* SequenceType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9617,7 +9631,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _SequenceType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _SequenceType__OclElement /* SequenceType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9630,11 +9644,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _SequenceType__OclType = {
+		private static final @NonNull Operation @NonNull [] _SequenceType__OclType /* SequenceType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _SequenceType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _SequenceType__Type = {
+		private static final @NonNull Operation @NonNull [] _SequenceType__TemplateableElement /* SequenceType */ = {};
+		private static final @NonNull Operation @NonNull [] _SequenceType__Type /* SequenceType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -9642,20 +9656,20 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _SetType__SetType = {};
-		private static final @NonNull Operation @NonNull [] _SetType__Class = {
+		private static final @NonNull Operation @NonNull [] _SetType__SetType /* SetType */ = {};
+		private static final @NonNull Operation @NonNull [] _SetType__Class /* SetType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _SetType__CollectionType = {};
-		private static final @NonNull Operation @NonNull [] _SetType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _SetType__Element = {
+		private static final @NonNull Operation @NonNull [] _SetType__CollectionType /* SetType */ = {};
+		private static final @NonNull Operation @NonNull [] _SetType__DataType /* SetType */ = {};
+		private static final @NonNull Operation @NonNull [] _SetType__Element /* SetType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _SetType__IterableType = {};
-		private static final @NonNull Operation @NonNull [] _SetType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _SetType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _SetType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _SetType__IterableType /* SetType */ = {};
+		private static final @NonNull Operation @NonNull [] _SetType__NamedElement /* SetType */ = {};
+		private static final @NonNull Operation @NonNull [] _SetType__Namespace /* SetType */ = {};
+		private static final @NonNull Operation @NonNull [] _SetType__OclAny /* SetType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9672,7 +9686,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _SetType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _SetType__OclElement /* SetType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9685,11 +9699,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _SetType__OclType = {
+		private static final @NonNull Operation @NonNull [] _SetType__OclType /* SetType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _SetType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _SetType__Type = {
+		private static final @NonNull Operation @NonNull [] _SetType__TemplateableElement /* SetType */ = {};
+		private static final @NonNull Operation @NonNull [] _SetType__Type /* SetType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -9697,17 +9711,17 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _ShadowExp__ShadowExp = {};
-		private static final @NonNull Operation @NonNull [] _ShadowExp__Element = {
+		private static final @NonNull Operation @NonNull [] _ShadowExp__ShadowExp /* ShadowExp */ = {};
+		private static final @NonNull Operation @NonNull [] _ShadowExp__Element /* ShadowExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ShadowExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _ShadowExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _ShadowExp__NamedElement /* ShadowExp */ = {};
+		private static final @NonNull Operation @NonNull [] _ShadowExp__OCLExpression /* ShadowExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _ShadowExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _ShadowExp__OclAny /* ShadowExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9724,7 +9738,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _ShadowExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _ShadowExp__OclElement /* ShadowExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9737,17 +9751,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _ShadowExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _ShadowExp__TypedElement /* ShadowExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _ShadowPart__ShadowPart = {};
-		private static final @NonNull Operation @NonNull [] _ShadowPart__Element = {
+		private static final @NonNull Operation @NonNull [] _ShadowPart__ShadowPart /* ShadowPart */ = {};
+		private static final @NonNull Operation @NonNull [] _ShadowPart__Element /* ShadowPart */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ShadowPart__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _ShadowPart__OclAny = {
+		private static final @NonNull Operation @NonNull [] _ShadowPart__NamedElement /* ShadowPart */ = {};
+		private static final @NonNull Operation @NonNull [] _ShadowPart__OclAny /* ShadowPart */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9764,7 +9778,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _ShadowPart__OclElement = {
+		private static final @NonNull Operation @NonNull [] _ShadowPart__OclElement /* ShadowPart */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9777,21 +9791,21 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _ShadowPart__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _ShadowPart__TypedElement /* ShadowPart */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Signal__Signal = {};
-		private static final @NonNull Operation @NonNull [] _Signal__Class = {
+		private static final @NonNull Operation @NonNull [] _Signal__Signal /* Signal */ = {};
+		private static final @NonNull Operation @NonNull [] _Signal__Class /* Signal */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _Signal__Element = {
+		private static final @NonNull Operation @NonNull [] _Signal__Element /* Signal */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Signal__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Signal__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Signal__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Signal__NamedElement /* Signal */ = {};
+		private static final @NonNull Operation @NonNull [] _Signal__Namespace /* Signal */ = {};
+		private static final @NonNull Operation @NonNull [] _Signal__OclAny /* Signal */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9808,7 +9822,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Signal__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Signal__OclElement /* Signal */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9821,11 +9835,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Signal__OclType = {
+		private static final @NonNull Operation @NonNull [] _Signal__OclType /* Signal */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Signal__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _Signal__Type = {
+		private static final @NonNull Operation @NonNull [] _Signal__TemplateableElement /* Signal */ = {};
+		private static final @NonNull Operation @NonNull [] _Signal__Type /* Signal */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -9833,12 +9847,12 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Slot__Slot = {};
-		private static final @NonNull Operation @NonNull [] _Slot__Element = {
+		private static final @NonNull Operation @NonNull [] _Slot__Slot /* Slot */ = {};
+		private static final @NonNull Operation @NonNull [] _Slot__Element /* Slot */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Slot__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Slot__OclAny /* Slot */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9855,7 +9869,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Slot__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Slot__OclElement /* Slot */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9869,14 +9883,14 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _State__State = {};
-		private static final @NonNull Operation @NonNull [] _State__Element = {
+		private static final @NonNull Operation @NonNull [] _State__State /* State */ = {};
+		private static final @NonNull Operation @NonNull [] _State__Element /* State */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _State__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _State__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _State__OclAny = {
+		private static final @NonNull Operation @NonNull [] _State__NamedElement /* State */ = {};
+		private static final @NonNull Operation @NonNull [] _State__Namespace /* State */ = {};
+		private static final @NonNull Operation @NonNull [] _State__OclAny /* State */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9893,7 +9907,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _State__OclElement = {
+		private static final @NonNull Operation @NonNull [] _State__OclElement /* State */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9906,20 +9920,20 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _State__OclState = {};
-		private static final @NonNull Operation @NonNull [] _State__Vertex = {};
+		private static final @NonNull Operation @NonNull [] _State__OclState /* State */ = {};
+		private static final @NonNull Operation @NonNull [] _State__Vertex /* State */ = {};
 
-		private static final @NonNull Operation @NonNull [] _StateExp__StateExp = {};
-		private static final @NonNull Operation @NonNull [] _StateExp__Element = {
+		private static final @NonNull Operation @NonNull [] _StateExp__StateExp /* StateExp */ = {};
+		private static final @NonNull Operation @NonNull [] _StateExp__Element /* StateExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _StateExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _StateExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _StateExp__NamedElement /* StateExp */ = {};
+		private static final @NonNull Operation @NonNull [] _StateExp__OCLExpression /* StateExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _StateExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _StateExp__OclAny /* StateExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9936,7 +9950,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _StateExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _StateExp__OclElement /* StateExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9949,22 +9963,22 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _StateExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _StateExp__TypedElement /* StateExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _StateMachine__StateMachine = {};
-		private static final @NonNull Operation @NonNull [] _StateMachine__Behavior = {};
-		private static final @NonNull Operation @NonNull [] _StateMachine__Class = {
+		private static final @NonNull Operation @NonNull [] _StateMachine__StateMachine /* StateMachine */ = {};
+		private static final @NonNull Operation @NonNull [] _StateMachine__Behavior /* StateMachine */ = {};
+		private static final @NonNull Operation @NonNull [] _StateMachine__Class /* StateMachine */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _StateMachine__Element = {
+		private static final @NonNull Operation @NonNull [] _StateMachine__Element /* StateMachine */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _StateMachine__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _StateMachine__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _StateMachine__OclAny = {
+		private static final @NonNull Operation @NonNull [] _StateMachine__NamedElement /* StateMachine */ = {};
+		private static final @NonNull Operation @NonNull [] _StateMachine__Namespace /* StateMachine */ = {};
+		private static final @NonNull Operation @NonNull [] _StateMachine__OclAny /* StateMachine */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -9981,7 +9995,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _StateMachine__OclElement = {
+		private static final @NonNull Operation @NonNull [] _StateMachine__OclElement /* StateMachine */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -9994,11 +10008,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _StateMachine__OclType = {
+		private static final @NonNull Operation @NonNull [] _StateMachine__OclType /* StateMachine */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _StateMachine__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _StateMachine__Type = {
+		private static final @NonNull Operation @NonNull [] _StateMachine__TemplateableElement /* StateMachine */ = {};
+		private static final @NonNull Operation @NonNull [] _StateMachine__Type /* StateMachine */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -10006,19 +10020,19 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Stereotype__Stereotype = {
+		private static final @NonNull Operation @NonNull [] _Stereotype__Stereotype /* Stereotype */ = {
 			Operations._Stereotype__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _Stereotype__Class = {
+		private static final @NonNull Operation @NonNull [] _Stereotype__Class /* Stereotype */ = {
 			Operations._Stereotype__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _Stereotype__Element = {
+		private static final @NonNull Operation @NonNull [] _Stereotype__Element /* Stereotype */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Stereotype__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Stereotype__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Stereotype__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Stereotype__NamedElement /* Stereotype */ = {};
+		private static final @NonNull Operation @NonNull [] _Stereotype__Namespace /* Stereotype */ = {};
+		private static final @NonNull Operation @NonNull [] _Stereotype__OclAny /* Stereotype */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10035,7 +10049,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Stereotype__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Stereotype__OclElement /* Stereotype */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10048,12 +10062,12 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Stereotype__OclStereotype = {};
-		private static final @NonNull Operation @NonNull [] _Stereotype__OclType = {
+		private static final @NonNull Operation @NonNull [] _Stereotype__OclStereotype /* Stereotype */ = {};
+		private static final @NonNull Operation @NonNull [] _Stereotype__OclType /* Stereotype */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Stereotype__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _Stereotype__Type = {
+		private static final @NonNull Operation @NonNull [] _Stereotype__TemplateableElement /* Stereotype */ = {};
+		private static final @NonNull Operation @NonNull [] _Stereotype__Type /* Stereotype */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -10061,12 +10075,12 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _StereotypeExtender__StereotypeExtender = {};
-		private static final @NonNull Operation @NonNull [] _StereotypeExtender__Element = {
+		private static final @NonNull Operation @NonNull [] _StereotypeExtender__StereotypeExtender /* StereotypeExtender */ = {};
+		private static final @NonNull Operation @NonNull [] _StereotypeExtender__Element /* StereotypeExtender */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _StereotypeExtender__OclAny = {
+		private static final @NonNull Operation @NonNull [] _StereotypeExtender__OclAny /* StereotypeExtender */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10083,7 +10097,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _StereotypeExtender__OclElement = {
+		private static final @NonNull Operation @NonNull [] _StereotypeExtender__OclElement /* StereotypeExtender */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10097,18 +10111,18 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _StringLiteralExp__StringLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _StringLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _StringLiteralExp__StringLiteralExp /* StringLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _StringLiteralExp__Element /* StringLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _StringLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _StringLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _StringLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _StringLiteralExp__LiteralExp /* StringLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _StringLiteralExp__NamedElement /* StringLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _StringLiteralExp__OCLExpression /* StringLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _StringLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _StringLiteralExp__OclAny /* StringLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10125,7 +10139,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _StringLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _StringLiteralExp__OclElement /* StringLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10138,17 +10152,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _StringLiteralExp__PrimitiveLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _StringLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _StringLiteralExp__PrimitiveLiteralExp /* StringLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _StringLiteralExp__TypedElement /* StringLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _TemplateArgument__TemplateArgument = {};
-		private static final @NonNull Operation @NonNull [] _TemplateArgument__Element = {
+		private static final @NonNull Operation @NonNull [] _TemplateArgument__TemplateArgument /* TemplateArgument */ = {};
+		private static final @NonNull Operation @NonNull [] _TemplateArgument__Element /* TemplateArgument */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _TemplateArgument__OclAny = {
+		private static final @NonNull Operation @NonNull [] _TemplateArgument__OclAny /* TemplateArgument */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10165,7 +10179,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _TemplateArgument__OclElement = {
+		private static final @NonNull Operation @NonNull [] _TemplateArgument__OclElement /* TemplateArgument */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10179,13 +10193,13 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _TemplateParameter__TemplateParameter = {};
-		private static final @NonNull Operation @NonNull [] _TemplateParameter__Element = {
+		private static final @NonNull Operation @NonNull [] _TemplateParameter__TemplateParameter /* TemplateParameter */ = {};
+		private static final @NonNull Operation @NonNull [] _TemplateParameter__Element /* TemplateParameter */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _TemplateParameter__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _TemplateParameter__OclAny = {
+		private static final @NonNull Operation @NonNull [] _TemplateParameter__NamedElement /* TemplateParameter */ = {};
+		private static final @NonNull Operation @NonNull [] _TemplateParameter__OclAny /* TemplateParameter */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10202,7 +10216,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _TemplateParameter__OclElement = {
+		private static final @NonNull Operation @NonNull [] _TemplateParameter__OclElement /* TemplateParameter */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10215,10 +10229,10 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _TemplateParameter__OclType = {
+		private static final @NonNull Operation @NonNull [] _TemplateParameter__OclType /* TemplateParameter */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _TemplateParameter__Type = {
+		private static final @NonNull Operation @NonNull [] _TemplateParameter__Type /* TemplateParameter */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -10226,12 +10240,12 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _TemplateableElement__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _TemplateableElement__Element = {
+		private static final @NonNull Operation @NonNull [] _TemplateableElement__TemplateableElement /* TemplateableElement */ = {};
+		private static final @NonNull Operation @NonNull [] _TemplateableElement__Element /* TemplateableElement */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _TemplateableElement__OclAny = {
+		private static final @NonNull Operation @NonNull [] _TemplateableElement__OclAny /* TemplateableElement */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10248,7 +10262,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _TemplateableElement__OclElement = {
+		private static final @NonNull Operation @NonNull [] _TemplateableElement__OclElement /* TemplateableElement */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10262,8 +10276,8 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Throwable__Throwable = {};
-		private static final @NonNull Operation @NonNull [] _Throwable__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Throwable__Throwable /* Throwable */ = {};
+		private static final @NonNull Operation @NonNull [] _Throwable__OclAny /* Throwable */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10281,14 +10295,14 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Transition__Transition = {};
-		private static final @NonNull Operation @NonNull [] _Transition__Element = {
+		private static final @NonNull Operation @NonNull [] _Transition__Transition /* Transition */ = {};
+		private static final @NonNull Operation @NonNull [] _Transition__Element /* Transition */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Transition__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Transition__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _Transition__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Transition__NamedElement /* Transition */ = {};
+		private static final @NonNull Operation @NonNull [] _Transition__Namespace /* Transition */ = {};
+		private static final @NonNull Operation @NonNull [] _Transition__OclAny /* Transition */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10305,7 +10319,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Transition__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Transition__OclElement /* Transition */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10319,8 +10333,8 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _TransitionKind__TransitionKind = {};
-		private static final @NonNull Operation @NonNull [] _TransitionKind__OclAny = {
+		private static final @NonNull Operation @NonNull [] _TransitionKind__TransitionKind /* TransitionKind */ = {};
+		private static final @NonNull Operation @NonNull [] _TransitionKind__OclAny /* TransitionKind */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10337,7 +10351,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _TransitionKind__OclElement = {
+		private static final @NonNull Operation @NonNull [] _TransitionKind__OclElement /* TransitionKind */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10350,18 +10364,18 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _TransitionKind__OclEnumeration = {};
-		private static final @NonNull Operation @NonNull [] _TransitionKind__OclType = {
+		private static final @NonNull Operation @NonNull [] _TransitionKind__OclEnumeration /* TransitionKind */ = {};
+		private static final @NonNull Operation @NonNull [] _TransitionKind__OclType /* TransitionKind */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Trigger__Trigger = {};
-		private static final @NonNull Operation @NonNull [] _Trigger__Element = {
+		private static final @NonNull Operation @NonNull [] _Trigger__Trigger /* Trigger */ = {};
+		private static final @NonNull Operation @NonNull [] _Trigger__Element /* Trigger */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Trigger__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Trigger__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Trigger__NamedElement /* Trigger */ = {};
+		private static final @NonNull Operation @NonNull [] _Trigger__OclAny /* Trigger */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10378,7 +10392,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Trigger__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Trigger__OclElement /* Trigger */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10392,18 +10406,18 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__TupleLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__TupleLiteralExp /* TupleLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__Element /* TupleLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__LiteralExp /* TupleLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__NamedElement /* TupleLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__OCLExpression /* TupleLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__OclAny /* TupleLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10420,7 +10434,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__OclElement /* TupleLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10433,17 +10447,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _TupleLiteralExp__TypedElement /* TupleLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__TupleLiteralPart = {};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__Element = {
+		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__TupleLiteralPart /* TupleLiteralPart */ = {};
+		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__Element /* TupleLiteralPart */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__OclAny = {
+		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__NamedElement /* TupleLiteralPart */ = {};
+		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__OclAny /* TupleLiteralPart */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10460,7 +10474,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__OclElement = {
+		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__OclElement /* TupleLiteralPart */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10473,23 +10487,23 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__TypedElement /* TupleLiteralPart */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__VariableDeclaration = {};
+		private static final @NonNull Operation @NonNull [] _TupleLiteralPart__VariableDeclaration /* TupleLiteralPart */ = {};
 
-		private static final @NonNull Operation @NonNull [] _TupleType__TupleType = {};
-		private static final @NonNull Operation @NonNull [] _TupleType__Class = {
+		private static final @NonNull Operation @NonNull [] _TupleType__TupleType /* TupleType */ = {};
+		private static final @NonNull Operation @NonNull [] _TupleType__Class /* TupleType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleType__DataType = {};
-		private static final @NonNull Operation @NonNull [] _TupleType__Element = {
+		private static final @NonNull Operation @NonNull [] _TupleType__DataType /* TupleType */ = {};
+		private static final @NonNull Operation @NonNull [] _TupleType__Element /* TupleType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _TupleType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _TupleType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _TupleType__NamedElement /* TupleType */ = {};
+		private static final @NonNull Operation @NonNull [] _TupleType__Namespace /* TupleType */ = {};
+		private static final @NonNull Operation @NonNull [] _TupleType__OclAny /* TupleType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10506,7 +10520,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _TupleType__OclElement /* TupleType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10519,11 +10533,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleType__OclType = {
+		private static final @NonNull Operation @NonNull [] _TupleType__OclType /* TupleType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _TupleType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _TupleType__Type = {
+		private static final @NonNull Operation @NonNull [] _TupleType__TemplateableElement /* TupleType */ = {};
+		private static final @NonNull Operation @NonNull [] _TupleType__Type /* TupleType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -10531,19 +10545,19 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Type__Type = {
+		private static final @NonNull Operation @NonNull [] _Type__Type /* Type */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
 			Operations._Type__isTemplateParameter /* isTemplateParameter() */,
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Type__Element = {
+		private static final @NonNull Operation @NonNull [] _Type__Element /* Type */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Type__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Type__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Type__NamedElement /* Type */ = {};
+		private static final @NonNull Operation @NonNull [] _Type__OclAny /* Type */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10560,7 +10574,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Type__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Type__OclElement /* Type */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10573,21 +10587,21 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Type__OclType = {
+		private static final @NonNull Operation @NonNull [] _Type__OclType /* Type */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _TypeExp__TypeExp = {};
-		private static final @NonNull Operation @NonNull [] _TypeExp__Element = {
+		private static final @NonNull Operation @NonNull [] _TypeExp__TypeExp /* TypeExp */ = {};
+		private static final @NonNull Operation @NonNull [] _TypeExp__Element /* TypeExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _TypeExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _TypeExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _TypeExp__NamedElement /* TypeExp */ = {};
+		private static final @NonNull Operation @NonNull [] _TypeExp__OCLExpression /* TypeExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _TypeExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _TypeExp__OclAny /* TypeExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10604,7 +10618,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _TypeExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _TypeExp__OclElement /* TypeExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10617,22 +10631,22 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _TypeExp__ReferringElement = {
+		private static final @NonNull Operation @NonNull [] _TypeExp__ReferringElement /* TypeExp */ = {
 			Operations._ReferringElement__getReferredElement /* getReferredElement() */
 		};
-		private static final @NonNull Operation @NonNull [] _TypeExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _TypeExp__TypedElement /* TypeExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _TypedElement__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _TypedElement__TypedElement /* TypedElement */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _TypedElement__Element = {
+		private static final @NonNull Operation @NonNull [] _TypedElement__Element /* TypedElement */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _TypedElement__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _TypedElement__OclAny = {
+		private static final @NonNull Operation @NonNull [] _TypedElement__NamedElement /* TypedElement */ = {};
+		private static final @NonNull Operation @NonNull [] _TypedElement__OclAny /* TypedElement */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10649,7 +10663,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _TypedElement__OclElement = {
+		private static final @NonNull Operation @NonNull [] _TypedElement__OclElement /* TypedElement */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10663,19 +10677,19 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__UnlimitedNaturalLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__Element = {
+		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__UnlimitedNaturalLiteralExp /* UnlimitedNaturalLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__Element /* UnlimitedNaturalLiteralExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__LiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__NumericLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__LiteralExp /* UnlimitedNaturalLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__NamedElement /* UnlimitedNaturalLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__NumericLiteralExp /* UnlimitedNaturalLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__OCLExpression /* UnlimitedNaturalLiteralExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__OclAny /* UnlimitedNaturalLiteralExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -10692,7 +10706,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__OclElement /* UnlimitedNaturalLiteralExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -10705,8 +10719,8 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__PrimitiveLiteralExp = {};
-		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__PrimitiveLiteralExp /* UnlimitedNaturalLiteralExp */ = {};
+		private static final @NonNull Operation @NonNull [] _UnlimitedNaturalLiteralExp__TypedElement /* UnlimitedNaturalLiteralExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
@@ -11836,17 +11850,17 @@ public class PivotTables extends AbstractTables
 			FragmentOperations1.init();
 		}
 
-		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__UnspecifiedValueExp = {};
-		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__Element = {
+		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__UnspecifiedValueExp /* UnspecifiedValueExp */ = {};
+		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__Element /* UnspecifiedValueExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__NamedElement /* UnspecifiedValueExp */ = {};
+		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__OCLExpression /* UnspecifiedValueExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__OclAny /* UnspecifiedValueExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -11863,7 +11877,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__OclElement /* UnspecifiedValueExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -11876,11 +11890,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _UnspecifiedValueExp__TypedElement /* UnspecifiedValueExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _ValueSpecification__ValueSpecification = {
+		private static final @NonNull Operation @NonNull [] _ValueSpecification__ValueSpecification /* ValueSpecification */ = {
 			Operations._ValueSpecification__booleanValue /* booleanValue() */,
 			Operations._ValueSpecification__integerValue /* integerValue() */,
 			Operations._ValueSpecification__isComputable /* isComputable() */,
@@ -11888,12 +11902,12 @@ public class PivotTables extends AbstractTables
 			Operations._ValueSpecification__stringValue /* stringValue() */,
 			Operations._ValueSpecification__unlimitedValue /* unlimitedValue() */
 		};
-		private static final @NonNull Operation @NonNull [] _ValueSpecification__Element = {
+		private static final @NonNull Operation @NonNull [] _ValueSpecification__Element /* ValueSpecification */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _ValueSpecification__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _ValueSpecification__OclAny = {
+		private static final @NonNull Operation @NonNull [] _ValueSpecification__NamedElement /* ValueSpecification */ = {};
+		private static final @NonNull Operation @NonNull [] _ValueSpecification__OclAny /* ValueSpecification */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -11910,7 +11924,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _ValueSpecification__OclElement = {
+		private static final @NonNull Operation @NonNull [] _ValueSpecification__OclElement /* ValueSpecification */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -11923,17 +11937,17 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _ValueSpecification__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _ValueSpecification__TypedElement /* ValueSpecification */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Variable__Variable = {};
-		private static final @NonNull Operation @NonNull [] _Variable__Element = {
+		private static final @NonNull Operation @NonNull [] _Variable__Variable /* Variable */ = {};
+		private static final @NonNull Operation @NonNull [] _Variable__Element /* Variable */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Variable__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Variable__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Variable__NamedElement /* Variable */ = {};
+		private static final @NonNull Operation @NonNull [] _Variable__OclAny /* Variable */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -11950,7 +11964,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Variable__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Variable__OclElement /* Variable */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -11963,18 +11977,18 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _Variable__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _Variable__TypedElement /* Variable */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Variable__VariableDeclaration = {};
+		private static final @NonNull Operation @NonNull [] _Variable__VariableDeclaration /* Variable */ = {};
 
-		private static final @NonNull Operation @NonNull [] _VariableDeclaration__VariableDeclaration = {};
-		private static final @NonNull Operation @NonNull [] _VariableDeclaration__Element = {
+		private static final @NonNull Operation @NonNull [] _VariableDeclaration__VariableDeclaration /* VariableDeclaration */ = {};
+		private static final @NonNull Operation @NonNull [] _VariableDeclaration__Element /* VariableDeclaration */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _VariableDeclaration__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _VariableDeclaration__OclAny = {
+		private static final @NonNull Operation @NonNull [] _VariableDeclaration__NamedElement /* VariableDeclaration */ = {};
+		private static final @NonNull Operation @NonNull [] _VariableDeclaration__OclAny /* VariableDeclaration */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -11991,7 +12005,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _VariableDeclaration__OclElement = {
+		private static final @NonNull Operation @NonNull [] _VariableDeclaration__OclElement /* VariableDeclaration */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -12004,21 +12018,21 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _VariableDeclaration__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _VariableDeclaration__TypedElement /* VariableDeclaration */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _VariableExp__VariableExp = {};
-		private static final @NonNull Operation @NonNull [] _VariableExp__Element = {
+		private static final @NonNull Operation @NonNull [] _VariableExp__VariableExp /* VariableExp */ = {};
+		private static final @NonNull Operation @NonNull [] _VariableExp__Element /* VariableExp */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _VariableExp__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _VariableExp__OCLExpression = {
+		private static final @NonNull Operation @NonNull [] _VariableExp__NamedElement /* VariableExp */ = {};
+		private static final @NonNull Operation @NonNull [] _VariableExp__OCLExpression /* VariableExp */ = {
 			Operations._OCLExpression__isNonNull /* isNonNull() */,
 			Operations._OCLExpression__isNull /* isNull() */
 		};
-		private static final @NonNull Operation @NonNull [] _VariableExp__OclAny = {
+		private static final @NonNull Operation @NonNull [] _VariableExp__OclAny /* VariableExp */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -12035,7 +12049,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _VariableExp__OclElement = {
+		private static final @NonNull Operation @NonNull [] _VariableExp__OclElement /* VariableExp */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -12048,20 +12062,20 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _VariableExp__ReferringElement = {
+		private static final @NonNull Operation @NonNull [] _VariableExp__ReferringElement /* VariableExp */ = {
 			Operations._ReferringElement__getReferredElement /* getReferredElement() */
 		};
-		private static final @NonNull Operation @NonNull [] _VariableExp__TypedElement = {
+		private static final @NonNull Operation @NonNull [] _VariableExp__TypedElement /* VariableExp */ = {
 			Operations._TypedElement__CompatibleBody /* CompatibleBody(ValueSpecification[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Vertex__Vertex = {};
-		private static final @NonNull Operation @NonNull [] _Vertex__Element = {
+		private static final @NonNull Operation @NonNull [] _Vertex__Vertex /* Vertex */ = {};
+		private static final @NonNull Operation @NonNull [] _Vertex__Element /* Vertex */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _Vertex__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _Vertex__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Vertex__NamedElement /* Vertex */ = {};
+		private static final @NonNull Operation @NonNull [] _Vertex__OclAny /* Vertex */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -12078,7 +12092,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Vertex__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Vertex__OclElement /* Vertex */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -12092,8 +12106,8 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _Visitable__Visitable = {};
-		private static final @NonNull Operation @NonNull [] _Visitable__OclAny = {
+		private static final @NonNull Operation @NonNull [] _Visitable__Visitable /* Visitable */ = {};
+		private static final @NonNull Operation @NonNull [] _Visitable__OclAny /* Visitable */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -12110,7 +12124,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _Visitable__OclElement = {
+		private static final @NonNull Operation @NonNull [] _Visitable__OclElement /* Visitable */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -12124,19 +12138,19 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
 
-		private static final @NonNull Operation @NonNull [] _VoidType__VoidType = {
+		private static final @NonNull Operation @NonNull [] _VoidType__VoidType /* VoidType */ = {
 			Operations._VoidType__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _VoidType__Class = {
+		private static final @NonNull Operation @NonNull [] _VoidType__Class /* VoidType */ = {
 			Operations._VoidType__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _VoidType__Element = {
+		private static final @NonNull Operation @NonNull [] _VoidType__Element /* VoidType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _VoidType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _VoidType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _VoidType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _VoidType__NamedElement /* VoidType */ = {};
+		private static final @NonNull Operation @NonNull [] _VoidType__Namespace /* VoidType */ = {};
+		private static final @NonNull Operation @NonNull [] _VoidType__OclAny /* VoidType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -12153,7 +12167,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _VoidType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _VoidType__OclElement /* VoidType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -12166,11 +12180,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _VoidType__OclType = {
+		private static final @NonNull Operation @NonNull [] _VoidType__OclType /* VoidType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _VoidType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _VoidType__Type = {
+		private static final @NonNull Operation @NonNull [] _VoidType__TemplateableElement /* VoidType */ = {};
+		private static final @NonNull Operation @NonNull [] _VoidType__Type /* VoidType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,
@@ -12178,17 +12192,17 @@ public class PivotTables extends AbstractTables
 			Operations._Type__specializeIn /* specializeIn(CallExp[1],Type[1]) */
 		};
 
-		private static final @NonNull Operation @NonNull [] _WildcardType__WildcardType = {};
-		private static final @NonNull Operation @NonNull [] _WildcardType__Class = {
+		private static final @NonNull Operation @NonNull [] _WildcardType__WildcardType /* WildcardType */ = {};
+		private static final @NonNull Operation @NonNull [] _WildcardType__Class /* WildcardType */ = {
 			Operations._Class__allInstances /* allInstances() */
 		};
-		private static final @NonNull Operation @NonNull [] _WildcardType__Element = {
+		private static final @NonNull Operation @NonNull [] _WildcardType__Element /* WildcardType */ = {
 			Operations._Element__allOwnedElements /* allOwnedElements() */,
 			Operations._Element__getValue /* getValue(Type[1],String[1]) */
 		};
-		private static final @NonNull Operation @NonNull [] _WildcardType__NamedElement = {};
-		private static final @NonNull Operation @NonNull [] _WildcardType__Namespace = {};
-		private static final @NonNull Operation @NonNull [] _WildcardType__OclAny = {
+		private static final @NonNull Operation @NonNull [] _WildcardType__NamedElement /* WildcardType */ = {};
+		private static final @NonNull Operation @NonNull [] _WildcardType__Namespace /* WildcardType */ = {};
+		private static final @NonNull Operation @NonNull [] _WildcardType__OclAny /* WildcardType */ = {
 			OCLstdlibTables.Operations._OclAny___ne_ /* _'<>'(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny___eq_ /* _'='(OclSelf[?]) */,
 			OCLstdlibTables.Operations._OclAny__oclAsSet /* oclAsSet() */,
@@ -12205,7 +12219,7 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclAny__oclTypes /* oclTypes() */,
 			OCLstdlibTables.Operations._OclAny__toString /* toString() */
 		};
-		private static final @NonNull Operation @NonNull [] _WildcardType__OclElement = {
+		private static final @NonNull Operation @NonNull [] _WildcardType__OclElement /* WildcardType */ = {
 			OCLstdlibTables.Operations._OclElement__oclAsModelType /* oclAsModelType(TT)(TT[1]) */,
 			OCLstdlibTables.Operations._OclElement__0_oclBase /* oclBase() */,
 			OCLstdlibTables.Operations._OclElement__1_oclBase /* oclBase(OclType[1]) */,
@@ -12218,11 +12232,11 @@ public class PivotTables extends AbstractTables
 			OCLstdlibTables.Operations._OclElement__oclModelType /* oclModelType() */,
 			OCLstdlibTables.Operations._OclElement__oclModelTypes /* oclModelTypes() */
 		};
-		private static final @NonNull Operation @NonNull [] _WildcardType__OclType = {
+		private static final @NonNull Operation @NonNull [] _WildcardType__OclType /* WildcardType */ = {
 			OCLstdlibTables.Operations._OclType__conformsTo /* conformsTo(OclType[?]) */
 		};
-		private static final @NonNull Operation @NonNull [] _WildcardType__TemplateableElement = {};
-		private static final @NonNull Operation @NonNull [] _WildcardType__Type = {
+		private static final @NonNull Operation @NonNull [] _WildcardType__TemplateableElement /* WildcardType */ = {};
+		private static final @NonNull Operation @NonNull [] _WildcardType__Type /* WildcardType */ = {
 			Operations._Type__conformsTo /* conformsTo(Type[?]) */,
 			Operations._Type__flattenedType /* flattenedType() */,
 			Operations._Type__isClass /* isClass() */,

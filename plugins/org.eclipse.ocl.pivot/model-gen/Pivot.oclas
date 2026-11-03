@@ -6,6 +6,11 @@
     xsi:schemaLocation="http://www.eclipse.org/ocl/2015/Pivot java://org.eclipse.ocl.pivot.PivotPackage" xmi:id="AAAAA" externalURI="platform:/resource/org.eclipse.ocl.pivot/model/Pivot.ecore" name="Pivot.ecore" xmiidVersion="1">
   <ownedPackages xmi:id="82dOP" URI="http://www.eclipse.org/ocl/2015/Pivot" name="pivot" nsPrefix="pivot">
     <ownedAnnotations xsi:type="pivot:Annotation" name="http://www.eclipse.org/OCL/ASMetamodel"/>
+    <ownedAnnotations xsi:type="pivot:Annotation" name="http://www.eclipse.org/OCL/Collection">
+      <ownedDetails name="nullFree">
+        <values>true</values>
+      </ownedDetails>
+    </ownedAnnotations>
     <ownedClasses xmi:id="g7Mr0" name="Annotation" superClasses="#0kVqz">
       <ownedProperties xmi:id="XjKgo" isComposite="true" isRequired="true" name="ownedContents" opposite="#5Kk3e" type="#R+Drm"/>
       <ownedProperties xmi:id="V,KBZ" isComposite="true" isRequired="true" name="ownedDetails" opposite="#s7tlS" type="#ehjA2"/>
@@ -108,11 +113,11 @@
       <ownedProperties xmi:id="qB57w" isComposite="true" isRequired="true" name="ownedItem" opposite="#ucQSI" type="#BFtK4"/>
     </ownedClasses>
     <ownedClasses xsi:type="pivot:Enumeration" xmi:id="DMrVx" name="CollectionKind" superClasses="&_0;#+8+by">
-      <ownedLiterals xmi:id="CLrmU" name="Collection"/>
-      <ownedLiterals xmi:id="GxGlF" name="Set" value="1"/>
-      <ownedLiterals xmi:id="Zz9xp" name="OrderedSet" value="2"/>
       <ownedLiterals xmi:id="svClF" name="Bag" value="3"/>
+      <ownedLiterals xmi:id="CLrmU" name="Collection"/>
+      <ownedLiterals xmi:id="Zz9xp" name="OrderedSet" value="2"/>
       <ownedLiterals xmi:id="lPg3Z" name="Sequence" value="4"/>
+      <ownedLiterals xmi:id="GxGlF" name="Set" value="1"/>
     </ownedClasses>
     <ownedClasses xmi:id="dfRul" name="CollectionLiteralExp" superClasses="#fKWWp">
       <ownedInvariants xmi:id="D7hhq" isCallable="true" name="BagKindIsBag">
@@ -969,15 +974,15 @@
     </ownedClasses>
     <ownedClasses xsi:type="pivot:Enumeration" xmi:id="4cZdc" name="PseudostateKind" superClasses="&_0;#+8+by">
       <ownedComments body="PseudostateKind is an Enumeration type that is used to differentiate various kinds of Pseudostates."/>
-      <ownedLiterals xmi:id="paK6z" name="initial"/>
-      <ownedLiterals xmi:id="t1qEW" name="deepHistory" value="1"/>
-      <ownedLiterals xmi:id="FtsOT" name="shallowHistory" value="2"/>
-      <ownedLiterals xmi:id="PyS+," name="join" value="3"/>
-      <ownedLiterals xmi:id="nw19," name="fork" value="4"/>
-      <ownedLiterals xmi:id="5a3mx" name="junction" value="5"/>
       <ownedLiterals xmi:id="G0Kpu" name="choice" value="6"/>
+      <ownedLiterals xmi:id="t1qEW" name="deepHistory" value="1"/>
       <ownedLiterals xmi:id="jOSzJ" name="entryPoint" value="7"/>
       <ownedLiterals xmi:id="35,Tt" name="exitPoint" value="8"/>
+      <ownedLiterals xmi:id="nw19," name="fork" value="4"/>
+      <ownedLiterals xmi:id="paK6z" name="initial"/>
+      <ownedLiterals xmi:id="PyS+," name="join" value="3"/>
+      <ownedLiterals xmi:id="5a3mx" name="junction" value="5"/>
+      <ownedLiterals xmi:id="FtsOT" name="shallowHistory" value="2"/>
       <ownedLiterals xmi:id="G3gI5" name="terminate" value="9"/>
     </ownedClasses>
     <ownedClasses xsi:type="pivot:PrimitiveType" xmi:id="PVdsa" instanceClassName="java.lang.Number" name="Real" superClasses="&_0;#jbMkR">
@@ -1242,14 +1247,14 @@
     </ownedClasses>
     <ownedClasses xsi:type="pivot:Enumeration" xmi:id="64DYn" name="TransitionKind" superClasses="&_0;#+8+by">
       <ownedComments body="TransitionKind is an Enumeration type used to differentiate the various kinds of Transitions."/>
+      <ownedLiterals xmi:id="qYMHd" name="external" value="2">
+        <ownedComments body="Implies that the Transition, if triggered, will exit the composite (source) State."/>
+      </ownedLiterals>
       <ownedLiterals xmi:id="ckyor" name="internal">
         <ownedComments body="Implies that the Transition, if triggered, occurs without exiting or entering the source State (i.e., it does not cause a state change). This means that the entry or exit condition of the source State will not be invoked. An internal Transition can be taken even if the SateMachine is in one or more Regions nested within the associated State."/>
       </ownedLiterals>
       <ownedLiterals xmi:id="KHUyP" name="local" value="1">
         <ownedComments body="Implies that the Transition, if triggered, will not exit the composite (source) State, but it will exit and re-enter any state within the composite State that is in the current state configuration."/>
-      </ownedLiterals>
-      <ownedLiterals xmi:id="qYMHd" name="external" value="2">
-        <ownedComments body="Implies that the Transition, if triggered, will exit the composite (source) State."/>
       </ownedLiterals>
     </ownedClasses>
     <ownedClasses xmi:id="pUvl+" name="Trigger" superClasses="#0kVqz">
@@ -1398,6 +1403,7 @@
     </ownedClasses>
   </ownedPackages>
   <ownedPackages URI="http://www.eclipse.org/ocl/2015/Orphanage" name="$$">
+    <ownedClasses xmi:id="Xt1f+" name="$$"/>
     <ownedClasses xsi:type="pivot:BagType" xmi:id="abElO" generic="pivot:BagType &_0;#yEcHF" name="Bag" superClasses="&_0;#IgEJU #w2smd">
       <ownedTemplateArguments actual="#g7Mr0"/>
     </ownedClasses>
