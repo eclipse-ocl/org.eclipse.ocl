@@ -983,6 +983,13 @@
             </message_arguments>
         </filter>
     </resource>
+    <resource path="emf-gen/org/eclipse/ocl/pivot/oclstdlib/Entry.java" type="org.eclipse.ocl.pivot.oclstdlib.Entry">
+        <filter id="1110441988">
+            <message_arguments>
+                <message_argument value="org.eclipse.ocl.pivot.oclstdlib.Entry"/>
+            </message_arguments>
+        </filter>
+    </resource>
     <resource path="emf-gen/org/eclipse/ocl/pivot/oclstdlib/Entry_r_r.java" type="org.eclipse.ocl.pivot.oclstdlib.Entry_r_r">
         <filter id="1110441988">
             <message_arguments>

@@ -116,95 +116,78 @@ public class OCLstdlibSwitch<@Nullable T1> extends Switch<T1> {
 			case 5: {
 				Object oclComparable = theEObject;
 				T1 result = caseOclComparable(oclComparable);
-				if (result == null) result = caseOclAny(oclComparable);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}
 			case 6: {
 				Object oclElement = theEObject;
 				T1 result = caseOclElement(oclElement);
-				if (result == null) result = caseOclAny(oclElement);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}
 			case 7: {
 				Object oclEnumeration = theEObject;
 				T1 result = caseOclEnumeration(oclEnumeration);
-				if (result == null) result = caseOclAny(oclEnumeration);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}
 			case 8: {
 				Object oclInvalid = theEObject;
 				T1 result = caseOclInvalid(oclInvalid);
-				if (result == null) result = caseOclVoid(oclInvalid);
-				if (result == null) result = caseOclAny(oclInvalid);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}
 			case 9: {
 				Object oclLambda = theEObject;
 				T1 result = caseOclLambda(oclLambda);
-				if (result == null) result = caseOclAny(oclLambda);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}
 			case 10: {
 				Object oclMessage = theEObject;
 				T1 result = caseOclMessage(oclMessage);
-				if (result == null) result = caseOclAny(oclMessage);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}
 			case 11: {
 				Object oclSelf = theEObject;
 				T1 result = caseOclSelf(oclSelf);
-				if (result == null) result = caseOclAny(oclSelf);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}
 			case 12: {
 				Object oclState = theEObject;
 				T1 result = caseOclState(oclState);
-				if (result == null) result = caseOclAny(oclState);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}
 			case 13: {
 				Object oclStereotype = theEObject;
 				T1 result = caseOclStereotype(oclStereotype);
-				if (result == null) result = caseOclType(oclStereotype);
-				if (result == null) result = caseOclElement(oclStereotype);
-				if (result == null) result = caseOclAny(oclStereotype);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}
 			case 14: {
 				Object oclSummable = theEObject;
 				T1 result = caseOclSummable(oclSummable);
-				if (result == null) result = caseOclAny(oclSummable);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}
 			case 15: {
 				Object oclTuple = theEObject;
 				T1 result = caseOclTuple(oclTuple);
-				if (result == null) result = caseOclAny(oclTuple);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}
 			case 16: {
 				Object oclType = theEObject;
 				T1 result = caseOclType(oclType);
-				if (result == null) result = caseOclElement(oclType);
-				if (result == null) result = caseOclAny(oclType);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}
 			case 17: {
 				Object oclVoid = theEObject;
 				T1 result = caseOclVoid(oclVoid);
-				if (result == null) result = caseOclAny(oclVoid);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
 			}

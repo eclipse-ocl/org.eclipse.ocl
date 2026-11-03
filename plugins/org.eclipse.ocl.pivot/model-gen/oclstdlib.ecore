@@ -1146,6 +1146,9 @@
       <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot">
         <details key="class" value="org.eclipse.ocl.pivot.library.collection.CollectionSelectByKindOperation"/>
       </eAnnotations>
+      <eGenericType eClassifier="#//Collection">
+        <eTypeArguments eTypeParameter="#//Collection/selectByKind/TT"/>
+      </eGenericType>
       <eTypeParameters name="TT"/>
       <eParameters name="type" lowerBound="1">
         <eAnnotations source="http://www.eclipse.org/OCL/Parameter">
@@ -1161,6 +1164,9 @@
       <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot">
         <details key="class" value="org.eclipse.ocl.pivot.library.collection.CollectionSelectByTypeOperation"/>
       </eAnnotations>
+      <eGenericType eClassifier="#//Collection">
+        <eTypeArguments eTypeParameter="#//Collection/selectByType/TT"/>
+      </eGenericType>
       <eTypeParameters name="TT"/>
       <eParameters name="type" lowerBound="1">
         <eAnnotations source="http://www.eclipse.org/OCL/Parameter">
@@ -1217,8 +1223,7 @@
       </eParameters>
     </eOperations>
   </eClassifiers>
-  <eClassifiers xsi:type="ecore:EClass" name="Entry" instanceClassName="java.util.Map$Entry"
-      abstract="true" interface="true">
+  <eClassifiers xsi:type="ecore:EClass" name="Entry" instanceClassName="java.util.Map$Entry">
     <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
       <details key="documentation" value="&#xA;An Entry provides a key-value pair suitable for identifying an entry in a Map.&#xA;"/>
     </eAnnotations>

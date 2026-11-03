@@ -78,6 +78,7 @@ public class OCLstdlibFactory extends EFactoryImpl {
 	@Override
 	public EObject create(EClass eClass) {
 		switch (eClass.getClassifierID()) {
+			case 2: return (EObject)createEntry();
 			case 23: return (EObject)createEntry_r_r();
 			default:
 				throw new IllegalArgumentException("The class '" + eClass.getName() + "' is not a valid classifier"); //$NON-NLS-1$ //$NON-NLS-2$
@@ -128,6 +129,16 @@ public class OCLstdlibFactory extends EFactoryImpl {
 			default:
 				throw new IllegalArgumentException("The datatype '" + eDataType.getName() + "' is not a valid classifier"); //$NON-NLS-1$ //$NON-NLS-2$
 		}
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	public <K, V> Map.Entry<K, V> createEntry() {
+		Entry<K, V> entry = new Entry<K, V>();
+		return entry;
 	}
 
 	/**

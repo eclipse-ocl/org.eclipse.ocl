@@ -4984,11 +4984,19 @@ public class OCLstdlibPackage extends EPackageImpl {
 		t1 = addETypeParameter(op, "TT"); //$NON-NLS-1$
 		g1 = createEGenericType(t1);
 		addEParameter(op, g1, "type", 1, 1, IS_UNIQUE, IS_ORDERED); //$NON-NLS-1$
+		g1 = createEGenericType(this.getCollection());
+		g2 = createEGenericType(t1);
+		g1.getETypeArguments().add(g2);
+		initEOperation(op, g1);
 
 		op = initEOperation(getCollection__SelectByType__Object(), null, "selectByType", 1, 1, IS_UNIQUE, IS_ORDERED); //$NON-NLS-1$
 		t1 = addETypeParameter(op, "TT"); //$NON-NLS-1$
 		g1 = createEGenericType(t1);
 		addEParameter(op, g1, "type", 1, 1, IS_UNIQUE, IS_ORDERED); //$NON-NLS-1$
+		g1 = createEGenericType(this.getCollection());
+		g2 = createEGenericType(t1);
+		g1.getETypeArguments().add(g2);
+		initEOperation(op, g1);
 
 		initEOperation(getCollection__Size(), this.getInteger(), "size", 1, 1, IS_UNIQUE, IS_ORDERED); //$NON-NLS-1$
 
@@ -5011,7 +5019,7 @@ public class OCLstdlibPackage extends EPackageImpl {
 		g1 = createEGenericType(collectionEClass_T);
 		initEOperation(op, g1);
 
-		initEClass(entryEClass, Map.Entry.class, "Entry", IS_ABSTRACT, IS_INTERFACE, !IS_GENERATED_INSTANCE_CLASS); //$NON-NLS-1$
+		initEClass(entryEClass, Map.Entry.class, "Entry", !IS_ABSTRACT, !IS_INTERFACE, !IS_GENERATED_INSTANCE_CLASS); //$NON-NLS-1$
 		g1 = createEGenericType(entryEClass_K);
 		initEReference(getEntry_Key(), g1, null, "key", null, 0, 1, Map.Entry.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED); //$NON-NLS-1$
 		g1 = createEGenericType(entryEClass_V);
@@ -9881,10 +9889,10 @@ public class OCLstdlibPackage extends EPackageImpl {
 		public static final EDataType BOOLEAN = eINSTANCE.getBoolean();
 
 		/**
-		 * The meta object literal for the '{@link java.util.Map.Entry <em>Entry</em>}' class.
+		 * The meta object literal for the '{@link org.eclipse.ocl.pivot.oclstdlib.Entry <em>Entry</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see java.util.Map.Entry
+		 * @see org.eclipse.ocl.pivot.oclstdlib.Entry
 		 * @see org.eclipse.ocl.pivot.oclstdlib.OCLstdlibPackage#getEntry()
 		 * @generated
 		 */
