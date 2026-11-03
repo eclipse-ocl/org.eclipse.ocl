@@ -191,8 +191,8 @@ public class SaverStandardLibraryImpl extends PartialStandardLibrary implements 
 				return compareTo;
 			}
 			if ((o1 instanceof MapType) && (o2 instanceof MapType)) {
-				org.eclipse.ocl.pivot.Class ec1 = ((MapType)o1).getEntryClass();
-				org.eclipse.ocl.pivot.Class ec2 = ((MapType)o2).getEntryClass();
+				org.eclipse.ocl.pivot.Class ec1 = ((MapType)o1).getEntryType();
+				org.eclipse.ocl.pivot.Class ec2 = ((MapType)o2).getEntryType();
 				if (ec1 == null) {
 					if (ec2 != null) {
 						return -1;

@@ -653,9 +653,9 @@ public class CompleteStandardLibrary extends ConcreteStandardLibrary
 	 * @since 7.0
 	 */
 	@Override
-	public @NonNull MapType getMapEntryType(org.eclipse.ocl.pivot.@NonNull Class entryClass) {
-		assert !entryClass.eIsProxy();
-		return super.getMapEntryType(entryClass);
+	public @NonNull MapType getMapEntryType(@NonNull EntryType entryType) {
+		assert !entryType.eIsProxy();
+		return super.getMapEntryType(entryType);
 	}
 
 	@Override

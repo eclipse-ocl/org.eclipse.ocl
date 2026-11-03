@@ -79,6 +79,18 @@
             </message_arguments>
         </filter>
     </resource>
+    <resource path="emf-gen/org/eclipse/ocl/pivot/MapType.java" type="org.eclipse.ocl.pivot.MapType">
+        <filter id="1211105284">
+            <message_arguments>
+                <message_argument value="getEntryType()"/>
+            </message_arguments>
+        </filter>
+        <filter id="1211105284">
+            <message_arguments>
+                <message_argument value="setEntryType(EntryType)"/>
+            </message_arguments>
+        </filter>
+    </resource>
     <resource path="emf-gen/org/eclipse/ocl/pivot/NormalizedTemplateParameter.java" type="org.eclipse.ocl.pivot.NormalizedTemplateParameter">
         <filter id="1110441988">
             <message_arguments>
@@ -177,6 +189,11 @@
         <filter id="1211105284">
             <message_arguments>
                 <message_argument value="getLoopExp_FirstOwnedBody()"/>
+            </message_arguments>
+        </filter>
+        <filter id="1211105284">
+            <message_arguments>
+                <message_argument value="getMapType_EntryType()"/>
             </message_arguments>
         </filter>
         <filter id="1211105284">
@@ -318,6 +335,11 @@
         </filter>
         <filter id="1211105284">
             <message_arguments>
+                <message_argument value="MAP_TYPE__ENTRY_TYPE"/>
+            </message_arguments>
+        </filter>
+        <filter id="1211105284">
+            <message_arguments>
                 <message_argument value="NORMALIZED_TEMPLATE_PARAMETER"/>
             </message_arguments>
         </filter>
@@ -391,6 +413,11 @@
         <filter id="1143996420">
             <message_arguments>
                 <message_argument value="BAG_CLSSid_TemplateArgument"/>
+            </message_arguments>
+        </filter>
+        <filter id="1143996420">
+            <message_arguments>
+                <message_argument value="CLSSid_EntryType"/>
             </message_arguments>
         </filter>
         <filter id="1143996420">
@@ -843,6 +870,18 @@
             </message_arguments>
         </filter>
     </resource>
+    <resource path="emf-gen/org/eclipse/ocl/pivot/internal/MapTypeImpl.java" type="org.eclipse.ocl.pivot.internal.MapTypeImpl">
+        <filter id="1143996420">
+            <message_arguments>
+                <message_argument value="basicGetEntryType()"/>
+            </message_arguments>
+        </filter>
+        <filter id="1143996420">
+            <message_arguments>
+                <message_argument value="entryType"/>
+            </message_arguments>
+        </filter>
+    </resource>
     <resource path="emf-gen/org/eclipse/ocl/pivot/internal/NormalizedTemplateParameterImpl.java" type="org.eclipse.ocl.pivot.internal.NormalizedTemplateParameterImpl">
         <filter id="1110441988">
             <message_arguments>
@@ -998,6 +1037,11 @@
         </filter>
     </resource>
     <resource path="emf-gen/org/eclipse/ocl/pivot/oclstdlib/OCLstdlibFactory.java" type="org.eclipse.ocl.pivot.oclstdlib.OCLstdlibFactory">
+        <filter id="1143996420">
+            <message_arguments>
+                <message_argument value="createEntry()"/>
+            </message_arguments>
+        </filter>
         <filter id="1143996420">
             <message_arguments>
                 <message_argument value="createEntry_r_r()"/>
@@ -2465,6 +2509,13 @@
         <filter id="1211105284">
             <message_arguments>
                 <message_argument value="getPartIds()"/>
+            </message_arguments>
+        </filter>
+    </resource>
+    <resource path="src/org/eclipse/ocl/pivot/internal/ids/OclVoidTypeIdImpl.java" type="org.eclipse.ocl.pivot.internal.ids.OclVoidTypeIdImpl">
+        <filter id="1143996420">
+            <message_arguments>
+                <message_argument value="getConstrainingTypeIds()"/>
             </message_arguments>
         </filter>
     </resource>

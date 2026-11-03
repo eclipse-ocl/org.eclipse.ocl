@@ -102,7 +102,6 @@
       <ownedProperties xmi:id=",UeqX" isImplicit="true" isRequired="true" name="CompleteClass" opposite="#tpc+a" type="#q6ECS"/>
       <ownedProperties xmi:id="epBrF" isImplicit="true" isRequired="true" name="DataType" opposite="#0zbos" type="#nrqci"/>
       <ownedProperties xmi:id="1kkgY" isImplicit="true" isRequired="true" name="InstanceSpecification" opposite="#hMuKl" type="#B2y2s"/>
-      <ownedProperties xmi:id="9Vw0e" isImplicit="true" isRequired="true" name="MapType" opposite="#J5GM0" type="#JK5PO"/>
       <ownedProperties xmi:id="Jh7cO" isImplicit="true" isRequired="true" name="TemplateParameter" opposite="#zfRXZ" type="#6yjmF"/>
     </ownedClasses>
     <ownedClasses xmi:id="CKfVx" name="CollectionItem" superClasses="#1s6I1">
@@ -305,7 +304,9 @@
         <ownedComments body="This is an Object to avoid injecting a confusing opposite into EObject "/>
       </ownedProperties>
     </ownedClasses>
-    <ownedClasses xmi:id="9oqa1" name="EntryType" superClasses="#dxgVa"/>
+    <ownedClasses xmi:id="9oqa1" name="EntryType" superClasses="#dxgVa">
+      <ownedProperties xmi:id="LQBZE" isImplicit="true" isRequired="true" name="MapType" opposite="#vjMUO" type="#JK5PO"/>
+    </ownedClasses>
     <ownedClasses xmi:id="Aaj,v" name="EnumLiteralExp" superClasses="#fKWWp">
       <ownedInvariants xmi:id="13IpA" isCallable="true" name="TypeIsEnumerationType">
         <ownedComments body="The type of an enum Literal expression is the type of the referred literal."/>
@@ -627,7 +628,7 @@
       <ownedProperties xmi:id="aqXmL" isImplicit="true" name="MapLiteralExp" opposite="#C1zzW" type="#bTDI1"/>
     </ownedClasses>
     <ownedClasses xmi:id="nozov" name="MapType" superClasses="#dxgVa #9ppvF">
-      <ownedProperties xmi:id="J5GM0" name="entryClass" opposite="#9Vw0e" type="#pDcbe">
+      <ownedProperties xmi:id="vjMUO" name="entryType" opposite="#LQBZE" type="#9oqa1">
         <ownedComments body="A type for an entry that may allow an external syntax serialization as a set-of-entryClass."/>
       </ownedProperties>
     </ownedClasses>

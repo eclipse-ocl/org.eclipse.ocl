@@ -324,7 +324,7 @@ public interface StandardLibrary
 	/**
 	 * @since 7.0
 	 */
-	@NonNull MapType getMapEntryType(org.eclipse.ocl.pivot.@NonNull Class entryClass);
+	@NonNull MapType getMapEntryType(@NonNull EntryType entryType);
 
 	/**
 	 * @since 7.0

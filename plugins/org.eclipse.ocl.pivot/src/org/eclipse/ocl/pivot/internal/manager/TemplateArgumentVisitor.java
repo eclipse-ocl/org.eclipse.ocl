@@ -162,7 +162,7 @@ public /*abstract*/ class TemplateArgumentVisitor extends AbstractExtendingVisit
 		}
 		if (referencedType instanceof MapType) {
 			MapType mapType = (MapType)referencedType;
-			Type entryType = mapType.getEntryClass();
+			Type entryType = mapType.getEntryType();
 			Type keyType = mapType.getKeyType();
 			Type valueType = mapType.getValueType();
 			return (entryType != null) || needsSpecialization(keyType) || needsSpecialization(valueType);

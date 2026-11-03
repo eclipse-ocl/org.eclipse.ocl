@@ -477,8 +477,8 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 	 * @since 7.0
 	 */
 	@Override
-	public @NonNull MapType getMapEntryType(org.eclipse.ocl.pivot.@NonNull Class entryClass) {
-		return getMapTypeManager().getMapEntryType(entryClass);
+	public @NonNull MapType getMapEntryType(@NonNull EntryType entryType) {
+		return getMapTypeManager().getMapEntryType(entryType);
 	}
 
 	/**

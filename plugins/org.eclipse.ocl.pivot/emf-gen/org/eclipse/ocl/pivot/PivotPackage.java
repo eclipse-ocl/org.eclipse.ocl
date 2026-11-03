@@ -2073,15 +2073,15 @@ extends EPackage
 	EClass getMapType();
 
 	/**
-	 * Returns the meta object for the reference '{@link org.eclipse.ocl.pivot.MapType#getEntryClass <em>Entry Class</em>}'.
+	 * Returns the meta object for the reference '{@link org.eclipse.ocl.pivot.MapType#getEntryType <em>Entry Type</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the meta object for the reference '<em>Entry Class</em>'.
-	 * @see org.eclipse.ocl.pivot.MapType#getEntryClass()
+	 * @return the meta object for the reference '<em>Entry Type</em>'.
+	 * @see org.eclipse.ocl.pivot.MapType#getEntryType()
 	 * @see #getMapType()
 	 * @generated
 	 */
-	EReference getMapType_EntryClass();
+	EReference getMapType_EntryType();
 
 	/**
 	 * Returns the meta object for the '{@link org.eclipse.ocl.pivot.LoopExp#validateNoInitializers(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Validate No Initializers</em>}' operation.
@@ -7459,12 +7459,12 @@ extends EPackage
 		EClass MAP_TYPE = eINSTANCE.getMapType();
 
 		/**
-		 * The meta object literal for the '<em><b>Entry Class</b></em>' reference feature.
+		 * The meta object literal for the '<em><b>Entry Type</b></em>' reference feature.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
 		 * @generated
 		 */
-		EReference MAP_TYPE__ENTRY_CLASS = eINSTANCE.getMapType_EntryClass();
+		EReference MAP_TYPE__ENTRY_TYPE = eINSTANCE.getMapType_EntryType();
 
 		/**
 		 * The meta object literal for the '<em><b>Validate No Initializers</b></em>' operation.

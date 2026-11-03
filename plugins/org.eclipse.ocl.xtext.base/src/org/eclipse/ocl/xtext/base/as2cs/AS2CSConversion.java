@@ -635,9 +635,9 @@ public class AS2CSConversion extends AbstractConversion implements PivotConstant
 		T csElement = refreshNamedElement(csClass, csEClass, object);
 		final Type type = object.getType();
 		Type elementType;
-		boolean isEMap = (type instanceof MapType) && (((MapType)type).getEntryClass() != null);
+		boolean isEMap = (type instanceof MapType) && (((MapType)type).getEntryType() != null);
 		if (isEMap) {
-			elementType = ((MapType)type).getEntryClass();
+			elementType = ((MapType)type).getEntryType();
 		}
 		else if ((type instanceof CollectionType) && (((CollectionType)type).getGeneric() != standardLibrary.getCollectionType())) {
 			PivotUtil.debugWellContainedness(type);

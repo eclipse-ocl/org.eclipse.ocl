@@ -40,6 +40,7 @@ import org.eclipse.ocl.pivot.CollectionType;
 import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.DataType;
 import org.eclipse.ocl.pivot.Element;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.NamedElement;
 import org.eclipse.ocl.pivot.Operation;
 import org.eclipse.ocl.pivot.Parameter;
@@ -452,14 +453,14 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 			}
 			else if ((lower == 0) && (upper == -1) && converter.isEntryClass(eClassifier)) {
 				// XXX diagnose ordered / !unique
-				org.eclipse.ocl.pivot.Class entryClass = converter.getCreated(org.eclipse.ocl.pivot.Class.class, eType);
-				assert entryClass != null;
+				EntryType entryType = converter.getCreated(EntryType.class, eType);
+				assert entryType != null;
 				assert eClassifier != null;
 				isRequired = true;
 				for (EStructuralFeature  eStructuralFeature : ((EClass)eClassifier).getEStructuralFeatures()) {
 					doSwitch(eStructuralFeature);
 				}
-				pivotType =  standardLibrary.getMapEntryType(entryClass);
+				pivotType =  standardLibrary.getMapEntryType(entryType);
 			}
 			else {
 				pivotType = converter.getASType(eType);			// May be null for proxy
@@ -497,7 +498,7 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 							if (valueProperty2.getType() == null) {
 								return getOclInvalidProperty();			// Retry later once type defined
 							}
-							pivotType = standardLibrary.getMapEntryType((org.eclipse.ocl.pivot.Class)pivotType);
+							pivotType = standardLibrary.getMapEntryType((EntryType)pivotType);
 						}
 						else {
 							boolean isNullFree = Ecore2AS.isNullFree(eTypedElement);

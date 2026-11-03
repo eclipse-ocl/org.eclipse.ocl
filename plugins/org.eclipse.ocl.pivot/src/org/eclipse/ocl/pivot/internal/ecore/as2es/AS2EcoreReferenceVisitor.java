@@ -502,7 +502,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 		}
 		else if (pivotType instanceof MapType) {
 			MapType mapType = (MapType)pivotType;
-			org.eclipse.ocl.pivot.Class entryClass = mapType.getEntryClass();
+			org.eclipse.ocl.pivot.Class entryClass = mapType.getEntryType();
 			if (entryClass != null) {
 				TypedElement entryTyping = new TypedElementImpl() {};	// XXX temporary rework
 				entryTyping.setType(entryClass);

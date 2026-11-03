@@ -2428,7 +2428,6 @@ public class OCLmetamodel extends ASResourceImpl
 		private final @NonNull Property pr_Class_CompleteClass_partialClasses = createProperty("CompleteClass", _Bag_CompleteClass_F);
 		private final @NonNull Property pr_Class_DataType_behavioralClass = createProperty("DataType", _Bag_DataType_F);
 		private final @NonNull Property pr_Class_InstanceSpecification_classes = createProperty("InstanceSpecification", _Bag_InstanceSpecification_F);
-		private final @NonNull Property pr_Class_MapType_entryClass = createProperty("MapType", _Bag_MapType_F);
 		private final @NonNull Property pr_Class_TemplateParameter_constrainingClasses = createProperty("TemplateParameter", _Bag_TemplateParameter_F);
 		private final @NonNull Property pr_CollectionItem_ownedItem = createProperty(PivotPackage.Literals.COLLECTION_ITEM__OWNED_ITEM, _OCLExpression);
 		private final @NonNull Property pr_CollectionLiteralExp_kind = createProperty(PivotPackage.Literals.COLLECTION_LITERAL_EXP__KIND, _CollectionKind);
@@ -2492,6 +2491,7 @@ public class OCLmetamodel extends ASResourceImpl
 		private final @NonNull Property pr_ElementExtension_isRequired = createProperty(PivotPackage.Literals.ELEMENT_EXTENSION__IS_REQUIRED, _Boolean);
 		private final @NonNull Property pr_ElementExtension_stereotype = createProperty(PivotPackage.Literals.ELEMENT_EXTENSION__STEREOTYPE, _Stereotype);
 		private final @NonNull Property pr_ElementLiteralExp_referredElement = createProperty(PivotPackage.Literals.ELEMENT_LITERAL_EXP__REFERRED_ELEMENT, _EcoreObject);
+		private final @NonNull Property pr_EntryType_MapType_entryType = createProperty("MapType", _Bag_MapType_F);
 		private final @NonNull Property pr_EnumLiteralExp_referredLiteral = createProperty(PivotPackage.Literals.ENUM_LITERAL_EXP__REFERRED_LITERAL, _EnumerationLiteral);
 		private final @NonNull Property pr_Enumeration_ownedLiterals = createProperty(PivotPackage.Literals.ENUMERATION__OWNED_LITERALS, _OrderedSet_EnumerationLiteral_T);
 		private final @NonNull Property pr_EnumerationLiteral_literal = createProperty(PivotPackage.Literals.ENUMERATION_LITERAL__LITERAL, _String);
@@ -2552,7 +2552,7 @@ public class OCLmetamodel extends ASResourceImpl
 		private final @NonNull Property pr_MapLiteralPart_ownedKey = createProperty(PivotPackage.Literals.MAP_LITERAL_PART__OWNED_KEY, _OCLExpression);
 		private final @NonNull Property pr_MapLiteralPart_ownedValue = createProperty(PivotPackage.Literals.MAP_LITERAL_PART__OWNED_VALUE, _OCLExpression);
 		private final @NonNull Property pr_MapLiteralPart_MapLiteralExp_ownedParts = createProperty("MapLiteralExp", _MapLiteralExp);
-		private final @NonNull Property pr_MapType_entryClass = createProperty(PivotPackage.Literals.MAP_TYPE__ENTRY_CLASS, _Class);
+		private final @NonNull Property pr_MapType_entryType = createProperty(PivotPackage.Literals.MAP_TYPE__ENTRY_TYPE, _EntryType);
 		private final @NonNull Property pr_MessageExp_ownedArguments = createProperty(PivotPackage.Literals.MESSAGE_EXP__OWNED_ARGUMENTS, _OrderedSet_OCLExpression_T);
 		private final @NonNull Property pr_MessageExp_ownedCalledOperation = createProperty(PivotPackage.Literals.MESSAGE_EXP__OWNED_CALLED_OPERATION, _CallOperationAction);
 		private final @NonNull Property pr_MessageExp_ownedSentSignal = createProperty(PivotPackage.Literals.MESSAGE_EXP__OWNED_SENT_SIGNAL, _SendSignalAction);
@@ -2938,11 +2938,6 @@ public class OCLmetamodel extends ASResourceImpl
 			property.setIsRequired(true);
 			property.setIsResolveProxies(true);
 			property.setOpposite(pr_InstanceSpecification_classes);
-			ownedProperties.add(property = pr_Class_MapType_entryClass);
-			property.setIsImplicit(true);
-			property.setIsRequired(true);
-			property.setIsResolveProxies(true);
-			property.setOpposite(pr_MapType_entryClass);
 			ownedProperties.add(property = pr_Class_TemplateParameter_constrainingClasses);
 			property.setIsImplicit(true);
 			property.setIsRequired(true);
@@ -3245,6 +3240,13 @@ public class OCLmetamodel extends ASResourceImpl
 			ownedProperties.add(property = pr_ElementLiteralExp_referredElement);
 			property.setIsRequired(true);
 			property.setIsResolveProxies(true);
+
+			ownedProperties = _EntryType.getOwnedProperties();
+			ownedProperties.add(property = pr_EntryType_MapType_entryType);
+			property.setIsImplicit(true);
+			property.setIsRequired(true);
+			property.setIsResolveProxies(true);
+			property.setOpposite(pr_MapType_entryType);
 
 			ownedProperties = _EnumLiteralExp.getOwnedProperties();
 			ownedProperties.add(property = pr_EnumLiteralExp_referredLiteral);
@@ -3556,9 +3558,9 @@ public class OCLmetamodel extends ASResourceImpl
 			property.setOpposite(pr_MapLiteralExp_ownedParts);
 
 			ownedProperties = _MapType.getOwnedProperties();
-			ownedProperties.add(property = pr_MapType_entryClass);
+			ownedProperties.add(property = pr_MapType_entryType);
 			property.setIsResolveProxies(true);
-			property.setOpposite(pr_Class_MapType_entryClass);
+			property.setOpposite(pr_EntryType_MapType_entryType);
 
 			ownedProperties = _MessageExp.getOwnedProperties();
 			ownedProperties.add(property = pr_MessageExp_ownedArguments);
@@ -5009,7 +5011,7 @@ public class OCLmetamodel extends ASResourceImpl
 			installComment(iv_LoopExp_NoNotOrderedCollectionCoIterators, "A not-Ordered Collection must have no co-iterators.");
 			installComment(iv_LoopExp_SourceIsCollection, "Obsolete constraint replaced by SourceIsIterable.");
 			installComment(iv_LoopExp_SourceIsIterable, "The type of the source expression must be a collection or map.");
-			installComment(pr_MapType_entryClass, "A type for an entry that may allow an external syntax serialization as a set-of-entryClass.");
+			installComment(pr_MapType_entryType, "A type for an entry that may allow an external syntax serialization as a set-of-entryClass.");
 			installComment(iv_MessageExp_OneCallOrOneSend, "An OCL message has either a called operation or a sent signal.");
 			installComment(iv_MessageExp_TargetIsNotACollection, "The target of an OCL message cannot be a collection.");
 			installComment(_Model, "A model captures a view of a physical system. It is an abstraction of the physical system, with a certain purpose. This purpose determines what is to be included in the model and what is irrelevant. Thus the model completely describes those aspects of the physical system that are relevant to the purpose of the model, at the appropriate level of detail.");

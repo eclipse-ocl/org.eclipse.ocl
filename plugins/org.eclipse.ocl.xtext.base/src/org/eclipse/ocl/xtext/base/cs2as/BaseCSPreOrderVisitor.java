@@ -17,6 +17,7 @@ import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.ocl.pivot.AnyType;
 import org.eclipse.ocl.pivot.CompleteModel;
 import org.eclipse.ocl.pivot.Element;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.LambdaType;
 import org.eclipse.ocl.pivot.NamedElement;
 import org.eclipse.ocl.pivot.Namespace;
@@ -151,14 +152,14 @@ public class BaseCSPreOrderVisitor extends AbstractExtendingBaseCSVisitor<Contin
 		@Override
 		public BasicContinuation<?> execute() {
 			Type pivotType = csElement.getReferredType();
-			if (pivotType instanceof org.eclipse.ocl.pivot.Class) {
+			if (pivotType instanceof EntryType) {
 				MultiplicityCS csMultiplicity = csElement.getOwnedMultiplicity();
 				if ((csMultiplicity != null) && (csMultiplicity.getLower() == 0) && (csMultiplicity.getUpper() < 0)) {			// 0..*
-					org.eclipse.ocl.pivot.Class entryClass = (org.eclipse.ocl.pivot.Class)pivotType;
-					if (java.util.Map.Entry.class.getName().equals(entryClass.getInstanceClassName())) {
+					EntryType entryType = (EntryType)pivotType;
+					if (java.util.Map.Entry.class.getName().equals(entryType.getInstanceClassName())) {
 						StandardLibrary standardLibrary = context.getStandardLibrary();
-						org.eclipse.ocl.pivot.@NonNull Class mapType = standardLibrary.getMapEntryType(entryClass);
-						List<Property> asProperties = entryClass.getOwnedProperties();
+						org.eclipse.ocl.pivot.@NonNull Class mapType = standardLibrary.getMapEntryType(entryType);
+						List<Property> asProperties = entryType.getOwnedProperties();
 						Property keyProperty = NameUtil.getNameable(asProperties, PivotConstants.ENTRY_KEY_NAME);
 						if (keyProperty == null) {
 							context.addError(csElement, PivotMessages.EntryClassMustMaveA0Property, PivotConstants.ENTRY_KEY_NAME);

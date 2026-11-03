@@ -131,6 +131,7 @@ public class PivotTables extends AbstractTables
 	public static final /*@NonInvalid*/ @NonNull ClassId CLSSid_DynamicType = PivotTables.PACKid_$metamodel$.getClassId("DynamicType", 0);
 	public static final /*@NonInvalid*/ @NonNull ClassId CLSSid_Element = PivotTables.PACKid_$metamodel$.getClassId("Element", 0);
 	public static final /*@NonInvalid*/ @NonNull ClassId CLSSid_ElementExtension = PivotTables.PACKid_$metamodel$.getClassId("ElementExtension", 0);
+	public static final /*@NonInvalid*/ @NonNull ClassId CLSSid_EntryType = PivotTables.PACKid_$metamodel$.getClassId("EntryType", 0);
 	public static final /*@NonInvalid*/ @NonNull ClassId CLSSid_EnumLiteralExp = PivotTables.PACKid_$metamodel$.getClassId("EnumLiteralExp", 0);
 	public static final /*@NonInvalid*/ @NonNull ClassId CLSSid_Enumeration = PivotTables.PACKid_$metamodel$.getClassId("Enumeration", 0);
 	public static final /*@NonInvalid*/ @NonNull ClassId CLSSid_EnumerationLiteral = PivotTables.PACKid_$metamodel$.getClassId("EnumerationLiteral", 0);
@@ -2238,8 +2239,7 @@ public class PivotTables extends AbstractTables
 		public static final @NonNull Property _Class__CompleteClass__partialClasses = LIBRARY.createOppositeProperty(Types._Class, "CompleteClass", MODEL.getCollectionType(OCLstdlibTables.Types._Bag, Types._CompleteClass, false), 12 | IsImplicit | IsRequired | IsResolveProxies);
 		public static final @NonNull Property _Class__DataType__behavioralClass = LIBRARY.createOppositeProperty(Types._Class, "DataType", MODEL.getCollectionType(OCLstdlibTables.Types._Bag, Types._DataType, false), 13 | IsImplicit | IsRequired | IsResolveProxies);
 		public static final @NonNull Property _Class__InstanceSpecification__classes = LIBRARY.createOppositeProperty(Types._Class, "InstanceSpecification", MODEL.getCollectionType(OCLstdlibTables.Types._Bag, Types._InstanceSpecification, false), 14 | IsImplicit | IsRequired | IsResolveProxies);
-		public static final @NonNull Property _Class__MapType__entryClass = LIBRARY.createOppositeProperty(Types._Class, "MapType", MODEL.getCollectionType(OCLstdlibTables.Types._Bag, Types._MapType, false), 15 | IsImplicit | IsRequired | IsResolveProxies);
-		public static final @NonNull Property _Class__TemplateParameter__constrainingClasses = LIBRARY.createOppositeProperty(Types._Class, "TemplateParameter", MODEL.getCollectionType(OCLstdlibTables.Types._Bag, Types._TemplateParameter, false), 16 | IsImplicit | IsRequired | IsResolveProxies);
+		public static final @NonNull Property _Class__TemplateParameter__constrainingClasses = LIBRARY.createOppositeProperty(Types._Class, "TemplateParameter", MODEL.getCollectionType(OCLstdlibTables.Types._Bag, Types._TemplateParameter, false), 15 | IsImplicit | IsRequired | IsResolveProxies);
 
 		public static final @NonNull Property _CollectionItem__ownedItem = LIBRARY.createProperty(Types._CollectionItem, PivotPackage.Literals.COLLECTION_ITEM__OWNED_ITEM, Types._OCLExpression, 0 | IsComposite | IsRequired | IsResolveProxies);
 
@@ -2321,6 +2321,8 @@ public class PivotTables extends AbstractTables
 		public static final @NonNull Property _ElementExtension__stereotype = LIBRARY.createProperty(Types._ElementExtension, PivotPackage.Literals.ELEMENT_EXTENSION__STEREOTYPE, Types._Stereotype, 3 | IsRequired | IsResolveProxies);
 
 		public static final @NonNull Property _ElementLiteralExp__referredElement = LIBRARY.createProperty(Types._ElementLiteralExp, PivotPackage.Literals.ELEMENT_LITERAL_EXP__REFERRED_ELEMENT, Types._EcoreObject, 0 | IsRequired | IsResolveProxies);
+
+		public static final @NonNull Property _EntryType__MapType__entryType = LIBRARY.createOppositeProperty(Types._EntryType, "MapType", MODEL.getCollectionType(OCLstdlibTables.Types._Bag, Types._MapType, false), 0 | IsImplicit | IsRequired | IsResolveProxies);
 
 		public static final @NonNull Property _EnumLiteralExp__referredLiteral = LIBRARY.createProperty(Types._EnumLiteralExp, PivotPackage.Literals.ENUM_LITERAL_EXP__REFERRED_LITERAL, Types._EnumerationLiteral, 0 | IsResolveProxies);
 
@@ -2405,7 +2407,7 @@ public class PivotTables extends AbstractTables
 		public static final @NonNull Property _MapLiteralPart__ownedValue = LIBRARY.createProperty(Types._MapLiteralPart, PivotPackage.Literals.MAP_LITERAL_PART__OWNED_VALUE, Types._OCLExpression, 1 | IsComposite | IsRequired | IsResolveProxies);
 		public static final @NonNull Property _MapLiteralPart__MapLiteralExp__ownedParts = LIBRARY.createOppositeProperty(Types._MapLiteralPart, "MapLiteralExp", Types._MapLiteralExp, 2 | IsImplicit | IsResolveProxies);
 
-		public static final @NonNull Property _MapType__entryClass = LIBRARY.createProperty(Types._MapType, PivotPackage.Literals.MAP_TYPE__ENTRY_CLASS, Types._Class, 0 | IsResolveProxies);
+		public static final @NonNull Property _MapType__entryType = LIBRARY.createProperty(Types._MapType, PivotPackage.Literals.MAP_TYPE__ENTRY_TYPE, Types._EntryType, 0 | IsResolveProxies);
 
 		public static final @NonNull Property _MessageExp__ownedArguments = LIBRARY.createProperty(Types._MessageExp, PivotPackage.Literals.MESSAGE_EXP__OWNED_ARGUMENTS, MODEL.getCollectionType(OCLstdlibTables.Types._OrderedSet, Types._OCLExpression, true), 0 | IsComposite | IsRequired | IsResolveProxies);
 		public static final @NonNull Property _MessageExp__ownedCalledOperation = LIBRARY.createProperty(Types._MessageExp, PivotPackage.Literals.MESSAGE_EXP__OWNED_CALLED_OPERATION, Types._CallOperationAction, 1 | IsComposite | IsResolveProxies);
@@ -2728,7 +2730,6 @@ public class PivotTables extends AbstractTables
 			_Class__CompleteClass__partialClasses.setOpposite(_CompleteClass__partialClasses);
 			_Class__DataType__behavioralClass.setOpposite(_DataType__behavioralClass);
 			_Class__InstanceSpecification__classes.setOpposite(_InstanceSpecification__classes);
-			_Class__MapType__entryClass.setOpposite(_MapType__entryClass);
 			_Class__TemplateParameter__constrainingClasses.setOpposite(_TemplateParameter__constrainingClasses);
 
 			_CollectionItem__ownedItem.setOpposite(_OCLExpression__CollectionItem__ownedItem);
@@ -2807,6 +2808,8 @@ public class PivotTables extends AbstractTables
 			_ElementExtension__stereotype.setOpposite(_Stereotype__ElementExtension__stereotype);
 
 
+			_EntryType__MapType__entryType.setOpposite(_MapType__entryType);
+
 			_EnumLiteralExp__referredLiteral.setOpposite(_EnumerationLiteral__EnumLiteralExp__referredLiteral);
 
 			_Enumeration__ownedLiterals.setOpposite(_EnumerationLiteral__owningEnumeration);
@@ -2883,7 +2886,7 @@ public class PivotTables extends AbstractTables
 			_MapLiteralPart__ownedValue.setOpposite(_OCLExpression__MapLiteralPart__ownedValue);
 			_MapLiteralPart__MapLiteralExp__ownedParts.setOpposite(_MapLiteralExp__ownedParts);
 
-			_MapType__entryClass.setOpposite(_Class__MapType__entryClass);
+			_MapType__entryType.setOpposite(_EntryType__MapType__entryType);
 
 			_MessageExp__ownedArguments.setOpposite(_OCLExpression__MessageExp__ownedArguments);
 			_MessageExp__ownedCalledOperation.setOpposite(_CallOperationAction__MessageExp__ownedCalledOperation);
@@ -13577,7 +13580,7 @@ public class PivotTables extends AbstractTables
 		private static final @NonNull Property @NonNull [] _MapType = {
 			Properties._Element__annotatingComments,
 			Properties._DataType__behavioralClass,
-			Properties._MapType__entryClass,
+			Properties._MapType__entryType,
 			Properties._Class__extenders,
 			Properties._TemplateableElement__generic,
 			Properties._Class__instanceClassName,

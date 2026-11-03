@@ -97,7 +97,7 @@ public class OclVoidTypeIdImpl extends UnscopedId implements OclVoidTypeId
 	}
 
 	/**
-	 * @since 1.18
+	 * @since 7.0
 	 */
 	@Override
 	public @NonNull TemplateParameterId getTemplateParameterId(int index, @NonNull TypeId @NonNull [] constrainingTypeIds) {

@@ -12,6 +12,7 @@ package org.eclipse.ocl.pivot.manager;
 
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.values.MapTypeArguments;
 import org.eclipse.ocl.pivot.values.TemplateArguments;
@@ -39,7 +40,7 @@ public interface MapTypeManager
 	/**
 	 * Return, and if necessary create, the map entry type characterized by the typeArguments and entryClass.
 	 */
-	@NonNull MapType getMapEntryType(org.eclipse.ocl.pivot.@NonNull Class entryClass);
+	@NonNull MapType getMapEntryType(@NonNull EntryType entryType);
 
 	/**
 	 * Return, and if necessary create, the map type characterized by the typeArguments.

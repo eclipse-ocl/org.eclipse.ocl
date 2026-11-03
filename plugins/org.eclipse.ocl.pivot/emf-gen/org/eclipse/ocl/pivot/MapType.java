@@ -21,7 +21,7 @@ import org.eclipse.jdt.annotation.NonNull;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.eclipse.ocl.pivot.MapType#getEntryClass <em>Entry Class</em>}</li>
+ *   <li>{@link org.eclipse.ocl.pivot.MapType#getEntryType <em>Entry Type</em>}</li>
  * </ul>
  *
  * @see org.eclipse.ocl.pivot.PivotPackage#getMapType()
@@ -30,30 +30,28 @@ import org.eclipse.jdt.annotation.NonNull;
 public interface MapType extends KeyValueType, IterableType
 {
 	/**
-	 * Returns the value of the '<em><b>Entry Class</b></em>' reference.
+	 * Returns the value of the '<em><b>Entry Type</b></em>' reference.
 	 * <!-- begin-user-doc -->
-	 * @since 1.7
 	 * <!-- end-user-doc -->
 	 * <!-- begin-model-doc -->
 	 * A type for an entry that may allow an external syntax serialization as a set-of-entryClass.
 	 * <!-- end-model-doc -->
-	 * @return the value of the '<em>Entry Class</em>' reference.
-	 * @see #setEntryClass(org.eclipse.ocl.pivot.Class)
-	 * @see org.eclipse.ocl.pivot.PivotPackage#getMapType_EntryClass()
+	 * @return the value of the '<em>Entry Type</em>' reference.
+	 * @see #setEntryType(EntryType)
+	 * @see org.eclipse.ocl.pivot.PivotPackage#getMapType_EntryType()
 	 * @generated
 	 */
-	org.eclipse.ocl.pivot.Class getEntryClass();
+	EntryType getEntryType();
 
 	/**
-	 * Sets the value of the '{@link org.eclipse.ocl.pivot.MapType#getEntryClass <em>Entry Class</em>}' reference.
+	 * Sets the value of the '{@link org.eclipse.ocl.pivot.MapType#getEntryType <em>Entry Type</em>}' reference.
 	 * <!-- begin-user-doc -->
-	 * @since 1.7
 	 * <!-- end-user-doc -->
-	 * @param value the new value of the '<em>Entry Class</em>' reference.
-	 * @see #getEntryClass()
+	 * @param value the new value of the '<em>Entry Type</em>' reference.
+	 * @see #getEntryType()
 	 * @generated
 	 */
-	void setEntryClass(org.eclipse.ocl.pivot.Class value);
+	void setEntryType(EntryType value);
 
 	/**
 	 * Returns the value of the '<em><b>Keys Are Null Free</b></em>' attribute.

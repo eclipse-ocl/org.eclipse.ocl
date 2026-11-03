@@ -1803,8 +1803,8 @@
         name="ownedValue" lowerBound="1" eType="#T-pivot-OCLExpression" containment="true"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" xmi:id="T-pivot-MapType" name="MapType" eSuperTypes="#T-pivot-KeyValueType #T-pivot-IterableType">
-    <eStructuralFeatures xsi:type="ecore:EReference" xmi:id="F-pivot-MapType-entryClass"
-        name="entryClass" eType="#T-pivot-Class">
+    <eStructuralFeatures xsi:type="ecore:EReference" xmi:id="F-pivot-MapType-entryType"
+        name="entryType" eType="#T-pivot-EntryType">
       <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
         <details key="documentation" value="A type for an entry that may allow an external syntax serialization as a set-of-entryClass."/>
       </eAnnotations>

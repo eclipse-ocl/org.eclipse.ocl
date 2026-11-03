@@ -1035,8 +1035,8 @@ public class PivotUtil implements PivotConstants
 	/**
 	 * @since 7.0
 	 */
-	public static @NonNull MapType createMapEntryType(@NonNull MapType specializedMapType, org.eclipse.ocl.pivot.@NonNull Class entryClass) {
-		assert specializedMapType.getEntryClass() == null;
+	public static @NonNull MapType createMapEntryType(@NonNull MapType specializedMapType, @NonNull EntryType entryClass) {
+		assert specializedMapType.getEntryType() == null;
 		MapType genericMapType = getGenericElement(specializedMapType);
 		assert specializedMapType != genericMapType;
 		Type keyType = getKeyType(specializedMapType);
@@ -1045,7 +1045,7 @@ public class PivotUtil implements PivotConstants
 		boolean valuesAreNullFree = specializedMapType.isValuesAreNullFree();
 
 		MapType mapEntryType = createMapType(genericMapType, keyType, keysAreNullFree, valueType, valuesAreNullFree);
-		mapEntryType.setEntryClass(entryClass);
+		mapEntryType.setEntryType(entryClass);
 	//	mapEntryType.setBehavioralClass(mapType);		// XXX superClasses
 		return mapEntryType;
 	}
@@ -1054,7 +1054,7 @@ public class PivotUtil implements PivotConstants
 	 * @since 7.0
 	 */
 	public static @NonNull MapType createMapType(@NonNull MapType genericMapType, @NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
-		assert genericMapType.getEntryClass() == null;
+		assert genericMapType.getEntryType() == null;
 		assert getGenericElement(genericMapType) == genericMapType;
 		//
 		MapType specializedMapType = PivotFactory.eINSTANCE.createMapType();

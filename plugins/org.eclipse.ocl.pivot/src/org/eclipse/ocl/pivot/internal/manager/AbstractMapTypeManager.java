@@ -16,6 +16,7 @@ import java.util.Map;
 
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.Property;
 import org.eclipse.ocl.pivot.StandardLibrary;
@@ -108,7 +109,7 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 		}
 	}
 
-	protected @NonNull MapType createMapType(@NonNull MapTypeArguments typeArguments, org.eclipse.ocl.pivot.@Nullable Class entryClass) {
+	protected @NonNull MapType createMapType(@NonNull MapTypeArguments typeArguments, org.eclipse.ocl.pivot.@Nullable EntryType entryType) {
 		Type keyType = typeArguments.getKeyType();
 		Type primaryKeyType = standardLibrary.getPrimaryType(keyType);
 		boolean keysAreNullFree = typeArguments.isKeysAreNullFree();
@@ -117,12 +118,12 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 		boolean valuesAreNullFree = typeArguments.isValuesAreNullFree();
 		MapType genericMapType = standardLibrary.getMapType();
 		MapType mapType;
-		if (entryClass == null) {
+		if (entryType == null) {
 			mapType = PivotUtil.createMapType(genericMapType, primaryKeyType, keysAreNullFree, primaryValueType, valuesAreNullFree);
 		}
 		else {
 			MapType specializedMapType = getMapType(typeArguments);
-			mapType = PivotUtil.createMapEntryType(specializedMapType, entryClass);
+			mapType = PivotUtil.createMapEntryType(specializedMapType, entryType);
 		}
 		standardLibrary.resolveSuperClasses(mapType, genericMapType);
 		standardLibrary.addOrphanClass(mapType);
@@ -163,10 +164,10 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 	}
 
 	@Override
-	public @NonNull MapType getMapEntryType(org.eclipse.ocl.pivot.@NonNull Class entryClass) {
-		assert !entryClass.eIsProxy();
+	public @NonNull MapType getMapEntryType(@NonNull EntryType entryType) {
+		assert !entryType.eIsProxy();
 		synchronized (mapTypes) {
-			Iterable<@NonNull Property> ownedProperties = PivotUtil.getOwnedProperties(entryClass);
+			Iterable<@NonNull Property> ownedProperties = PivotUtil.getOwnedProperties(entryType);
 			Property keyProperty = ClassUtil.requireNonNull(NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_KEY_NAME));
 			Property valueProperty = ClassUtil.requireNonNull(NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_VALUE_NAME));
 			Type keyType = PivotUtil.getType(keyProperty);
@@ -184,10 +185,10 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 				entryClass2mapEntryType = new HashMap<>();
 				mapType2entryClass2mapEntryType2.put(mapType, entryClass2mapEntryType);
 			}
-			MapType mapEntryType = entryClass2mapEntryType.get(entryClass);
+			MapType mapEntryType = entryClass2mapEntryType.get(entryType);
 			if (mapEntryType == null) {
-				mapEntryType = createMapType(typeArguments, entryClass);
-				entryClass2mapEntryType.put(entryClass, mapEntryType);
+				mapEntryType = createMapType(typeArguments, entryType);
+				entryClass2mapEntryType.put(entryType, mapEntryType);
 			}
 			return mapEntryType;
 		}

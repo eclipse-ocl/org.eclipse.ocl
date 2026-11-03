@@ -22,6 +22,7 @@ import org.eclipse.ocl.pivot.Comment;
 import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.ElementExtension;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.Operation;
 import org.eclipse.ocl.pivot.PivotPackage;
@@ -43,7 +44,7 @@ import org.eclipse.ocl.pivot.util.Visitor;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link org.eclipse.ocl.pivot.internal.MapTypeImpl#getEntryClass <em>Entry Class</em>}</li>
+ *   <li>{@link org.eclipse.ocl.pivot.internal.MapTypeImpl#getEntryType <em>Entry Type</em>}</li>
  * </ul>
  *
  * @generated
@@ -67,15 +68,14 @@ public class MapTypeImpl extends KeyValueTypeImpl implements MapType
 	 */
 	public static final int MAP_TYPE_OPERATION_COUNT = KeyValueTypeImpl.KEY_VALUE_TYPE_OPERATION_COUNT + 0;
 	/**
-	 * The cached value of the '{@link #getEntryClass() <em>Entry Class</em>}' reference.
+	 * The cached value of the '{@link #getEntryType() <em>Entry Type</em>}' reference.
 	 * <!-- begin-user-doc -->
-	 * @since 1.7
 	 * <!-- end-user-doc -->
-	 * @see #getEntryClass()
+	 * @see #getEntryType()
 	 * @generated
 	 * @ordered
 	 */
-	protected org.eclipse.ocl.pivot.Class entryClass;
+	protected EntryType entryType;
 	/**
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -103,30 +103,29 @@ public class MapTypeImpl extends KeyValueTypeImpl implements MapType
 	 * @generated
 	 */
 	@Override
-	public org.eclipse.ocl.pivot.Class getEntryClass()
+	public EntryType getEntryType()
 	{
-		if (entryClass != null && entryClass.eIsProxy())
+		if (entryType != null && entryType.eIsProxy())
 		{
-			InternalEObject oldEntryClass = (InternalEObject)entryClass;
-			entryClass = (org.eclipse.ocl.pivot.Class)eResolveProxy(oldEntryClass);
-			if (entryClass != oldEntryClass)
+			InternalEObject oldEntryType = (InternalEObject)entryType;
+			entryType = (EntryType)eResolveProxy(oldEntryType);
+			if (entryType != oldEntryType)
 			{
 				if (eNotificationRequired())
-					eNotify(new ENotificationImpl(this, Notification.RESOLVE, 28, oldEntryClass, entryClass));
+					eNotify(new ENotificationImpl(this, Notification.RESOLVE, 28, oldEntryType, entryType));
 			}
 		}
-		return entryClass;
+		return entryType;
 	}
 
 	/**
 	 * <!-- begin-user-doc -->
-	 * @since 1.7
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public org.eclipse.ocl.pivot.Class basicGetEntryClass()
+	public EntryType basicGetEntryType()
 	{
-		return entryClass;
+		return entryType;
 	}
 
 	/**
@@ -135,12 +134,12 @@ public class MapTypeImpl extends KeyValueTypeImpl implements MapType
 	 * @generated
 	 */
 	@Override
-	public void setEntryClass(org.eclipse.ocl.pivot.Class newEntryClass)
+	public void setEntryType(EntryType newEntryType)
 	{
-		org.eclipse.ocl.pivot.Class oldEntryClass = entryClass;
-		entryClass = newEntryClass;
+		EntryType oldEntryType = entryType;
+		entryType = newEntryType;
 		if (eNotificationRequired())
-			eNotify(new ENotificationImpl(this, Notification.SET, 28, oldEntryClass, entryClass));
+			eNotify(new ENotificationImpl(this, Notification.SET, 28, oldEntryType, entryType));
 	}
 
 	/**
@@ -212,8 +211,8 @@ public class MapTypeImpl extends KeyValueTypeImpl implements MapType
 			case 27:
 				return isValuesAreNullFree();
 			case 28:
-				if (resolve) return getEntryClass();
-				return basicGetEntryClass();
+				if (resolve) return getEntryType();
+				return basicGetEntryType();
 		}
 		return eDynamicGet(featureID, resolve, coreType);
 	}
@@ -325,7 +324,7 @@ public class MapTypeImpl extends KeyValueTypeImpl implements MapType
 				setValuesAreNullFree((Boolean)newValue);
 				return;
 			case 28:
-				setEntryClass((org.eclipse.ocl.pivot.Class)newValue);
+				setEntryType((EntryType)newValue);
 				return;
 		}
 		eDynamicSet(featureID, newValue);
@@ -423,7 +422,7 @@ public class MapTypeImpl extends KeyValueTypeImpl implements MapType
 				setValuesAreNullFree(VALUES_ARE_NULL_FREE_EDEFAULT);
 				return;
 			case 28:
-				setEntryClass((org.eclipse.ocl.pivot.Class)null);
+				setEntryType((EntryType)null);
 				return;
 		}
 		eDynamicUnset(featureID);
@@ -496,7 +495,7 @@ public class MapTypeImpl extends KeyValueTypeImpl implements MapType
 			case 27:
 				return isValuesAreNullFree() != VALUES_ARE_NULL_FREE_EDEFAULT;
 			case 28:
-				return entryClass != null;
+				return entryType != null;
 		}
 		return eDynamicIsSet(featureID);
 	}
@@ -528,8 +527,8 @@ public class MapTypeImpl extends KeyValueTypeImpl implements MapType
 		else {
 			TypeId keyTypeId = getKeyType().getTypeId();
 			TypeId valueTypeId = getValueType().getTypeId();
-			if (entryClass != null){
-				TypeId entryTypeId = entryClass.getTypeId();
+			if (entryType != null){
+				TypeId entryTypeId = entryType.getTypeId();
 				return TypeId.MAP.getSpecializedId(entryTypeId, keyTypeId, valueTypeId, isKeysAreNullFree(), isValuesAreNullFree());
 			}
 			else {

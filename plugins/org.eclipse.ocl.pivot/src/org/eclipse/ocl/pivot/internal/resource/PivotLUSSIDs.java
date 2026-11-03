@@ -172,7 +172,7 @@ public class PivotLUSSIDs extends LUSSIDs
 				if (!mapType.isValuesAreNullFree()) {
 					localId += MAP_VALUES_ARE_NULL_FREE_MULTIPLIER;
 				}
-				Type entryClass = mapType.getEntryClass();
+				Type entryClass = mapType.getEntryType();
 				if (entryClass != null) {
 					localId += templateIndexMultiplier * computeReferenceLUSSID(as2id, entryClass, wildcardContext);
 				}
