@@ -786,8 +786,15 @@ public class OCLinEcoreTables extends OCLinEcoreTablesUtils
 				boolean hasAccumulator = (it != null) && (it.getOwnedAccumulator() != null);
 				Precedence precedence = op.getPrecedence();
 				EOperation eOperation = (EOperation)op.getESObject();
-				@NonNull String name = ClassUtil.requireNonNull(eOperation.getName());
-				@NonNull String originalName = ClassUtil.requireNonNull(NameUtil.getOriginalName(eOperation));
+				@NonNull String name;
+				@NonNull String originalName;
+				if (eOperation != null) {
+					name = ClassUtil.requireNonNull(eOperation.getName());
+					originalName = ClassUtil.requireNonNull(NameUtil.getOriginalName(eOperation));
+				}
+				else {
+					originalName = name = ClassUtil.requireNonNull(op.getName());
+				}
 				String literalName = genModelHelper.basicGetQualifiedEcoreLiteralName(eOperation);
 				StringBuilder sFlags = new StringBuilder();
 				sFlags.append(i);
