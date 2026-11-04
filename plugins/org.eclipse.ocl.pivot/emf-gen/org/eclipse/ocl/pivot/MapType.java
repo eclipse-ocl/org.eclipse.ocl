@@ -37,15 +37,9 @@ public interface MapType extends KeyValueType, IterableType
 	 * <!-- begin-model-doc -->
 	 * A type for an entry that may allow an external syntax serialization as a set-of-entryClass.
 	 * <!-- end-model-doc -->
-<<<<<<< ewillink/2442
 	 * @return the value of the '<em>Entry Type</em>' reference.
 	 * @see #setEntryType(EntryType)
 	 * @see org.eclipse.ocl.pivot.PivotPackage#getMapType_EntryType()
-=======
-	 * @return the value of the '<em>Entry Class</em>' reference.
-	 * @see #setEntryType(org.eclipse.ocl.pivot.Class)
-	 * @see org.eclipse.ocl.pivot.PivotPackage#getMapType_EntryClass()
->>>>>>> b1adeed 0+0 Refactor MapType.entryClass to entryType
 	 * @generated
 	 */
 	EntryType getEntryType();
@@ -54,11 +48,7 @@ public interface MapType extends KeyValueType, IterableType
 	 * Sets the value of the '{@link org.eclipse.ocl.pivot.MapType#getEntryType <em>Entry Type</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-<<<<<<< ewillink/2442
 	 * @param value the new value of the '<em>Entry Type</em>' reference.
-=======
-	 * @param value the new value of the '<em>Entry Class</em>' reference.
->>>>>>> b1adeed 0+0 Refactor MapType.entryClass to entryType
 	 * @see #getEntryType()
 	 * @generated
 	 */
