@@ -10,8 +10,6 @@
  *******************************************************************************/
 package	org.eclipse.ocl.pivot.internal.utilities;
 
-import java.util.List;
-
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.EOperation;
 import org.eclipse.emf.ecore.EPackage;
@@ -44,7 +42,6 @@ import org.eclipse.ocl.pivot.SelfType;
 import org.eclipse.ocl.pivot.SequenceType;
 import org.eclipse.ocl.pivot.SetType;
 import org.eclipse.ocl.pivot.StringLiteralExp;
-import org.eclipse.ocl.pivot.TemplateArgument;
 import org.eclipse.ocl.pivot.TemplateParameter;
 import org.eclipse.ocl.pivot.TemplateableElement;
 import org.eclipse.ocl.pivot.Type;
@@ -97,18 +94,6 @@ public abstract class AbstractContents extends PivotUtil
 	}
 
 	/**
-	 * @since 1.4
-	 */
-	@Deprecated
-	protected static void addBinding(@NonNull TemplateableElement specializedType, @NonNull Type actualType) {
-		TemplateableElement genericType = specializedType.getGeneric();
-		assert genericType != null;
-		List<@NonNull TemplateArgument> templateArguments = PivotUtil.getOwnedTemplateArgumentsList(specializedType, true);
-		TemplateArgument templateArgument = createTemplateArgument(actualType, false);
-		templateArguments.add(templateArgument);
-	}
-
-	/**
 	 * @since 1.17
 	 */
 	protected @NonNull BagType createBagType(/*@NonNull*/ EClass eClass, @NonNull TemplateParameter templateParameter) {
@@ -117,14 +102,6 @@ public abstract class AbstractContents extends PivotUtil
 		initTemplateParameters(pivotType, templateParameter);
 		((PivotObjectImpl)pivotType).setESObject(eClass);
 		return pivotType;
-	}
-
-	/**
-	 * @since 1.4
-	 */
-	@Deprecated
-	protected @NonNull BagType createBagType(@NonNull BagType genericType) {
-		return createCollectionType(PivotFactory.eINSTANCE.createBagType(), genericType);
 	}
 
 	/**
@@ -167,14 +144,6 @@ public abstract class AbstractContents extends PivotUtil
 		pivotType.setUpper(upper != null ? StringUtil.createNumberFromString(upper) : Unlimited.INSTANCE);
 		initTemplateParameter(pivotType, templateParameter);
 		return pivotType;
-	}
-
-	/**
-	 * @since 1.4
-	 */
-	@Deprecated
-	protected @NonNull CollectionType createCollectionType(@NonNull CollectionType genericType) {
-		return createCollectionType(PivotFactory.eINSTANCE.createCollectionType(), genericType);
 	}
 
 	/**
@@ -252,17 +221,6 @@ public abstract class AbstractContents extends PivotUtil
 	}
 
 	/**
-	 * @since 1.4
-	 */
-	@Deprecated
-	protected @NonNull MapType createMapType(@NonNull MapType genericType) {
-		MapType specializedType = PivotFactory.eINSTANCE.createMapType();
-		specializedType.setName(genericType.getName());
-		specializedType.setGeneric(genericType);
-		return specializedType;
-	}
-
-	/**
 	 * @since 1.17
 	 */
 	protected @NonNull Model createModel(@NonNull String asURI, @NonNull EPackage ePackage) {
@@ -286,14 +244,6 @@ public abstract class AbstractContents extends PivotUtil
 		initTemplateParameters(pivotType, templateParameter);
 		((PivotObjectImpl)pivotType).setESObject(eClass);
 		return pivotType;
-	}
-
-	/**
-	 * @since 1.4
-	 */
-	@Deprecated
-	protected @NonNull OrderedSetType createOrderedSetType(@NonNull OrderedSetType genericType) {
-		return createCollectionType(PivotFactory.eINSTANCE.createOrderedSetType(), genericType);
 	}
 
 	/**
@@ -332,14 +282,6 @@ public abstract class AbstractContents extends PivotUtil
 	}
 
 	/**
-	 * @since 1.4
-	 */
-	@Deprecated
-	protected @NonNull SequenceType createSequenceType(@NonNull SequenceType genericType) {
-		return createCollectionType(PivotFactory.eINSTANCE.createSequenceType(), genericType);
-	}
-
-	/**
 	 * @since 7.0
 	 */
 	protected @NonNull SequenceType createSequenceType(@NonNull SequenceType genericType, @NonNull Type elementType, boolean isNullFree) {
@@ -355,14 +297,6 @@ public abstract class AbstractContents extends PivotUtil
 		initTemplateParameters(pivotType, templateParameter);
 		((PivotObjectImpl)pivotType).setESObject(eClass);
 		return pivotType;
-	}
-
-	/**
-	 * @since 1.4
-	 */
-	@Deprecated
-	protected @NonNull SetType createSetType(@NonNull SetType genericType) {
-		return createCollectionType(PivotFactory.eINSTANCE.createSetType(), genericType);
 	}
 
 	/**
