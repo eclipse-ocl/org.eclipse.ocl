@@ -595,7 +595,7 @@ public class OCLinEcoreTablesUtils
 			type.getValueType().accept(this);
 			s.append(", ");
 			s.append(Boolean.toString(type.isValuesAreNullFree()));
-			s.append(", null)");
+			s.append(")");
 			return null;
 		}
 

@@ -629,7 +629,7 @@
     </ownedClasses>
     <ownedClasses xmi:id="nozov" name="MapType" superClasses="#dxgVa #9ppvF">
       <ownedProperties xmi:id="vjMUO" name="entryType" opposite="#LQBZE" type="#9oqa1">
-        <ownedComments body="A type for an entry that may allow an external syntax serialization as a set-of-entryClass."/>
+        <ownedComments body="The EntryType of the entries. A null entryType awaits lazy creation of an implicit entry type as an orphan. An explicit entry type has a user package."/>
       </ownedProperties>
     </ownedClasses>
     <ownedClasses xmi:id="HRils" name="MessageExp" superClasses="#BFtK4">

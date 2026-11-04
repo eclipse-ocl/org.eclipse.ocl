@@ -5011,7 +5011,7 @@ public class OCLmetamodel extends ASResourceImpl
 			installComment(iv_LoopExp_NoNotOrderedCollectionCoIterators, "A not-Ordered Collection must have no co-iterators.");
 			installComment(iv_LoopExp_SourceIsCollection, "Obsolete constraint replaced by SourceIsIterable.");
 			installComment(iv_LoopExp_SourceIsIterable, "The type of the source expression must be a collection or map.");
-			installComment(pr_MapType_entryType, "A type for an entry that may allow an external syntax serialization as a set-of-entryClass.");
+			installComment(pr_MapType_entryType, "The EntryType of the entries. A null entryType awaits lazy creation of an implicit entry type as an orphan. An explicit entry type has a user package.");
 			installComment(iv_MessageExp_OneCallOrOneSend, "An OCL message has either a called operation or a sent signal.");
 			installComment(iv_MessageExp_TargetIsNotACollection, "The target of an OCL message cannot be a collection.");
 			installComment(_Model, "A model captures a view of a physical system. It is an abstraction of the physical system, with a certain purpose. This purpose determines what is to be included in the model and what is irrelevant. Thus the model completely describes those aspects of the physical system that are relevant to the purpose of the model, at the appropriate level of detail.");

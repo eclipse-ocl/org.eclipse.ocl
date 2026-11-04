@@ -35,7 +35,7 @@ public interface MapType extends KeyValueType, IterableType
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * <!-- begin-model-doc -->
-	 * A type for an entry that may allow an external syntax serialization as a set-of-entryClass.
+	 * The EntryType of the entries. A null entryType awaits lazy creation of an implicit entry type as an orphan. An explicit entry type has a user package.
 	 * <!-- end-model-doc -->
 	 * @return the value of the '<em>Entry Type</em>' reference.
 	 * @see #setEntryType(EntryType)
