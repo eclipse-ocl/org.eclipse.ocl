@@ -18,13 +18,9 @@ import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.MapType;
-import org.eclipse.ocl.pivot.Property;
 import org.eclipse.ocl.pivot.StandardLibrary;
-import org.eclipse.ocl.pivot.TemplateArgument;
 import org.eclipse.ocl.pivot.Type;
 import org.eclipse.ocl.pivot.manager.MapTypeManager;
-import org.eclipse.ocl.pivot.utilities.NameUtil;
-import org.eclipse.ocl.pivot.utilities.PivotConstants;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.pivot.values.MapTypeArguments;
 import org.eclipse.ocl.pivot.values.TemplateArguments;
@@ -50,6 +46,7 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 	// to work, and failing to GC within the scope of this CompleteClass is not a disaster. May change once CompleteClass goes.
 	//
 	private @NonNull /*WeakHash*/Map<@NonNull MapTypeArguments, @NonNull WeakReference<@Nullable MapType>> mapTypes = new /*Weak*/HashMap<>();		// Keys are not singletons;
+	private @NonNull /*WeakHash*/Map<@NonNull EntryType, @NonNull WeakReference<@Nullable MapType>> mapOfEntryTypes = new /*Weak*/HashMap<>();		// Keys are not singletons;
 
 	protected AbstractMapTypeManager(@NonNull StandardLibrary standardLibrary) {
 		this.standardLibrary = standardLibrary;
@@ -57,6 +54,7 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 
 	@Override
 	public @Nullable MapType basicGetMapType(@NonNull MapTypeArguments typeArguments) {
+	//	assert typeArguments.getEntryType() == null;
 		synchronized (mapTypes) {
 			WeakReference<@Nullable MapType> weakReference = mapTypes.get(typeArguments);
 			if (weakReference != null) {
@@ -70,6 +68,26 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 					weakReference.clear();
 				}
 				mapTypes.remove(typeArguments);
+			}
+			return null;
+		}
+	}
+
+	@Override
+	public @Nullable MapType basicGetMapOfEntryType(@NonNull EntryType entryType) {
+		synchronized (mapOfEntryTypes) {
+			WeakReference<@Nullable MapType> weakReference = mapOfEntryTypes.get(entryType);
+			if (weakReference != null) {
+				MapType specializedType = weakReference.get();
+				if (specializedType != null) {
+					Type keyType = specializedType.getKeyType();
+					Type valueType = specializedType.getValueType();
+					if (isValid(keyType) && isValid(valueType)) {		// If no GC pending
+						return specializedType;
+					}
+					weakReference.clear();
+				}
+				mapOfEntryTypes.remove(entryType);
 			}
 			return null;
 		}
@@ -136,43 +154,20 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 		if ((commonKeyType == rightKeyType) && (commonValueType == rightValueType) && (commonKeysAreNullFree == rightKeysAreNullFree) && (commonValuesAreNullFree == rightValuesAreNullFree)) {
 			return rightMapType;
 		}
-		MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(commonKeyType, commonKeysAreNullFree, commonValueType, commonValuesAreNullFree, null);
+		MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(commonKeyType, commonKeysAreNullFree, commonValueType, commonValuesAreNullFree);
 		return getMapType(typeArguments);
 	}
 
 	@Override
-	public @NonNull MapType getMapType(@NonNull EntryType entryType) {
+	public @NonNull MapType getMapOfEntryType(@NonNull EntryType entryType) {
 		assert !entryType.eIsProxy();
-		@NonNull Type keyType;
-		boolean keysAreNullFree;
-		@NonNull Type valueType;
-		boolean valuesAreNullFree;
-		Iterable<@NonNull Property> ownedProperties = PivotUtil.getOwnedProperties(entryType);
-		Property keyProperty = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_KEY_NAME);
-		if (keyProperty != null) {					// XXX Legacy pre-specialization approach
-			keyType = PivotUtil.getType(keyProperty);
-			keysAreNullFree = keyProperty.isIsRequired();
-		}
-		else {
-			TemplateArgument keyTemplateArgument = entryType.getOwnedTemplateArguments().get(0);
-			keyType = PivotUtil.getActual(keyTemplateArgument);
-			keysAreNullFree = keyTemplateArgument.isActualIsRequired();
-		}
-		Property valueProperty = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_VALUE_NAME);
-		if (valueProperty != null) {					// XXX Legacy pre-specialization approach
-			valueType = PivotUtil.getType(valueProperty);
-			valuesAreNullFree = valueProperty.isIsRequired();
-		}
-		else {
-			TemplateArgument valueTemplateArgument = entryType.getOwnedTemplateArguments().get(1);
-			valueType = PivotUtil.getActual(valueTemplateArgument);
-			valuesAreNullFree = valueTemplateArgument.isActualIsRequired();
-		}
-		MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, entryType);
-		MapType mapType = basicGetMapType(typeArguments);
+		MapType mapType = basicGetMapOfEntryType(entryType);
 		if (mapType == null) {
-			mapType = getMapType(typeArguments);
-			mapType.setEntryType(entryType);
+			MapType genericMapType = standardLibrary.getMapType();
+			mapType = PivotUtil.createMapOfEntryType(genericMapType, entryType);
+			standardLibrary.resolveSuperClasses(mapType, genericMapType);
+			standardLibrary.addOrphanClass(mapType);
+			mapOfEntryTypes.put(entryType, new WeakReference<@Nullable MapType>(mapType));
 		}
 		return mapType;
 	}
@@ -188,12 +183,10 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 			boolean keysAreNullFree = typeArguments.isKeysAreNullFree();
 			Type valueType = typeArguments.getValueType();
 			boolean valuesAreNullFree = typeArguments.isValuesAreNullFree();
-			EntryType entryType = typeArguments.getEntryType();
 			Type primaryKeyType = standardLibrary.getPrimaryType(keyType);
 			Type primaryValueType = standardLibrary.getPrimaryType(valueType);
-			EntryType primaryEntryType = entryType != null ? (EntryType)standardLibrary.getPrimaryType(entryType) : null;
 			MapType genericMapType = standardLibrary.getMapType();
-			mapType = PivotUtil.createMapType(genericMapType, primaryKeyType, keysAreNullFree, primaryValueType, valuesAreNullFree, primaryEntryType);
+			mapType = PivotUtil.createMapType(genericMapType, primaryKeyType, keysAreNullFree, primaryValueType, valuesAreNullFree);
 			standardLibrary.resolveSuperClasses(mapType, genericMapType);
 			standardLibrary.addOrphanClass(mapType);
 			mapTypes.put(typeArguments, new WeakReference<@Nullable MapType>(mapType));
@@ -232,19 +225,17 @@ public abstract class AbstractMapTypeManager implements MapTypeManager
 
 	@Override
 	public void load(@NonNull MapType asMapType) {
-		EntryType entryType = asMapType.getEntryType();
-		Type keyType = PivotUtil.getKeyType(asMapType);
-		Type valueType = PivotUtil.getValueType(asMapType);
-		boolean keysAreNullFree = asMapType.isKeysAreNullFree();
-		boolean valuesAreNullFree = asMapType.isValuesAreNullFree();
-		MapTypeArguments mapTypeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, entryType);
-		WeakReference<@Nullable MapType> ref = mapTypes.get(mapTypeArguments);
-		MapType old = ref != null ? ref.get() : null;
-		if (old == null) {
-			mapTypes.put(mapTypeArguments, new WeakReference<>(asMapType));
+		EntryType asEntryType = asMapType.getEntryType();
+		if (asEntryType != null) {
+			getMapOfEntryType(asEntryType);
 		}
 		else {
-			assert old == asMapType;
+			Type keyType = PivotUtil.getKeyType(asMapType);
+			Type valueType = PivotUtil.getValueType(asMapType);
+			boolean keysAreNullFree = asMapType.isKeysAreNullFree();
+			boolean valuesAreNullFree = asMapType.isValuesAreNullFree();
+			MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
+			getMapType(typeArguments);
 		}
 	}
 }

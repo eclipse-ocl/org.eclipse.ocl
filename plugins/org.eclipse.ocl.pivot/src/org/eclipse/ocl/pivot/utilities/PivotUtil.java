@@ -1035,14 +1035,38 @@ public class PivotUtil implements PivotConstants
 	/**
 	 * @since 7.0
 	 */
-	public static @NonNull MapType createMapType(@NonNull MapType genericMapType, @NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType) {
+	public static @NonNull MapType createMapOfEntryType(@NonNull MapType genericMapType, @NonNull EntryType entryType) {
+		assert genericMapType.getEntryType() == null;
+		assert getGenericElement(genericMapType) == genericMapType;
+		//
+		Type keyType = PivotUtil.getKeyType(entryType);
+		boolean keysAreNullFree = entryType.isKeysAreNullFree();
+		Type valueType = PivotUtil.getValueType(entryType);
+		boolean valuesAreNullFree = entryType.isValuesAreNullFree();
+		//
+		MapType specializedMapType = PivotFactory.eINSTANCE.createMapType();
+		specializedMapType.setName(genericMapType.getName()/*TypeId.MAP_NAME*/);
+		specializedMapType.setGeneric(genericMapType);
+		specializedMapType.setEntryType(entryType);
+		List<@NonNull TemplateArgument> templateArguments = getOwnedTemplateArgumentsList(specializedMapType, true);
+		templateArguments.add(createTemplateArgument(keyType, keysAreNullFree));
+		templateArguments.add(createTemplateArgument(valueType, valuesAreNullFree));
+		assert specializedMapType.getKeyType() == keyType;		// XXX redundant
+		assert specializedMapType.getValueType() == valueType;	// XXX redundant
+		// NB no superClasses
+		return specializedMapType;
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	public static @NonNull MapType createMapType(@NonNull MapType genericMapType, @NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
 		assert genericMapType.getEntryType() == null;
 		assert getGenericElement(genericMapType) == genericMapType;
 		//
 		MapType specializedMapType = PivotFactory.eINSTANCE.createMapType();
 		specializedMapType.setName(genericMapType.getName()/*TypeId.MAP_NAME*/);
 		specializedMapType.setGeneric(genericMapType);
-		specializedMapType.setEntryType(entryType);
 		List<@NonNull TemplateArgument> templateArguments = getOwnedTemplateArgumentsList(specializedMapType, true);
 		templateArguments.add(createTemplateArgument(keyType, keysAreNullFree));
 		templateArguments.add(createTemplateArgument(valueType, valuesAreNullFree));

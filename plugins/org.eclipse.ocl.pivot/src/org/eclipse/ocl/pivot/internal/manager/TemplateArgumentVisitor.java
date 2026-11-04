@@ -501,7 +501,7 @@ public /*abstract*/ class TemplateArgumentVisitor extends AbstractExtendingVisit
 			MapType unspecializedMapType = PivotUtil.getGenericElement(mapType);
 			assert unspecializedMapType == standardLibrary.getMapType();
 			// Ignore the entryClass.
-			MapTypeArguments typeArguments =  standardLibrary.createMapTypeArguments(specializedKeyType, keysAreNullFree, specializedValueType, valuesAreNullFree, null);
+			MapTypeArguments typeArguments =  standardLibrary.createMapTypeArguments(specializedKeyType, keysAreNullFree, specializedValueType, valuesAreNullFree);
 			return standardLibrary.getMapType(typeArguments);
 		}
 		else if (type instanceof PrimitiveType) {

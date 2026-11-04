@@ -461,7 +461,7 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 				for (EStructuralFeature  eStructuralFeature : ((EClass)eClassifier).getEStructuralFeatures()) {
 					doSwitch(eStructuralFeature);
 				}
-				pivotType =  standardLibrary.getMapType(entryType);
+				pivotType =  standardLibrary.getMapOfEntryType(entryType);
 			}
 			else {
 				pivotType = converter.getASType(eType);			// May be null for proxy
@@ -499,7 +499,7 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 							if (valueProperty2.getType() == null) {
 								return getOclInvalidProperty();			// Retry later once type defined
 							}
-							pivotType = standardLibrary.getMapType((EntryType)pivotType);
+							pivotType = standardLibrary.getMapOfEntryType((EntryType)pivotType);
 						}
 						else {
 							boolean isNullFree = Ecore2AS.isNullFree(eTypedElement);
@@ -608,7 +608,7 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 				if ((keyType != null) && (valueType != null)) {
 					boolean keysAreNullFree = keyFeature.isRequired();
 					boolean valuesAreNullFree = valueFeature.isRequired();
-					MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, null);
+					MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
 					return standardLibrary.getMapType(typeArguments);
 				}
 			}

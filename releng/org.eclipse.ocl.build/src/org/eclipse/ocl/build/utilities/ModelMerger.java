@@ -247,18 +247,23 @@ public class ModelMerger extends AbstractProjectComponent
 		}
 
 		@Override
-		protected @NonNull MapType localizeMapType(@NonNull MapType asMapType) {
+		protected @NonNull MapType localizeMapType(@NonNull MapType asMapType) {	// XXX cf SaverStandardLibrary
 			// parent package is localized by the MapTypeManager
 			// attributes are localized here along with the class
+			MapType localMapType;
+			EntryType asEntryType = asMapType.getEntryType();
+			if (asEntryType != null) {
+				localMapType = getMapOfEntryType(asEntryType);
+			}
+			else {
+				Type keyType = localizeElement(PivotUtil.getKeyType(asMapType));
+				Type valueType = localizeElement(PivotUtil.getValueType(asMapType));
+				boolean keysAreNullFree = asMapType.isKeysAreNullFree();
+				boolean valuesAreNullFree = asMapType.isValuesAreNullFree();
+				MapTypeArguments typeArguments = createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
+				localMapType = getMapType(typeArguments);
+			}
 			MapType genericMapType = PivotUtil.getGenericElement(asMapType);
-			Type keyType = localizeElement(PivotUtil.getKeyType(asMapType));
-			Type valueType = localizeElement(PivotUtil.getValueType(asMapType));
-			EntryType entryType = asMapType.getEntryType();
-			EntryType localEntryType = entryType != null ? localizeElement(entryType) : null;
-			boolean keysAreNullFree = asMapType.isKeysAreNullFree();
-			boolean valuesAreNullFree = asMapType.isValuesAreNullFree();
-			MapTypeArguments typeArguments = createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, localEntryType);
-			MapType localMapType = getMapType(typeArguments);
 			checkSuperClasses(localMapType, genericMapType);
 			assert localMapType.eContainer() != null;
 			putLocal(asMapType, localMapType);

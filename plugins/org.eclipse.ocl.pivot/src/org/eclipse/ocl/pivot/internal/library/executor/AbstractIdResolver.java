@@ -815,7 +815,7 @@ public abstract class AbstractIdResolver implements IdResolver
 			}
 			boolean keysAreNullFree = keys.excludes(null);
 			boolean valuesAreNullFree = values.excludes(null);
-			MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, null);
+			MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
 			return standardLibrary.getMapType(typeArguments);
 		}
 		return getStaticClassOf(value);
@@ -1483,7 +1483,7 @@ public abstract class AbstractIdResolver implements IdResolver
 			TypeId valueTypeId = id.getValueTypeId();
 			Type keyType = getType(keyTypeId);
 			Type valueType = getType(valueTypeId);
-			MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, id.isKeysAreNullFree(), valueType, id.isValuesAreNullFree(), null);
+			MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, id.isKeysAreNullFree(), valueType, id.isValuesAreNullFree());
 			return standardLibrary.getMapType(typeArguments);
 		}
 	}

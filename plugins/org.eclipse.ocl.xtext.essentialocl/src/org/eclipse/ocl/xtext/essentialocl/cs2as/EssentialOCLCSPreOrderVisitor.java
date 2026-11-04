@@ -170,7 +170,7 @@ public class EssentialOCLCSPreOrderVisitor extends AbstractEssentialOCLCSPreOrde
 						type = standardLibrary.getOclInvalidType();
 					}
 					else {
-						MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree != Boolean.FALSE, valueType, valuesAreNullFree != Boolean.FALSE, null);
+						MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree != Boolean.FALSE, valueType, valuesAreNullFree != Boolean.FALSE);
 						type = standardLibrary.getMapType(typeArguments);
 					}
 				}

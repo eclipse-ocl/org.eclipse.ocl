@@ -2318,7 +2318,7 @@ public class EssentialOCLCSLeft2RightVisitor extends AbstractEssentialOCLCSLeft2
 				type = standardLibrary.getOclInvalidType();
 			}
 			else {
-				MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree != Boolean.FALSE, valueType, valuesAreNullFree != Boolean.FALSE, null);
+				MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree != Boolean.FALSE, valueType, valuesAreNullFree != Boolean.FALSE);
 				type = standardLibrary.getMapType(typeArguments);
 			}
 			helper.setType(expression, type, true, null);

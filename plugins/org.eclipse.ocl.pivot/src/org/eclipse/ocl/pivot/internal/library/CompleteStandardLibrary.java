@@ -1231,7 +1231,7 @@ public class CompleteStandardLibrary extends ConcreteStandardLibrary
 						Type keyArgument = superSpecializedTemplateArguments.get(0).getActual();
 						Type valueArgument = superSpecializedTemplateArguments.get(1).getActual();
 						if ((keyArgument != null) && (valueArgument != null)) {
-							MapTypeArguments typeArguments = createMapTypeArguments(keyArgument, specializedMap.isKeysAreNullFree(), valueArgument, specializedMap.isValuesAreNullFree(), null);
+							MapTypeArguments typeArguments = createMapTypeArguments(keyArgument, specializedMap.isKeysAreNullFree(), valueArgument, specializedMap.isValuesAreNullFree());
 							org.eclipse.ocl.pivot.Class specializedSuperClass = getMapType(typeArguments);
 							specializedClass.getSuperClasses().add(specializedSuperClass);
 						}

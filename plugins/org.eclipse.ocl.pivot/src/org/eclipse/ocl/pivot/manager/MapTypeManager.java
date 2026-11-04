@@ -24,6 +24,8 @@ import org.eclipse.ocl.pivot.values.TemplateArguments;
  */
 public interface MapTypeManager
 {
+	@Nullable MapType basicGetMapOfEntryType(@NonNull EntryType entryType);
+
 	/**
 	 * Return the map type characterized by the typeArguments if it exists else null.
 	 */
@@ -40,7 +42,7 @@ public interface MapTypeManager
 	/**
 	 * Return, and if necessary create, the map entry type characterized by the entryType.
 	 */
-	@NonNull MapType getMapType(@NonNull EntryType entryType);
+	@NonNull MapType getMapOfEntryType(@NonNull EntryType entryType);
 
 	/**
 	 * Return, and if necessary create, the map type characterized by the typeArguments.

@@ -159,7 +159,7 @@ public class BaseCSPreOrderVisitor extends AbstractExtendingBaseCSVisitor<Contin
 					EntryType entryType = (EntryType)pivotType;
 					if (java.util.Map.Entry.class.getName().equals(entryType.getInstanceClassName())) {
 						StandardLibrary standardLibrary = context.getStandardLibrary();
-						@NonNull MapType mapType = standardLibrary.getMapType(entryType);
+						@NonNull MapType mapType = standardLibrary.getMapOfEntryType(entryType);
 						List<Property> asProperties = entryType.getOwnedProperties();
 						Property keyProperty = NameUtil.getNameable(asProperties, PivotConstants.ENTRY_KEY_NAME);
 						if (keyProperty == null) {

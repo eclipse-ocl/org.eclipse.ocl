@@ -455,9 +455,9 @@ public class OCLstdlib extends ASResourceImpl
 		private final @NonNull EntryType _Entry_Entry_K_Entry_V = createEntryType(OCLstdlibPackage.Literals.ENTRY, tp_Entry_K, tp_Entry_V);
 
 		private final @NonNull MapType _Map_Map_K_Map_V = createMapType(OCLstdlibPackage.Literals.MAP, tp_Map_K, tp_Map_V);
-		private final @NonNull MapType _Map_$$0_T_$$1_T = createMapType(_Map_Map_K_Map_V, $$0, true, $$1, true, null);
-		private final @NonNull MapType _Map_$$0_T_$$2_T = createMapType(_Map_Map_K_Map_V, $$0, true, $$2, true, null);
-		private final @NonNull MapType _Map_$$2_T_$$3_T = createMapType(_Map_Map_K_Map_V, $$2, true, $$3, true, null);
+		private final @NonNull MapType _Map_$$0_T_$$1_T = createMapType(_Map_Map_K_Map_V, $$0, true, $$1, true);
+		private final @NonNull MapType _Map_$$0_T_$$2_T = createMapType(_Map_Map_K_Map_V, $$0, true, $$2, true);
+		private final @NonNull MapType _Map_$$2_T_$$3_T = createMapType(_Map_Map_K_Map_V, $$2, true, $$3, true);
 
 		private final @NonNull BagType _Bag_Bag_T = createBagType(OCLstdlibPackage.Literals.BAG, tp_Bag_T);
 		private final @NonNull CollectionType _Collection_Collection_T = createCollectionType(OCLstdlibPackage.Literals.COLLECTION, tp_Collection_T);

@@ -195,11 +195,10 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 	protected abstract @NonNull LambdaTypeManager createLambdaTypeManager();
 
 	@Override
-	public @NonNull MapTypeArguments createMapTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType) {
+	public @NonNull MapTypeArguments createMapTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
 		Type primaryKeyType = getPrimaryType(keyType);
 		Type primaryValueType = getPrimaryType(valueType);
-		EntryType primaryEntryType = entryType != null ? (EntryType)getPrimaryType(entryType) : null;
-		return new MapTypeArguments(this, primaryKeyType, keysAreNullFree, primaryValueType, valuesAreNullFree, primaryEntryType);
+		return new MapTypeArguments(this, primaryKeyType, keysAreNullFree, primaryValueType, valuesAreNullFree);
 	}
 
 	/**
@@ -493,8 +492,8 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 	 * @since 7.0
 	 */
 	@Override
-	public @NonNull MapType getMapType(@NonNull EntryType entryType) {
-		return getMapTypeManager().getMapType(entryType);
+	public @NonNull MapType getMapOfEntryType(@NonNull EntryType entryType) {
+		return getMapTypeManager().getMapOfEntryType(entryType);
 	}
 
 	/**
@@ -606,7 +605,7 @@ public abstract class ConcreteStandardLibrary extends AbstractStandardLibrary
 			MapType mapType = (MapType)type;
 			Type keyType = getSpecializedType(ClassUtil.requireNonNull(mapType.getKeyType()), substitutions);
 			Type valueType = getSpecializedType(ClassUtil.requireNonNull(mapType.getValueType()), substitutions);
-			MapTypeArguments mapTypeArguments = createMapTypeArguments(keyType, mapType.isKeysAreNullFree(), valueType, mapType.isValuesAreNullFree(), null);
+			MapTypeArguments mapTypeArguments = createMapTypeArguments(keyType, mapType.isKeysAreNullFree(), valueType, mapType.isValuesAreNullFree());
 			return getMapType(mapTypeArguments);
 		}
 		else if (type instanceof TupleType) {

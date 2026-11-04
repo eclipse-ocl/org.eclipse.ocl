@@ -140,7 +140,7 @@ public interface StandardLibrary
 	/**
 	 * @since 7.0
 	 */
-	@NonNull MapTypeArguments createMapTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType);
+	@NonNull MapTypeArguments createMapTypeArguments(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree);
 
 	/**
 	 * Obtains the generic instance of the BagType metatype, named
@@ -328,6 +328,11 @@ public interface StandardLibrary
 			@Nullable TemplateArguments bindings);
 
 	/**
+	 * @since 7.0
+	 */
+	@NonNull MapType getMapOfEntryType(@NonNull EntryType entryType);
+
+	/**
 	 * Return the generic MapType.
 	 *
 	 * @since 7.0
@@ -335,23 +340,11 @@ public interface StandardLibrary
 	@NonNull MapType getMapType();
 
 	/**
-	 * Return and if necessary create the MapType for entryType.
-	 *
-	 * @since 7.0
-	 */
-//	@NonNull MapType getMapType(@NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType);
-
-	/**
 	 * Return and if necessary create the MapType for typeArguments.
 	 *
 	 * @since 7.0
 	 */
 	@NonNull MapType getMapType(@NonNull MapTypeArguments typeArguments);
-
-	/**
-	 * @since 7.0
-	 */
-	@NonNull MapType getMapType(@NonNull EntryType entryType);
 
 	/**
 	 * @since 7.0

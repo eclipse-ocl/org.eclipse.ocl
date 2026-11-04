@@ -39,6 +39,7 @@ import org.eclipse.ocl.pivot.flat.FlatFragment;
 import org.eclipse.ocl.pivot.ids.TypeId;
 import org.eclipse.ocl.pivot.internal.library.PartialStandardLibrary;
 import org.eclipse.ocl.pivot.internal.plugin.CompletePackageIdRegistryReader;
+import org.eclipse.ocl.pivot.internal.resource.BuiltInASResourceFactory;
 import org.eclipse.ocl.pivot.types.TemplateParameters;
 import org.eclipse.ocl.pivot.utilities.AbstractTables;
 
@@ -497,7 +498,7 @@ public class OCLstdlibTables extends AbstractTables
 		public static final @NonNull ParameterDescriptor __Lambda_self_$$2_F_i_$$0_F_result_$$2_F_F = new ParameterDescriptor(MODEL.getLambdaType(_self_$$2_F, _i_$$0_F, _result_$$2_F), false, false);
 		public static final @NonNull ParameterDescriptor __Lambda_self_$$2_F_i_$$0_F_result_$$3_F_F = new ParameterDescriptor(MODEL.getLambdaType(_self_$$2_F, _i_$$0_F, _result_$$3_F), false, false);
 		public static final @NonNull ParameterDescriptor __Lambda_self_$$2_F_i_$$0_F_result_Boolean_F_F = new ParameterDescriptor(MODEL.getLambdaType(_self_$$2_F, _i_$$0_F, _result_Boolean_F), false, false);
-		public static final @NonNull ParameterDescriptor __Map__$$2_$$3___F = new ParameterDescriptor(MODEL.getMapType(Types._Map, TypeParameters.$$2, true, TypeParameters.$$3, true, null), false, false);
+		public static final @NonNull ParameterDescriptor __Map__$$2_$$3___F = new ParameterDescriptor(MODEL.getMapType(Types._Map, TypeParameters.$$2, true, TypeParameters.$$3, true), false, false);
 		public static final @NonNull ParameterDescriptor __OclSelf_F = new ParameterDescriptor(Types._OclSelf, false, false);
 		public static final @NonNull ParameterDescriptor __OclSelf_T = new ParameterDescriptor(Types._OclSelf, true, false);
 		public static final @NonNull ParameterDescriptor __OclState_F = new ParameterDescriptor(Types._OclState, false, false);
@@ -694,7 +695,7 @@ public class OCLstdlibTables extends AbstractTables
 			6 | IsRequired, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.collection.CollectionAsSetOperation.INSTANCE);
 		public static final @NonNull Iteration _Collection__collect = LIBRARY.createIteration(Types._Collection, OCLstdlibPackage.Literals.COLLECTION___COLLECT__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_$$1_F_F, MODEL.getCollectionType(Types._Collection, TypeParameters.$$1, false),
 			7 | IsRequired, new TemplateParameters(TypeParameters._1_Collection_collect_E), org.eclipse.ocl.pivot.library.iterator.CollectIteration.INSTANCE);
-		public static final @NonNull Iteration _Collection__collectBy = LIBRARY.createIteration(Types._Collection, OCLstdlibPackage.Literals.COLLECTION___COLLECT_BY__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_$$1_F_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true, null),
+		public static final @NonNull Iteration _Collection__collectBy = LIBRARY.createIteration(Types._Collection, OCLstdlibPackage.Literals.COLLECTION___COLLECT_BY__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_$$1_F_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true),
 			8 | IsRequired, new TemplateParameters(TypeParameters._1_Collection_collectBy_E), org.eclipse.ocl.pivot.library.iterator.CollectByIteration.INSTANCE);
 		public static final @NonNull Iteration _Collection__collectNested = LIBRARY.createIteration(Types._Collection, OCLstdlibPackage.Literals.COLLECTION___COLLECT_NESTED__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_$$1_F_F, MODEL.getCollectionType(Types._Collection, TypeParameters.$$1, false),
 			9 | IsRequired, new TemplateParameters(TypeParameters._1_Collection_collectNested_E), org.eclipse.ocl.pivot.library.iterator.CollectNestedIteration.INSTANCE);
@@ -810,7 +811,7 @@ public class OCLstdlibTables extends AbstractTables
 			3 | IsInvalidating, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.map.MapAtOperation.INSTANCE);
 		public static final @NonNull Iteration _Map__collect = LIBRARY.createIteration(Types._Map, OCLstdlibPackage.Literals.MAP___COLLECT__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_$$2_F_F, MODEL.getCollectionType(Types._Bag, TypeParameters.$$2, false),
 			4 | IsRequired, new TemplateParameters(TypeParameters._2_Map_collect_E), org.eclipse.ocl.pivot.library.iterator.CollectIteration.INSTANCE);
-		public static final @NonNull Iteration _Map__collectBy = LIBRARY.createIteration(Types._Map, OCLstdlibPackage.Literals.MAP___COLLECT_BY__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_$$2_F_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$2, true, null),
+		public static final @NonNull Iteration _Map__collectBy = LIBRARY.createIteration(Types._Map, OCLstdlibPackage.Literals.MAP___COLLECT_BY__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_$$2_F_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$2, true),
 			5 | IsRequired, new TemplateParameters(TypeParameters._2_Map_collectBy_E), org.eclipse.ocl.pivot.library.iterator.CollectByIteration.INSTANCE);
 		public static final @NonNull Iteration _Map__collectNested = LIBRARY.createIteration(Types._Map, OCLstdlibPackage.Literals.MAP___COLLECT_NESTED__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_$$2_F_F, MODEL.getCollectionType(Types._Bag, TypeParameters.$$2, false),
 			6 | IsRequired, new TemplateParameters(TypeParameters._2_Map_collectNested_E), org.eclipse.ocl.pivot.library.iterator.CollectNestedIteration.INSTANCE);
@@ -824,13 +825,13 @@ public class OCLstdlibTables extends AbstractTables
 			10 | IsRequired, new TemplateParameters(TypeParameters._2_Map_excludesMap_K2, TypeParameters._3_Map_excludesMap_V2), org.eclipse.ocl.pivot.library.map.MapExcludesMapOperation.INSTANCE);
 		public static final @NonNull Operation _Map__excludesValue = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___EXCLUDES_VALUE__OBJECT, Parameters._$$1_F, Types._Boolean,
 			11 | IsRequired, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.map.MapExcludesValueOperation.INSTANCE);
-		public static final @NonNull Operation _Map__0_excluding = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___EXCLUDING__OBJECT, Parameters._$$0_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true, null),
+		public static final @NonNull Operation _Map__0_excluding = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___EXCLUDING__OBJECT, Parameters._$$0_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true),
 			12, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.map.MapExcludingOperation.INSTANCE);
-		public static final @NonNull Operation _Map__1_excluding = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___EXCLUDING__OBJECT_OBJECT, Parameters._$$0_F___$$1_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true, null),
+		public static final @NonNull Operation _Map__1_excluding = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___EXCLUDING__OBJECT_OBJECT, Parameters._$$0_F___$$1_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true),
 			13, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.map.MapExcludingPairOperation.INSTANCE);
-		public static final @NonNull Operation _Map__excludingAll = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___EXCLUDING_ALL__COLLECTION, Parameters._Collection__$$0___T, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true, null),
+		public static final @NonNull Operation _Map__excludingAll = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___EXCLUDING_ALL__COLLECTION, Parameters._Collection__$$0___T, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true),
 			14, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.map.MapExcludingAllOperation.INSTANCE);
-		public static final @NonNull Operation _Map__excludingMap = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___EXCLUDING_MAP__EMAP, Parameters._Map__$$2_$$3___F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true, null),
+		public static final @NonNull Operation _Map__excludingMap = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___EXCLUDING_MAP__EMAP, Parameters._Map__$$2_$$3___F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true),
 			15, new TemplateParameters(TypeParameters._2_Map_excludingMap_K2, TypeParameters._3_Map_excludingMap_V2), org.eclipse.ocl.pivot.library.map.MapExcludingMapOperation.INSTANCE);
 		public static final @NonNull Iteration _Map__2_exists = LIBRARY.createIteration(Types._Map, OCLstdlibPackage.Literals.MAP___EXISTS__OBJECT_OBJECT_OBJECT_OBJECT, Parameters._$$0_F___$$0_F___$$0_F, Parameters._Lambda_self_$$0_F_result_Boolean_F_F, Types._Boolean,
 			16 | IsInvalidating | IsValidating, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.iterator.ExistsIteration.INSTANCE);
@@ -856,9 +857,9 @@ public class OCLstdlibTables extends AbstractTables
 			26 | IsRequired, new TemplateParameters(TypeParameters._2_Map_includesMap_K2, TypeParameters._3_Map_includesMap_V2), org.eclipse.ocl.pivot.library.map.MapIncludesMapOperation.INSTANCE);
 		public static final @NonNull Operation _Map__includesValue = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___INCLUDES_VALUE__OBJECT, Parameters._$$1_F, Types._Boolean,
 			27 | IsRequired, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.map.MapIncludesValueOperation.INSTANCE);
-		public static final @NonNull Operation _Map__including = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___INCLUDING__OBJECT_OBJECT, Parameters._$$0_F___$$1_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true, null),
+		public static final @NonNull Operation _Map__including = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___INCLUDING__OBJECT_OBJECT, Parameters._$$0_F___$$1_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true),
 			28, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.map.MapIncludingPairOperation.INSTANCE);
-		public static final @NonNull Operation _Map__includingMap = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___INCLUDING_MAP__EMAP, Parameters._Map__$$2_$$3___F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true, null),
+		public static final @NonNull Operation _Map__includingMap = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___INCLUDING_MAP__EMAP, Parameters._Map__$$2_$$3___F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true),
 			29, new TemplateParameters(TypeParameters._2_Map_includingMap_K2, TypeParameters._3_Map_includingMap_V2), org.eclipse.ocl.pivot.library.map.MapIncludingMapOperation.INSTANCE);
 		public static final @NonNull Operation _Map__isEmpty = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___IS_EMPTY, Parameters._$$, Types._Boolean,
 			30 | IsRequired, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.map.MapIsEmptyOperation.INSTANCE);
@@ -872,7 +873,7 @@ public class OCLstdlibTables extends AbstractTables
 			34 | IsRequired, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.map.MapNotEmptyOperation.INSTANCE);
 		public static final @NonNull Iteration _Map__one = LIBRARY.createIteration(Types._Map, OCLstdlibPackage.Literals.MAP___ONE__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_Boolean_T_F, Types._Boolean,
 			35 | IsRequired, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.iterator.OneIteration.INSTANCE);
-		public static final @NonNull Iteration _Map__reject = LIBRARY.createIteration(Types._Map, OCLstdlibPackage.Literals.MAP___REJECT__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_Boolean_T_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true, null),
+		public static final @NonNull Iteration _Map__reject = LIBRARY.createIteration(Types._Map, OCLstdlibPackage.Literals.MAP___REJECT__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_Boolean_T_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true),
 			36 | IsRequired, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.iterator.MapRejectIteration.INSTANCE);
 		public static final @NonNull Iteration _Map__2_search = LIBRARY.createIteration(Types._Map, OCLstdlibPackage.Literals.MAP___SEARCH__OBJECT_OBJECT_OBJECT_OBJECT_OBJECT_OBJECT_OBJECT, Parameters._$$0_F___$$0_F___$$0_F___$$2_F, Parameters._Lambda_self_$$2_F_i_$$0_F_j_$$0_F_k_$$0_F_result_$$2_F_F___Lambda_self_$$2_F_i_$$0_F_j_$$0_F_k_$$0_F_result_Boolean_F_F___Lambda_self_$$2_F_i_$$0_F_j_$$0_F_k_$$0_F_result_$$3_F_F, TypeParameters.$$3,
 			37 | HasAccumulator, new TemplateParameters(TypeParameters._2_Map_search_Q, TypeParameters._3_Map_search_R), org.eclipse.ocl.pivot.library.iterator.SearchIteration.INSTANCE);
@@ -880,7 +881,7 @@ public class OCLstdlibTables extends AbstractTables
 			38 | HasAccumulator, new TemplateParameters(TypeParameters._2_Map_search_Q_0, TypeParameters._3_Map_search_R_0), org.eclipse.ocl.pivot.library.iterator.SearchIteration.INSTANCE);
 		public static final @NonNull Iteration _Map__0_search = LIBRARY.createIteration(Types._Map, OCLstdlibPackage.Literals.MAP___SEARCH__OBJECT_OBJECT_OBJECT_OBJECT_OBJECT, Parameters._$$0_F___$$2_F, Parameters._Lambda_self_$$2_F_i_$$0_F_result_$$2_F_F___Lambda_self_$$2_F_i_$$0_F_result_Boolean_F_F___Lambda_self_$$2_F_i_$$0_F_result_$$3_F_F, TypeParameters.$$3,
 			39 | HasAccumulator, new TemplateParameters(TypeParameters._2_Map_search_Q_1, TypeParameters._3_Map_search_R_1), org.eclipse.ocl.pivot.library.iterator.SearchIteration.INSTANCE);
-		public static final @NonNull Iteration _Map__select = LIBRARY.createIteration(Types._Map, OCLstdlibPackage.Literals.MAP___SELECT__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_Boolean_T_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true, null),
+		public static final @NonNull Iteration _Map__select = LIBRARY.createIteration(Types._Map, OCLstdlibPackage.Literals.MAP___SELECT__OBJECT_OBJECT, Parameters._$$0_F, Parameters._Lambda_self_$$0_F_result_Boolean_T_F, MODEL.getMapType(Types._Map, TypeParameters.$$0, true, TypeParameters.$$1, true),
 			40 | IsRequired, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.iterator.MapSelectIteration.INSTANCE);
 		public static final @NonNull Operation _Map__size = LIBRARY.createOperation(Types._Map, OCLstdlibPackage.Literals.MAP___SIZE, Parameters._$$, Types._Integer,
 			41 | IsRequired, TemplateParameters.EMPTY_LIST, org.eclipse.ocl.pivot.library.map.MapSizeOperation.INSTANCE);

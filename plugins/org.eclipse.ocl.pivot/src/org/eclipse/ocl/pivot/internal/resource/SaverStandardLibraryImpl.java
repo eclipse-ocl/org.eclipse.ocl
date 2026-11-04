@@ -716,15 +716,20 @@ public class SaverStandardLibraryImpl extends PartialStandardLibrary implements 
 	protected @NonNull MapType localizeMapType(@NonNull MapType asMapType) {
 		// parent package is localized by the MapTypeManager
 		// attributes are localized here along with the class
-		MapType genericMapType = PivotUtil.getGenericElement(asMapType);
-		Type keyType = localizeElement(PivotUtil.getKeyType(asMapType));
-		Type valueType = localizeElement(PivotUtil.getValueType(asMapType));
-		boolean keysAreNullFree = asMapType.isKeysAreNullFree();
-		boolean valuesAreNullFree = asMapType.isValuesAreNullFree();
+		MapType localMapType;
 		EntryType asEntryType = asMapType.getEntryType();
-		EntryType localEntryType = asEntryType != null ? localizeElement(asEntryType) : null;
-		MapTypeArguments typeArguments = createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree, localEntryType);
-		MapType localMapType = getMapType(typeArguments);
+		if (asEntryType != null) {
+			EntryType localEntryType = localizeElement(asEntryType);
+			localMapType = getMapOfEntryType(localEntryType);
+		}
+		else {
+			Type keyType = localizeElement(PivotUtil.getKeyType(asMapType));
+			Type valueType = localizeElement(PivotUtil.getValueType(asMapType));
+			boolean keysAreNullFree = asMapType.isKeysAreNullFree();
+			boolean valuesAreNullFree = asMapType.isValuesAreNullFree();
+			MapTypeArguments typeArguments = createMapTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
+			localMapType = getMapType(typeArguments);
+		}
 		assert localMapType.eContainer() != null;
 		putLocal(asMapType, localMapType);
 		return localMapType;

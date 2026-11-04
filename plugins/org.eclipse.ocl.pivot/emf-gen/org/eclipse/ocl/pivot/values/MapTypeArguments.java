@@ -24,46 +24,12 @@ import org.eclipse.ocl.pivot.Type;
  */
 public class MapTypeArguments extends EntryTypeArguments
 {
-	private final @Nullable EntryType entryType;		// non-null for Map<EntryType>, null for Map<Key,Value>
+	public MapTypeArguments(@NonNull StandardLibrary standardLibrary, @NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree) {
+		super(standardLibrary, keyType, keysAreNullFree, valueType, valuesAreNullFree, null);
+	}
 
 	public MapTypeArguments(@NonNull StandardLibrary standardLibrary, @NonNull Type keyType, boolean keysAreNullFree, @NonNull Type valueType, boolean valuesAreNullFree, @Nullable EntryType entryType) {
 		super(standardLibrary, keyType, keysAreNullFree, valueType, valuesAreNullFree, entryType);
-		this.entryType = entryType;
-	}
-
-	@Override
-	public boolean equals(Object o) {
-		if (!super.equals(o)) {
-			return false;
-		}
-		if (!(o instanceof MapTypeArguments)) {
-			return false;
-		}
-		MapTypeArguments that = (MapTypeArguments)o;
-		if (this.entryType != that.entryType){
-			return false;
-		}
-		return true;
-	}
-
-	public @Nullable EntryType getEntryType() {
-		return entryType;
-	}
-
-	@Override
-	public String toString() {
-		StringBuilder s = new StringBuilder();
-		s.append('(');
-		s.append(keyType);
-		s.append(',');
-		s.append(keysAreNullFree);
-		s.append(',');
-		s.append(valueType);
-		s.append(',');
-		s.append(valuesAreNullFree);
-		s.append(',');
-		s.append(entryType);
-		s.append(')');
-		return s.toString();
+		assert entryType == null;
 	}
 }
