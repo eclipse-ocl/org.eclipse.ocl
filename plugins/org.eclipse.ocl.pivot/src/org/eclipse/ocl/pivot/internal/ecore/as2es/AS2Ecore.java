@@ -16,6 +16,7 @@ import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Map.Entry;
 import java.util.Set;
 
 import org.apache.log4j.Logger;
@@ -470,6 +471,8 @@ public class AS2Ecore extends AbstractConversion
 
 	private @Nullable List<Resource.@NonNull Diagnostic> errors = null;
 
+	private @Nullable Map<@NonNull EGenericType, @NonNull EAnnotation> eGenericType2eAnnotation = null;
+
 	/**
 	 * @since 7.0
 	 */
@@ -495,6 +498,16 @@ public class AS2Ecore extends AbstractConversion
 			}
 			for (@NonNull Element eKey : deferMap) {
 				pass2.safeVisit(eKey);
+			}
+			if (eGenericType2eAnnotation != null) {
+				for (Entry<@NonNull EGenericType, @NonNull EAnnotation> entry : eGenericType2eAnnotation.entrySet()) {
+					EGenericType eGenericType = entry.getKey();
+					EAnnotation eAnnotation = entry.getValue();
+					EObject eContainer = eGenericType;
+					while ((eContainer = eContainer.eContainer()) instanceof EGenericType) {}
+					EModelElement eModelElement = (EModelElement)eContainer;
+					eModelElement.getEAnnotations().add(eAnnotation);
+				}
 			}
 			for (@NonNull Element pivotElement : createMap.keySet()) {
 				EObject eObject = createMap.get(pivotElement);
@@ -656,7 +669,25 @@ public class AS2Ecore extends AbstractConversion
 	}
 
 	/**
-	 * Return tre if asPackage is a Pivot Metamodel.
+	 * @since 7.0
+	 */
+	public @NonNull EAnnotation getEAnnotation(@NonNull EGenericType eGenericType) {
+		Map<@NonNull EGenericType, @NonNull EAnnotation> eGenericType2eAnnotation2 = eGenericType2eAnnotation;
+		if (eGenericType2eAnnotation2 == null) {
+			eGenericType2eAnnotation2 = eGenericType2eAnnotation = new HashMap<>();
+		}
+		EAnnotation eAnnotation = eGenericType2eAnnotation2.get(eGenericType);
+		if (eAnnotation == null) {
+			eAnnotation = EcoreFactory.eINSTANCE.createEAnnotation();
+			eAnnotation.setSource(PivotConstants.COLLECTION_ANNOTATION_SOURCE);
+			eAnnotation.getReferences().add(eGenericType);
+			eGenericType2eAnnotation2.put(eGenericType, eAnnotation);
+		}
+		return eAnnotation;
+	}
+
+	/**
+	 * Return true if asPackage is a Pivot Metamodel.
 	 */
 	public boolean isPivot(org.eclipse.ocl.pivot.@NonNull Package asPackage) {
 		List<org.eclipse.ocl.pivot.Class> asTypes = asPackage.getOwnedClasses();

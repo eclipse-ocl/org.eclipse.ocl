@@ -899,8 +899,7 @@ public class PartialStandardLibrary extends ConcreteStandardLibrary
 
 	@Override
 	public @NonNull EntryType getEntryType() {
-	//	return (EntryType) OCLstdlibTables.Types._Entry;
-		throw new UnsupportedOperationException();
+		return (EntryType) OCLstdlibTables.Types._Entry;
 	}
 
 	@Override

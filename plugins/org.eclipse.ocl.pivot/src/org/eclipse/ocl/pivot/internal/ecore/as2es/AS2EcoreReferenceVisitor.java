@@ -42,10 +42,8 @@ import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.KeyValueType;
 import org.eclipse.ocl.pivot.MapType;
-import org.eclipse.ocl.pivot.NormalizedTemplateParameter;
 import org.eclipse.ocl.pivot.Operation;
 import org.eclipse.ocl.pivot.Property;
-import org.eclipse.ocl.pivot.TemplateArgument;
 import org.eclipse.ocl.pivot.TemplateParameter;
 import org.eclipse.ocl.pivot.Type;
 import org.eclipse.ocl.pivot.TypedElement;
@@ -53,14 +51,13 @@ import org.eclipse.ocl.pivot.VoidType;
 import org.eclipse.ocl.pivot.ids.CollectionTypeId;
 import org.eclipse.ocl.pivot.ids.IdManager;
 import org.eclipse.ocl.pivot.ids.TypeId;
-import org.eclipse.ocl.pivot.internal.TypedElementImpl;
 import org.eclipse.ocl.pivot.internal.delegate.DelegateInstaller;
 import org.eclipse.ocl.pivot.internal.ecore.annotations.EAnnotationConverter;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.ExternalEcore2AS;
 import org.eclipse.ocl.pivot.internal.library.CompleteStandardLibrary;
 import org.eclipse.ocl.pivot.internal.manager.Orphanage;
-import org.eclipse.ocl.pivot.internal.manager.TemplateParameterization;
 import org.eclipse.ocl.pivot.internal.utilities.PivotConstantsInternal;
+import org.eclipse.ocl.pivot.oclstdlib.OCLstdlibPackage;
 import org.eclipse.ocl.pivot.util.AbstractExtendingVisitor;
 import org.eclipse.ocl.pivot.util.Visitable;
 import org.eclipse.ocl.pivot.utilities.ClassUtil;
@@ -141,18 +138,14 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 				//
 				if (!(redefiningType instanceof CollectionType)) {
 					if (!(redefinedType instanceof CollectionType)) {
-						optionalType = new TypedElementImpl() {};
-						optionalType.setType(redefinedElementType);
-						optionalType.setIsRequired(redefinedProperty.isIsRequired());
+						optionalType = PivotUtil.createTyping(redefinedElementType, redefinedProperty.isIsRequired());
 					}
 					else if (redefiningType != null) {
 						CollectionType redefinedCollectionType = (CollectionType)redefinedType;
 						CollectionTypeId genericCollectionTypeId = IdManager.getCollectionTypeId(redefinedCollectionType.isOrdered(), redefinedCollectionType.isUnique());
 						CollectionTypeArguments typeArguments = standardLibrary.createCollectionTypeArguments(genericCollectionTypeId, redefiningType, redefinedCollectionType.isIsNullFree(),
 							redefinedCollectionType.getLowerValue(), redefinedCollectionType.getUpperValue());
-						optionalType = new TypedElementImpl() {};
-						optionalType.setType(standardLibrary.getCollectionType(typeArguments));
-						optionalType.setIsRequired(redefinedProperty.isIsRequired());
+						optionalType = PivotUtil.createTyping(standardLibrary.getCollectionType(typeArguments), redefinedProperty.isIsRequired());
 					}
 				}
 			}
@@ -258,9 +251,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 			eKeyType = eTypeParameter;
 		}
 		else {
-			TypedElement keyTyping = new TypedElementImpl() {};	// XXX temporary rework
-			keyTyping.setType(keyType);
-			keyTyping.setIsRequired(keysAreNullFree);
+			TypedElement keyTyping = PivotUtil.createTyping(keyType, keysAreNullFree);
 			eKeyType = typeRefVisitor.safeVisit(keyTyping);
 		}
 		//
@@ -274,9 +265,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 			eValueType = eTypeParameter;
 		}
 		else {
-			TypedElement valueTyping = new TypedElementImpl() {};	// XXX temporary rework
-			valueTyping.setType(valueType);
-			valueTyping.setIsRequired(valuesAreNullFree);
+			TypedElement valueTyping = PivotUtil.createTyping(valueType, valuesAreNullFree);
 			eValueType = typeRefVisitor.safeVisit(valueTyping);
 		}
 		//
@@ -504,14 +493,92 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 		else if (pivotType instanceof MapType) {
 			MapType mapType = (MapType)pivotType;
 			EntryType entryType = mapType.getEntryType();
-			if (entryType != null) {
-				TypedElement entryTyping = new TypedElementImpl() {};	// XXX temporary rework
-				entryTyping.setType(entryType);
-				entryTyping.setIsRequired(isRequired);
+			if (entryType != null) {									// Explicit EntryType available for Ecore Collection of Entry idiom
+				TypedElement entryTyping = PivotUtil.createTyping(entryType, isRequired);
 				setEType(eTypedElement, entryTyping);
 			}
 			else {
-				for (EObject eContainer = eTypedElement; eContainer != null; eContainer = eContainer.eContainer()) {
+				Type keyType = PivotUtil.getKeyType(mapType);
+				Type valueType = PivotUtil.getValueType(mapType);
+				boolean keysAreNullFree = mapType.isKeysAreNullFree();
+				boolean valuesAreNullFree = mapType.isValuesAreNullFree();
+				//
+				//	Create root EGenericType
+				//
+				EClassifier eEntryType = OCLstdlibPackage.Literals.ENTRY; //(EClassifier) typeRefVisitor.safeVisit(asEntryType);			// OCLstdlibPackage.Literals.ENTRY or asEntryTYpe.esObject
+				EGenericType rootEGenericType = EcoreFactory.eINSTANCE.createEGenericType();
+				rootEGenericType.setEClassifier(eEntryType);
+				//
+				//	Create K ETypeArgument
+				//
+				EObject eKeyType = typeRefVisitor.safeVisit(keyType);
+				EGenericType kEGenericType = AS2Ecore.getEGenericType(eKeyType);
+				if (keysAreNullFree) {
+					EAnnotation eAnnotation = context.getEAnnotation(kEGenericType);
+					eAnnotation.getDetails().put(PivotConstants.COLLECTION_IS_NULL_FREE, Boolean.TRUE.toString());
+				}
+				rootEGenericType.getETypeArguments().add(kEGenericType);
+				//
+				//	Create V ETypeArgument
+				//
+				EObject eValueType = typeRefVisitor.safeVisit(valueType);
+				EGenericType vEGenericType = AS2Ecore.getEGenericType(eValueType);
+				if (valuesAreNullFree) {
+					EAnnotation eAnnotation = context.getEAnnotation(vEGenericType);
+					eAnnotation.getDetails().put(PivotConstants.COLLECTION_IS_NULL_FREE, Boolean.TRUE.toString());
+				}
+				rootEGenericType.getETypeArguments().add(vEGenericType);
+				//
+				//	Create key EStructuralFeature
+				/*
+				EStructuralFeature eKeyFeature;
+				if (keyType instanceof DataType) {
+					eKeyFeature = EcoreFactory.eINSTANCE.createEAttribute();
+				}
+				else {
+					eKeyFeature = EcoreFactory.eINSTANCE.createEReference();
+				}
+				eKeyFeature.setName("key");
+				if (eKeyType instanceof EClassifier) {
+					eKeyFeature.setEType((EClassifier)eKeyType);
+				}
+				else {
+					EGenericType eGenericType = EcoreFactory.eINSTANCE.createEGenericType();
+					eGenericType.setETypeParameter(eKeyType);
+					eKeyFeature.setEGenericType(eGenericType);
+				}
+				eKeyFeature.setLowerBound(keysAreNullFree ? 1 : 0);
+				eKeyFeature.setUpperBound(1);
+				eClass.getEStructuralFeatures().add(eKeyFeature);
+				//
+				//	Create value EStructuralFeature
+				//
+				EStructuralFeature eValueFeature;
+				if (valueType instanceof DataType) {
+					eValueFeature = EcoreFactory.eINSTANCE.createEAttribute();
+				}
+				else {
+					eValueFeature = EcoreFactory.eINSTANCE.createEReference();
+				}
+				eValueFeature.setName("value");
+				if (eValueType instanceof EClassifier) {
+					eValueFeature.setEType((EClassifier)eValueType);
+				}
+				else {
+					EGenericType eGenericType = EcoreFactory.eINSTANCE.createEGenericType();
+					eGenericType.setETypeParameter(eValueType);
+					eValueFeature.setEGenericType(eGenericType);
+				}
+				eValueFeature.setLowerBound(valuesAreNullFree ? 1 : 0);
+				eValueFeature.setUpperBound(1);
+				eClass.getEStructuralFeatures().add(eValueFeature); * /
+				return rootEGenericType;
+			} */
+
+
+
+
+			/*	zfor (EObject eContainer = eTypedElement; eContainer != null; eContainer = eContainer.eContainer()) {
 					if (eContainer instanceof EPackage) {
 						EClass entryEClass = getEntryEClass((EPackage)eContainer, mapType);
 						if (entryEClass.getETypeParameters().isEmpty()) {
@@ -536,7 +603,8 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 						}
 						break;
 					}
-				}
+				} */
+				eTypedElement.setEGenericType(rootEGenericType);
 			}
 			eTypedElement.setOrdered(true);		// sic; Ecore idiom is OrderedSet(Entry(K,V)[*|1])[1]
 			eTypedElement.setUnique(true);

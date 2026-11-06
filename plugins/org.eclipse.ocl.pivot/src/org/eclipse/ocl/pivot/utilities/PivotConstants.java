@@ -192,6 +192,7 @@ public interface PivotConstants
 	/**
 	 * ETypedElement annotation source identifying that a collection is null-free or that a nested collection has bounds.
 	 */
+	// XXX rename to reflect usage as Map/Entry template parameter non-null too */
 	static final @NonNull String COLLECTION_ANNOTATION_SOURCE = "http://www.eclipse.org/OCL/Collection";
 	/**
 	 * ETypedElement annotation detail key specifying the null-free-ness of a collection or nested collection.

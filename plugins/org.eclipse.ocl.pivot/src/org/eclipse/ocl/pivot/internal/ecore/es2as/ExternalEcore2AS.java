@@ -53,7 +53,9 @@ import org.eclipse.ocl.pivot.AnyType;
 import org.eclipse.ocl.pivot.CollectionType;
 import org.eclipse.ocl.pivot.DataType;
 import org.eclipse.ocl.pivot.Element;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.Import;
+import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.Model;
 import org.eclipse.ocl.pivot.Namespace;
 import org.eclipse.ocl.pivot.NormalizedTemplateParameter;
@@ -91,6 +93,7 @@ import org.eclipse.ocl.pivot.utilities.StringUtil;
 import org.eclipse.ocl.pivot.utilities.TreeIterable;
 import org.eclipse.ocl.pivot.utilities.UniqueList;
 import org.eclipse.ocl.pivot.values.CollectionTypeArguments;
+import org.eclipse.ocl.pivot.values.EntryTypeArguments;
 import org.eclipse.ocl.pivot.values.IntegerValue;
 import org.eclipse.ocl.pivot.values.UnlimitedNaturalValue;
 
@@ -1070,62 +1073,119 @@ public class ExternalEcore2AS extends Ecore2AS
 	/**
 	 * @since 1.7
 	 */
-	protected Type resolveGenericType(@NonNull EGenericType eGenericType) {
-		List<@NonNull EGenericType> eTypeArguments = ClassUtil.nullFree(eGenericType.getETypeArguments());
-		assert !eGenericType.getETypeArguments().isEmpty();
+	protected @Nullable Type resolveGenericType(final @NonNull EGenericType eGenericType) {
 		EClassifier eClassifier = eGenericType.getEClassifier();
-		List<ETypeParameter> eTypeParameters = eClassifier.getETypeParameters();
-		assert eTypeParameters.size() == eTypeArguments.size();
+		assert eClassifier != null;
 		Type unspecializedPivotType = getASType(eClassifier);
 		if (unspecializedPivotType == null) {
 			return null;
 		}
-		List<@NonNull Type> templateArguments = new ArrayList<>();
-		for (@NonNull EGenericType eTypeArgument : eTypeArguments) {
-			if (eTypeArgument.getETypeParameter() != null) {
-				getClass();		// XXX
-			}
-			Type typeArgument = resolveType(eTypeArgument);
-			if (typeArgument != null) {
-				typeArgument = getNormalizedType(typeArgument);
-				templateArguments.add(typeArgument);
-			}
+		if (unspecializedPivotType instanceof CollectionType) {
+			return resolveGenericCollectionType(eGenericType, (CollectionType)unspecializedPivotType);
 		}
-		org.eclipse.ocl.pivot.Class unspecializedPivotClass = unspecializedPivotType.isClass();
-		assert unspecializedPivotClass != null;			// FIXME
-		if (unspecializedPivotClass instanceof CollectionType) {
-			CollectionType genericType = (CollectionType)unspecializedPivotClass;
-			assert genericType == PivotUtil.getGenericElement(genericType);
-			@Nullable List<@NonNull TemplateParameter> asTemplateParameters = genericType.basicGetOwnedTemplateParameters();
-			if (asTemplateParameters == null) {
-				throw new IllegalArgumentException("Missing template signature for template type " + genericType.getName());
-			}
-			int templateParametersSize = asTemplateParameters.size();
-			if (templateParametersSize != 1) {
-				throw new IllegalArgumentException("Incorrect template binding count for template type " + genericType.getName());
-			}
-			if (templateArguments.size() != templateParametersSize) {
-				throw new IllegalArgumentException("Incorrect template binding for template type " + genericType.getName());
-			}
-			Type elementType = templateArguments.get(0);
-			if (elementType == asTemplateParameters.get(0)) {
-				return genericType;
-			}
-		//	CompleteClassInternal libraryCompleteClass = metamodelManager.getCompleteClass(elementType);
-		//	org.eclipse.ocl.pivot.Class elementClass = libraryCompleteClass.getPrimaryClass();
-
-			EMap<String, String> eDetails = basicGetCollectionDetails(eGenericType);
-			boolean isNullFree = getCollectionIsNullFreeDetail(eDetails);
-			IntegerValue lowerValue = getCollectionLowerValueDetail(eDetails);
-			UnlimitedNaturalValue upperValue = getCollectionUpperValueDetail(eDetails);
-
-			CollectionTypeArguments typeArguments = standardLibrary.createCollectionTypeArguments(genericType.getTypeId(), elementType, isNullFree, lowerValue, upperValue);
-			return standardLibrary.getCollectionType(typeArguments);
+		else if (unspecializedPivotType instanceof EntryType) {
+			return resolveGenericEntryType(eGenericType, (EntryType)unspecializedPivotType);
+		}
+		else if (unspecializedPivotType instanceof MapType) {
+			return resolveGenericMapType(eGenericType, (MapType)unspecializedPivotType);
 		}
 		else {
+			org.eclipse.ocl.pivot.Class unspecializedPivotClass = unspecializedPivotType.isClass();
+			assert unspecializedPivotClass != null;			// FIXME
+			assert !eGenericType.getETypeArguments().isEmpty();
+			List<@NonNull EGenericType> eTypeArguments = ClassUtil.nullFree(eGenericType.getETypeArguments());
+			List<ETypeParameter> eTypeParameters = eClassifier.getETypeParameters();
+			assert eTypeParameters.size() == eTypeArguments.size();
+			List<@NonNull Type> templateArguments = new ArrayList<>();
+			for (@NonNull EGenericType eTypeArgument : eTypeArguments) {
+				Type typeArgument = resolveType(eTypeArgument);
+				if (typeArgument != null) {
+					typeArgument = getNormalizedType(typeArgument);
+					templateArguments.add(typeArgument);
+				}
+			}
 			unspecializedPivotClass = (org.eclipse.ocl.pivot.Class)standardLibrary.getPrimaryType(unspecializedPivotClass);			// Side effect ensures OCLmetamodel loaded
 			return standardLibrary.getSpecializedType(unspecializedPivotClass, templateArguments);
 		}
+	}
+
+	private @NonNull Type resolveGenericCollectionType(@NonNull EGenericType eGenericType, @NonNull CollectionType genericType) {
+		assert genericType == PivotUtil.getGenericElement(genericType);
+		EClassifier eClassifier = eGenericType.getEClassifier();
+		List<ETypeParameter> eTypeParameters = eClassifier.getETypeParameters();
+		assert eTypeParameters.size() == 1;
+		List<@NonNull EGenericType> eTypeArguments = ClassUtil.nullFree(eGenericType.getETypeArguments());
+		assert eTypeArguments.size() == 1;
+
+		EGenericType eTypeArgument = eTypeArguments.get(0);
+		Type elementType = resolveType(eTypeArgument);
+		if (elementType != null) {
+			elementType = getNormalizedType(elementType);
+		}
+		@Nullable List<@NonNull TemplateParameter> asTemplateParameters = genericType.basicGetOwnedTemplateParameters();
+		if (asTemplateParameters == null) {
+			throw new IllegalArgumentException("Missing template signature for template type " + genericType.getName());
+		}
+		int templateParametersSize = asTemplateParameters.size();
+		if (templateParametersSize != 1) {
+			throw new IllegalArgumentException("Incorrect template binding count for template type " + genericType.getName());
+		}
+		if (elementType == asTemplateParameters.get(0)) {
+			return genericType;
+		}
+		EMap<String, String> eDetails = basicGetCollectionDetails(eGenericType);
+		boolean isNullFree = getCollectionIsNullFreeDetail(eDetails);
+		IntegerValue lowerValue = getCollectionLowerValueDetail(eDetails);
+		UnlimitedNaturalValue upperValue = getCollectionUpperValueDetail(eDetails);
+		CollectionTypeArguments typeArguments = standardLibrary.createCollectionTypeArguments(genericType.getTypeId(), elementType, isNullFree, lowerValue, upperValue);
+		return standardLibrary.getCollectionType(typeArguments);
+	}
+
+	private @Nullable Type resolveGenericEntryType(@NonNull EGenericType eGenericType, @NonNull EntryType genericType) {
+		assert genericType == PivotUtil.getGenericElement(genericType);
+		EClassifier eClassifier = eGenericType.getEClassifier();
+		List<ETypeParameter> eTypeParameters = eClassifier.getETypeParameters();
+		assert eTypeParameters.size() == 2;
+		List<@NonNull EGenericType> eTypeArguments = ClassUtil.nullFree(eGenericType.getETypeArguments());
+		assert eTypeArguments.size() == 2;
+
+		EGenericType eKeyArgument = eTypeArguments.get(0);
+		Type keyType = resolveType(eKeyArgument);
+		if (keyType != null) {
+			keyType = getNormalizedType(keyType);
+		}
+
+		EMap<String, String> eKeyDetails = basicGetCollectionDetails(eKeyArgument);
+		boolean keysAreNullFree = getCollectionIsNullFreeDetail(eKeyDetails);
+
+		EGenericType eValueArgument = eTypeArguments.get(1);
+		Type valueType = resolveType(eValueArgument);
+		if (valueType != null) {
+			valueType = getNormalizedType(valueType);
+		}
+
+		EMap<String, String> eValueDetails = basicGetCollectionDetails(eValueArgument);
+		boolean valuesAreNullFree = getCollectionIsNullFreeDetail(eValueDetails);
+
+		@Nullable List<@NonNull TemplateParameter> asTemplateParameters = genericType.basicGetOwnedTemplateParameters();
+		if (asTemplateParameters == null) {
+			throw new IllegalArgumentException("Missing template signature for template type " + genericType.getName());
+		}
+		int templateParametersSize = asTemplateParameters.size();
+		if (templateParametersSize != 2) {
+			throw new IllegalArgumentException("Incorrect template binding count for template type " + genericType.getName());
+		}
+
+		if (keyType == asTemplateParameters.get(0)) {
+			return genericType;			// XXX does this happen
+		}
+
+		EntryTypeArguments typeArguments = standardLibrary.createEntryTypeArguments(keyType, keysAreNullFree, valueType, valuesAreNullFree);
+		return standardLibrary.getEntryType(typeArguments);
+	}
+
+	private @Nullable Type resolveGenericMapType(@NonNull EGenericType eGenericType, @NonNull MapType unspecializedPivotType) {
+		throw new UnsupportedOperationException("Map should be a collection of Entry");
 	}
 
 	/**

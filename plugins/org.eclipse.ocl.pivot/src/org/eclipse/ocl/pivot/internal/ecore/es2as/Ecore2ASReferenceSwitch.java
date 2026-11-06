@@ -452,15 +452,15 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 				isRequired = true;
 				pivotType = getEcoreOnlyEntryClassMapType((EClass)eClassifier);
 			}
-			else if ((lower == 0) && (upper == -1) && converter.isEntryClass(eClassifier)) {
+			else if ((lower == 0) && (upper == -1) && converter.isEntryClass(eClassifier)) {	// XXX nullable
 				// XXX diagnose ordered / !unique
 				EntryType entryType = converter.getCreated(EntryType.class, eType);
 				assert entryType != null;
 				assert eClassifier != null;
 				isRequired = true;
-				for (EStructuralFeature  eStructuralFeature : ((EClass)eClassifier).getEStructuralFeatures()) {
-					doSwitch(eStructuralFeature);
-				}
+			//	for (EStructuralFeature  eStructuralFeature : ((EClass)eClassifier).getEStructuralFeatures()) {
+			//		doSwitch(eStructuralFeature);
+			//	}
 				pivotType =  standardLibrary.getMapOfEntryType(entryType);
 			}
 			else {

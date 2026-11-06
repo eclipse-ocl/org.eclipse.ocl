@@ -141,6 +141,7 @@ import org.eclipse.ocl.pivot.ids.OperationId;
 import org.eclipse.ocl.pivot.ids.PackageId;
 import org.eclipse.ocl.pivot.ids.TypeId;
 import org.eclipse.ocl.pivot.internal.ClassImpl;
+import org.eclipse.ocl.pivot.internal.TypedElementImpl;
 import org.eclipse.ocl.pivot.internal.library.PartialStandardLibrary;
 import org.eclipse.ocl.pivot.internal.library.ecore.EcoreExecutorManager;
 import org.eclipse.ocl.pivot.internal.manager.Orphanage;
@@ -1051,8 +1052,8 @@ public class PivotUtil implements PivotConstants
 		List<@NonNull TemplateArgument> templateArguments = getOwnedTemplateArgumentsList(specializedMapType, true);
 		templateArguments.add(createTemplateArgument(keyType, keysAreNullFree));
 		templateArguments.add(createTemplateArgument(valueType, valuesAreNullFree));
-		assert specializedMapType.getKeyType() == keyType;		// XXX redundant
-		assert specializedMapType.getValueType() == valueType;	// XXX redundant
+	//	assert specializedMapType.getKeyType() == keyType;		// XXX redundant
+	//	assert specializedMapType.getValueType() == valueType;	// XXX redundant
 		// NB no superClasses
 		return specializedMapType;
 	}
@@ -1422,6 +1423,18 @@ public class PivotUtil implements PivotConstants
 		s.append("\n\t" + STATUS_PART_NAME + " : Boolean = " + statusText);		// NB parts in alphabetical order
 		s.append("\n}."+ STATUS_PART_NAME);
 		return s.toString();
+	}
+
+	/**
+	 * Return a nullable type as a TypedElement.
+	 *
+	 * @since 7.0
+	 */
+	public static @NonNull TypedElement createTyping(@NonNull Type asType, boolean isNonNull) {
+		TypedElement valueTyping = new TypedElementImpl() {};
+		valueTyping.setType(asType);
+		valueTyping.setIsRequired(isNonNull);
+		return valueTyping;
 	}
 
 	/**
