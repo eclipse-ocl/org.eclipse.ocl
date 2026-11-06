@@ -636,7 +636,7 @@ public class AS2CSConversion extends AbstractConversion implements PivotConstant
 		T csElement = refreshNamedElement(csClass, csEClass, object);
 		final Type type = object.getType();
 		Type elementType;
-		boolean isEMap = false; //(type instanceof MapType) && (((MapType)type).getEntryType() != null);
+		boolean isEMap = false; // XXX (type instanceof MapType) && (((MapType)type).getEntryType() != null);
 		if (isEMap) {
 			elementType = ((MapType)type).getEntryType();
 		}
