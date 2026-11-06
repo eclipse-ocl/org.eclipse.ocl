@@ -262,13 +262,13 @@ public class AS2EcoreTypeRefVisitor extends AbstractExtendingVisitor<EObject, AS
 		eAnnotation.getReferences().add(eGenericType);
 		EMap<String, String> eDetails = eAnnotation.getDetails();
 		if (isNullFree != defaultIsNullFree) {
-			eDetails.put(PivotConstants.COLLECTION_IS_NULL_FREE, Boolean.toString(isNullFree));
+			eDetails.put(PivotConstants.AGGREGATE_NON_NULL, Boolean.toString(isNullFree));
 		}
 		if (!lowerValue.equals(PivotConstants.DEFAULT_LOWER_BOUND)) {
-			eDetails.put(PivotConstants.COLLECTION_LOWER, lowerValue.toString());
+			eDetails.put(PivotConstants.AGGREGATE_LOWER, lowerValue.toString());
 		}
 		if (!upperValue.equals(PivotConstants.DEFAULT_UPPER_BOUND)) {
-			eDetails.put(PivotConstants.COLLECTION_UPPER, upperValue.toString());
+			eDetails.put(PivotConstants.AGGREGATE_UPPER, upperValue.toString());
 		}
 		if (nestedEAnnotations != null) {
 			eAnnotation.getEAnnotations().addAll(nestedEAnnotations);

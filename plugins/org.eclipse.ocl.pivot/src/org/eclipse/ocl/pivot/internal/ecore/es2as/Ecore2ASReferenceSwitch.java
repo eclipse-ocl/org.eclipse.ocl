@@ -32,7 +32,6 @@ import org.eclipse.emf.ecore.EcorePackage;
 import org.eclipse.emf.ecore.util.EcoreSwitch;
 import org.eclipse.emf.ecore.util.EcoreUtil;
 import org.eclipse.jdt.annotation.NonNull;
-import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.ocl.pivot.Annotation;
 import org.eclipse.ocl.pivot.AnyType;
 import org.eclipse.ocl.pivot.AssociativityKind;
@@ -68,7 +67,6 @@ import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.pivot.utilities.ValueUtil;
 import org.eclipse.ocl.pivot.values.CollectionTypeArguments;
 import org.eclipse.ocl.pivot.values.IntegerValue;
-import org.eclipse.ocl.pivot.values.MapTypeArguments;
 import org.eclipse.ocl.pivot.values.UnlimitedNaturalValue;
 
 /**
@@ -452,7 +450,7 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 			//	for (EStructuralFeature  eStructuralFeature : ((EClass)eClassifier).getEStructuralFeatures()) {
 			//		doSwitch(eStructuralFeature);
 			//	}
-				pivotType =  standardLibrary.getMapOfEntryType(entryType);
+				pivotType = standardLibrary.getMapOfEntryType(entryType);
 			}
 			else {
 				pivotType = converter.getASType(eType);			// May be null for proxy
@@ -573,7 +571,7 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 	 * Return the regular Pivot Map type from its synthetic representation as an EntryClass-EAnnotated EClass.
 	 *
 	 * @since 1.7
-	 */
+	 *
 	protected @Nullable Type getEcoreOnlyEntryClassMapType(@NonNull EClass eClass) {
 		EStructuralFeature keyFeature = eClass.getEStructuralFeature(PivotConstants.ENTRY_KEY_NAME);
 		EStructuralFeature valueFeature = eClass.getEStructuralFeature(PivotConstants.ENTRY_VALUE_NAME);
@@ -594,8 +592,8 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 			}
 			else {
 			//	Map<@NonNull String, @NonNull Type> resolvedSpecializations = new HashMap<>();
-				Type keyType = converter.resolveType(/*resolvedSpecializations,*/ keyGenericType);
-				Type valueType = converter.resolveType(/*resolvedSpecializations,*/ valueGenericType);
+				Type keyType = converter.resolveType(/ *resolvedSpecializations,* / keyGenericType);
+				Type valueType = converter.resolveType(/ *resolvedSpecializations,* / valueGenericType);
 				if ((keyType != null) && (valueType != null)) {
 					boolean keysAreNullFree = keyFeature.isRequired();
 					boolean valuesAreNullFree = valueFeature.isRequired();
@@ -605,7 +603,7 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 			}
 		}
 		return null;
-	}
+	} */
 
 	private @NonNull TypedElement getOclInvalidProperty() {
 		Property oclInvalidProperty2 = this.oclInvalidProperty;

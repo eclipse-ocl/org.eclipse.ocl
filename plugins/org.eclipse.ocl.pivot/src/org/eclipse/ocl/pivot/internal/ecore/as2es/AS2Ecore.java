@@ -614,7 +614,7 @@ public class AS2Ecore extends AbstractConversion
 						Annotation asAnnotation = (Annotation)asElement;
 						if (PivotConstants.COLLECTION_ANNOTATION_SOURCE.equals(asAnnotation.getName())) {
 							for (@NonNull Detail asDetail : PivotUtil.getOwnedDetails(asAnnotation)) {
-								if (PivotConstants.COLLECTION_IS_NULL_FREE.equals(asDetail.getName())) {
+								if (PivotConstants.AGGREGATE_NON_NULL.equals(asDetail.getName())) {
 									List<String> values = asDetail.getValues();
 									if (values.size() == 1) {
 										String value = values.get(0);

@@ -1052,8 +1052,6 @@ public class PivotUtil implements PivotConstants
 		List<@NonNull TemplateArgument> templateArguments = getOwnedTemplateArgumentsList(specializedMapType, true);
 		templateArguments.add(createTemplateArgument(keyType, keysAreNullFree));
 		templateArguments.add(createTemplateArgument(valueType, valuesAreNullFree));
-	//	assert specializedMapType.getKeyType() == keyType;		// XXX redundant
-	//	assert specializedMapType.getValueType() == valueType;	// XXX redundant
 		// NB no superClasses
 		return specializedMapType;
 	}
@@ -1431,7 +1429,13 @@ public class PivotUtil implements PivotConstants
 	 * @since 7.0
 	 */
 	public static @NonNull TypedElement createTyping(@NonNull Type asType, boolean isNonNull) {
-		TypedElement valueTyping = new TypedElementImpl() {};
+		TypedElement valueTyping = new TypedElementImpl()
+		{
+			@Override
+			public String toString() {
+				return asType.toString() + (isIsRequired() ? "[1]" : "[?]");
+			}
+		};
 		valueTyping.setType(asType);
 		valueTyping.setIsRequired(isNonNull);
 		return valueTyping;

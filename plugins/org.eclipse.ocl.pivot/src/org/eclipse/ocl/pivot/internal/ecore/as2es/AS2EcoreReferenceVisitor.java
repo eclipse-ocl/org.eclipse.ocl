@@ -340,20 +340,19 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 			} catch (InvalidValueException e) {
 				logger.error("Illegal upper bound", e);
 			}
-			EAnnotation rootEAnnotation = null;
-			for (EAnnotation eAnnotation : eTypedElement.getEAnnotations()) {
-				if (PivotConstants.COLLECTION_ANNOTATION_SOURCE.equals(eAnnotation.getSource()) && eAnnotation.getReferences().isEmpty()) {
-					rootEAnnotation = eAnnotation;
-					break;
-				}
-			}
+			EAnnotation rootEAnnotation = context.getEAnnotation(eTypedElement.getEGenericType());
+		//	for (EAnnotation eAnnotation : eTypedElement.getEAnnotations()) {
+		//		if (PivotConstants.COLLECTION_ANNOTATION_SOURCE.equals(eAnnotation.getSource()) && eAnnotation.getReferences().isEmpty()) {
+		//			rootEAnnotation = eAnnotation;
+		//			break;
+		//		}
+		//	}
 			boolean defaultIsNullFree = context.getDefaultIsNullFree(asTypedElement);
 			if (collectionType.isIsNullFree() != defaultIsNullFree) {
-				if (rootEAnnotation == null) {
-					rootEAnnotation = EcoreFactory.eINSTANCE.createEAnnotation();
-					rootEAnnotation.setSource(PivotConstants.COLLECTION_ANNOTATION_SOURCE);
-				}
-				rootEAnnotation.getDetails().put(PivotConstants.COLLECTION_IS_NULL_FREE, Boolean.toString(collectionType.isIsNullFree()));
+			//	if (rootEAnnotation == null) {
+			//		rootEAnnotation = context.getEAnnotation(eTypedElement.getEGenericType());
+			//	}
+				rootEAnnotation.getDetails().put(PivotConstants.AGGREGATE_NON_NULL, Boolean.toString(collectionType.isIsNullFree()));
 				eTypedElement.getEAnnotations().add(rootEAnnotation);
 			}
 			else if (rootEAnnotation != null) {
@@ -374,6 +373,8 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 			if (entryType != null) {									// Explicit EntryType available for Ecore Collection of Entry idiom
 				TypedElement entryTyping = PivotUtil.createTyping(entryType, isRequired);
 				setEType(eTypedElement, entryTyping);
+				EAnnotation eAnnotation = context.getEAnnotation(eTypedElement.getEGenericType());
+				eAnnotation.getDetails().put(PivotConstants.AGGREGATE_MAP_OF_ENTRY, Boolean.TRUE.toString());
 			}
 			else {
 				Type keyType = PivotUtil.getKeyType(mapType);
@@ -393,7 +394,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 				EGenericType kEGenericType = AS2Ecore.getEGenericType(eKeyType);
 				if (keysAreNullFree) {
 					EAnnotation eAnnotation = context.getEAnnotation(kEGenericType);
-					eAnnotation.getDetails().put(PivotConstants.COLLECTION_IS_NULL_FREE, Boolean.TRUE.toString());
+					eAnnotation.getDetails().put(PivotConstants.AGGREGATE_NON_NULL, Boolean.TRUE.toString());
 				}
 				rootEGenericType.getETypeArguments().add(kEGenericType);
 				//
@@ -403,7 +404,7 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 				EGenericType vEGenericType = AS2Ecore.getEGenericType(eValueType);
 				if (valuesAreNullFree) {
 					EAnnotation eAnnotation = context.getEAnnotation(vEGenericType);
-					eAnnotation.getDetails().put(PivotConstants.COLLECTION_IS_NULL_FREE, Boolean.TRUE.toString());
+					eAnnotation.getDetails().put(PivotConstants.AGGREGATE_NON_NULL, Boolean.TRUE.toString());
 				}
 				rootEGenericType.getETypeArguments().add(vEGenericType);
 				//

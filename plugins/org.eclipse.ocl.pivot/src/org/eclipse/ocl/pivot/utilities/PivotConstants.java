@@ -195,19 +195,25 @@ public interface PivotConstants
 	// XXX rename to reflect usage as Map/Entry template parameter non-null too */
 	static final @NonNull String COLLECTION_ANNOTATION_SOURCE = "http://www.eclipse.org/OCL/Collection";
 	/**
-	 * ETypedElement annotation detail key specifying the null-free-ness of a collection or nested collection.
-	 */
-	static final @NonNull String COLLECTION_IS_NULL_FREE = "nullFree";
-	/**
-	 * ETypedElement annotation detail key specifying the lower bound of a nested collection.
+	 * ETypedElement annotation referencing an EGenericType to specify the lower bound of a nested collection.
 	 * @since 7.0
 	 */
-	static final @NonNull String COLLECTION_LOWER = "lower";
+	static final @NonNull String AGGREGATE_LOWER = "lower";
 	/**
-	 * ETypedElement annotation detail key specifying the upper bound of a nested collection.
+	 * ETypedElement annotation referencing an EGenericType to specify the use of the Map Of Entry in the concrete syntax if true (omitted default is false).
 	 * @since 7.0
 	 */
-	static final @NonNull String COLLECTION_UPPER = "upper";
+	static final @NonNull String AGGREGATE_MAP_OF_ENTRY = "mapOfEntry";
+	/**
+	 * ETypedElement annotation referencing an EGenericType whose (element) type is non-null if true (omitted default is false).
+	 * @since 7.0
+	 */
+	static final @NonNull String AGGREGATE_NON_NULL = "nonNull";
+	/**
+	 * ETypedElement annotation referencing an EGenericType to specify the upper bound of a nested collection.
+	 * @since 7.0
+	 */
+	static final @NonNull String AGGREGATE_UPPER = "upper";
 
 	/**
 	 * EOperation annotation source for the additional precedence feature.
@@ -517,3 +523,4 @@ public interface PivotConstants
 	 */
 	static final @NonNull String UML2_ISSUE113_WORKAROUND_RIGHT2 = "PrimitiveTypes";
 }
+

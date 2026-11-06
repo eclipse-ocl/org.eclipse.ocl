@@ -48,7 +48,7 @@ public class OCL_Collection_EAnnotationConverter extends AbstractEAnnotationConv
 	public boolean convertEAnnotationDetails(@NonNull EAnnotation eAnnotation, @NonNull NamedElement asElement) {
 		boolean hasFurtherDetails = false;
 		for (Map.Entry<String, String> detail : eAnnotation.getDetails()) {
-			if (PivotConstants.COLLECTION_IS_NULL_FREE.equals(detail.getKey())) {
+			if (PivotConstants.AGGREGATE_NON_NULL.equals(detail.getKey())) {
 				EObject eContainer = eAnnotation.eContainer();
 				if (eContainer instanceof EPackage) {
 					return true; // explicit propagates
@@ -59,11 +59,11 @@ public class OCL_Collection_EAnnotationConverter extends AbstractEAnnotationConv
 				String isNullFree = detail.getValue();
 				// return Boolean.parseBoolean(isNullFree);
 			}
-			else if (PivotConstants.COLLECTION_LOWER.equals(detail.getKey())) {
+			else if (PivotConstants.AGGREGATE_LOWER.equals(detail.getKey())) {
 				String lowerText = detail.getValue();
 			//	return Integer.parseInt(lowerText);		// XXX There is no 'set' here
 			}
-			else if (PivotConstants.COLLECTION_UPPER.equals(detail.getKey())) {
+			else if (PivotConstants.AGGREGATE_UPPER.equals(detail.getKey())) {
 				String upperText = detail.getValue();
 			//	return Integer.parseInt(upperText);		// XXX There is no 'set' here
 			}
@@ -77,10 +77,10 @@ public class OCL_Collection_EAnnotationConverter extends AbstractEAnnotationConv
 	@Override
 	public @Nullable Detail convertEDetail(@NonNull Entry<String, String> eDetail) {
 		String key = eDetail.getKey();
-		if (PivotConstants.COLLECTION_LOWER.equals(key)) {
+		if (PivotConstants.AGGREGATE_LOWER.equals(key)) {
 			return null;
 		}
-		else if (PivotConstants.COLLECTION_UPPER.equals(key)) {
+		else if (PivotConstants.AGGREGATE_UPPER.equals(key)) {
 			return null;
 		}
 		return super.convertEDetail(eDetail);

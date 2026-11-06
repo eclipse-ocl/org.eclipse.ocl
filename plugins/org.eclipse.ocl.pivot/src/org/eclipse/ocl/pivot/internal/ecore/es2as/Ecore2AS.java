@@ -57,7 +57,7 @@ public abstract class Ecore2AS extends AbstractExternal2AS
 	/**
 	 * @since 7.0
 	 */
-	public static @Nullable EMap<String, String> basicGetCollectionDetails(@NonNull EGenericType eGenericType) {
+	public static @Nullable EMap<String, String> basicGetAggregateDetails(@NonNull EGenericType eGenericType) {
 		for (EObject eObject = eGenericType; (eObject != null); eObject = eObject.eContainer()) {
 			if (eObject instanceof EModelElement) {
 				for (EAnnotation eAnnotation : ((EModelElement)eObject).getEAnnotations()) {
@@ -87,7 +87,7 @@ public abstract class Ecore2AS extends AbstractExternal2AS
 	 */
 	public static boolean getCollectionIsNullFreeDetail(@Nullable EMap<String, String> eDetails) {
 		if (eDetails != null) {
-			String isNullFreeText = eDetails.get(PivotConstants.COLLECTION_IS_NULL_FREE);
+			String isNullFreeText = eDetails.get(PivotConstants.AGGREGATE_NON_NULL);
 			if (isNullFreeText != null) {
 				return Boolean.parseBoolean(isNullFreeText);
 			}
@@ -100,7 +100,7 @@ public abstract class Ecore2AS extends AbstractExternal2AS
 	 */
 	public static @NonNull IntegerValue getCollectionLowerValueDetail(@Nullable EMap<String, String> eDetails) {
 		if (eDetails != null) {
-			String lowerText = eDetails.get(PivotConstants.COLLECTION_LOWER);
+			String lowerText = eDetails.get(PivotConstants.AGGREGATE_LOWER);
 			if (lowerText != null) {
 				return ValueUtil.integerValueOf(lowerText);
 			}
@@ -113,7 +113,7 @@ public abstract class Ecore2AS extends AbstractExternal2AS
 	 */
 	public static @NonNull UnlimitedNaturalValue getCollectionUpperValueDetail(@Nullable EMap<String, String> eDetails) {
 		if (eDetails != null) {
-			String upperText = eDetails.get(PivotConstants.COLLECTION_UPPER);
+			String upperText = eDetails.get(PivotConstants.AGGREGATE_UPPER);
 			if (upperText != null) {
 				return ValueUtil.unlimitedNaturalValueOf(upperText);
 			}
@@ -143,7 +143,7 @@ public abstract class Ecore2AS extends AbstractExternal2AS
 		boolean isNullFree;
 		EAnnotation eAnnotation = eObject.getEAnnotation(PivotConstants.COLLECTION_ANNOTATION_SOURCE);
 		if (eAnnotation != null) {
-			isNullFree = Boolean.parseBoolean(eAnnotation.getDetails().get(PivotConstants.COLLECTION_IS_NULL_FREE));
+			isNullFree = Boolean.parseBoolean(eAnnotation.getDetails().get(PivotConstants.AGGREGATE_NON_NULL));
 		}
 		else {
 			EObject eContainer = eObject.eContainer();

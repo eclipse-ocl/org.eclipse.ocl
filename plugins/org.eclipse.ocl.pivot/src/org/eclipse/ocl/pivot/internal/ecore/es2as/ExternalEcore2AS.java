@@ -1131,7 +1131,7 @@ public class ExternalEcore2AS extends Ecore2AS
 		if (elementType == asTemplateParameters.get(0)) {
 			return genericType;
 		}
-		EMap<String, String> eDetails = basicGetCollectionDetails(eGenericType);
+		EMap<String, String> eDetails = basicGetAggregateDetails(eGenericType);
 		boolean isNullFree = getCollectionIsNullFreeDetail(eDetails);
 		IntegerValue lowerValue = getCollectionLowerValueDetail(eDetails);
 		UnlimitedNaturalValue upperValue = getCollectionUpperValueDetail(eDetails);
@@ -1153,7 +1153,7 @@ public class ExternalEcore2AS extends Ecore2AS
 			keyType = getNormalizedType(keyType);
 		}
 
-		EMap<String, String> eKeyDetails = basicGetCollectionDetails(eKeyArgument);
+		EMap<String, String> eKeyDetails = basicGetAggregateDetails(eKeyArgument);
 		boolean keysAreNullFree = getCollectionIsNullFreeDetail(eKeyDetails);
 
 		EGenericType eValueArgument = eTypeArguments.get(1);
@@ -1162,7 +1162,7 @@ public class ExternalEcore2AS extends Ecore2AS
 			valueType = getNormalizedType(valueType);
 		}
 
-		EMap<String, String> eValueDetails = basicGetCollectionDetails(eValueArgument);
+		EMap<String, String> eValueDetails = basicGetAggregateDetails(eValueArgument);
 		boolean valuesAreNullFree = getCollectionIsNullFreeDetail(eValueDetails);
 
 		@Nullable List<@NonNull TemplateParameter> asTemplateParameters = genericType.basicGetOwnedTemplateParameters();
