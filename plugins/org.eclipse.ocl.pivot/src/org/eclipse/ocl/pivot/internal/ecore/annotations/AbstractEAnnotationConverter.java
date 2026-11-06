@@ -248,7 +248,6 @@ public abstract class AbstractEAnnotationConverter implements EAnnotationConvert
 		OCL_CoEClass_EAnnotationConverter.getInstance();
 		OCL_Collection_EAnnotationConverter.getInstance();
 		OCL_EcoreMap_EAnnotationConverter.getInstance();
-		OCL_EntryEClass_EAnnotationConverter.getInstance();
 		OCL_Import_EAnnotationConverter.getInstance();
 		OCL_ASLibrary_EAnnotationConverter.getInstance();
 		OCL_ASMetamodel_EAnnotationConverter.getInstance();

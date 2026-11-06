@@ -40,7 +40,6 @@ import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.DataType;
 import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.EntryType;
-import org.eclipse.ocl.pivot.KeyValueType;
 import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.Operation;
 import org.eclipse.ocl.pivot.Property;
@@ -50,7 +49,6 @@ import org.eclipse.ocl.pivot.TypedElement;
 import org.eclipse.ocl.pivot.VoidType;
 import org.eclipse.ocl.pivot.ids.CollectionTypeId;
 import org.eclipse.ocl.pivot.ids.IdManager;
-import org.eclipse.ocl.pivot.ids.TypeId;
 import org.eclipse.ocl.pivot.internal.delegate.DelegateInstaller;
 import org.eclipse.ocl.pivot.internal.ecore.annotations.EAnnotationConverter;
 import org.eclipse.ocl.pivot.internal.ecore.es2as.ExternalEcore2AS;
@@ -200,126 +198,6 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 
 	private <T extends EObject> @Nullable T getCreated(@NonNull Class<T> requiredClass, @NonNull Element pivotElement) {
 		return context.getCreated(requiredClass, pivotElement, true);
-	}
-
-	private @NonNull EClass getEntryEClass(@NonNull EPackage ePackage, @NonNull KeyValueType pivotType) {
-		Type keyType = PivotUtil.getKeyType(pivotType);
-		Type valueType = PivotUtil.getValueType(pivotType);
-		boolean keysAreNullFree = pivotType.isKeysAreNullFree();
-		boolean valuesAreNullFree = pivotType.isValuesAreNullFree();
-		boolean keyIsTemplate = keyType instanceof TemplateParameter;
-		boolean valueIsTemplate = valueType instanceof TemplateParameter;
-		StringBuilder s = new StringBuilder();
-		s.append(TypeId.ENTRY_NAME);
-		s.append(keysAreNullFree ? "_r" : "_o");
-		/*if (keyType instanceof NormalizedTemplateParameter) {
-			s.append(((NormalizedTemplateParameter)keyType).getIndex());	-- Entry leapfrogs to Map templates
-		}
-		else*/ if (!keyIsTemplate) {
-			s.append(keyType.getName());
-		}
-		s.append(valuesAreNullFree ? "_r" : "_o");
-		/*if (valueType instanceof NormalizedTemplateParameter) {
-			s.append(((NormalizedTemplateParameter)valueType).getIndex());	-- Entry leapfrogs to Map templates
-		}
-		else*/ if (!valueIsTemplate) {
-			s.append(valueType.getName());
-		}
-		String name = s.toString();
-		//
-		//	Find pre-existing entry EClass
-		//
-		EClassifier eClassifier = ePackage.getEClassifier(name);
-		if ((eClassifier instanceof EClass) && (eClassifier.getEAnnotation(PivotConstants.ENTRY_ECLASS_ANNOTATION_SOURCE) != null)) {
-			return (EClass) eClassifier;
-		}
-		//
-		//	Create new EClass
-		//
-		@SuppressWarnings("null")
-		@NonNull EClass eClass = EcoreFactory.eINSTANCE.createEClass();
-		eClass.setName(name);
-		eClass.setInstanceClassName(java.util.Map.Entry.class.getName());
-		//
-		//	Create K ETypeParameter if required
-		//
-		EObject eKeyType;
-		if (keyIsTemplate) {
-			ETypeParameter eTypeParameter = EcoreFactory.eINSTANCE.createETypeParameter();
-			eTypeParameter.setName("K");
-			eClass.getETypeParameters().add(eTypeParameter);
-			eKeyType = eTypeParameter;
-		}
-		else {
-			TypedElement keyTyping = PivotUtil.createTyping(keyType, keysAreNullFree);
-			eKeyType = typeRefVisitor.safeVisit(keyTyping);
-		}
-		//
-		//	Create V ETypeParameter if required
-		//
-		EObject eValueType;
-		if (valueIsTemplate) {
-			ETypeParameter eTypeParameter = EcoreFactory.eINSTANCE.createETypeParameter();
-			eTypeParameter.setName("V");
-			eClass.getETypeParameters().add(eTypeParameter);
-			eValueType = eTypeParameter;
-		}
-		else {
-			TypedElement valueTyping = PivotUtil.createTyping(valueType, valuesAreNullFree);
-			eValueType = typeRefVisitor.safeVisit(valueTyping);
-		}
-		//
-		//	Create key EStructuralFeature
-		//
-		EStructuralFeature eKeyFeature;
-		if (keyType instanceof DataType) {
-			eKeyFeature = EcoreFactory.eINSTANCE.createEAttribute();
-		}
-		else {
-			eKeyFeature = EcoreFactory.eINSTANCE.createEReference();
-		}
-		eKeyFeature.setName(PivotConstants.ENTRY_KEY_NAME);
-		if (eKeyType instanceof EClassifier) {
-			eKeyFeature.setEType((EClassifier)eKeyType);
-		}
-		else {
-			EGenericType eGenericType = EcoreFactory.eINSTANCE.createEGenericType();
-			eGenericType.setETypeParameter((ETypeParameter) eKeyType);
-			eKeyFeature.setEGenericType(eGenericType);
-		}
-		eKeyFeature.setLowerBound(keysAreNullFree ? 1 : 0);
-		eKeyFeature.setUpperBound(1);
-		eClass.getEStructuralFeatures().add(eKeyFeature);
-		//
-		//	Create value EStructuralFeature
-		//
-		EStructuralFeature eValueFeature;
-		if (valueType instanceof DataType) {
-			eValueFeature = EcoreFactory.eINSTANCE.createEAttribute();
-		}
-		else {
-			eValueFeature = EcoreFactory.eINSTANCE.createEReference();
-		}
-		eValueFeature.setName(PivotConstants.ENTRY_VALUE_NAME);
-		if (eValueType instanceof EClassifier) {
-			eValueFeature.setEType((EClassifier)eValueType);
-		}
-		else {
-			EGenericType eGenericType = EcoreFactory.eINSTANCE.createEGenericType();
-			eGenericType.setETypeParameter((ETypeParameter) eValueType);
-			eValueFeature.setEGenericType(eGenericType);
-		}
-		eValueFeature.setLowerBound(valuesAreNullFree ? 1 : 0);
-		eValueFeature.setUpperBound(1);
-		eClass.getEStructuralFeatures().add(eValueFeature);
-		//
-		//	Install the entry EClass
-		//
-		EAnnotation eAnnotation = EcoreFactory.eINSTANCE.createEAnnotation();
-		eAnnotation.setSource(PivotConstants.ENTRY_ECLASS_ANNOTATION_SOURCE);
-		eClass.getEAnnotations().add(eAnnotation);
-		ePackage.getEClassifiers().add(eClass);
-		return eClass;
 	}
 
 	public <T extends EClassifier> void safeVisitAll(Class<?> javaClass, List<EGenericType> eGenericTypes, List<T> eTypes, List<? extends Type> asTypes) {

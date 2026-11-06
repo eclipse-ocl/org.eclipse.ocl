@@ -379,10 +379,8 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 	@Override
 	public Object caseEGenericType(EGenericType eObject) {
 		EClassifier eClassifier = eObject.getEClassifier();
-		if (!converter.isEcoreOnlyEntryClass(eClassifier)) {
-			doSwitchAll(eObject.getETypeArguments());
-			converter.addGenericType(eObject);		// Wait till all unspecialized types converted
-		}
+		doSwitchAll(eObject.getETypeArguments());
+		converter.addGenericType(eObject);		// Wait till all unspecialized types converted
 		if (eObject.getETypeArguments().isEmpty() && (eClassifier == null)
 		 && (eObject.getETypeParameter() == null) && (eObject.getERawType() == EcorePackage.Literals.EJAVA_OBJECT)) {
 			ENamedElement eTemplatableElement = Ecore2AS.getContainingETemplateableElement(eObject);
@@ -474,11 +472,9 @@ public class Ecore2ASDeclarationSwitch extends EcoreSwitch<Object> implements Ex
 		//		doSwitchAll(pivotElement.getOwnedClasses(), eObject2.getEClassifiers());
 		List<org.eclipse.ocl.pivot.@NonNull Class> newList = new ArrayList<>();
 		for (EClassifier eClassifier : ePackage.getEClassifiers()) {
-			if (!converter.isEcoreOnlyEntryClass(eClassifier)) {
-				@SuppressWarnings("null")
-				org.eclipse.ocl.pivot.@NonNull Class pivotObject = (org.eclipse.ocl.pivot.Class) doSwitch(eClassifier);
-				newList.add(pivotObject);
-			}
+			@SuppressWarnings("null")
+			org.eclipse.ocl.pivot.@NonNull Class pivotObject = (org.eclipse.ocl.pivot.Class) doSwitch(eClassifier);
+			newList.add(pivotObject);
 		}
 		PivotUtil.refreshList(pivotElement.getOwnedClasses(), true, newList);
 		assert eTemplateableElement2wildcards.isEmpty() : "All wildcards should have been containerized";

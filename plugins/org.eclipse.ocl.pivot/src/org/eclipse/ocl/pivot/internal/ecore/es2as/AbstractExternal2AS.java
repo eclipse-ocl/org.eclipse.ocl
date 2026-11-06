@@ -94,17 +94,6 @@ public abstract class AbstractExternal2AS extends AbstractConversion implements 
 	public abstract void error(@NonNull XMIException e);
 
 	/**
-	 * Return true if eClassifier is annotated to indicate that it is a Map Entry class that is required in
-	 * Ecore but is not required by the Pivot; i.e. it is only ever used to represent the Entry(K,V) underlying
-	 * a Map(K,V).
-	 *
-	 * @since 1.7
-	 */
-	public boolean isEcoreOnlyEntryClass(@Nullable EClassifier eClassifier) {
-		return (eClassifier != null) && (eClassifier.getEAnnotation(PivotConstants.ENTRY_ECLASS_ANNOTATION_SOURCE) != null);
-	}
-
-	/**
 	 * Return true if eClassifier is an EClass whose instanceClass is set to java.util.Map.Entry.class
 	 * identifying its use as the Entry(K,V) for the Ecore Collection(Entry(K,V)) == Map(K,V) idiom.
 	 *

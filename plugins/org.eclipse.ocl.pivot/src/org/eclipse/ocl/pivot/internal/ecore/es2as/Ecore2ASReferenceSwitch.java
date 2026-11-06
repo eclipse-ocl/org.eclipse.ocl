@@ -443,16 +443,7 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 			EClassifier eClassifier = eType.getEClassifier();		// testStandaloneExecution_validate_BadEcore_filePath has a proxy
 			int lower = eTypedElement.getLowerBound();
 			int upper = eTypedElement.getUpperBound();
-			if ((lower == 0) && (upper == -1) && converter.isEcoreOnlyEntryClass(eClassifier)) {
-				// XXX diagnose ordered / !unique
-				pivotType = converter.getCreated(Type.class, eType);
-				assert converter.isEntryClass(eClassifier);
-				assert pivotType == null;
-				assert eClassifier != null;
-				isRequired = true;
-				pivotType = getEcoreOnlyEntryClassMapType((EClass)eClassifier);
-			}
-			else if ((lower == 0) && (upper == -1) && converter.isEntryClass(eClassifier)) {	// XXX nullable
+			if ((lower == 0) && (upper == -1) && converter.isEntryClass(eClassifier)) {	// XXX nullable
 				// XXX diagnose ordered / !unique
 				EntryType entryType = converter.getCreated(EntryType.class, eType);
 				assert entryType != null;

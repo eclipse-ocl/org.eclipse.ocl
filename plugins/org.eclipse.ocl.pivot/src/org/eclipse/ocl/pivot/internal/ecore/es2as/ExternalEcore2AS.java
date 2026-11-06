@@ -736,14 +736,12 @@ public class ExternalEcore2AS extends Ecore2AS
 				}
 				if (hasOclAny || hasBoolean) {
 					for (EClassifier eClassifier : ePackage.getEClassifiers()) {
-						if (eClassifier.getEAnnotation(PivotConstants.ENTRY_ECLASS_ANNOTATION_SOURCE) == null) {
-							Element asClass = newCreateMap.get(eClassifier);
-							assert asClass != null;
-							if (asClasses == null) {
-								asClasses = new ArrayList<>();
-							}
-							asClasses.add((org.eclipse.ocl.pivot.Class)asClass);
+						Element asClass = newCreateMap.get(eClassifier);
+						assert asClass != null;
+						if (asClasses == null) {
+							asClasses = new ArrayList<>();
 						}
+						asClasses.add((org.eclipse.ocl.pivot.Class)asClass);
 					}
 				}
 			}

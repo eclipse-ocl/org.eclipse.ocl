@@ -172,7 +172,7 @@ public class AS2Ecore extends AbstractConversion
 		public SyntheticEClassComparator(@NonNull Iterable<@NonNull EClassifier> eClassifiers) {
 			int index = 0;
 			for (@NonNull EClassifier eClassifier : eClassifiers) {
-				if ((eClassifier.getEAnnotation(PivotConstants.ENTRY_ECLASS_ANNOTATION_SOURCE) == null) && (eClassifier.getEAnnotation(PivotConstants.LAMBDA_ECLASS_ANNOTATION_SOURCE) == null)) {
+				if (eClassifier.getEAnnotation(PivotConstants.LAMBDA_ECLASS_ANNOTATION_SOURCE) == null) {
 					eClassifier2index.put(eClassifier, index);
 				}
 				index++;
