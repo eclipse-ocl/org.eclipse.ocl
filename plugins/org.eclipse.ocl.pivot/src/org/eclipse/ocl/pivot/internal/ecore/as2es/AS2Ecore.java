@@ -680,7 +680,9 @@ public class AS2Ecore extends AbstractConversion
 		if (eAnnotation == null) {
 			eAnnotation = EcoreFactory.eINSTANCE.createEAnnotation();
 			eAnnotation.setSource(PivotConstants.COLLECTION_ANNOTATION_SOURCE);
-			eAnnotation.getReferences().add(eGenericType);
+			if (!(eGenericType.eContainer() instanceof ETypedElement)) {	// Root EGenericType does not need referencing
+				eAnnotation.getReferences().add(eGenericType);				//  since it might be skipped for serialization
+			}
 			eGenericType2eAnnotation2.put(eGenericType, eAnnotation);
 		}
 		return eAnnotation;

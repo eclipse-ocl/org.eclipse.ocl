@@ -1002,7 +1002,8 @@ public class LoadTests extends AbstractLoadTests
 		String oclinecoreFileXXX =
 				"package PackageXXX : nsPrefixXXX = 'http://XXX'{\n" +
 						"    class ClassXXX {\n" +
-						"    	property children: ClassXXX[*];\n" +
+						"    	property children1: ClassXXX[*];\n" +
+						"    	property children2: ClassXXX[*|1];\n" +
 						"    }\n" +
 						"}\n";
 		String ecoreFileXXX = createEcoreString(ocl1, "Bug418412", oclinecoreFileXXX, true);
@@ -1036,7 +1037,7 @@ public class LoadTests extends AbstractLoadTests
 				oldIdCount++;
 			}
 		}
-		assertEquals(9, oldIdCount);
+		assertEquals(13, oldIdCount);
 		assertEquals(oldIdCount, id2eObject.size());
 		//
 		//	Save the *.oclas again and check that the xmi:ids are consistent

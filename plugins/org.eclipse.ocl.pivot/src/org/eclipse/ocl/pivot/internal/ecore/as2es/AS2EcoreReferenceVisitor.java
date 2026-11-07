@@ -340,7 +340,8 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 			} catch (InvalidValueException e) {
 				logger.error("Illegal upper bound", e);
 			}
-			EAnnotation rootEAnnotation = context.getEAnnotation(eTypedElement.getEGenericType());
+			EAnnotation rootEAnnotation = null;//context.getEAnnotation(eGenericType);
+		//	eTypedElement.setEType(null);
 		//	for (EAnnotation eAnnotation : eTypedElement.getEAnnotations()) {
 		//		if (PivotConstants.COLLECTION_ANNOTATION_SOURCE.equals(eAnnotation.getSource()) && eAnnotation.getReferences().isEmpty()) {
 		//			rootEAnnotation = eAnnotation;
@@ -349,15 +350,15 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 		//	}
 			boolean defaultIsNullFree = context.getDefaultIsNullFree(asTypedElement);
 			if (collectionType.isIsNullFree() != defaultIsNullFree) {
-			//	if (rootEAnnotation == null) {
-			//		rootEAnnotation = context.getEAnnotation(eTypedElement.getEGenericType());
-			//	}
+				if (rootEAnnotation == null) {
+					rootEAnnotation = context.getEAnnotation(eTypedElement.getEGenericType());
+				}
 				rootEAnnotation.getDetails().put(PivotConstants.AGGREGATE_NON_NULL, Boolean.toString(collectionType.isIsNullFree()));
 				eTypedElement.getEAnnotations().add(rootEAnnotation);
 			}
-			else if (rootEAnnotation != null) {
-				eTypedElement.getEAnnotations().remove(rootEAnnotation);
-			}
+		//	else if (rootEAnnotation != null) {
+		//		eTypedElement.getEAnnotations().remove(rootEAnnotation);
+		//	}
 		}
 		else if ((pivotType instanceof EntryType) && Orphanage.isOrphan(pivotType)) {
 			EObject eType = typeRefVisitor.safeVisit(pivotType);

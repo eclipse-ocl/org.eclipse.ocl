@@ -23,6 +23,7 @@ import org.eclipse.emf.ecore.ENamedElement;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.EOperation;
 import org.eclipse.emf.ecore.ETypeParameter;
+import org.eclipse.emf.ecore.ETypedElement;
 import org.eclipse.emf.ecore.resource.Resource;
 import org.eclipse.emf.ecore.util.EcoreUtil;
 import org.eclipse.emf.ecore.xmi.XMIException;
@@ -139,7 +140,7 @@ public abstract class Ecore2AS extends AbstractExternal2AS
 	/**
 	 * @since 1.18
 	 */
-	public static boolean isNullFree(@NonNull ENamedElement eObject) {
+	public static boolean isNullFree(@NonNull ETypedElement eObject) {
 		boolean isNullFree;
 		EAnnotation eAnnotation = eObject.getEAnnotation(PivotConstants.COLLECTION_ANNOTATION_SOURCE);
 		if (eAnnotation != null) {
@@ -147,8 +148,8 @@ public abstract class Ecore2AS extends AbstractExternal2AS
 		}
 		else {
 			EObject eContainer = eObject.eContainer();
-			if (eContainer instanceof ENamedElement) {
-				isNullFree = isNullFree((ENamedElement)eContainer);
+			if (eContainer instanceof ETypedElement) {
+				isNullFree = isNullFree((ETypedElement)eContainer);
 			}
 			else {
 				isNullFree = PivotConstants.DEFAULT_IS_NULL_FREE;
