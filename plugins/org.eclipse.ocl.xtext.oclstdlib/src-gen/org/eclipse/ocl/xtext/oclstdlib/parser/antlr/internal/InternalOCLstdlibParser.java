@@ -1,3 +1,16 @@
+/*******************************************************************************
+ * Copyright (c) 2026 Willink Transformations and others.
+ *
+ * This program and the accompanying materials
+ * are made available under the terms of the Eclipse Public License 2.0
+ * which accompanies this distribution, and is available at
+ * https://www.eclipse.org/legal/epl-2.0/
+ *
+ * SPDX-License-Identifier: EPL-2.0
+ *
+ * Contributors:
+ *     E.D.Willink - initial API and implementation
+ *******************************************************************************/
 package org.eclipse.ocl.xtext.oclstdlib.parser.antlr.internal;
 
 import org.eclipse.xtext.*;
@@ -14643,7 +14656,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleMapTypeCS"
-    // InternalOCLstdlib.g:4996:1: ruleMapTypeCS returns [EObject current=null] : ( ( (lv_name_0_0= 'Map' ) ) (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) otherlv_5= ')' )? ) ;
+    // InternalOCLstdlib.g:4996:1: ruleMapTypeCS returns [EObject current=null] : ( ( (lv_name_0_0= 'Map' ) ) (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) (otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) )? otherlv_5= ')' )? ) ;
     public final EObject ruleMapTypeCS() throws RecognitionException {
         EObject current = null;
 
@@ -14660,11 +14673,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:5002:2: ( ( ( (lv_name_0_0= 'Map' ) ) (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) otherlv_5= ')' )? ) )
-            // InternalOCLstdlib.g:5003:2: ( ( (lv_name_0_0= 'Map' ) ) (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) otherlv_5= ')' )? )
+            // InternalOCLstdlib.g:5002:2: ( ( ( (lv_name_0_0= 'Map' ) ) (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) (otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) )? otherlv_5= ')' )? ) )
+            // InternalOCLstdlib.g:5003:2: ( ( (lv_name_0_0= 'Map' ) ) (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) (otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) )? otherlv_5= ')' )? )
             {
-            // InternalOCLstdlib.g:5003:2: ( ( (lv_name_0_0= 'Map' ) ) (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) otherlv_5= ')' )? )
-            // InternalOCLstdlib.g:5004:3: ( (lv_name_0_0= 'Map' ) ) (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) otherlv_5= ')' )?
+            // InternalOCLstdlib.g:5003:2: ( ( (lv_name_0_0= 'Map' ) ) (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) (otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) )? otherlv_5= ')' )? )
+            // InternalOCLstdlib.g:5004:3: ( (lv_name_0_0= 'Map' ) ) (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) (otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) )? otherlv_5= ')' )?
             {
             // InternalOCLstdlib.g:5004:3: ( (lv_name_0_0= 'Map' ) )
             // InternalOCLstdlib.g:5005:4: (lv_name_0_0= 'Map' )
@@ -14692,12 +14705,12 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:5018:3: (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) otherlv_5= ')' )?
-            int alt92=2;
-            alt92 = dfa92.predict(input);
-            switch (alt92) {
+            // InternalOCLstdlib.g:5018:3: (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) (otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) )? otherlv_5= ')' )?
+            int alt93=2;
+            alt93 = dfa93.predict(input);
+            switch (alt93) {
                 case 1 :
-                    // InternalOCLstdlib.g:5019:4: otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) otherlv_5= ')'
+                    // InternalOCLstdlib.g:5019:4: otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) (otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) )? otherlv_5= ')'
                     {
                     otherlv_1=(Token)match(input,44,FollowSets000.FOLLOW_33); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -14716,7 +14729,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       						newCompositeNode(grammarAccess.getMapTypeCSAccess().getOwnedKeyTypeTypeExpCSParserRuleCall_1_1_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_66);
+                    pushFollow(FollowSets000.FOLLOW_13);
                     lv_ownedKeyType_2_0=ruleTypeExpCS();
 
                     state._fsp--;
@@ -14740,51 +14753,68 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_33); if (state.failed) return current;
-                    if ( state.backtracking==0 ) {
+                    // InternalOCLstdlib.g:5042:4: (otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) )?
+                    int alt92=2;
+                    int LA92_0 = input.LA(1);
 
-                      				newLeafNode(otherlv_3, grammarAccess.getMapTypeCSAccess().getCommaKeyword_1_2());
-
+                    if ( (LA92_0==45) ) {
+                        alt92=1;
                     }
-                    // InternalOCLstdlib.g:5046:4: ( (lv_ownedValueType_4_0= ruleTypeExpCS ) )
-                    // InternalOCLstdlib.g:5047:5: (lv_ownedValueType_4_0= ruleTypeExpCS )
-                    {
-                    // InternalOCLstdlib.g:5047:5: (lv_ownedValueType_4_0= ruleTypeExpCS )
-                    // InternalOCLstdlib.g:5048:6: lv_ownedValueType_4_0= ruleTypeExpCS
-                    {
-                    if ( state.backtracking==0 ) {
+                    switch (alt92) {
+                        case 1 :
+                            // InternalOCLstdlib.g:5043:5: otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) )
+                            {
+                            otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_33); if (state.failed) return current;
+                            if ( state.backtracking==0 ) {
 
-                      						newCompositeNode(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_3_0());
+                              					newLeafNode(otherlv_3, grammarAccess.getMapTypeCSAccess().getCommaKeyword_1_2_0());
 
-                    }
-                    pushFollow(FollowSets000.FOLLOW_34);
-                    lv_ownedValueType_4_0=ruleTypeExpCS();
+                            }
+                            // InternalOCLstdlib.g:5047:5: ( (lv_ownedValueType_4_0= ruleTypeExpCS ) )
+                            // InternalOCLstdlib.g:5048:6: (lv_ownedValueType_4_0= ruleTypeExpCS )
+                            {
+                            // InternalOCLstdlib.g:5048:6: (lv_ownedValueType_4_0= ruleTypeExpCS )
+                            // InternalOCLstdlib.g:5049:7: lv_ownedValueType_4_0= ruleTypeExpCS
+                            {
+                            if ( state.backtracking==0 ) {
 
-                    state._fsp--;
-                    if (state.failed) return current;
-                    if ( state.backtracking==0 ) {
+                              							newCompositeNode(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_2_1_0());
 
-                      						if (current==null) {
-                      							current = createModelElementForParent(grammarAccess.getMapTypeCSRule());
-                      						}
-                      						set(
-                      							current,
-                      							"ownedValueType",
-                      							lv_ownedValueType_4_0,
-                      							"org.eclipse.ocl.xtext.essentialocl.EssentialOCL.TypeExpCS");
-                      						afterParserOrEnumRuleCall();
+                            }
+                            pushFollow(FollowSets000.FOLLOW_34);
+                            lv_ownedValueType_4_0=ruleTypeExpCS();
 
-                    }
+                            state._fsp--;
+                            if (state.failed) return current;
+                            if ( state.backtracking==0 ) {
 
-                    }
+                              							if (current==null) {
+                              								current = createModelElementForParent(grammarAccess.getMapTypeCSRule());
+                              							}
+                              							set(
+                              								current,
+                              								"ownedValueType",
+                              								lv_ownedValueType_4_0,
+                              								"org.eclipse.ocl.xtext.essentialocl.EssentialOCL.TypeExpCS");
+                              							afterParserOrEnumRuleCall();
 
+                            }
+
+                            }
+
+
+                            }
+
+
+                            }
+                            break;
 
                     }
 
                     otherlv_5=(Token)match(input,46,FollowSets000.FOLLOW_2); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
 
-                      				newLeafNode(otherlv_5, grammarAccess.getMapTypeCSAccess().getRightParenthesisKeyword_1_4());
+                      				newLeafNode(otherlv_5, grammarAccess.getMapTypeCSAccess().getRightParenthesisKeyword_1_3());
 
                     }
 
@@ -14818,7 +14848,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTupleTypeCS"
-    // InternalOCLstdlib.g:5074:1: entryRuleTupleTypeCS returns [EObject current=null] : iv_ruleTupleTypeCS= ruleTupleTypeCS EOF ;
+    // InternalOCLstdlib.g:5076:1: entryRuleTupleTypeCS returns [EObject current=null] : iv_ruleTupleTypeCS= ruleTupleTypeCS EOF ;
     public final EObject entryRuleTupleTypeCS() throws RecognitionException {
         EObject current = null;
 
@@ -14826,8 +14856,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:5074:52: (iv_ruleTupleTypeCS= ruleTupleTypeCS EOF )
-            // InternalOCLstdlib.g:5075:2: iv_ruleTupleTypeCS= ruleTupleTypeCS EOF
+            // InternalOCLstdlib.g:5076:52: (iv_ruleTupleTypeCS= ruleTupleTypeCS EOF )
+            // InternalOCLstdlib.g:5077:2: iv_ruleTupleTypeCS= ruleTupleTypeCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTupleTypeCSRule());
@@ -14858,7 +14888,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTupleTypeCS"
-    // InternalOCLstdlib.g:5081:1: ruleTupleTypeCS returns [EObject current=null] : ( ( (lv_name_0_0= 'Tuple' ) ) (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )? ) ;
+    // InternalOCLstdlib.g:5083:1: ruleTupleTypeCS returns [EObject current=null] : ( ( (lv_name_0_0= 'Tuple' ) ) (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )? ) ;
     public final EObject ruleTupleTypeCS() throws RecognitionException {
         EObject current = null;
 
@@ -14875,17 +14905,17 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:5087:2: ( ( ( (lv_name_0_0= 'Tuple' ) ) (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )? ) )
-            // InternalOCLstdlib.g:5088:2: ( ( (lv_name_0_0= 'Tuple' ) ) (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )? )
+            // InternalOCLstdlib.g:5089:2: ( ( ( (lv_name_0_0= 'Tuple' ) ) (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )? ) )
+            // InternalOCLstdlib.g:5090:2: ( ( (lv_name_0_0= 'Tuple' ) ) (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )? )
             {
-            // InternalOCLstdlib.g:5088:2: ( ( (lv_name_0_0= 'Tuple' ) ) (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )? )
-            // InternalOCLstdlib.g:5089:3: ( (lv_name_0_0= 'Tuple' ) ) (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )?
+            // InternalOCLstdlib.g:5090:2: ( ( (lv_name_0_0= 'Tuple' ) ) (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )? )
+            // InternalOCLstdlib.g:5091:3: ( (lv_name_0_0= 'Tuple' ) ) (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )?
             {
-            // InternalOCLstdlib.g:5089:3: ( (lv_name_0_0= 'Tuple' ) )
-            // InternalOCLstdlib.g:5090:4: (lv_name_0_0= 'Tuple' )
+            // InternalOCLstdlib.g:5091:3: ( (lv_name_0_0= 'Tuple' ) )
+            // InternalOCLstdlib.g:5092:4: (lv_name_0_0= 'Tuple' )
             {
-            // InternalOCLstdlib.g:5090:4: (lv_name_0_0= 'Tuple' )
-            // InternalOCLstdlib.g:5091:5: lv_name_0_0= 'Tuple'
+            // InternalOCLstdlib.g:5092:4: (lv_name_0_0= 'Tuple' )
+            // InternalOCLstdlib.g:5093:5: lv_name_0_0= 'Tuple'
             {
             lv_name_0_0=(Token)match(input,41,FollowSets000.FOLLOW_62); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -14907,12 +14937,12 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:5103:3: (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )?
-            int alt95=2;
-            alt95 = dfa95.predict(input);
-            switch (alt95) {
+            // InternalOCLstdlib.g:5105:3: (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )?
+            int alt96=2;
+            alt96 = dfa96.predict(input);
+            switch (alt96) {
                 case 1 :
-                    // InternalOCLstdlib.g:5104:4: otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')'
+                    // InternalOCLstdlib.g:5106:4: otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')'
                     {
                     otherlv_1=(Token)match(input,44,FollowSets000.FOLLOW_44); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -14920,22 +14950,22 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				newLeafNode(otherlv_1, grammarAccess.getTupleTypeCSAccess().getLeftParenthesisKeyword_1_0());
 
                     }
-                    // InternalOCLstdlib.g:5108:4: ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )?
-                    int alt94=2;
-                    int LA94_0 = input.LA(1);
+                    // InternalOCLstdlib.g:5110:4: ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )?
+                    int alt95=2;
+                    int LA95_0 = input.LA(1);
 
-                    if ( ((LA94_0>=RULE_SIMPLE_ID && LA94_0<=RULE_ESCAPED_ID)||(LA94_0>=17 && LA94_0<=38)) ) {
-                        alt94=1;
+                    if ( ((LA95_0>=RULE_SIMPLE_ID && LA95_0<=RULE_ESCAPED_ID)||(LA95_0>=17 && LA95_0<=38)) ) {
+                        alt95=1;
                     }
-                    switch (alt94) {
+                    switch (alt95) {
                         case 1 :
-                            // InternalOCLstdlib.g:5109:5: ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )*
+                            // InternalOCLstdlib.g:5111:5: ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )*
                             {
-                            // InternalOCLstdlib.g:5109:5: ( (lv_ownedParts_2_0= ruleTuplePartCS ) )
-                            // InternalOCLstdlib.g:5110:6: (lv_ownedParts_2_0= ruleTuplePartCS )
+                            // InternalOCLstdlib.g:5111:5: ( (lv_ownedParts_2_0= ruleTuplePartCS ) )
+                            // InternalOCLstdlib.g:5112:6: (lv_ownedParts_2_0= ruleTuplePartCS )
                             {
-                            // InternalOCLstdlib.g:5110:6: (lv_ownedParts_2_0= ruleTuplePartCS )
-                            // InternalOCLstdlib.g:5111:7: lv_ownedParts_2_0= ruleTuplePartCS
+                            // InternalOCLstdlib.g:5112:6: (lv_ownedParts_2_0= ruleTuplePartCS )
+                            // InternalOCLstdlib.g:5113:7: lv_ownedParts_2_0= ruleTuplePartCS
                             {
                             if ( state.backtracking==0 ) {
 
@@ -14966,20 +14996,20 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                             }
 
-                            // InternalOCLstdlib.g:5128:5: (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )*
-                            loop93:
+                            // InternalOCLstdlib.g:5130:5: (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )*
+                            loop94:
                             do {
-                                int alt93=2;
-                                int LA93_0 = input.LA(1);
+                                int alt94=2;
+                                int LA94_0 = input.LA(1);
 
-                                if ( (LA93_0==45) ) {
-                                    alt93=1;
+                                if ( (LA94_0==45) ) {
+                                    alt94=1;
                                 }
 
 
-                                switch (alt93) {
+                                switch (alt94) {
                             	case 1 :
-                            	    // InternalOCLstdlib.g:5129:6: otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) )
+                            	    // InternalOCLstdlib.g:5131:6: otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) )
                             	    {
                             	    otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_38); if (state.failed) return current;
                             	    if ( state.backtracking==0 ) {
@@ -14987,11 +15017,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                             	      						newLeafNode(otherlv_3, grammarAccess.getTupleTypeCSAccess().getCommaKeyword_1_1_1_0());
 
                             	    }
-                            	    // InternalOCLstdlib.g:5133:6: ( (lv_ownedParts_4_0= ruleTuplePartCS ) )
-                            	    // InternalOCLstdlib.g:5134:7: (lv_ownedParts_4_0= ruleTuplePartCS )
+                            	    // InternalOCLstdlib.g:5135:6: ( (lv_ownedParts_4_0= ruleTuplePartCS ) )
+                            	    // InternalOCLstdlib.g:5136:7: (lv_ownedParts_4_0= ruleTuplePartCS )
                             	    {
-                            	    // InternalOCLstdlib.g:5134:7: (lv_ownedParts_4_0= ruleTuplePartCS )
-                            	    // InternalOCLstdlib.g:5135:8: lv_ownedParts_4_0= ruleTuplePartCS
+                            	    // InternalOCLstdlib.g:5136:7: (lv_ownedParts_4_0= ruleTuplePartCS )
+                            	    // InternalOCLstdlib.g:5137:8: lv_ownedParts_4_0= ruleTuplePartCS
                             	    {
                             	    if ( state.backtracking==0 ) {
 
@@ -15027,7 +15057,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                             	    break;
 
                             	default :
-                            	    break loop93;
+                            	    break loop94;
                                 }
                             } while (true);
 
@@ -15074,7 +15104,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleCollectionLiteralExpCS"
-    // InternalOCLstdlib.g:5163:1: entryRuleCollectionLiteralExpCS returns [EObject current=null] : iv_ruleCollectionLiteralExpCS= ruleCollectionLiteralExpCS EOF ;
+    // InternalOCLstdlib.g:5165:1: entryRuleCollectionLiteralExpCS returns [EObject current=null] : iv_ruleCollectionLiteralExpCS= ruleCollectionLiteralExpCS EOF ;
     public final EObject entryRuleCollectionLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -15082,8 +15112,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:5163:63: (iv_ruleCollectionLiteralExpCS= ruleCollectionLiteralExpCS EOF )
-            // InternalOCLstdlib.g:5164:2: iv_ruleCollectionLiteralExpCS= ruleCollectionLiteralExpCS EOF
+            // InternalOCLstdlib.g:5165:63: (iv_ruleCollectionLiteralExpCS= ruleCollectionLiteralExpCS EOF )
+            // InternalOCLstdlib.g:5166:2: iv_ruleCollectionLiteralExpCS= ruleCollectionLiteralExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getCollectionLiteralExpCSRule());
@@ -15114,7 +15144,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleCollectionLiteralExpCS"
-    // InternalOCLstdlib.g:5170:1: ruleCollectionLiteralExpCS returns [EObject current=null] : ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )* )? otherlv_5= '}' ) ;
+    // InternalOCLstdlib.g:5172:1: ruleCollectionLiteralExpCS returns [EObject current=null] : ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )* )? otherlv_5= '}' ) ;
     public final EObject ruleCollectionLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -15132,17 +15162,17 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:5176:2: ( ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )* )? otherlv_5= '}' ) )
-            // InternalOCLstdlib.g:5177:2: ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )* )? otherlv_5= '}' )
+            // InternalOCLstdlib.g:5178:2: ( ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )* )? otherlv_5= '}' ) )
+            // InternalOCLstdlib.g:5179:2: ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )* )? otherlv_5= '}' )
             {
-            // InternalOCLstdlib.g:5177:2: ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )* )? otherlv_5= '}' )
-            // InternalOCLstdlib.g:5178:3: ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )* )? otherlv_5= '}'
+            // InternalOCLstdlib.g:5179:2: ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )* )? otherlv_5= '}' )
+            // InternalOCLstdlib.g:5180:3: ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )* )? otherlv_5= '}'
             {
-            // InternalOCLstdlib.g:5178:3: ( (lv_ownedType_0_0= ruleCollectionTypeCS ) )
-            // InternalOCLstdlib.g:5179:4: (lv_ownedType_0_0= ruleCollectionTypeCS )
+            // InternalOCLstdlib.g:5180:3: ( (lv_ownedType_0_0= ruleCollectionTypeCS ) )
+            // InternalOCLstdlib.g:5181:4: (lv_ownedType_0_0= ruleCollectionTypeCS )
             {
-            // InternalOCLstdlib.g:5179:4: (lv_ownedType_0_0= ruleCollectionTypeCS )
-            // InternalOCLstdlib.g:5180:5: lv_ownedType_0_0= ruleCollectionTypeCS
+            // InternalOCLstdlib.g:5181:4: (lv_ownedType_0_0= ruleCollectionTypeCS )
+            // InternalOCLstdlib.g:5182:5: lv_ownedType_0_0= ruleCollectionTypeCS
             {
             if ( state.backtracking==0 ) {
 
@@ -15173,35 +15203,35 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            otherlv_1=(Token)match(input,47,FollowSets000.FOLLOW_67); if (state.failed) return current;
+            otherlv_1=(Token)match(input,47,FollowSets000.FOLLOW_66); if (state.failed) return current;
             if ( state.backtracking==0 ) {
 
               			newLeafNode(otherlv_1, grammarAccess.getCollectionLiteralExpCSAccess().getLeftCurlyBracketKeyword_1());
 
             }
-            // InternalOCLstdlib.g:5201:3: ( ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )* )?
-            int alt97=2;
-            int LA97_0 = input.LA(1);
+            // InternalOCLstdlib.g:5203:3: ( ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )* )?
+            int alt98=2;
+            int LA98_0 = input.LA(1);
 
-            if ( (LA97_0==RULE_SINGLE_QUOTED_STRING||(LA97_0>=RULE_SIMPLE_ID && LA97_0<=RULE_INT)||(LA97_0>=17 && LA97_0<=41)||(LA97_0>=43 && LA97_0<=44)||LA97_0==60||(LA97_0>=64 && LA97_0<=66)||(LA97_0>=73 && LA97_0<=74)||(LA97_0>=86 && LA97_0<=98)||(LA97_0>=102 && LA97_0<=105)||LA97_0==110) ) {
-                alt97=1;
+            if ( (LA98_0==RULE_SINGLE_QUOTED_STRING||(LA98_0>=RULE_SIMPLE_ID && LA98_0<=RULE_INT)||(LA98_0>=17 && LA98_0<=41)||(LA98_0>=43 && LA98_0<=44)||LA98_0==60||(LA98_0>=64 && LA98_0<=66)||(LA98_0>=73 && LA98_0<=74)||(LA98_0>=86 && LA98_0<=98)||(LA98_0>=102 && LA98_0<=105)||LA98_0==110) ) {
+                alt98=1;
             }
-            switch (alt97) {
+            switch (alt98) {
                 case 1 :
-                    // InternalOCLstdlib.g:5202:4: ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )*
+                    // InternalOCLstdlib.g:5204:4: ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )*
                     {
-                    // InternalOCLstdlib.g:5202:4: ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) )
-                    // InternalOCLstdlib.g:5203:5: (lv_ownedParts_2_0= ruleCollectionLiteralPartCS )
+                    // InternalOCLstdlib.g:5204:4: ( (lv_ownedParts_2_0= ruleCollectionLiteralPartCS ) )
+                    // InternalOCLstdlib.g:5205:5: (lv_ownedParts_2_0= ruleCollectionLiteralPartCS )
                     {
-                    // InternalOCLstdlib.g:5203:5: (lv_ownedParts_2_0= ruleCollectionLiteralPartCS )
-                    // InternalOCLstdlib.g:5204:6: lv_ownedParts_2_0= ruleCollectionLiteralPartCS
+                    // InternalOCLstdlib.g:5205:5: (lv_ownedParts_2_0= ruleCollectionLiteralPartCS )
+                    // InternalOCLstdlib.g:5206:6: lv_ownedParts_2_0= ruleCollectionLiteralPartCS
                     {
                     if ( state.backtracking==0 ) {
 
                       						newCompositeNode(grammarAccess.getCollectionLiteralExpCSAccess().getOwnedPartsCollectionLiteralPartCSParserRuleCall_2_0_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_68);
+                    pushFollow(FollowSets000.FOLLOW_67);
                     lv_ownedParts_2_0=ruleCollectionLiteralPartCS();
 
                     state._fsp--;
@@ -15225,39 +15255,39 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:5221:4: (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )*
-                    loop96:
+                    // InternalOCLstdlib.g:5223:4: (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) ) )*
+                    loop97:
                     do {
-                        int alt96=2;
-                        int LA96_0 = input.LA(1);
+                        int alt97=2;
+                        int LA97_0 = input.LA(1);
 
-                        if ( (LA96_0==45) ) {
-                            alt96=1;
+                        if ( (LA97_0==45) ) {
+                            alt97=1;
                         }
 
 
-                        switch (alt96) {
+                        switch (alt97) {
                     	case 1 :
-                    	    // InternalOCLstdlib.g:5222:5: otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) )
+                    	    // InternalOCLstdlib.g:5224:5: otherlv_3= ',' ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) )
                     	    {
-                    	    otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_69); if (state.failed) return current;
+                    	    otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_68); if (state.failed) return current;
                     	    if ( state.backtracking==0 ) {
 
                     	      					newLeafNode(otherlv_3, grammarAccess.getCollectionLiteralExpCSAccess().getCommaKeyword_2_1_0());
 
                     	    }
-                    	    // InternalOCLstdlib.g:5226:5: ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) )
-                    	    // InternalOCLstdlib.g:5227:6: (lv_ownedParts_4_0= ruleCollectionLiteralPartCS )
+                    	    // InternalOCLstdlib.g:5228:5: ( (lv_ownedParts_4_0= ruleCollectionLiteralPartCS ) )
+                    	    // InternalOCLstdlib.g:5229:6: (lv_ownedParts_4_0= ruleCollectionLiteralPartCS )
                     	    {
-                    	    // InternalOCLstdlib.g:5227:6: (lv_ownedParts_4_0= ruleCollectionLiteralPartCS )
-                    	    // InternalOCLstdlib.g:5228:7: lv_ownedParts_4_0= ruleCollectionLiteralPartCS
+                    	    // InternalOCLstdlib.g:5229:6: (lv_ownedParts_4_0= ruleCollectionLiteralPartCS )
+                    	    // InternalOCLstdlib.g:5230:7: lv_ownedParts_4_0= ruleCollectionLiteralPartCS
                     	    {
                     	    if ( state.backtracking==0 ) {
 
                     	      							newCompositeNode(grammarAccess.getCollectionLiteralExpCSAccess().getOwnedPartsCollectionLiteralPartCSParserRuleCall_2_1_1_0());
 
                     	    }
-                    	    pushFollow(FollowSets000.FOLLOW_68);
+                    	    pushFollow(FollowSets000.FOLLOW_67);
                     	    lv_ownedParts_4_0=ruleCollectionLiteralPartCS();
 
                     	    state._fsp--;
@@ -15286,7 +15316,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     	    break;
 
                     	default :
-                    	    break loop96;
+                    	    break loop97;
                         }
                     } while (true);
 
@@ -15327,7 +15357,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleCollectionLiteralPartCS"
-    // InternalOCLstdlib.g:5255:1: entryRuleCollectionLiteralPartCS returns [EObject current=null] : iv_ruleCollectionLiteralPartCS= ruleCollectionLiteralPartCS EOF ;
+    // InternalOCLstdlib.g:5257:1: entryRuleCollectionLiteralPartCS returns [EObject current=null] : iv_ruleCollectionLiteralPartCS= ruleCollectionLiteralPartCS EOF ;
     public final EObject entryRuleCollectionLiteralPartCS() throws RecognitionException {
         EObject current = null;
 
@@ -15335,8 +15365,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:5255:64: (iv_ruleCollectionLiteralPartCS= ruleCollectionLiteralPartCS EOF )
-            // InternalOCLstdlib.g:5256:2: iv_ruleCollectionLiteralPartCS= ruleCollectionLiteralPartCS EOF
+            // InternalOCLstdlib.g:5257:64: (iv_ruleCollectionLiteralPartCS= ruleCollectionLiteralPartCS EOF )
+            // InternalOCLstdlib.g:5258:2: iv_ruleCollectionLiteralPartCS= ruleCollectionLiteralPartCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getCollectionLiteralPartCSRule());
@@ -15367,7 +15397,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleCollectionLiteralPartCS"
-    // InternalOCLstdlib.g:5262:1: ruleCollectionLiteralPartCS returns [EObject current=null] : ( ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? ) | ( (lv_ownedExpression_3_0= rulePatternExpCS ) ) ) ;
+    // InternalOCLstdlib.g:5264:1: ruleCollectionLiteralPartCS returns [EObject current=null] : ( ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? ) | ( (lv_ownedExpression_3_0= rulePatternExpCS ) ) ) ;
     public final EObject ruleCollectionLiteralPartCS() throws RecognitionException {
         EObject current = null;
 
@@ -15383,31 +15413,31 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:5268:2: ( ( ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? ) | ( (lv_ownedExpression_3_0= rulePatternExpCS ) ) ) )
-            // InternalOCLstdlib.g:5269:2: ( ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? ) | ( (lv_ownedExpression_3_0= rulePatternExpCS ) ) )
+            // InternalOCLstdlib.g:5270:2: ( ( ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? ) | ( (lv_ownedExpression_3_0= rulePatternExpCS ) ) ) )
+            // InternalOCLstdlib.g:5271:2: ( ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? ) | ( (lv_ownedExpression_3_0= rulePatternExpCS ) ) )
             {
-            // InternalOCLstdlib.g:5269:2: ( ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? ) | ( (lv_ownedExpression_3_0= rulePatternExpCS ) ) )
-            int alt99=2;
-            alt99 = dfa99.predict(input);
-            switch (alt99) {
+            // InternalOCLstdlib.g:5271:2: ( ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? ) | ( (lv_ownedExpression_3_0= rulePatternExpCS ) ) )
+            int alt100=2;
+            alt100 = dfa100.predict(input);
+            switch (alt100) {
                 case 1 :
-                    // InternalOCLstdlib.g:5270:3: ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? )
+                    // InternalOCLstdlib.g:5272:3: ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? )
                     {
-                    // InternalOCLstdlib.g:5270:3: ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? )
-                    // InternalOCLstdlib.g:5271:4: ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )?
+                    // InternalOCLstdlib.g:5272:3: ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? )
+                    // InternalOCLstdlib.g:5273:4: ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )?
                     {
-                    // InternalOCLstdlib.g:5271:4: ( (lv_ownedExpression_0_0= ruleExpCS ) )
-                    // InternalOCLstdlib.g:5272:5: (lv_ownedExpression_0_0= ruleExpCS )
+                    // InternalOCLstdlib.g:5273:4: ( (lv_ownedExpression_0_0= ruleExpCS ) )
+                    // InternalOCLstdlib.g:5274:5: (lv_ownedExpression_0_0= ruleExpCS )
                     {
-                    // InternalOCLstdlib.g:5272:5: (lv_ownedExpression_0_0= ruleExpCS )
-                    // InternalOCLstdlib.g:5273:6: lv_ownedExpression_0_0= ruleExpCS
+                    // InternalOCLstdlib.g:5274:5: (lv_ownedExpression_0_0= ruleExpCS )
+                    // InternalOCLstdlib.g:5275:6: lv_ownedExpression_0_0= ruleExpCS
                     {
                     if ( state.backtracking==0 ) {
 
                       						newCompositeNode(grammarAccess.getCollectionLiteralPartCSAccess().getOwnedExpressionExpCSParserRuleCall_0_0_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_70);
+                    pushFollow(FollowSets000.FOLLOW_69);
                     lv_ownedExpression_0_0=ruleExpCS();
 
                     state._fsp--;
@@ -15431,16 +15461,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:5290:4: (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )?
-                    int alt98=2;
-                    int LA98_0 = input.LA(1);
+                    // InternalOCLstdlib.g:5292:4: (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )?
+                    int alt99=2;
+                    int LA99_0 = input.LA(1);
 
-                    if ( (LA98_0==99) ) {
-                        alt98=1;
+                    if ( (LA99_0==99) ) {
+                        alt99=1;
                     }
-                    switch (alt98) {
+                    switch (alt99) {
                         case 1 :
-                            // InternalOCLstdlib.g:5291:5: otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:5293:5: otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) )
                             {
                             otherlv_1=(Token)match(input,99,FollowSets000.FOLLOW_33); if (state.failed) return current;
                             if ( state.backtracking==0 ) {
@@ -15448,11 +15478,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                               					newLeafNode(otherlv_1, grammarAccess.getCollectionLiteralPartCSAccess().getFullStopFullStopKeyword_0_1_0());
 
                             }
-                            // InternalOCLstdlib.g:5295:5: ( (lv_ownedLastExpression_2_0= ruleExpCS ) )
-                            // InternalOCLstdlib.g:5296:6: (lv_ownedLastExpression_2_0= ruleExpCS )
+                            // InternalOCLstdlib.g:5297:5: ( (lv_ownedLastExpression_2_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:5298:6: (lv_ownedLastExpression_2_0= ruleExpCS )
                             {
-                            // InternalOCLstdlib.g:5296:6: (lv_ownedLastExpression_2_0= ruleExpCS )
-                            // InternalOCLstdlib.g:5297:7: lv_ownedLastExpression_2_0= ruleExpCS
+                            // InternalOCLstdlib.g:5298:6: (lv_ownedLastExpression_2_0= ruleExpCS )
+                            // InternalOCLstdlib.g:5299:7: lv_ownedLastExpression_2_0= ruleExpCS
                             {
                             if ( state.backtracking==0 ) {
 
@@ -15496,13 +15526,13 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:5317:3: ( (lv_ownedExpression_3_0= rulePatternExpCS ) )
+                    // InternalOCLstdlib.g:5319:3: ( (lv_ownedExpression_3_0= rulePatternExpCS ) )
                     {
-                    // InternalOCLstdlib.g:5317:3: ( (lv_ownedExpression_3_0= rulePatternExpCS ) )
-                    // InternalOCLstdlib.g:5318:4: (lv_ownedExpression_3_0= rulePatternExpCS )
+                    // InternalOCLstdlib.g:5319:3: ( (lv_ownedExpression_3_0= rulePatternExpCS ) )
+                    // InternalOCLstdlib.g:5320:4: (lv_ownedExpression_3_0= rulePatternExpCS )
                     {
-                    // InternalOCLstdlib.g:5318:4: (lv_ownedExpression_3_0= rulePatternExpCS )
-                    // InternalOCLstdlib.g:5319:5: lv_ownedExpression_3_0= rulePatternExpCS
+                    // InternalOCLstdlib.g:5320:4: (lv_ownedExpression_3_0= rulePatternExpCS )
+                    // InternalOCLstdlib.g:5321:5: lv_ownedExpression_3_0= rulePatternExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -15561,7 +15591,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleCollectionPatternCS"
-    // InternalOCLstdlib.g:5340:1: entryRuleCollectionPatternCS returns [EObject current=null] : iv_ruleCollectionPatternCS= ruleCollectionPatternCS EOF ;
+    // InternalOCLstdlib.g:5342:1: entryRuleCollectionPatternCS returns [EObject current=null] : iv_ruleCollectionPatternCS= ruleCollectionPatternCS EOF ;
     public final EObject entryRuleCollectionPatternCS() throws RecognitionException {
         EObject current = null;
 
@@ -15569,8 +15599,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:5340:60: (iv_ruleCollectionPatternCS= ruleCollectionPatternCS EOF )
-            // InternalOCLstdlib.g:5341:2: iv_ruleCollectionPatternCS= ruleCollectionPatternCS EOF
+            // InternalOCLstdlib.g:5342:60: (iv_ruleCollectionPatternCS= ruleCollectionPatternCS EOF )
+            // InternalOCLstdlib.g:5343:2: iv_ruleCollectionPatternCS= ruleCollectionPatternCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getCollectionPatternCSRule());
@@ -15601,7 +15631,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleCollectionPatternCS"
-    // InternalOCLstdlib.g:5347:1: ruleCollectionPatternCS returns [EObject current=null] : ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) ) )? otherlv_7= '}' ) ;
+    // InternalOCLstdlib.g:5349:1: ruleCollectionPatternCS returns [EObject current=null] : ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) ) )? otherlv_7= '}' ) ;
     public final EObject ruleCollectionPatternCS() throws RecognitionException {
         EObject current = null;
 
@@ -15622,17 +15652,17 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:5353:2: ( ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) ) )? otherlv_7= '}' ) )
-            // InternalOCLstdlib.g:5354:2: ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) ) )? otherlv_7= '}' )
+            // InternalOCLstdlib.g:5355:2: ( ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) ) )? otherlv_7= '}' ) )
+            // InternalOCLstdlib.g:5356:2: ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) ) )? otherlv_7= '}' )
             {
-            // InternalOCLstdlib.g:5354:2: ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) ) )? otherlv_7= '}' )
-            // InternalOCLstdlib.g:5355:3: ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) ) )? otherlv_7= '}'
+            // InternalOCLstdlib.g:5356:2: ( ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) ) )? otherlv_7= '}' )
+            // InternalOCLstdlib.g:5357:3: ( (lv_ownedType_0_0= ruleCollectionTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) ) )? otherlv_7= '}'
             {
-            // InternalOCLstdlib.g:5355:3: ( (lv_ownedType_0_0= ruleCollectionTypeCS ) )
-            // InternalOCLstdlib.g:5356:4: (lv_ownedType_0_0= ruleCollectionTypeCS )
+            // InternalOCLstdlib.g:5357:3: ( (lv_ownedType_0_0= ruleCollectionTypeCS ) )
+            // InternalOCLstdlib.g:5358:4: (lv_ownedType_0_0= ruleCollectionTypeCS )
             {
-            // InternalOCLstdlib.g:5356:4: (lv_ownedType_0_0= ruleCollectionTypeCS )
-            // InternalOCLstdlib.g:5357:5: lv_ownedType_0_0= ruleCollectionTypeCS
+            // InternalOCLstdlib.g:5358:4: (lv_ownedType_0_0= ruleCollectionTypeCS )
+            // InternalOCLstdlib.g:5359:5: lv_ownedType_0_0= ruleCollectionTypeCS
             {
             if ( state.backtracking==0 ) {
 
@@ -15663,35 +15693,35 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            otherlv_1=(Token)match(input,47,FollowSets000.FOLLOW_67); if (state.failed) return current;
+            otherlv_1=(Token)match(input,47,FollowSets000.FOLLOW_66); if (state.failed) return current;
             if ( state.backtracking==0 ) {
 
               			newLeafNode(otherlv_1, grammarAccess.getCollectionPatternCSAccess().getLeftCurlyBracketKeyword_1());
 
             }
-            // InternalOCLstdlib.g:5378:3: ( ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) ) )?
-            int alt101=2;
-            int LA101_0 = input.LA(1);
+            // InternalOCLstdlib.g:5380:3: ( ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) ) )?
+            int alt102=2;
+            int LA102_0 = input.LA(1);
 
-            if ( ((LA101_0>=RULE_SIMPLE_ID && LA101_0<=RULE_ESCAPED_ID)||(LA101_0>=17 && LA101_0<=38)||LA101_0==43) ) {
-                alt101=1;
+            if ( ((LA102_0>=RULE_SIMPLE_ID && LA102_0<=RULE_ESCAPED_ID)||(LA102_0>=17 && LA102_0<=38)||LA102_0==43) ) {
+                alt102=1;
             }
-            switch (alt101) {
+            switch (alt102) {
                 case 1 :
-                    // InternalOCLstdlib.g:5379:4: ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) )
+                    // InternalOCLstdlib.g:5381:4: ( (lv_ownedParts_2_0= rulePatternExpCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )* (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) )
                     {
-                    // InternalOCLstdlib.g:5379:4: ( (lv_ownedParts_2_0= rulePatternExpCS ) )
-                    // InternalOCLstdlib.g:5380:5: (lv_ownedParts_2_0= rulePatternExpCS )
+                    // InternalOCLstdlib.g:5381:4: ( (lv_ownedParts_2_0= rulePatternExpCS ) )
+                    // InternalOCLstdlib.g:5382:5: (lv_ownedParts_2_0= rulePatternExpCS )
                     {
-                    // InternalOCLstdlib.g:5380:5: (lv_ownedParts_2_0= rulePatternExpCS )
-                    // InternalOCLstdlib.g:5381:6: lv_ownedParts_2_0= rulePatternExpCS
+                    // InternalOCLstdlib.g:5382:5: (lv_ownedParts_2_0= rulePatternExpCS )
+                    // InternalOCLstdlib.g:5383:6: lv_ownedParts_2_0= rulePatternExpCS
                     {
                     if ( state.backtracking==0 ) {
 
                       						newCompositeNode(grammarAccess.getCollectionPatternCSAccess().getOwnedPartsPatternExpCSParserRuleCall_2_0_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_71);
+                    pushFollow(FollowSets000.FOLLOW_70);
                     lv_ownedParts_2_0=rulePatternExpCS();
 
                     state._fsp--;
@@ -15715,39 +15745,39 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:5398:4: (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )*
-                    loop100:
+                    // InternalOCLstdlib.g:5400:4: (otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) ) )*
+                    loop101:
                     do {
-                        int alt100=2;
-                        int LA100_0 = input.LA(1);
+                        int alt101=2;
+                        int LA101_0 = input.LA(1);
 
-                        if ( (LA100_0==45) ) {
-                            alt100=1;
+                        if ( (LA101_0==45) ) {
+                            alt101=1;
                         }
 
 
-                        switch (alt100) {
+                        switch (alt101) {
                     	case 1 :
-                    	    // InternalOCLstdlib.g:5399:5: otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) )
+                    	    // InternalOCLstdlib.g:5401:5: otherlv_3= ',' ( (lv_ownedParts_4_0= rulePatternExpCS ) )
                     	    {
-                    	    otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_69); if (state.failed) return current;
+                    	    otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_68); if (state.failed) return current;
                     	    if ( state.backtracking==0 ) {
 
                     	      					newLeafNode(otherlv_3, grammarAccess.getCollectionPatternCSAccess().getCommaKeyword_2_1_0());
 
                     	    }
-                    	    // InternalOCLstdlib.g:5403:5: ( (lv_ownedParts_4_0= rulePatternExpCS ) )
-                    	    // InternalOCLstdlib.g:5404:6: (lv_ownedParts_4_0= rulePatternExpCS )
+                    	    // InternalOCLstdlib.g:5405:5: ( (lv_ownedParts_4_0= rulePatternExpCS ) )
+                    	    // InternalOCLstdlib.g:5406:6: (lv_ownedParts_4_0= rulePatternExpCS )
                     	    {
-                    	    // InternalOCLstdlib.g:5404:6: (lv_ownedParts_4_0= rulePatternExpCS )
-                    	    // InternalOCLstdlib.g:5405:7: lv_ownedParts_4_0= rulePatternExpCS
+                    	    // InternalOCLstdlib.g:5406:6: (lv_ownedParts_4_0= rulePatternExpCS )
+                    	    // InternalOCLstdlib.g:5407:7: lv_ownedParts_4_0= rulePatternExpCS
                     	    {
                     	    if ( state.backtracking==0 ) {
 
                     	      							newCompositeNode(grammarAccess.getCollectionPatternCSAccess().getOwnedPartsPatternExpCSParserRuleCall_2_1_1_0());
 
                     	    }
-                    	    pushFollow(FollowSets000.FOLLOW_71);
+                    	    pushFollow(FollowSets000.FOLLOW_70);
                     	    lv_ownedParts_4_0=rulePatternExpCS();
 
                     	    state._fsp--;
@@ -15776,12 +15806,12 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     	    break;
 
                     	default :
-                    	    break loop100;
+                    	    break loop101;
                         }
                     } while (true);
 
-                    // InternalOCLstdlib.g:5423:4: (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) )
-                    // InternalOCLstdlib.g:5424:5: otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) )
+                    // InternalOCLstdlib.g:5425:4: (otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) ) )
+                    // InternalOCLstdlib.g:5426:5: otherlv_5= '++' ( (lv_restVariableName_6_0= ruleIdentifier ) )
                     {
                     otherlv_5=(Token)match(input,100,FollowSets000.FOLLOW_38); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -15789,11 +15819,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       					newLeafNode(otherlv_5, grammarAccess.getCollectionPatternCSAccess().getPlusSignPlusSignKeyword_2_2_0());
 
                     }
-                    // InternalOCLstdlib.g:5428:5: ( (lv_restVariableName_6_0= ruleIdentifier ) )
-                    // InternalOCLstdlib.g:5429:6: (lv_restVariableName_6_0= ruleIdentifier )
+                    // InternalOCLstdlib.g:5430:5: ( (lv_restVariableName_6_0= ruleIdentifier ) )
+                    // InternalOCLstdlib.g:5431:6: (lv_restVariableName_6_0= ruleIdentifier )
                     {
-                    // InternalOCLstdlib.g:5429:6: (lv_restVariableName_6_0= ruleIdentifier )
-                    // InternalOCLstdlib.g:5430:7: lv_restVariableName_6_0= ruleIdentifier
+                    // InternalOCLstdlib.g:5431:6: (lv_restVariableName_6_0= ruleIdentifier )
+                    // InternalOCLstdlib.g:5432:7: lv_restVariableName_6_0= ruleIdentifier
                     {
                     if ( state.backtracking==0 ) {
 
@@ -15864,7 +15894,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleShadowPartCS"
-    // InternalOCLstdlib.g:5457:1: entryRuleShadowPartCS returns [EObject current=null] : iv_ruleShadowPartCS= ruleShadowPartCS EOF ;
+    // InternalOCLstdlib.g:5459:1: entryRuleShadowPartCS returns [EObject current=null] : iv_ruleShadowPartCS= ruleShadowPartCS EOF ;
     public final EObject entryRuleShadowPartCS() throws RecognitionException {
         EObject current = null;
 
@@ -15872,8 +15902,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:5457:53: (iv_ruleShadowPartCS= ruleShadowPartCS EOF )
-            // InternalOCLstdlib.g:5458:2: iv_ruleShadowPartCS= ruleShadowPartCS EOF
+            // InternalOCLstdlib.g:5459:53: (iv_ruleShadowPartCS= ruleShadowPartCS EOF )
+            // InternalOCLstdlib.g:5460:2: iv_ruleShadowPartCS= ruleShadowPartCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getShadowPartCSRule());
@@ -15904,7 +15934,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleShadowPartCS"
-    // InternalOCLstdlib.g:5464:1: ruleShadowPartCS returns [EObject current=null] : ( ( ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) ) ) | ( (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS ) ) ) ;
+    // InternalOCLstdlib.g:5466:1: ruleShadowPartCS returns [EObject current=null] : ( ( ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) ) ) | ( (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS ) ) ) ;
     public final EObject ruleShadowPartCS() throws RecognitionException {
         EObject current = null;
 
@@ -15920,38 +15950,38 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:5470:2: ( ( ( ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) ) ) | ( (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS ) ) ) )
-            // InternalOCLstdlib.g:5471:2: ( ( ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) ) ) | ( (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS ) ) )
+            // InternalOCLstdlib.g:5472:2: ( ( ( ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) ) ) | ( (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS ) ) ) )
+            // InternalOCLstdlib.g:5473:2: ( ( ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) ) ) | ( (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS ) ) )
             {
-            // InternalOCLstdlib.g:5471:2: ( ( ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) ) ) | ( (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS ) ) )
-            int alt103=2;
-            int LA103_0 = input.LA(1);
+            // InternalOCLstdlib.g:5473:2: ( ( ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) ) ) | ( (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS ) ) )
+            int alt104=2;
+            int LA104_0 = input.LA(1);
 
-            if ( ((LA103_0>=RULE_SIMPLE_ID && LA103_0<=RULE_ESCAPED_ID)||(LA103_0>=17 && LA103_0<=38)) ) {
-                alt103=1;
+            if ( ((LA104_0>=RULE_SIMPLE_ID && LA104_0<=RULE_ESCAPED_ID)||(LA104_0>=17 && LA104_0<=38)) ) {
+                alt104=1;
             }
-            else if ( (LA103_0==RULE_SINGLE_QUOTED_STRING) ) {
-                alt103=2;
+            else if ( (LA104_0==RULE_SINGLE_QUOTED_STRING) ) {
+                alt104=2;
             }
             else {
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 103, 0, input);
+                    new NoViableAltException("", 104, 0, input);
 
                 throw nvae;
             }
-            switch (alt103) {
+            switch (alt104) {
                 case 1 :
-                    // InternalOCLstdlib.g:5472:3: ( ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) ) )
+                    // InternalOCLstdlib.g:5474:3: ( ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) ) )
                     {
-                    // InternalOCLstdlib.g:5472:3: ( ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) ) )
-                    // InternalOCLstdlib.g:5473:4: ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) )
+                    // InternalOCLstdlib.g:5474:3: ( ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) ) )
+                    // InternalOCLstdlib.g:5475:4: ( ( ruleUnrestrictedName ) ) otherlv_1= '=' ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) )
                     {
-                    // InternalOCLstdlib.g:5473:4: ( ( ruleUnrestrictedName ) )
-                    // InternalOCLstdlib.g:5474:5: ( ruleUnrestrictedName )
+                    // InternalOCLstdlib.g:5475:4: ( ( ruleUnrestrictedName ) )
+                    // InternalOCLstdlib.g:5476:5: ( ruleUnrestrictedName )
                     {
-                    // InternalOCLstdlib.g:5474:5: ( ruleUnrestrictedName )
-                    // InternalOCLstdlib.g:5475:6: ruleUnrestrictedName
+                    // InternalOCLstdlib.g:5476:5: ( ruleUnrestrictedName )
+                    // InternalOCLstdlib.g:5477:6: ruleUnrestrictedName
                     {
                     if ( state.backtracking==0 ) {
 
@@ -15986,24 +16016,24 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    otherlv_1=(Token)match(input,50,FollowSets000.FOLLOW_69); if (state.failed) return current;
+                    otherlv_1=(Token)match(input,50,FollowSets000.FOLLOW_68); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
 
                       				newLeafNode(otherlv_1, grammarAccess.getShadowPartCSAccess().getEqualsSignKeyword_0_1());
 
                     }
-                    // InternalOCLstdlib.g:5496:4: ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) )
-                    // InternalOCLstdlib.g:5497:5: ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) )
+                    // InternalOCLstdlib.g:5498:4: ( ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) ) )
+                    // InternalOCLstdlib.g:5499:5: ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) )
                     {
-                    // InternalOCLstdlib.g:5497:5: ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) )
-                    // InternalOCLstdlib.g:5498:6: (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS )
+                    // InternalOCLstdlib.g:5499:5: ( (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS ) )
+                    // InternalOCLstdlib.g:5500:6: (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS )
                     {
-                    // InternalOCLstdlib.g:5498:6: (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS )
-                    int alt102=2;
-                    alt102 = dfa102.predict(input);
-                    switch (alt102) {
+                    // InternalOCLstdlib.g:5500:6: (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS )
+                    int alt103=2;
+                    alt103 = dfa103.predict(input);
+                    switch (alt103) {
                         case 1 :
-                            // InternalOCLstdlib.g:5499:7: lv_ownedInitExpression_2_1= ruleExpCS
+                            // InternalOCLstdlib.g:5501:7: lv_ownedInitExpression_2_1= ruleExpCS
                             {
                             if ( state.backtracking==0 ) {
 
@@ -16032,7 +16062,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                             }
                             break;
                         case 2 :
-                            // InternalOCLstdlib.g:5515:7: lv_ownedInitExpression_2_2= rulePatternExpCS
+                            // InternalOCLstdlib.g:5517:7: lv_ownedInitExpression_2_2= rulePatternExpCS
                             {
                             if ( state.backtracking==0 ) {
 
@@ -16076,13 +16106,13 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:5535:3: ( (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS ) )
+                    // InternalOCLstdlib.g:5537:3: ( (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS ) )
                     {
-                    // InternalOCLstdlib.g:5535:3: ( (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS ) )
-                    // InternalOCLstdlib.g:5536:4: (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS )
+                    // InternalOCLstdlib.g:5537:3: ( (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS ) )
+                    // InternalOCLstdlib.g:5538:4: (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS )
                     {
-                    // InternalOCLstdlib.g:5536:4: (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS )
-                    // InternalOCLstdlib.g:5537:5: lv_ownedInitExpression_3_0= ruleStringLiteralExpCS
+                    // InternalOCLstdlib.g:5538:4: (lv_ownedInitExpression_3_0= ruleStringLiteralExpCS )
+                    // InternalOCLstdlib.g:5539:5: lv_ownedInitExpression_3_0= ruleStringLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -16141,7 +16171,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRulePatternExpCS"
-    // InternalOCLstdlib.g:5558:1: entryRulePatternExpCS returns [EObject current=null] : iv_rulePatternExpCS= rulePatternExpCS EOF ;
+    // InternalOCLstdlib.g:5560:1: entryRulePatternExpCS returns [EObject current=null] : iv_rulePatternExpCS= rulePatternExpCS EOF ;
     public final EObject entryRulePatternExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -16149,8 +16179,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:5558:53: (iv_rulePatternExpCS= rulePatternExpCS EOF )
-            // InternalOCLstdlib.g:5559:2: iv_rulePatternExpCS= rulePatternExpCS EOF
+            // InternalOCLstdlib.g:5560:53: (iv_rulePatternExpCS= rulePatternExpCS EOF )
+            // InternalOCLstdlib.g:5561:2: iv_rulePatternExpCS= rulePatternExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getPatternExpCSRule());
@@ -16181,7 +16211,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "rulePatternExpCS"
-    // InternalOCLstdlib.g:5565:1: rulePatternExpCS returns [EObject current=null] : ( ( (lv_patternVariableName_0_0= ruleUnrestrictedName ) )? otherlv_1= ':' ( (lv_ownedPatternType_2_0= ruleTypeExpCS ) ) ) ;
+    // InternalOCLstdlib.g:5567:1: rulePatternExpCS returns [EObject current=null] : ( ( (lv_patternVariableName_0_0= ruleUnrestrictedName ) )? otherlv_1= ':' ( (lv_ownedPatternType_2_0= ruleTypeExpCS ) ) ) ;
     public final EObject rulePatternExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -16195,25 +16225,25 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:5571:2: ( ( ( (lv_patternVariableName_0_0= ruleUnrestrictedName ) )? otherlv_1= ':' ( (lv_ownedPatternType_2_0= ruleTypeExpCS ) ) ) )
-            // InternalOCLstdlib.g:5572:2: ( ( (lv_patternVariableName_0_0= ruleUnrestrictedName ) )? otherlv_1= ':' ( (lv_ownedPatternType_2_0= ruleTypeExpCS ) ) )
+            // InternalOCLstdlib.g:5573:2: ( ( ( (lv_patternVariableName_0_0= ruleUnrestrictedName ) )? otherlv_1= ':' ( (lv_ownedPatternType_2_0= ruleTypeExpCS ) ) ) )
+            // InternalOCLstdlib.g:5574:2: ( ( (lv_patternVariableName_0_0= ruleUnrestrictedName ) )? otherlv_1= ':' ( (lv_ownedPatternType_2_0= ruleTypeExpCS ) ) )
             {
-            // InternalOCLstdlib.g:5572:2: ( ( (lv_patternVariableName_0_0= ruleUnrestrictedName ) )? otherlv_1= ':' ( (lv_ownedPatternType_2_0= ruleTypeExpCS ) ) )
-            // InternalOCLstdlib.g:5573:3: ( (lv_patternVariableName_0_0= ruleUnrestrictedName ) )? otherlv_1= ':' ( (lv_ownedPatternType_2_0= ruleTypeExpCS ) )
+            // InternalOCLstdlib.g:5574:2: ( ( (lv_patternVariableName_0_0= ruleUnrestrictedName ) )? otherlv_1= ':' ( (lv_ownedPatternType_2_0= ruleTypeExpCS ) ) )
+            // InternalOCLstdlib.g:5575:3: ( (lv_patternVariableName_0_0= ruleUnrestrictedName ) )? otherlv_1= ':' ( (lv_ownedPatternType_2_0= ruleTypeExpCS ) )
             {
-            // InternalOCLstdlib.g:5573:3: ( (lv_patternVariableName_0_0= ruleUnrestrictedName ) )?
-            int alt104=2;
-            int LA104_0 = input.LA(1);
+            // InternalOCLstdlib.g:5575:3: ( (lv_patternVariableName_0_0= ruleUnrestrictedName ) )?
+            int alt105=2;
+            int LA105_0 = input.LA(1);
 
-            if ( ((LA104_0>=RULE_SIMPLE_ID && LA104_0<=RULE_ESCAPED_ID)||(LA104_0>=17 && LA104_0<=38)) ) {
-                alt104=1;
+            if ( ((LA105_0>=RULE_SIMPLE_ID && LA105_0<=RULE_ESCAPED_ID)||(LA105_0>=17 && LA105_0<=38)) ) {
+                alt105=1;
             }
-            switch (alt104) {
+            switch (alt105) {
                 case 1 :
-                    // InternalOCLstdlib.g:5574:4: (lv_patternVariableName_0_0= ruleUnrestrictedName )
+                    // InternalOCLstdlib.g:5576:4: (lv_patternVariableName_0_0= ruleUnrestrictedName )
                     {
-                    // InternalOCLstdlib.g:5574:4: (lv_patternVariableName_0_0= ruleUnrestrictedName )
-                    // InternalOCLstdlib.g:5575:5: lv_patternVariableName_0_0= ruleUnrestrictedName
+                    // InternalOCLstdlib.g:5576:4: (lv_patternVariableName_0_0= ruleUnrestrictedName )
+                    // InternalOCLstdlib.g:5577:5: lv_patternVariableName_0_0= ruleUnrestrictedName
                     {
                     if ( state.backtracking==0 ) {
 
@@ -16253,11 +16283,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_1, grammarAccess.getPatternExpCSAccess().getColonKeyword_1());
 
             }
-            // InternalOCLstdlib.g:5596:3: ( (lv_ownedPatternType_2_0= ruleTypeExpCS ) )
-            // InternalOCLstdlib.g:5597:4: (lv_ownedPatternType_2_0= ruleTypeExpCS )
+            // InternalOCLstdlib.g:5598:3: ( (lv_ownedPatternType_2_0= ruleTypeExpCS ) )
+            // InternalOCLstdlib.g:5599:4: (lv_ownedPatternType_2_0= ruleTypeExpCS )
             {
-            // InternalOCLstdlib.g:5597:4: (lv_ownedPatternType_2_0= ruleTypeExpCS )
-            // InternalOCLstdlib.g:5598:5: lv_ownedPatternType_2_0= ruleTypeExpCS
+            // InternalOCLstdlib.g:5599:4: (lv_ownedPatternType_2_0= ruleTypeExpCS )
+            // InternalOCLstdlib.g:5600:5: lv_ownedPatternType_2_0= ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
 
@@ -16313,7 +16343,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleLambdaLiteralExpCS"
-    // InternalOCLstdlib.g:5619:1: entryRuleLambdaLiteralExpCS returns [EObject current=null] : iv_ruleLambdaLiteralExpCS= ruleLambdaLiteralExpCS EOF ;
+    // InternalOCLstdlib.g:5621:1: entryRuleLambdaLiteralExpCS returns [EObject current=null] : iv_ruleLambdaLiteralExpCS= ruleLambdaLiteralExpCS EOF ;
     public final EObject entryRuleLambdaLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -16321,8 +16351,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:5619:59: (iv_ruleLambdaLiteralExpCS= ruleLambdaLiteralExpCS EOF )
-            // InternalOCLstdlib.g:5620:2: iv_ruleLambdaLiteralExpCS= ruleLambdaLiteralExpCS EOF
+            // InternalOCLstdlib.g:5621:59: (iv_ruleLambdaLiteralExpCS= ruleLambdaLiteralExpCS EOF )
+            // InternalOCLstdlib.g:5622:2: iv_ruleLambdaLiteralExpCS= ruleLambdaLiteralExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getLambdaLiteralExpCSRule());
@@ -16353,7 +16383,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleLambdaLiteralExpCS"
-    // InternalOCLstdlib.g:5626:1: ruleLambdaLiteralExpCS returns [EObject current=null] : (otherlv_0= 'Lambda' otherlv_1= '{' ( (lv_ownedExpressionCS_2_0= ruleExpCS ) ) otherlv_3= '}' ) ;
+    // InternalOCLstdlib.g:5628:1: ruleLambdaLiteralExpCS returns [EObject current=null] : (otherlv_0= 'Lambda' otherlv_1= '{' ( (lv_ownedExpressionCS_2_0= ruleExpCS ) ) otherlv_3= '}' ) ;
     public final EObject ruleLambdaLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -16367,11 +16397,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:5632:2: ( (otherlv_0= 'Lambda' otherlv_1= '{' ( (lv_ownedExpressionCS_2_0= ruleExpCS ) ) otherlv_3= '}' ) )
-            // InternalOCLstdlib.g:5633:2: (otherlv_0= 'Lambda' otherlv_1= '{' ( (lv_ownedExpressionCS_2_0= ruleExpCS ) ) otherlv_3= '}' )
+            // InternalOCLstdlib.g:5634:2: ( (otherlv_0= 'Lambda' otherlv_1= '{' ( (lv_ownedExpressionCS_2_0= ruleExpCS ) ) otherlv_3= '}' ) )
+            // InternalOCLstdlib.g:5635:2: (otherlv_0= 'Lambda' otherlv_1= '{' ( (lv_ownedExpressionCS_2_0= ruleExpCS ) ) otherlv_3= '}' )
             {
-            // InternalOCLstdlib.g:5633:2: (otherlv_0= 'Lambda' otherlv_1= '{' ( (lv_ownedExpressionCS_2_0= ruleExpCS ) ) otherlv_3= '}' )
-            // InternalOCLstdlib.g:5634:3: otherlv_0= 'Lambda' otherlv_1= '{' ( (lv_ownedExpressionCS_2_0= ruleExpCS ) ) otherlv_3= '}'
+            // InternalOCLstdlib.g:5635:2: (otherlv_0= 'Lambda' otherlv_1= '{' ( (lv_ownedExpressionCS_2_0= ruleExpCS ) ) otherlv_3= '}' )
+            // InternalOCLstdlib.g:5636:3: otherlv_0= 'Lambda' otherlv_1= '{' ( (lv_ownedExpressionCS_2_0= ruleExpCS ) ) otherlv_3= '}'
             {
             otherlv_0=(Token)match(input,39,FollowSets000.FOLLOW_24); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -16385,11 +16415,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_1, grammarAccess.getLambdaLiteralExpCSAccess().getLeftCurlyBracketKeyword_1());
 
             }
-            // InternalOCLstdlib.g:5642:3: ( (lv_ownedExpressionCS_2_0= ruleExpCS ) )
-            // InternalOCLstdlib.g:5643:4: (lv_ownedExpressionCS_2_0= ruleExpCS )
+            // InternalOCLstdlib.g:5644:3: ( (lv_ownedExpressionCS_2_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:5645:4: (lv_ownedExpressionCS_2_0= ruleExpCS )
             {
-            // InternalOCLstdlib.g:5643:4: (lv_ownedExpressionCS_2_0= ruleExpCS )
-            // InternalOCLstdlib.g:5644:5: lv_ownedExpressionCS_2_0= ruleExpCS
+            // InternalOCLstdlib.g:5645:4: (lv_ownedExpressionCS_2_0= ruleExpCS )
+            // InternalOCLstdlib.g:5646:5: lv_ownedExpressionCS_2_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
@@ -16451,7 +16481,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleMapLiteralExpCS"
-    // InternalOCLstdlib.g:5669:1: entryRuleMapLiteralExpCS returns [EObject current=null] : iv_ruleMapLiteralExpCS= ruleMapLiteralExpCS EOF ;
+    // InternalOCLstdlib.g:5671:1: entryRuleMapLiteralExpCS returns [EObject current=null] : iv_ruleMapLiteralExpCS= ruleMapLiteralExpCS EOF ;
     public final EObject entryRuleMapLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -16459,8 +16489,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:5669:56: (iv_ruleMapLiteralExpCS= ruleMapLiteralExpCS EOF )
-            // InternalOCLstdlib.g:5670:2: iv_ruleMapLiteralExpCS= ruleMapLiteralExpCS EOF
+            // InternalOCLstdlib.g:5671:56: (iv_ruleMapLiteralExpCS= ruleMapLiteralExpCS EOF )
+            // InternalOCLstdlib.g:5672:2: iv_ruleMapLiteralExpCS= ruleMapLiteralExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getMapLiteralExpCSRule());
@@ -16491,7 +16521,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleMapLiteralExpCS"
-    // InternalOCLstdlib.g:5676:1: ruleMapLiteralExpCS returns [EObject current=null] : ( ( (lv_ownedType_0_0= ruleMapTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )* )? otherlv_5= '}' ) ;
+    // InternalOCLstdlib.g:5678:1: ruleMapLiteralExpCS returns [EObject current=null] : ( ( (lv_ownedType_0_0= ruleMapTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )* )? otherlv_5= '}' ) ;
     public final EObject ruleMapLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -16509,17 +16539,17 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:5682:2: ( ( ( (lv_ownedType_0_0= ruleMapTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )* )? otherlv_5= '}' ) )
-            // InternalOCLstdlib.g:5683:2: ( ( (lv_ownedType_0_0= ruleMapTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )* )? otherlv_5= '}' )
+            // InternalOCLstdlib.g:5684:2: ( ( ( (lv_ownedType_0_0= ruleMapTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )* )? otherlv_5= '}' ) )
+            // InternalOCLstdlib.g:5685:2: ( ( (lv_ownedType_0_0= ruleMapTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )* )? otherlv_5= '}' )
             {
-            // InternalOCLstdlib.g:5683:2: ( ( (lv_ownedType_0_0= ruleMapTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )* )? otherlv_5= '}' )
-            // InternalOCLstdlib.g:5684:3: ( (lv_ownedType_0_0= ruleMapTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )* )? otherlv_5= '}'
+            // InternalOCLstdlib.g:5685:2: ( ( (lv_ownedType_0_0= ruleMapTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )* )? otherlv_5= '}' )
+            // InternalOCLstdlib.g:5686:3: ( (lv_ownedType_0_0= ruleMapTypeCS ) ) otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )* )? otherlv_5= '}'
             {
-            // InternalOCLstdlib.g:5684:3: ( (lv_ownedType_0_0= ruleMapTypeCS ) )
-            // InternalOCLstdlib.g:5685:4: (lv_ownedType_0_0= ruleMapTypeCS )
+            // InternalOCLstdlib.g:5686:3: ( (lv_ownedType_0_0= ruleMapTypeCS ) )
+            // InternalOCLstdlib.g:5687:4: (lv_ownedType_0_0= ruleMapTypeCS )
             {
-            // InternalOCLstdlib.g:5685:4: (lv_ownedType_0_0= ruleMapTypeCS )
-            // InternalOCLstdlib.g:5686:5: lv_ownedType_0_0= ruleMapTypeCS
+            // InternalOCLstdlib.g:5687:4: (lv_ownedType_0_0= ruleMapTypeCS )
+            // InternalOCLstdlib.g:5688:5: lv_ownedType_0_0= ruleMapTypeCS
             {
             if ( state.backtracking==0 ) {
 
@@ -16550,35 +16580,35 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            otherlv_1=(Token)match(input,47,FollowSets000.FOLLOW_72); if (state.failed) return current;
+            otherlv_1=(Token)match(input,47,FollowSets000.FOLLOW_71); if (state.failed) return current;
             if ( state.backtracking==0 ) {
 
               			newLeafNode(otherlv_1, grammarAccess.getMapLiteralExpCSAccess().getLeftCurlyBracketKeyword_1());
 
             }
-            // InternalOCLstdlib.g:5707:3: ( ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )* )?
-            int alt106=2;
-            int LA106_0 = input.LA(1);
+            // InternalOCLstdlib.g:5709:3: ( ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )* )?
+            int alt107=2;
+            int LA107_0 = input.LA(1);
 
-            if ( (LA106_0==RULE_SINGLE_QUOTED_STRING||(LA106_0>=RULE_SIMPLE_ID && LA106_0<=RULE_INT)||(LA106_0>=17 && LA106_0<=41)||LA106_0==44||LA106_0==60||(LA106_0>=64 && LA106_0<=66)||(LA106_0>=73 && LA106_0<=74)||(LA106_0>=86 && LA106_0<=98)||(LA106_0>=102 && LA106_0<=105)||LA106_0==110) ) {
-                alt106=1;
+            if ( (LA107_0==RULE_SINGLE_QUOTED_STRING||(LA107_0>=RULE_SIMPLE_ID && LA107_0<=RULE_INT)||(LA107_0>=17 && LA107_0<=41)||LA107_0==44||LA107_0==60||(LA107_0>=64 && LA107_0<=66)||(LA107_0>=73 && LA107_0<=74)||(LA107_0>=86 && LA107_0<=98)||(LA107_0>=102 && LA107_0<=105)||LA107_0==110) ) {
+                alt107=1;
             }
-            switch (alt106) {
+            switch (alt107) {
                 case 1 :
-                    // InternalOCLstdlib.g:5708:4: ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )*
+                    // InternalOCLstdlib.g:5710:4: ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )*
                     {
-                    // InternalOCLstdlib.g:5708:4: ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) )
-                    // InternalOCLstdlib.g:5709:5: (lv_ownedParts_2_0= ruleMapLiteralPartCS )
+                    // InternalOCLstdlib.g:5710:4: ( (lv_ownedParts_2_0= ruleMapLiteralPartCS ) )
+                    // InternalOCLstdlib.g:5711:5: (lv_ownedParts_2_0= ruleMapLiteralPartCS )
                     {
-                    // InternalOCLstdlib.g:5709:5: (lv_ownedParts_2_0= ruleMapLiteralPartCS )
-                    // InternalOCLstdlib.g:5710:6: lv_ownedParts_2_0= ruleMapLiteralPartCS
+                    // InternalOCLstdlib.g:5711:5: (lv_ownedParts_2_0= ruleMapLiteralPartCS )
+                    // InternalOCLstdlib.g:5712:6: lv_ownedParts_2_0= ruleMapLiteralPartCS
                     {
                     if ( state.backtracking==0 ) {
 
                       						newCompositeNode(grammarAccess.getMapLiteralExpCSAccess().getOwnedPartsMapLiteralPartCSParserRuleCall_2_0_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_68);
+                    pushFollow(FollowSets000.FOLLOW_67);
                     lv_ownedParts_2_0=ruleMapLiteralPartCS();
 
                     state._fsp--;
@@ -16602,20 +16632,20 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:5727:4: (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )*
-                    loop105:
+                    // InternalOCLstdlib.g:5729:4: (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) ) )*
+                    loop106:
                     do {
-                        int alt105=2;
-                        int LA105_0 = input.LA(1);
+                        int alt106=2;
+                        int LA106_0 = input.LA(1);
 
-                        if ( (LA105_0==45) ) {
-                            alt105=1;
+                        if ( (LA106_0==45) ) {
+                            alt106=1;
                         }
 
 
-                        switch (alt105) {
+                        switch (alt106) {
                     	case 1 :
-                    	    // InternalOCLstdlib.g:5728:5: otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) )
+                    	    // InternalOCLstdlib.g:5730:5: otherlv_3= ',' ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) )
                     	    {
                     	    otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_33); if (state.failed) return current;
                     	    if ( state.backtracking==0 ) {
@@ -16623,18 +16653,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     	      					newLeafNode(otherlv_3, grammarAccess.getMapLiteralExpCSAccess().getCommaKeyword_2_1_0());
 
                     	    }
-                    	    // InternalOCLstdlib.g:5732:5: ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) )
-                    	    // InternalOCLstdlib.g:5733:6: (lv_ownedParts_4_0= ruleMapLiteralPartCS )
+                    	    // InternalOCLstdlib.g:5734:5: ( (lv_ownedParts_4_0= ruleMapLiteralPartCS ) )
+                    	    // InternalOCLstdlib.g:5735:6: (lv_ownedParts_4_0= ruleMapLiteralPartCS )
                     	    {
-                    	    // InternalOCLstdlib.g:5733:6: (lv_ownedParts_4_0= ruleMapLiteralPartCS )
-                    	    // InternalOCLstdlib.g:5734:7: lv_ownedParts_4_0= ruleMapLiteralPartCS
+                    	    // InternalOCLstdlib.g:5735:6: (lv_ownedParts_4_0= ruleMapLiteralPartCS )
+                    	    // InternalOCLstdlib.g:5736:7: lv_ownedParts_4_0= ruleMapLiteralPartCS
                     	    {
                     	    if ( state.backtracking==0 ) {
 
                     	      							newCompositeNode(grammarAccess.getMapLiteralExpCSAccess().getOwnedPartsMapLiteralPartCSParserRuleCall_2_1_1_0());
 
                     	    }
-                    	    pushFollow(FollowSets000.FOLLOW_68);
+                    	    pushFollow(FollowSets000.FOLLOW_67);
                     	    lv_ownedParts_4_0=ruleMapLiteralPartCS();
 
                     	    state._fsp--;
@@ -16663,7 +16693,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     	    break;
 
                     	default :
-                    	    break loop105;
+                    	    break loop106;
                         }
                     } while (true);
 
@@ -16704,7 +16734,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleMapLiteralPartCS"
-    // InternalOCLstdlib.g:5761:1: entryRuleMapLiteralPartCS returns [EObject current=null] : iv_ruleMapLiteralPartCS= ruleMapLiteralPartCS EOF ;
+    // InternalOCLstdlib.g:5763:1: entryRuleMapLiteralPartCS returns [EObject current=null] : iv_ruleMapLiteralPartCS= ruleMapLiteralPartCS EOF ;
     public final EObject entryRuleMapLiteralPartCS() throws RecognitionException {
         EObject current = null;
 
@@ -16712,8 +16742,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:5761:57: (iv_ruleMapLiteralPartCS= ruleMapLiteralPartCS EOF )
-            // InternalOCLstdlib.g:5762:2: iv_ruleMapLiteralPartCS= ruleMapLiteralPartCS EOF
+            // InternalOCLstdlib.g:5763:57: (iv_ruleMapLiteralPartCS= ruleMapLiteralPartCS EOF )
+            // InternalOCLstdlib.g:5764:2: iv_ruleMapLiteralPartCS= ruleMapLiteralPartCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getMapLiteralPartCSRule());
@@ -16744,7 +16774,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleMapLiteralPartCS"
-    // InternalOCLstdlib.g:5768:1: ruleMapLiteralPartCS returns [EObject current=null] : ( ( (lv_ownedKey_0_0= ruleExpCS ) ) (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedValue_3_0= ruleExpCS ) ) ) ;
+    // InternalOCLstdlib.g:5770:1: ruleMapLiteralPartCS returns [EObject current=null] : ( ( (lv_ownedKey_0_0= ruleExpCS ) ) (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedValue_3_0= ruleExpCS ) ) ) ;
     public final EObject ruleMapLiteralPartCS() throws RecognitionException {
         EObject current = null;
 
@@ -16759,24 +16789,24 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:5774:2: ( ( ( (lv_ownedKey_0_0= ruleExpCS ) ) (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedValue_3_0= ruleExpCS ) ) ) )
-            // InternalOCLstdlib.g:5775:2: ( ( (lv_ownedKey_0_0= ruleExpCS ) ) (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedValue_3_0= ruleExpCS ) ) )
+            // InternalOCLstdlib.g:5776:2: ( ( ( (lv_ownedKey_0_0= ruleExpCS ) ) (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedValue_3_0= ruleExpCS ) ) ) )
+            // InternalOCLstdlib.g:5777:2: ( ( (lv_ownedKey_0_0= ruleExpCS ) ) (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedValue_3_0= ruleExpCS ) ) )
             {
-            // InternalOCLstdlib.g:5775:2: ( ( (lv_ownedKey_0_0= ruleExpCS ) ) (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedValue_3_0= ruleExpCS ) ) )
-            // InternalOCLstdlib.g:5776:3: ( (lv_ownedKey_0_0= ruleExpCS ) ) (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedValue_3_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:5777:2: ( ( (lv_ownedKey_0_0= ruleExpCS ) ) (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedValue_3_0= ruleExpCS ) ) )
+            // InternalOCLstdlib.g:5778:3: ( (lv_ownedKey_0_0= ruleExpCS ) ) (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedValue_3_0= ruleExpCS ) )
             {
-            // InternalOCLstdlib.g:5776:3: ( (lv_ownedKey_0_0= ruleExpCS ) )
-            // InternalOCLstdlib.g:5777:4: (lv_ownedKey_0_0= ruleExpCS )
+            // InternalOCLstdlib.g:5778:3: ( (lv_ownedKey_0_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:5779:4: (lv_ownedKey_0_0= ruleExpCS )
             {
-            // InternalOCLstdlib.g:5777:4: (lv_ownedKey_0_0= ruleExpCS )
-            // InternalOCLstdlib.g:5778:5: lv_ownedKey_0_0= ruleExpCS
+            // InternalOCLstdlib.g:5779:4: (lv_ownedKey_0_0= ruleExpCS )
+            // InternalOCLstdlib.g:5780:5: lv_ownedKey_0_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getMapLiteralPartCSAccess().getOwnedKeyExpCSParserRuleCall_0_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_73);
+            pushFollow(FollowSets000.FOLLOW_72);
             lv_ownedKey_0_0=ruleExpCS();
 
             state._fsp--;
@@ -16800,26 +16830,26 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:5795:3: (otherlv_1= 'with' | otherlv_2= '<-' )
-            int alt107=2;
-            int LA107_0 = input.LA(1);
+            // InternalOCLstdlib.g:5797:3: (otherlv_1= 'with' | otherlv_2= '<-' )
+            int alt108=2;
+            int LA108_0 = input.LA(1);
 
-            if ( (LA107_0==70) ) {
-                alt107=1;
+            if ( (LA108_0==70) ) {
+                alt108=1;
             }
-            else if ( (LA107_0==101) ) {
-                alt107=2;
+            else if ( (LA108_0==101) ) {
+                alt108=2;
             }
             else {
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 107, 0, input);
+                    new NoViableAltException("", 108, 0, input);
 
                 throw nvae;
             }
-            switch (alt107) {
+            switch (alt108) {
                 case 1 :
-                    // InternalOCLstdlib.g:5796:4: otherlv_1= 'with'
+                    // InternalOCLstdlib.g:5798:4: otherlv_1= 'with'
                     {
                     otherlv_1=(Token)match(input,70,FollowSets000.FOLLOW_33); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -16831,7 +16861,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:5801:4: otherlv_2= '<-'
+                    // InternalOCLstdlib.g:5803:4: otherlv_2= '<-'
                     {
                     otherlv_2=(Token)match(input,101,FollowSets000.FOLLOW_33); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -16845,11 +16875,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:5806:3: ( (lv_ownedValue_3_0= ruleExpCS ) )
-            // InternalOCLstdlib.g:5807:4: (lv_ownedValue_3_0= ruleExpCS )
+            // InternalOCLstdlib.g:5808:3: ( (lv_ownedValue_3_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:5809:4: (lv_ownedValue_3_0= ruleExpCS )
             {
-            // InternalOCLstdlib.g:5807:4: (lv_ownedValue_3_0= ruleExpCS )
-            // InternalOCLstdlib.g:5808:5: lv_ownedValue_3_0= ruleExpCS
+            // InternalOCLstdlib.g:5809:4: (lv_ownedValue_3_0= ruleExpCS )
+            // InternalOCLstdlib.g:5810:5: lv_ownedValue_3_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
@@ -16905,7 +16935,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRulePrimitiveLiteralExpCS"
-    // InternalOCLstdlib.g:5829:1: entryRulePrimitiveLiteralExpCS returns [EObject current=null] : iv_rulePrimitiveLiteralExpCS= rulePrimitiveLiteralExpCS EOF ;
+    // InternalOCLstdlib.g:5831:1: entryRulePrimitiveLiteralExpCS returns [EObject current=null] : iv_rulePrimitiveLiteralExpCS= rulePrimitiveLiteralExpCS EOF ;
     public final EObject entryRulePrimitiveLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -16913,8 +16943,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:5829:62: (iv_rulePrimitiveLiteralExpCS= rulePrimitiveLiteralExpCS EOF )
-            // InternalOCLstdlib.g:5830:2: iv_rulePrimitiveLiteralExpCS= rulePrimitiveLiteralExpCS EOF
+            // InternalOCLstdlib.g:5831:62: (iv_rulePrimitiveLiteralExpCS= rulePrimitiveLiteralExpCS EOF )
+            // InternalOCLstdlib.g:5832:2: iv_rulePrimitiveLiteralExpCS= rulePrimitiveLiteralExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getPrimitiveLiteralExpCSRule());
@@ -16945,7 +16975,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "rulePrimitiveLiteralExpCS"
-    // InternalOCLstdlib.g:5836:1: rulePrimitiveLiteralExpCS returns [EObject current=null] : (this_NumberLiteralExpCS_0= ruleNumberLiteralExpCS | this_StringLiteralExpCS_1= ruleStringLiteralExpCS | this_BooleanLiteralExpCS_2= ruleBooleanLiteralExpCS | this_UnlimitedNaturalLiteralExpCS_3= ruleUnlimitedNaturalLiteralExpCS | this_InvalidLiteralExpCS_4= ruleInvalidLiteralExpCS | this_NullLiteralExpCS_5= ruleNullLiteralExpCS ) ;
+    // InternalOCLstdlib.g:5838:1: rulePrimitiveLiteralExpCS returns [EObject current=null] : (this_NumberLiteralExpCS_0= ruleNumberLiteralExpCS | this_StringLiteralExpCS_1= ruleStringLiteralExpCS | this_BooleanLiteralExpCS_2= ruleBooleanLiteralExpCS | this_UnlimitedNaturalLiteralExpCS_3= ruleUnlimitedNaturalLiteralExpCS | this_InvalidLiteralExpCS_4= ruleInvalidLiteralExpCS | this_NullLiteralExpCS_5= ruleNullLiteralExpCS ) ;
     public final EObject rulePrimitiveLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -16966,54 +16996,54 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:5842:2: ( (this_NumberLiteralExpCS_0= ruleNumberLiteralExpCS | this_StringLiteralExpCS_1= ruleStringLiteralExpCS | this_BooleanLiteralExpCS_2= ruleBooleanLiteralExpCS | this_UnlimitedNaturalLiteralExpCS_3= ruleUnlimitedNaturalLiteralExpCS | this_InvalidLiteralExpCS_4= ruleInvalidLiteralExpCS | this_NullLiteralExpCS_5= ruleNullLiteralExpCS ) )
-            // InternalOCLstdlib.g:5843:2: (this_NumberLiteralExpCS_0= ruleNumberLiteralExpCS | this_StringLiteralExpCS_1= ruleStringLiteralExpCS | this_BooleanLiteralExpCS_2= ruleBooleanLiteralExpCS | this_UnlimitedNaturalLiteralExpCS_3= ruleUnlimitedNaturalLiteralExpCS | this_InvalidLiteralExpCS_4= ruleInvalidLiteralExpCS | this_NullLiteralExpCS_5= ruleNullLiteralExpCS )
+            // InternalOCLstdlib.g:5844:2: ( (this_NumberLiteralExpCS_0= ruleNumberLiteralExpCS | this_StringLiteralExpCS_1= ruleStringLiteralExpCS | this_BooleanLiteralExpCS_2= ruleBooleanLiteralExpCS | this_UnlimitedNaturalLiteralExpCS_3= ruleUnlimitedNaturalLiteralExpCS | this_InvalidLiteralExpCS_4= ruleInvalidLiteralExpCS | this_NullLiteralExpCS_5= ruleNullLiteralExpCS ) )
+            // InternalOCLstdlib.g:5845:2: (this_NumberLiteralExpCS_0= ruleNumberLiteralExpCS | this_StringLiteralExpCS_1= ruleStringLiteralExpCS | this_BooleanLiteralExpCS_2= ruleBooleanLiteralExpCS | this_UnlimitedNaturalLiteralExpCS_3= ruleUnlimitedNaturalLiteralExpCS | this_InvalidLiteralExpCS_4= ruleInvalidLiteralExpCS | this_NullLiteralExpCS_5= ruleNullLiteralExpCS )
             {
-            // InternalOCLstdlib.g:5843:2: (this_NumberLiteralExpCS_0= ruleNumberLiteralExpCS | this_StringLiteralExpCS_1= ruleStringLiteralExpCS | this_BooleanLiteralExpCS_2= ruleBooleanLiteralExpCS | this_UnlimitedNaturalLiteralExpCS_3= ruleUnlimitedNaturalLiteralExpCS | this_InvalidLiteralExpCS_4= ruleInvalidLiteralExpCS | this_NullLiteralExpCS_5= ruleNullLiteralExpCS )
-            int alt108=6;
+            // InternalOCLstdlib.g:5845:2: (this_NumberLiteralExpCS_0= ruleNumberLiteralExpCS | this_StringLiteralExpCS_1= ruleStringLiteralExpCS | this_BooleanLiteralExpCS_2= ruleBooleanLiteralExpCS | this_UnlimitedNaturalLiteralExpCS_3= ruleUnlimitedNaturalLiteralExpCS | this_InvalidLiteralExpCS_4= ruleInvalidLiteralExpCS | this_NullLiteralExpCS_5= ruleNullLiteralExpCS )
+            int alt109=6;
             switch ( input.LA(1) ) {
             case RULE_INT:
                 {
-                alt108=1;
+                alt109=1;
                 }
                 break;
             case RULE_SINGLE_QUOTED_STRING:
                 {
-                alt108=2;
+                alt109=2;
                 }
                 break;
             case 102:
             case 103:
                 {
-                alt108=3;
+                alt109=3;
                 }
                 break;
             case 74:
                 {
-                alt108=4;
+                alt109=4;
                 }
                 break;
             case 104:
                 {
-                alt108=5;
+                alt109=5;
                 }
                 break;
             case 105:
                 {
-                alt108=6;
+                alt109=6;
                 }
                 break;
             default:
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 108, 0, input);
+                    new NoViableAltException("", 109, 0, input);
 
                 throw nvae;
             }
 
-            switch (alt108) {
+            switch (alt109) {
                 case 1 :
-                    // InternalOCLstdlib.g:5844:3: this_NumberLiteralExpCS_0= ruleNumberLiteralExpCS
+                    // InternalOCLstdlib.g:5846:3: this_NumberLiteralExpCS_0= ruleNumberLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -17040,7 +17070,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:5856:3: this_StringLiteralExpCS_1= ruleStringLiteralExpCS
+                    // InternalOCLstdlib.g:5858:3: this_StringLiteralExpCS_1= ruleStringLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -17067,7 +17097,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 3 :
-                    // InternalOCLstdlib.g:5868:3: this_BooleanLiteralExpCS_2= ruleBooleanLiteralExpCS
+                    // InternalOCLstdlib.g:5870:3: this_BooleanLiteralExpCS_2= ruleBooleanLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -17094,7 +17124,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 4 :
-                    // InternalOCLstdlib.g:5880:3: this_UnlimitedNaturalLiteralExpCS_3= ruleUnlimitedNaturalLiteralExpCS
+                    // InternalOCLstdlib.g:5882:3: this_UnlimitedNaturalLiteralExpCS_3= ruleUnlimitedNaturalLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -17121,7 +17151,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 5 :
-                    // InternalOCLstdlib.g:5892:3: this_InvalidLiteralExpCS_4= ruleInvalidLiteralExpCS
+                    // InternalOCLstdlib.g:5894:3: this_InvalidLiteralExpCS_4= ruleInvalidLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -17148,7 +17178,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 6 :
-                    // InternalOCLstdlib.g:5904:3: this_NullLiteralExpCS_5= ruleNullLiteralExpCS
+                    // InternalOCLstdlib.g:5906:3: this_NullLiteralExpCS_5= ruleNullLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -17199,7 +17229,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTupleLiteralExpCS"
-    // InternalOCLstdlib.g:5919:1: entryRuleTupleLiteralExpCS returns [EObject current=null] : iv_ruleTupleLiteralExpCS= ruleTupleLiteralExpCS EOF ;
+    // InternalOCLstdlib.g:5921:1: entryRuleTupleLiteralExpCS returns [EObject current=null] : iv_ruleTupleLiteralExpCS= ruleTupleLiteralExpCS EOF ;
     public final EObject entryRuleTupleLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -17207,8 +17237,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:5919:58: (iv_ruleTupleLiteralExpCS= ruleTupleLiteralExpCS EOF )
-            // InternalOCLstdlib.g:5920:2: iv_ruleTupleLiteralExpCS= ruleTupleLiteralExpCS EOF
+            // InternalOCLstdlib.g:5921:58: (iv_ruleTupleLiteralExpCS= ruleTupleLiteralExpCS EOF )
+            // InternalOCLstdlib.g:5922:2: iv_ruleTupleLiteralExpCS= ruleTupleLiteralExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTupleLiteralExpCSRule());
@@ -17239,7 +17269,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTupleLiteralExpCS"
-    // InternalOCLstdlib.g:5926:1: ruleTupleLiteralExpCS returns [EObject current=null] : (otherlv_0= 'Tuple' otherlv_1= '{' ( (lv_ownedParts_2_0= ruleTupleLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) ) )* otherlv_5= '}' ) ;
+    // InternalOCLstdlib.g:5928:1: ruleTupleLiteralExpCS returns [EObject current=null] : (otherlv_0= 'Tuple' otherlv_1= '{' ( (lv_ownedParts_2_0= ruleTupleLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) ) )* otherlv_5= '}' ) ;
     public final EObject ruleTupleLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -17256,11 +17286,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:5932:2: ( (otherlv_0= 'Tuple' otherlv_1= '{' ( (lv_ownedParts_2_0= ruleTupleLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) ) )* otherlv_5= '}' ) )
-            // InternalOCLstdlib.g:5933:2: (otherlv_0= 'Tuple' otherlv_1= '{' ( (lv_ownedParts_2_0= ruleTupleLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) ) )* otherlv_5= '}' )
+            // InternalOCLstdlib.g:5934:2: ( (otherlv_0= 'Tuple' otherlv_1= '{' ( (lv_ownedParts_2_0= ruleTupleLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) ) )* otherlv_5= '}' ) )
+            // InternalOCLstdlib.g:5935:2: (otherlv_0= 'Tuple' otherlv_1= '{' ( (lv_ownedParts_2_0= ruleTupleLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) ) )* otherlv_5= '}' )
             {
-            // InternalOCLstdlib.g:5933:2: (otherlv_0= 'Tuple' otherlv_1= '{' ( (lv_ownedParts_2_0= ruleTupleLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) ) )* otherlv_5= '}' )
-            // InternalOCLstdlib.g:5934:3: otherlv_0= 'Tuple' otherlv_1= '{' ( (lv_ownedParts_2_0= ruleTupleLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) ) )* otherlv_5= '}'
+            // InternalOCLstdlib.g:5935:2: (otherlv_0= 'Tuple' otherlv_1= '{' ( (lv_ownedParts_2_0= ruleTupleLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) ) )* otherlv_5= '}' )
+            // InternalOCLstdlib.g:5936:3: otherlv_0= 'Tuple' otherlv_1= '{' ( (lv_ownedParts_2_0= ruleTupleLiteralPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) ) )* otherlv_5= '}'
             {
             otherlv_0=(Token)match(input,41,FollowSets000.FOLLOW_24); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -17274,18 +17304,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_1, grammarAccess.getTupleLiteralExpCSAccess().getLeftCurlyBracketKeyword_1());
 
             }
-            // InternalOCLstdlib.g:5942:3: ( (lv_ownedParts_2_0= ruleTupleLiteralPartCS ) )
-            // InternalOCLstdlib.g:5943:4: (lv_ownedParts_2_0= ruleTupleLiteralPartCS )
+            // InternalOCLstdlib.g:5944:3: ( (lv_ownedParts_2_0= ruleTupleLiteralPartCS ) )
+            // InternalOCLstdlib.g:5945:4: (lv_ownedParts_2_0= ruleTupleLiteralPartCS )
             {
-            // InternalOCLstdlib.g:5943:4: (lv_ownedParts_2_0= ruleTupleLiteralPartCS )
-            // InternalOCLstdlib.g:5944:5: lv_ownedParts_2_0= ruleTupleLiteralPartCS
+            // InternalOCLstdlib.g:5945:4: (lv_ownedParts_2_0= ruleTupleLiteralPartCS )
+            // InternalOCLstdlib.g:5946:5: lv_ownedParts_2_0= ruleTupleLiteralPartCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getTupleLiteralExpCSAccess().getOwnedPartsTupleLiteralPartCSParserRuleCall_2_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_68);
+            pushFollow(FollowSets000.FOLLOW_67);
             lv_ownedParts_2_0=ruleTupleLiteralPartCS();
 
             state._fsp--;
@@ -17309,20 +17339,20 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:5961:3: (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) ) )*
-            loop109:
+            // InternalOCLstdlib.g:5963:3: (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) ) )*
+            loop110:
             do {
-                int alt109=2;
-                int LA109_0 = input.LA(1);
+                int alt110=2;
+                int LA110_0 = input.LA(1);
 
-                if ( (LA109_0==45) ) {
-                    alt109=1;
+                if ( (LA110_0==45) ) {
+                    alt110=1;
                 }
 
 
-                switch (alt109) {
+                switch (alt110) {
             	case 1 :
-            	    // InternalOCLstdlib.g:5962:4: otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) )
+            	    // InternalOCLstdlib.g:5964:4: otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) )
             	    {
             	    otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_38); if (state.failed) return current;
             	    if ( state.backtracking==0 ) {
@@ -17330,18 +17360,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	      				newLeafNode(otherlv_3, grammarAccess.getTupleLiteralExpCSAccess().getCommaKeyword_3_0());
 
             	    }
-            	    // InternalOCLstdlib.g:5966:4: ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) )
-            	    // InternalOCLstdlib.g:5967:5: (lv_ownedParts_4_0= ruleTupleLiteralPartCS )
+            	    // InternalOCLstdlib.g:5968:4: ( (lv_ownedParts_4_0= ruleTupleLiteralPartCS ) )
+            	    // InternalOCLstdlib.g:5969:5: (lv_ownedParts_4_0= ruleTupleLiteralPartCS )
             	    {
-            	    // InternalOCLstdlib.g:5967:5: (lv_ownedParts_4_0= ruleTupleLiteralPartCS )
-            	    // InternalOCLstdlib.g:5968:6: lv_ownedParts_4_0= ruleTupleLiteralPartCS
+            	    // InternalOCLstdlib.g:5969:5: (lv_ownedParts_4_0= ruleTupleLiteralPartCS )
+            	    // InternalOCLstdlib.g:5970:6: lv_ownedParts_4_0= ruleTupleLiteralPartCS
             	    {
             	    if ( state.backtracking==0 ) {
 
             	      						newCompositeNode(grammarAccess.getTupleLiteralExpCSAccess().getOwnedPartsTupleLiteralPartCSParserRuleCall_3_1_0());
 
             	    }
-            	    pushFollow(FollowSets000.FOLLOW_68);
+            	    pushFollow(FollowSets000.FOLLOW_67);
             	    lv_ownedParts_4_0=ruleTupleLiteralPartCS();
 
             	    state._fsp--;
@@ -17370,7 +17400,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	    break;
 
             	default :
-            	    break loop109;
+            	    break loop110;
                 }
             } while (true);
 
@@ -17405,7 +17435,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTupleLiteralPartCS"
-    // InternalOCLstdlib.g:5994:1: entryRuleTupleLiteralPartCS returns [EObject current=null] : iv_ruleTupleLiteralPartCS= ruleTupleLiteralPartCS EOF ;
+    // InternalOCLstdlib.g:5996:1: entryRuleTupleLiteralPartCS returns [EObject current=null] : iv_ruleTupleLiteralPartCS= ruleTupleLiteralPartCS EOF ;
     public final EObject entryRuleTupleLiteralPartCS() throws RecognitionException {
         EObject current = null;
 
@@ -17413,8 +17443,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:5994:59: (iv_ruleTupleLiteralPartCS= ruleTupleLiteralPartCS EOF )
-            // InternalOCLstdlib.g:5995:2: iv_ruleTupleLiteralPartCS= ruleTupleLiteralPartCS EOF
+            // InternalOCLstdlib.g:5996:59: (iv_ruleTupleLiteralPartCS= ruleTupleLiteralPartCS EOF )
+            // InternalOCLstdlib.g:5997:2: iv_ruleTupleLiteralPartCS= ruleTupleLiteralPartCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTupleLiteralPartCSRule());
@@ -17445,7 +17475,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTupleLiteralPartCS"
-    // InternalOCLstdlib.g:6001:1: ruleTupleLiteralPartCS returns [EObject current=null] : ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? otherlv_3= '=' ( (lv_ownedInitExpression_4_0= ruleExpCS ) ) ) ;
+    // InternalOCLstdlib.g:6003:1: ruleTupleLiteralPartCS returns [EObject current=null] : ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? otherlv_3= '=' ( (lv_ownedInitExpression_4_0= ruleExpCS ) ) ) ;
     public final EObject ruleTupleLiteralPartCS() throws RecognitionException {
         EObject current = null;
 
@@ -17462,24 +17492,24 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6007:2: ( ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? otherlv_3= '=' ( (lv_ownedInitExpression_4_0= ruleExpCS ) ) ) )
-            // InternalOCLstdlib.g:6008:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? otherlv_3= '=' ( (lv_ownedInitExpression_4_0= ruleExpCS ) ) )
+            // InternalOCLstdlib.g:6009:2: ( ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? otherlv_3= '=' ( (lv_ownedInitExpression_4_0= ruleExpCS ) ) ) )
+            // InternalOCLstdlib.g:6010:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? otherlv_3= '=' ( (lv_ownedInitExpression_4_0= ruleExpCS ) ) )
             {
-            // InternalOCLstdlib.g:6008:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? otherlv_3= '=' ( (lv_ownedInitExpression_4_0= ruleExpCS ) ) )
-            // InternalOCLstdlib.g:6009:3: ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? otherlv_3= '=' ( (lv_ownedInitExpression_4_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:6010:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? otherlv_3= '=' ( (lv_ownedInitExpression_4_0= ruleExpCS ) ) )
+            // InternalOCLstdlib.g:6011:3: ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? otherlv_3= '=' ( (lv_ownedInitExpression_4_0= ruleExpCS ) )
             {
-            // InternalOCLstdlib.g:6009:3: ( (lv_name_0_0= ruleUnrestrictedName ) )
-            // InternalOCLstdlib.g:6010:4: (lv_name_0_0= ruleUnrestrictedName )
+            // InternalOCLstdlib.g:6011:3: ( (lv_name_0_0= ruleUnrestrictedName ) )
+            // InternalOCLstdlib.g:6012:4: (lv_name_0_0= ruleUnrestrictedName )
             {
-            // InternalOCLstdlib.g:6010:4: (lv_name_0_0= ruleUnrestrictedName )
-            // InternalOCLstdlib.g:6011:5: lv_name_0_0= ruleUnrestrictedName
+            // InternalOCLstdlib.g:6012:4: (lv_name_0_0= ruleUnrestrictedName )
+            // InternalOCLstdlib.g:6013:5: lv_name_0_0= ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getTupleLiteralPartCSAccess().getNameUnrestrictedNameParserRuleCall_0_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_74);
+            pushFollow(FollowSets000.FOLLOW_73);
             lv_name_0_0=ruleUnrestrictedName();
 
             state._fsp--;
@@ -17503,16 +17533,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:6028:3: (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )?
-            int alt110=2;
-            int LA110_0 = input.LA(1);
+            // InternalOCLstdlib.g:6030:3: (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )?
+            int alt111=2;
+            int LA111_0 = input.LA(1);
 
-            if ( (LA110_0==43) ) {
-                alt110=1;
+            if ( (LA111_0==43) ) {
+                alt111=1;
             }
-            switch (alt110) {
+            switch (alt111) {
                 case 1 :
-                    // InternalOCLstdlib.g:6029:4: otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) )
+                    // InternalOCLstdlib.g:6031:4: otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) )
                     {
                     otherlv_1=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -17520,11 +17550,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				newLeafNode(otherlv_1, grammarAccess.getTupleLiteralPartCSAccess().getColonKeyword_1_0());
 
                     }
-                    // InternalOCLstdlib.g:6033:4: ( (lv_ownedType_2_0= ruleTypeExpCS ) )
-                    // InternalOCLstdlib.g:6034:5: (lv_ownedType_2_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:6035:4: ( (lv_ownedType_2_0= ruleTypeExpCS ) )
+                    // InternalOCLstdlib.g:6036:5: (lv_ownedType_2_0= ruleTypeExpCS )
                     {
-                    // InternalOCLstdlib.g:6034:5: (lv_ownedType_2_0= ruleTypeExpCS )
-                    // InternalOCLstdlib.g:6035:6: lv_ownedType_2_0= ruleTypeExpCS
+                    // InternalOCLstdlib.g:6036:5: (lv_ownedType_2_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:6037:6: lv_ownedType_2_0= ruleTypeExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -17567,11 +17597,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_3, grammarAccess.getTupleLiteralPartCSAccess().getEqualsSignKeyword_2());
 
             }
-            // InternalOCLstdlib.g:6057:3: ( (lv_ownedInitExpression_4_0= ruleExpCS ) )
-            // InternalOCLstdlib.g:6058:4: (lv_ownedInitExpression_4_0= ruleExpCS )
+            // InternalOCLstdlib.g:6059:3: ( (lv_ownedInitExpression_4_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:6060:4: (lv_ownedInitExpression_4_0= ruleExpCS )
             {
-            // InternalOCLstdlib.g:6058:4: (lv_ownedInitExpression_4_0= ruleExpCS )
-            // InternalOCLstdlib.g:6059:5: lv_ownedInitExpression_4_0= ruleExpCS
+            // InternalOCLstdlib.g:6060:4: (lv_ownedInitExpression_4_0= ruleExpCS )
+            // InternalOCLstdlib.g:6061:5: lv_ownedInitExpression_4_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
@@ -17627,7 +17657,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleNumberLiteralExpCS"
-    // InternalOCLstdlib.g:6080:1: entryRuleNumberLiteralExpCS returns [EObject current=null] : iv_ruleNumberLiteralExpCS= ruleNumberLiteralExpCS EOF ;
+    // InternalOCLstdlib.g:6082:1: entryRuleNumberLiteralExpCS returns [EObject current=null] : iv_ruleNumberLiteralExpCS= ruleNumberLiteralExpCS EOF ;
     public final EObject entryRuleNumberLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -17635,8 +17665,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6080:59: (iv_ruleNumberLiteralExpCS= ruleNumberLiteralExpCS EOF )
-            // InternalOCLstdlib.g:6081:2: iv_ruleNumberLiteralExpCS= ruleNumberLiteralExpCS EOF
+            // InternalOCLstdlib.g:6082:59: (iv_ruleNumberLiteralExpCS= ruleNumberLiteralExpCS EOF )
+            // InternalOCLstdlib.g:6083:2: iv_ruleNumberLiteralExpCS= ruleNumberLiteralExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getNumberLiteralExpCSRule());
@@ -17667,7 +17697,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleNumberLiteralExpCS"
-    // InternalOCLstdlib.g:6087:1: ruleNumberLiteralExpCS returns [EObject current=null] : ( (lv_symbol_0_0= ruleNUMBER_LITERAL ) ) ;
+    // InternalOCLstdlib.g:6089:1: ruleNumberLiteralExpCS returns [EObject current=null] : ( (lv_symbol_0_0= ruleNUMBER_LITERAL ) ) ;
     public final EObject ruleNumberLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -17678,14 +17708,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6093:2: ( ( (lv_symbol_0_0= ruleNUMBER_LITERAL ) ) )
-            // InternalOCLstdlib.g:6094:2: ( (lv_symbol_0_0= ruleNUMBER_LITERAL ) )
+            // InternalOCLstdlib.g:6095:2: ( ( (lv_symbol_0_0= ruleNUMBER_LITERAL ) ) )
+            // InternalOCLstdlib.g:6096:2: ( (lv_symbol_0_0= ruleNUMBER_LITERAL ) )
             {
-            // InternalOCLstdlib.g:6094:2: ( (lv_symbol_0_0= ruleNUMBER_LITERAL ) )
-            // InternalOCLstdlib.g:6095:3: (lv_symbol_0_0= ruleNUMBER_LITERAL )
+            // InternalOCLstdlib.g:6096:2: ( (lv_symbol_0_0= ruleNUMBER_LITERAL ) )
+            // InternalOCLstdlib.g:6097:3: (lv_symbol_0_0= ruleNUMBER_LITERAL )
             {
-            // InternalOCLstdlib.g:6095:3: (lv_symbol_0_0= ruleNUMBER_LITERAL )
-            // InternalOCLstdlib.g:6096:4: lv_symbol_0_0= ruleNUMBER_LITERAL
+            // InternalOCLstdlib.g:6097:3: (lv_symbol_0_0= ruleNUMBER_LITERAL )
+            // InternalOCLstdlib.g:6098:4: lv_symbol_0_0= ruleNUMBER_LITERAL
             {
             if ( state.backtracking==0 ) {
 
@@ -17738,7 +17768,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleStringLiteralExpCS"
-    // InternalOCLstdlib.g:6116:1: entryRuleStringLiteralExpCS returns [EObject current=null] : iv_ruleStringLiteralExpCS= ruleStringLiteralExpCS EOF ;
+    // InternalOCLstdlib.g:6118:1: entryRuleStringLiteralExpCS returns [EObject current=null] : iv_ruleStringLiteralExpCS= ruleStringLiteralExpCS EOF ;
     public final EObject entryRuleStringLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -17746,8 +17776,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6116:59: (iv_ruleStringLiteralExpCS= ruleStringLiteralExpCS EOF )
-            // InternalOCLstdlib.g:6117:2: iv_ruleStringLiteralExpCS= ruleStringLiteralExpCS EOF
+            // InternalOCLstdlib.g:6118:59: (iv_ruleStringLiteralExpCS= ruleStringLiteralExpCS EOF )
+            // InternalOCLstdlib.g:6119:2: iv_ruleStringLiteralExpCS= ruleStringLiteralExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getStringLiteralExpCSRule());
@@ -17778,7 +17808,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleStringLiteralExpCS"
-    // InternalOCLstdlib.g:6123:1: ruleStringLiteralExpCS returns [EObject current=null] : ( (lv_segments_0_0= ruleStringLiteral ) )+ ;
+    // InternalOCLstdlib.g:6125:1: ruleStringLiteralExpCS returns [EObject current=null] : ( (lv_segments_0_0= ruleStringLiteral ) )+ ;
     public final EObject ruleStringLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -17789,34 +17819,34 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6129:2: ( ( (lv_segments_0_0= ruleStringLiteral ) )+ )
-            // InternalOCLstdlib.g:6130:2: ( (lv_segments_0_0= ruleStringLiteral ) )+
+            // InternalOCLstdlib.g:6131:2: ( ( (lv_segments_0_0= ruleStringLiteral ) )+ )
+            // InternalOCLstdlib.g:6132:2: ( (lv_segments_0_0= ruleStringLiteral ) )+
             {
-            // InternalOCLstdlib.g:6130:2: ( (lv_segments_0_0= ruleStringLiteral ) )+
-            int cnt111=0;
-            loop111:
+            // InternalOCLstdlib.g:6132:2: ( (lv_segments_0_0= ruleStringLiteral ) )+
+            int cnt112=0;
+            loop112:
             do {
-                int alt111=2;
-                int LA111_0 = input.LA(1);
+                int alt112=2;
+                int LA112_0 = input.LA(1);
 
-                if ( (LA111_0==RULE_SINGLE_QUOTED_STRING) ) {
-                    alt111=1;
+                if ( (LA112_0==RULE_SINGLE_QUOTED_STRING) ) {
+                    alt112=1;
                 }
 
 
-                switch (alt111) {
+                switch (alt112) {
             	case 1 :
-            	    // InternalOCLstdlib.g:6131:3: (lv_segments_0_0= ruleStringLiteral )
+            	    // InternalOCLstdlib.g:6133:3: (lv_segments_0_0= ruleStringLiteral )
             	    {
-            	    // InternalOCLstdlib.g:6131:3: (lv_segments_0_0= ruleStringLiteral )
-            	    // InternalOCLstdlib.g:6132:4: lv_segments_0_0= ruleStringLiteral
+            	    // InternalOCLstdlib.g:6133:3: (lv_segments_0_0= ruleStringLiteral )
+            	    // InternalOCLstdlib.g:6134:4: lv_segments_0_0= ruleStringLiteral
             	    {
             	    if ( state.backtracking==0 ) {
 
             	      				newCompositeNode(grammarAccess.getStringLiteralExpCSAccess().getSegmentsStringLiteralParserRuleCall_0());
 
             	    }
-            	    pushFollow(FollowSets000.FOLLOW_75);
+            	    pushFollow(FollowSets000.FOLLOW_74);
             	    lv_segments_0_0=ruleStringLiteral();
 
             	    state._fsp--;
@@ -17842,13 +17872,13 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	    break;
 
             	default :
-            	    if ( cnt111 >= 1 ) break loop111;
+            	    if ( cnt112 >= 1 ) break loop112;
             	    if (state.backtracking>0) {state.failed=true; return current;}
                         EarlyExitException eee =
-                            new EarlyExitException(111, input);
+                            new EarlyExitException(112, input);
                         throw eee;
                 }
-                cnt111++;
+                cnt112++;
             } while (true);
 
 
@@ -17873,7 +17903,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleBooleanLiteralExpCS"
-    // InternalOCLstdlib.g:6152:1: entryRuleBooleanLiteralExpCS returns [EObject current=null] : iv_ruleBooleanLiteralExpCS= ruleBooleanLiteralExpCS EOF ;
+    // InternalOCLstdlib.g:6154:1: entryRuleBooleanLiteralExpCS returns [EObject current=null] : iv_ruleBooleanLiteralExpCS= ruleBooleanLiteralExpCS EOF ;
     public final EObject entryRuleBooleanLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -17881,8 +17911,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6152:60: (iv_ruleBooleanLiteralExpCS= ruleBooleanLiteralExpCS EOF )
-            // InternalOCLstdlib.g:6153:2: iv_ruleBooleanLiteralExpCS= ruleBooleanLiteralExpCS EOF
+            // InternalOCLstdlib.g:6154:60: (iv_ruleBooleanLiteralExpCS= ruleBooleanLiteralExpCS EOF )
+            // InternalOCLstdlib.g:6155:2: iv_ruleBooleanLiteralExpCS= ruleBooleanLiteralExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getBooleanLiteralExpCSRule());
@@ -17913,7 +17943,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleBooleanLiteralExpCS"
-    // InternalOCLstdlib.g:6159:1: ruleBooleanLiteralExpCS returns [EObject current=null] : ( ( (lv_symbol_0_0= 'true' ) ) | ( (lv_symbol_1_0= 'false' ) ) ) ;
+    // InternalOCLstdlib.g:6161:1: ruleBooleanLiteralExpCS returns [EObject current=null] : ( ( (lv_symbol_0_0= 'true' ) ) | ( (lv_symbol_1_0= 'false' ) ) ) ;
     public final EObject ruleBooleanLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -17924,35 +17954,35 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6165:2: ( ( ( (lv_symbol_0_0= 'true' ) ) | ( (lv_symbol_1_0= 'false' ) ) ) )
-            // InternalOCLstdlib.g:6166:2: ( ( (lv_symbol_0_0= 'true' ) ) | ( (lv_symbol_1_0= 'false' ) ) )
+            // InternalOCLstdlib.g:6167:2: ( ( ( (lv_symbol_0_0= 'true' ) ) | ( (lv_symbol_1_0= 'false' ) ) ) )
+            // InternalOCLstdlib.g:6168:2: ( ( (lv_symbol_0_0= 'true' ) ) | ( (lv_symbol_1_0= 'false' ) ) )
             {
-            // InternalOCLstdlib.g:6166:2: ( ( (lv_symbol_0_0= 'true' ) ) | ( (lv_symbol_1_0= 'false' ) ) )
-            int alt112=2;
-            int LA112_0 = input.LA(1);
+            // InternalOCLstdlib.g:6168:2: ( ( (lv_symbol_0_0= 'true' ) ) | ( (lv_symbol_1_0= 'false' ) ) )
+            int alt113=2;
+            int LA113_0 = input.LA(1);
 
-            if ( (LA112_0==102) ) {
-                alt112=1;
+            if ( (LA113_0==102) ) {
+                alt113=1;
             }
-            else if ( (LA112_0==103) ) {
-                alt112=2;
+            else if ( (LA113_0==103) ) {
+                alt113=2;
             }
             else {
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 112, 0, input);
+                    new NoViableAltException("", 113, 0, input);
 
                 throw nvae;
             }
-            switch (alt112) {
+            switch (alt113) {
                 case 1 :
-                    // InternalOCLstdlib.g:6167:3: ( (lv_symbol_0_0= 'true' ) )
+                    // InternalOCLstdlib.g:6169:3: ( (lv_symbol_0_0= 'true' ) )
                     {
-                    // InternalOCLstdlib.g:6167:3: ( (lv_symbol_0_0= 'true' ) )
-                    // InternalOCLstdlib.g:6168:4: (lv_symbol_0_0= 'true' )
+                    // InternalOCLstdlib.g:6169:3: ( (lv_symbol_0_0= 'true' ) )
+                    // InternalOCLstdlib.g:6170:4: (lv_symbol_0_0= 'true' )
                     {
-                    // InternalOCLstdlib.g:6168:4: (lv_symbol_0_0= 'true' )
-                    // InternalOCLstdlib.g:6169:5: lv_symbol_0_0= 'true'
+                    // InternalOCLstdlib.g:6170:4: (lv_symbol_0_0= 'true' )
+                    // InternalOCLstdlib.g:6171:5: lv_symbol_0_0= 'true'
                     {
                     lv_symbol_0_0=(Token)match(input,102,FollowSets000.FOLLOW_2); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -17978,13 +18008,13 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:6182:3: ( (lv_symbol_1_0= 'false' ) )
+                    // InternalOCLstdlib.g:6184:3: ( (lv_symbol_1_0= 'false' ) )
                     {
-                    // InternalOCLstdlib.g:6182:3: ( (lv_symbol_1_0= 'false' ) )
-                    // InternalOCLstdlib.g:6183:4: (lv_symbol_1_0= 'false' )
+                    // InternalOCLstdlib.g:6184:3: ( (lv_symbol_1_0= 'false' ) )
+                    // InternalOCLstdlib.g:6185:4: (lv_symbol_1_0= 'false' )
                     {
-                    // InternalOCLstdlib.g:6183:4: (lv_symbol_1_0= 'false' )
-                    // InternalOCLstdlib.g:6184:5: lv_symbol_1_0= 'false'
+                    // InternalOCLstdlib.g:6185:4: (lv_symbol_1_0= 'false' )
+                    // InternalOCLstdlib.g:6186:5: lv_symbol_1_0= 'false'
                     {
                     lv_symbol_1_0=(Token)match(input,103,FollowSets000.FOLLOW_2); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -18034,7 +18064,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleUnlimitedNaturalLiteralExpCS"
-    // InternalOCLstdlib.g:6200:1: entryRuleUnlimitedNaturalLiteralExpCS returns [EObject current=null] : iv_ruleUnlimitedNaturalLiteralExpCS= ruleUnlimitedNaturalLiteralExpCS EOF ;
+    // InternalOCLstdlib.g:6202:1: entryRuleUnlimitedNaturalLiteralExpCS returns [EObject current=null] : iv_ruleUnlimitedNaturalLiteralExpCS= ruleUnlimitedNaturalLiteralExpCS EOF ;
     public final EObject entryRuleUnlimitedNaturalLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -18042,8 +18072,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6200:69: (iv_ruleUnlimitedNaturalLiteralExpCS= ruleUnlimitedNaturalLiteralExpCS EOF )
-            // InternalOCLstdlib.g:6201:2: iv_ruleUnlimitedNaturalLiteralExpCS= ruleUnlimitedNaturalLiteralExpCS EOF
+            // InternalOCLstdlib.g:6202:69: (iv_ruleUnlimitedNaturalLiteralExpCS= ruleUnlimitedNaturalLiteralExpCS EOF )
+            // InternalOCLstdlib.g:6203:2: iv_ruleUnlimitedNaturalLiteralExpCS= ruleUnlimitedNaturalLiteralExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getUnlimitedNaturalLiteralExpCSRule());
@@ -18074,7 +18104,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleUnlimitedNaturalLiteralExpCS"
-    // InternalOCLstdlib.g:6207:1: ruleUnlimitedNaturalLiteralExpCS returns [EObject current=null] : ( () otherlv_1= '*' ) ;
+    // InternalOCLstdlib.g:6209:1: ruleUnlimitedNaturalLiteralExpCS returns [EObject current=null] : ( () otherlv_1= '*' ) ;
     public final EObject ruleUnlimitedNaturalLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -18084,14 +18114,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6213:2: ( ( () otherlv_1= '*' ) )
-            // InternalOCLstdlib.g:6214:2: ( () otherlv_1= '*' )
+            // InternalOCLstdlib.g:6215:2: ( ( () otherlv_1= '*' ) )
+            // InternalOCLstdlib.g:6216:2: ( () otherlv_1= '*' )
             {
-            // InternalOCLstdlib.g:6214:2: ( () otherlv_1= '*' )
-            // InternalOCLstdlib.g:6215:3: () otherlv_1= '*'
+            // InternalOCLstdlib.g:6216:2: ( () otherlv_1= '*' )
+            // InternalOCLstdlib.g:6217:3: () otherlv_1= '*'
             {
-            // InternalOCLstdlib.g:6215:3: ()
-            // InternalOCLstdlib.g:6216:4:
+            // InternalOCLstdlib.g:6217:3: ()
+            // InternalOCLstdlib.g:6218:4:
             {
             if ( state.backtracking==0 ) {
 
@@ -18139,7 +18169,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleInvalidLiteralExpCS"
-    // InternalOCLstdlib.g:6233:1: entryRuleInvalidLiteralExpCS returns [EObject current=null] : iv_ruleInvalidLiteralExpCS= ruleInvalidLiteralExpCS EOF ;
+    // InternalOCLstdlib.g:6235:1: entryRuleInvalidLiteralExpCS returns [EObject current=null] : iv_ruleInvalidLiteralExpCS= ruleInvalidLiteralExpCS EOF ;
     public final EObject entryRuleInvalidLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -18147,8 +18177,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6233:60: (iv_ruleInvalidLiteralExpCS= ruleInvalidLiteralExpCS EOF )
-            // InternalOCLstdlib.g:6234:2: iv_ruleInvalidLiteralExpCS= ruleInvalidLiteralExpCS EOF
+            // InternalOCLstdlib.g:6235:60: (iv_ruleInvalidLiteralExpCS= ruleInvalidLiteralExpCS EOF )
+            // InternalOCLstdlib.g:6236:2: iv_ruleInvalidLiteralExpCS= ruleInvalidLiteralExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getInvalidLiteralExpCSRule());
@@ -18179,7 +18209,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleInvalidLiteralExpCS"
-    // InternalOCLstdlib.g:6240:1: ruleInvalidLiteralExpCS returns [EObject current=null] : ( () otherlv_1= 'invalid' ) ;
+    // InternalOCLstdlib.g:6242:1: ruleInvalidLiteralExpCS returns [EObject current=null] : ( () otherlv_1= 'invalid' ) ;
     public final EObject ruleInvalidLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -18189,14 +18219,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6246:2: ( ( () otherlv_1= 'invalid' ) )
-            // InternalOCLstdlib.g:6247:2: ( () otherlv_1= 'invalid' )
+            // InternalOCLstdlib.g:6248:2: ( ( () otherlv_1= 'invalid' ) )
+            // InternalOCLstdlib.g:6249:2: ( () otherlv_1= 'invalid' )
             {
-            // InternalOCLstdlib.g:6247:2: ( () otherlv_1= 'invalid' )
-            // InternalOCLstdlib.g:6248:3: () otherlv_1= 'invalid'
+            // InternalOCLstdlib.g:6249:2: ( () otherlv_1= 'invalid' )
+            // InternalOCLstdlib.g:6250:3: () otherlv_1= 'invalid'
             {
-            // InternalOCLstdlib.g:6248:3: ()
-            // InternalOCLstdlib.g:6249:4:
+            // InternalOCLstdlib.g:6250:3: ()
+            // InternalOCLstdlib.g:6251:4:
             {
             if ( state.backtracking==0 ) {
 
@@ -18244,7 +18274,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleNullLiteralExpCS"
-    // InternalOCLstdlib.g:6266:1: entryRuleNullLiteralExpCS returns [EObject current=null] : iv_ruleNullLiteralExpCS= ruleNullLiteralExpCS EOF ;
+    // InternalOCLstdlib.g:6268:1: entryRuleNullLiteralExpCS returns [EObject current=null] : iv_ruleNullLiteralExpCS= ruleNullLiteralExpCS EOF ;
     public final EObject entryRuleNullLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -18252,8 +18282,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6266:57: (iv_ruleNullLiteralExpCS= ruleNullLiteralExpCS EOF )
-            // InternalOCLstdlib.g:6267:2: iv_ruleNullLiteralExpCS= ruleNullLiteralExpCS EOF
+            // InternalOCLstdlib.g:6268:57: (iv_ruleNullLiteralExpCS= ruleNullLiteralExpCS EOF )
+            // InternalOCLstdlib.g:6269:2: iv_ruleNullLiteralExpCS= ruleNullLiteralExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getNullLiteralExpCSRule());
@@ -18284,7 +18314,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleNullLiteralExpCS"
-    // InternalOCLstdlib.g:6273:1: ruleNullLiteralExpCS returns [EObject current=null] : ( () otherlv_1= 'null' ) ;
+    // InternalOCLstdlib.g:6275:1: ruleNullLiteralExpCS returns [EObject current=null] : ( () otherlv_1= 'null' ) ;
     public final EObject ruleNullLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -18294,14 +18324,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6279:2: ( ( () otherlv_1= 'null' ) )
-            // InternalOCLstdlib.g:6280:2: ( () otherlv_1= 'null' )
+            // InternalOCLstdlib.g:6281:2: ( ( () otherlv_1= 'null' ) )
+            // InternalOCLstdlib.g:6282:2: ( () otherlv_1= 'null' )
             {
-            // InternalOCLstdlib.g:6280:2: ( () otherlv_1= 'null' )
-            // InternalOCLstdlib.g:6281:3: () otherlv_1= 'null'
+            // InternalOCLstdlib.g:6282:2: ( () otherlv_1= 'null' )
+            // InternalOCLstdlib.g:6283:3: () otherlv_1= 'null'
             {
-            // InternalOCLstdlib.g:6281:3: ()
-            // InternalOCLstdlib.g:6282:4:
+            // InternalOCLstdlib.g:6283:3: ()
+            // InternalOCLstdlib.g:6284:4:
             {
             if ( state.backtracking==0 ) {
 
@@ -18349,7 +18379,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTypeLiteralCS"
-    // InternalOCLstdlib.g:6299:1: entryRuleTypeLiteralCS returns [EObject current=null] : iv_ruleTypeLiteralCS= ruleTypeLiteralCS EOF ;
+    // InternalOCLstdlib.g:6301:1: entryRuleTypeLiteralCS returns [EObject current=null] : iv_ruleTypeLiteralCS= ruleTypeLiteralCS EOF ;
     public final EObject entryRuleTypeLiteralCS() throws RecognitionException {
         EObject current = null;
 
@@ -18357,8 +18387,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6299:54: (iv_ruleTypeLiteralCS= ruleTypeLiteralCS EOF )
-            // InternalOCLstdlib.g:6300:2: iv_ruleTypeLiteralCS= ruleTypeLiteralCS EOF
+            // InternalOCLstdlib.g:6301:54: (iv_ruleTypeLiteralCS= ruleTypeLiteralCS EOF )
+            // InternalOCLstdlib.g:6302:2: iv_ruleTypeLiteralCS= ruleTypeLiteralCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTypeLiteralCSRule());
@@ -18389,7 +18419,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTypeLiteralCS"
-    // InternalOCLstdlib.g:6306:1: ruleTypeLiteralCS returns [EObject current=null] : (this_PrimitiveTypeCS_0= rulePrimitiveTypeCS | this_CollectionTypeCS_1= ruleCollectionTypeCS | this_MapTypeCS_2= ruleMapTypeCS | this_TupleTypeCS_3= ruleTupleTypeCS ) ;
+    // InternalOCLstdlib.g:6308:1: ruleTypeLiteralCS returns [EObject current=null] : (this_PrimitiveTypeCS_0= rulePrimitiveTypeCS | this_CollectionTypeCS_1= ruleCollectionTypeCS | this_MapTypeCS_2= ruleMapTypeCS | this_TupleTypeCS_3= ruleTupleTypeCS ) ;
     public final EObject ruleTypeLiteralCS() throws RecognitionException {
         EObject current = null;
 
@@ -18406,11 +18436,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6312:2: ( (this_PrimitiveTypeCS_0= rulePrimitiveTypeCS | this_CollectionTypeCS_1= ruleCollectionTypeCS | this_MapTypeCS_2= ruleMapTypeCS | this_TupleTypeCS_3= ruleTupleTypeCS ) )
-            // InternalOCLstdlib.g:6313:2: (this_PrimitiveTypeCS_0= rulePrimitiveTypeCS | this_CollectionTypeCS_1= ruleCollectionTypeCS | this_MapTypeCS_2= ruleMapTypeCS | this_TupleTypeCS_3= ruleTupleTypeCS )
+            // InternalOCLstdlib.g:6314:2: ( (this_PrimitiveTypeCS_0= rulePrimitiveTypeCS | this_CollectionTypeCS_1= ruleCollectionTypeCS | this_MapTypeCS_2= ruleMapTypeCS | this_TupleTypeCS_3= ruleTupleTypeCS ) )
+            // InternalOCLstdlib.g:6315:2: (this_PrimitiveTypeCS_0= rulePrimitiveTypeCS | this_CollectionTypeCS_1= ruleCollectionTypeCS | this_MapTypeCS_2= ruleMapTypeCS | this_TupleTypeCS_3= ruleTupleTypeCS )
             {
-            // InternalOCLstdlib.g:6313:2: (this_PrimitiveTypeCS_0= rulePrimitiveTypeCS | this_CollectionTypeCS_1= ruleCollectionTypeCS | this_MapTypeCS_2= ruleMapTypeCS | this_TupleTypeCS_3= ruleTupleTypeCS )
-            int alt113=4;
+            // InternalOCLstdlib.g:6315:2: (this_PrimitiveTypeCS_0= rulePrimitiveTypeCS | this_CollectionTypeCS_1= ruleCollectionTypeCS | this_MapTypeCS_2= ruleMapTypeCS | this_TupleTypeCS_3= ruleTupleTypeCS )
+            int alt114=4;
             switch ( input.LA(1) ) {
             case 86:
             case 87:
@@ -18421,7 +18451,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             case 92:
             case 93:
                 {
-                alt113=1;
+                alt114=1;
                 }
                 break;
             case 94:
@@ -18430,30 +18460,30 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             case 97:
             case 98:
                 {
-                alt113=2;
+                alt114=2;
                 }
                 break;
             case 40:
                 {
-                alt113=3;
+                alt114=3;
                 }
                 break;
             case 41:
                 {
-                alt113=4;
+                alt114=4;
                 }
                 break;
             default:
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 113, 0, input);
+                    new NoViableAltException("", 114, 0, input);
 
                 throw nvae;
             }
 
-            switch (alt113) {
+            switch (alt114) {
                 case 1 :
-                    // InternalOCLstdlib.g:6314:3: this_PrimitiveTypeCS_0= rulePrimitiveTypeCS
+                    // InternalOCLstdlib.g:6316:3: this_PrimitiveTypeCS_0= rulePrimitiveTypeCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -18480,7 +18510,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:6326:3: this_CollectionTypeCS_1= ruleCollectionTypeCS
+                    // InternalOCLstdlib.g:6328:3: this_CollectionTypeCS_1= ruleCollectionTypeCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -18507,7 +18537,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 3 :
-                    // InternalOCLstdlib.g:6338:3: this_MapTypeCS_2= ruleMapTypeCS
+                    // InternalOCLstdlib.g:6340:3: this_MapTypeCS_2= ruleMapTypeCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -18534,7 +18564,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 4 :
-                    // InternalOCLstdlib.g:6350:3: this_TupleTypeCS_3= ruleTupleTypeCS
+                    // InternalOCLstdlib.g:6352:3: this_TupleTypeCS_3= ruleTupleTypeCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -18585,7 +18615,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTypeLiteralWithMultiplicityCS"
-    // InternalOCLstdlib.g:6365:1: entryRuleTypeLiteralWithMultiplicityCS returns [EObject current=null] : iv_ruleTypeLiteralWithMultiplicityCS= ruleTypeLiteralWithMultiplicityCS EOF ;
+    // InternalOCLstdlib.g:6367:1: entryRuleTypeLiteralWithMultiplicityCS returns [EObject current=null] : iv_ruleTypeLiteralWithMultiplicityCS= ruleTypeLiteralWithMultiplicityCS EOF ;
     public final EObject entryRuleTypeLiteralWithMultiplicityCS() throws RecognitionException {
         EObject current = null;
 
@@ -18593,8 +18623,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6365:70: (iv_ruleTypeLiteralWithMultiplicityCS= ruleTypeLiteralWithMultiplicityCS EOF )
-            // InternalOCLstdlib.g:6366:2: iv_ruleTypeLiteralWithMultiplicityCS= ruleTypeLiteralWithMultiplicityCS EOF
+            // InternalOCLstdlib.g:6367:70: (iv_ruleTypeLiteralWithMultiplicityCS= ruleTypeLiteralWithMultiplicityCS EOF )
+            // InternalOCLstdlib.g:6368:2: iv_ruleTypeLiteralWithMultiplicityCS= ruleTypeLiteralWithMultiplicityCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTypeLiteralWithMultiplicityCSRule());
@@ -18625,7 +18655,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTypeLiteralWithMultiplicityCS"
-    // InternalOCLstdlib.g:6372:1: ruleTypeLiteralWithMultiplicityCS returns [EObject current=null] : (this_TypeLiteralCS_0= ruleTypeLiteralCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? ) ;
+    // InternalOCLstdlib.g:6374:1: ruleTypeLiteralWithMultiplicityCS returns [EObject current=null] : (this_TypeLiteralCS_0= ruleTypeLiteralCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? ) ;
     public final EObject ruleTypeLiteralWithMultiplicityCS() throws RecognitionException {
         EObject current = null;
 
@@ -18638,11 +18668,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6378:2: ( (this_TypeLiteralCS_0= ruleTypeLiteralCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? ) )
-            // InternalOCLstdlib.g:6379:2: (this_TypeLiteralCS_0= ruleTypeLiteralCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? )
+            // InternalOCLstdlib.g:6380:2: ( (this_TypeLiteralCS_0= ruleTypeLiteralCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? ) )
+            // InternalOCLstdlib.g:6381:2: (this_TypeLiteralCS_0= ruleTypeLiteralCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? )
             {
-            // InternalOCLstdlib.g:6379:2: (this_TypeLiteralCS_0= ruleTypeLiteralCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? )
-            // InternalOCLstdlib.g:6380:3: this_TypeLiteralCS_0= ruleTypeLiteralCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )?
+            // InternalOCLstdlib.g:6381:2: (this_TypeLiteralCS_0= ruleTypeLiteralCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? )
+            // InternalOCLstdlib.g:6382:3: this_TypeLiteralCS_0= ruleTypeLiteralCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )?
             {
             if ( state.backtracking==0 ) {
 
@@ -18665,19 +18695,19 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			afterParserOrEnumRuleCall();
 
             }
-            // InternalOCLstdlib.g:6391:3: ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )?
-            int alt114=2;
-            int LA114_0 = input.LA(1);
+            // InternalOCLstdlib.g:6393:3: ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )?
+            int alt115=2;
+            int LA115_0 = input.LA(1);
 
-            if ( (LA114_0==107) ) {
-                alt114=1;
+            if ( (LA115_0==107) ) {
+                alt115=1;
             }
-            switch (alt114) {
+            switch (alt115) {
                 case 1 :
-                    // InternalOCLstdlib.g:6392:4: (lv_ownedMultiplicity_1_0= ruleMultiplicityCS )
+                    // InternalOCLstdlib.g:6394:4: (lv_ownedMultiplicity_1_0= ruleMultiplicityCS )
                     {
-                    // InternalOCLstdlib.g:6392:4: (lv_ownedMultiplicity_1_0= ruleMultiplicityCS )
-                    // InternalOCLstdlib.g:6393:5: lv_ownedMultiplicity_1_0= ruleMultiplicityCS
+                    // InternalOCLstdlib.g:6394:4: (lv_ownedMultiplicity_1_0= ruleMultiplicityCS )
+                    // InternalOCLstdlib.g:6395:5: lv_ownedMultiplicity_1_0= ruleMultiplicityCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -18736,7 +18766,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTypeLiteralExpCS"
-    // InternalOCLstdlib.g:6414:1: entryRuleTypeLiteralExpCS returns [EObject current=null] : iv_ruleTypeLiteralExpCS= ruleTypeLiteralExpCS EOF ;
+    // InternalOCLstdlib.g:6416:1: entryRuleTypeLiteralExpCS returns [EObject current=null] : iv_ruleTypeLiteralExpCS= ruleTypeLiteralExpCS EOF ;
     public final EObject entryRuleTypeLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -18744,8 +18774,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6414:57: (iv_ruleTypeLiteralExpCS= ruleTypeLiteralExpCS EOF )
-            // InternalOCLstdlib.g:6415:2: iv_ruleTypeLiteralExpCS= ruleTypeLiteralExpCS EOF
+            // InternalOCLstdlib.g:6416:57: (iv_ruleTypeLiteralExpCS= ruleTypeLiteralExpCS EOF )
+            // InternalOCLstdlib.g:6417:2: iv_ruleTypeLiteralExpCS= ruleTypeLiteralExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTypeLiteralExpCSRule());
@@ -18776,7 +18806,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTypeLiteralExpCS"
-    // InternalOCLstdlib.g:6421:1: ruleTypeLiteralExpCS returns [EObject current=null] : ( (lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS ) ) ;
+    // InternalOCLstdlib.g:6423:1: ruleTypeLiteralExpCS returns [EObject current=null] : ( (lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS ) ) ;
     public final EObject ruleTypeLiteralExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -18787,14 +18817,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6427:2: ( ( (lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS ) ) )
-            // InternalOCLstdlib.g:6428:2: ( (lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS ) )
+            // InternalOCLstdlib.g:6429:2: ( ( (lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS ) ) )
+            // InternalOCLstdlib.g:6430:2: ( (lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS ) )
             {
-            // InternalOCLstdlib.g:6428:2: ( (lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS ) )
-            // InternalOCLstdlib.g:6429:3: (lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS )
+            // InternalOCLstdlib.g:6430:2: ( (lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS ) )
+            // InternalOCLstdlib.g:6431:3: (lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS )
             {
-            // InternalOCLstdlib.g:6429:3: (lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS )
-            // InternalOCLstdlib.g:6430:4: lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS
+            // InternalOCLstdlib.g:6431:3: (lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS )
+            // InternalOCLstdlib.g:6432:4: lv_ownedType_0_0= ruleTypeLiteralWithMultiplicityCS
             {
             if ( state.backtracking==0 ) {
 
@@ -18847,7 +18877,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTypeNameExpCS"
-    // InternalOCLstdlib.g:6450:1: entryRuleTypeNameExpCS returns [EObject current=null] : iv_ruleTypeNameExpCS= ruleTypeNameExpCS EOF ;
+    // InternalOCLstdlib.g:6452:1: entryRuleTypeNameExpCS returns [EObject current=null] : iv_ruleTypeNameExpCS= ruleTypeNameExpCS EOF ;
     public final EObject entryRuleTypeNameExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -18855,8 +18885,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6450:54: (iv_ruleTypeNameExpCS= ruleTypeNameExpCS EOF )
-            // InternalOCLstdlib.g:6451:2: iv_ruleTypeNameExpCS= ruleTypeNameExpCS EOF
+            // InternalOCLstdlib.g:6452:54: (iv_ruleTypeNameExpCS= ruleTypeNameExpCS EOF )
+            // InternalOCLstdlib.g:6453:2: iv_ruleTypeNameExpCS= ruleTypeNameExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTypeNameExpCSRule());
@@ -18887,7 +18917,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTypeNameExpCS"
-    // InternalOCLstdlib.g:6457:1: ruleTypeNameExpCS returns [EObject current=null] : ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )? )? ) ;
+    // InternalOCLstdlib.g:6459:1: ruleTypeNameExpCS returns [EObject current=null] : ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )? )? ) ;
     public final EObject ruleTypeNameExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -18904,24 +18934,24 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6463:2: ( ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )? )? ) )
-            // InternalOCLstdlib.g:6464:2: ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )? )? )
+            // InternalOCLstdlib.g:6465:2: ( ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )? )? ) )
+            // InternalOCLstdlib.g:6466:2: ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )? )? )
             {
-            // InternalOCLstdlib.g:6464:2: ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )? )? )
-            // InternalOCLstdlib.g:6465:3: ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )? )?
+            // InternalOCLstdlib.g:6466:2: ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )? )? )
+            // InternalOCLstdlib.g:6467:3: ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )? )?
             {
-            // InternalOCLstdlib.g:6465:3: ( (lv_ownedPathName_0_0= rulePathNameCS ) )
-            // InternalOCLstdlib.g:6466:4: (lv_ownedPathName_0_0= rulePathNameCS )
+            // InternalOCLstdlib.g:6467:3: ( (lv_ownedPathName_0_0= rulePathNameCS ) )
+            // InternalOCLstdlib.g:6468:4: (lv_ownedPathName_0_0= rulePathNameCS )
             {
-            // InternalOCLstdlib.g:6466:4: (lv_ownedPathName_0_0= rulePathNameCS )
-            // InternalOCLstdlib.g:6467:5: lv_ownedPathName_0_0= rulePathNameCS
+            // InternalOCLstdlib.g:6468:4: (lv_ownedPathName_0_0= rulePathNameCS )
+            // InternalOCLstdlib.g:6469:5: lv_ownedPathName_0_0= rulePathNameCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getTypeNameExpCSAccess().getOwnedPathNamePathNameCSParserRuleCall_0_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_76);
+            pushFollow(FollowSets000.FOLLOW_75);
             lv_ownedPathName_0_0=rulePathNameCS();
 
             state._fsp--;
@@ -18945,29 +18975,29 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:6484:3: ( ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )? )?
-            int alt116=2;
-            int LA116_0 = input.LA(1);
+            // InternalOCLstdlib.g:6486:3: ( ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )? )?
+            int alt117=2;
+            int LA117_0 = input.LA(1);
 
-            if ( (LA116_0==47) ) {
-                alt116=1;
+            if ( (LA117_0==47) ) {
+                alt117=1;
             }
-            switch (alt116) {
+            switch (alt117) {
                 case 1 :
-                    // InternalOCLstdlib.g:6485:4: ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )?
+                    // InternalOCLstdlib.g:6487:4: ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) ) (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )?
                     {
-                    // InternalOCLstdlib.g:6485:4: ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) )
-                    // InternalOCLstdlib.g:6486:5: (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS )
+                    // InternalOCLstdlib.g:6487:4: ( (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS ) )
+                    // InternalOCLstdlib.g:6488:5: (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS )
                     {
-                    // InternalOCLstdlib.g:6486:5: (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS )
-                    // InternalOCLstdlib.g:6487:6: lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS
+                    // InternalOCLstdlib.g:6488:5: (lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS )
+                    // InternalOCLstdlib.g:6489:6: lv_ownedCurlyBracketedClause_1_0= ruleCurlyBracketedClauseCS
                     {
                     if ( state.backtracking==0 ) {
 
                       						newCompositeNode(grammarAccess.getTypeNameExpCSAccess().getOwnedCurlyBracketedClauseCurlyBracketedClauseCSParserRuleCall_1_0_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_76);
+                    pushFollow(FollowSets000.FOLLOW_75);
                     lv_ownedCurlyBracketedClause_1_0=ruleCurlyBracketedClauseCS();
 
                     state._fsp--;
@@ -18991,16 +19021,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:6504:4: (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )?
-                    int alt115=2;
-                    int LA115_0 = input.LA(1);
+                    // InternalOCLstdlib.g:6506:4: (otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}' )?
+                    int alt116=2;
+                    int LA116_0 = input.LA(1);
 
-                    if ( (LA115_0==47) ) {
-                        alt115=1;
+                    if ( (LA116_0==47) ) {
+                        alt116=1;
                     }
-                    switch (alt115) {
+                    switch (alt116) {
                         case 1 :
-                            // InternalOCLstdlib.g:6505:5: otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}'
+                            // InternalOCLstdlib.g:6507:5: otherlv_2= '{' ( (lv_ownedPatternGuard_3_0= ruleExpCS ) ) otherlv_4= '}'
                             {
                             otherlv_2=(Token)match(input,47,FollowSets000.FOLLOW_33); if (state.failed) return current;
                             if ( state.backtracking==0 ) {
@@ -19008,11 +19038,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                               					newLeafNode(otherlv_2, grammarAccess.getTypeNameExpCSAccess().getLeftCurlyBracketKeyword_1_1_0());
 
                             }
-                            // InternalOCLstdlib.g:6509:5: ( (lv_ownedPatternGuard_3_0= ruleExpCS ) )
-                            // InternalOCLstdlib.g:6510:6: (lv_ownedPatternGuard_3_0= ruleExpCS )
+                            // InternalOCLstdlib.g:6511:5: ( (lv_ownedPatternGuard_3_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:6512:6: (lv_ownedPatternGuard_3_0= ruleExpCS )
                             {
-                            // InternalOCLstdlib.g:6510:6: (lv_ownedPatternGuard_3_0= ruleExpCS )
-                            // InternalOCLstdlib.g:6511:7: lv_ownedPatternGuard_3_0= ruleExpCS
+                            // InternalOCLstdlib.g:6512:6: (lv_ownedPatternGuard_3_0= ruleExpCS )
+                            // InternalOCLstdlib.g:6513:7: lv_ownedPatternGuard_3_0= ruleExpCS
                             {
                             if ( state.backtracking==0 ) {
 
@@ -19086,7 +19116,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTypeExpWithoutMultiplicityCS"
-    // InternalOCLstdlib.g:6538:1: entryRuleTypeExpWithoutMultiplicityCS returns [EObject current=null] : iv_ruleTypeExpWithoutMultiplicityCS= ruleTypeExpWithoutMultiplicityCS EOF ;
+    // InternalOCLstdlib.g:6540:1: entryRuleTypeExpWithoutMultiplicityCS returns [EObject current=null] : iv_ruleTypeExpWithoutMultiplicityCS= ruleTypeExpWithoutMultiplicityCS EOF ;
     public final EObject entryRuleTypeExpWithoutMultiplicityCS() throws RecognitionException {
         EObject current = null;
 
@@ -19094,8 +19124,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6538:69: (iv_ruleTypeExpWithoutMultiplicityCS= ruleTypeExpWithoutMultiplicityCS EOF )
-            // InternalOCLstdlib.g:6539:2: iv_ruleTypeExpWithoutMultiplicityCS= ruleTypeExpWithoutMultiplicityCS EOF
+            // InternalOCLstdlib.g:6540:69: (iv_ruleTypeExpWithoutMultiplicityCS= ruleTypeExpWithoutMultiplicityCS EOF )
+            // InternalOCLstdlib.g:6541:2: iv_ruleTypeExpWithoutMultiplicityCS= ruleTypeExpWithoutMultiplicityCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTypeExpWithoutMultiplicityCSRule());
@@ -19126,7 +19156,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTypeExpWithoutMultiplicityCS"
-    // InternalOCLstdlib.g:6545:1: ruleTypeExpWithoutMultiplicityCS returns [EObject current=null] : (this_TypeNameExpCS_0= ruleTypeNameExpCS | this_TypeLiteralCS_1= ruleTypeLiteralCS | this_CollectionPatternCS_2= ruleCollectionPatternCS ) ;
+    // InternalOCLstdlib.g:6547:1: ruleTypeExpWithoutMultiplicityCS returns [EObject current=null] : (this_TypeNameExpCS_0= ruleTypeNameExpCS | this_TypeLiteralCS_1= ruleTypeLiteralCS | this_CollectionPatternCS_2= ruleCollectionPatternCS ) ;
     public final EObject ruleTypeExpWithoutMultiplicityCS() throws RecognitionException {
         EObject current = null;
 
@@ -19141,15 +19171,15 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6551:2: ( (this_TypeNameExpCS_0= ruleTypeNameExpCS | this_TypeLiteralCS_1= ruleTypeLiteralCS | this_CollectionPatternCS_2= ruleCollectionPatternCS ) )
-            // InternalOCLstdlib.g:6552:2: (this_TypeNameExpCS_0= ruleTypeNameExpCS | this_TypeLiteralCS_1= ruleTypeLiteralCS | this_CollectionPatternCS_2= ruleCollectionPatternCS )
+            // InternalOCLstdlib.g:6553:2: ( (this_TypeNameExpCS_0= ruleTypeNameExpCS | this_TypeLiteralCS_1= ruleTypeLiteralCS | this_CollectionPatternCS_2= ruleCollectionPatternCS ) )
+            // InternalOCLstdlib.g:6554:2: (this_TypeNameExpCS_0= ruleTypeNameExpCS | this_TypeLiteralCS_1= ruleTypeLiteralCS | this_CollectionPatternCS_2= ruleCollectionPatternCS )
             {
-            // InternalOCLstdlib.g:6552:2: (this_TypeNameExpCS_0= ruleTypeNameExpCS | this_TypeLiteralCS_1= ruleTypeLiteralCS | this_CollectionPatternCS_2= ruleCollectionPatternCS )
-            int alt117=3;
-            alt117 = dfa117.predict(input);
-            switch (alt117) {
+            // InternalOCLstdlib.g:6554:2: (this_TypeNameExpCS_0= ruleTypeNameExpCS | this_TypeLiteralCS_1= ruleTypeLiteralCS | this_CollectionPatternCS_2= ruleCollectionPatternCS )
+            int alt118=3;
+            alt118 = dfa118.predict(input);
+            switch (alt118) {
                 case 1 :
-                    // InternalOCLstdlib.g:6553:3: this_TypeNameExpCS_0= ruleTypeNameExpCS
+                    // InternalOCLstdlib.g:6555:3: this_TypeNameExpCS_0= ruleTypeNameExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -19176,7 +19206,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:6565:3: this_TypeLiteralCS_1= ruleTypeLiteralCS
+                    // InternalOCLstdlib.g:6567:3: this_TypeLiteralCS_1= ruleTypeLiteralCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -19203,7 +19233,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 3 :
-                    // InternalOCLstdlib.g:6577:3: this_CollectionPatternCS_2= ruleCollectionPatternCS
+                    // InternalOCLstdlib.g:6579:3: this_CollectionPatternCS_2= ruleCollectionPatternCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -19254,7 +19284,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTypeExpCS"
-    // InternalOCLstdlib.g:6592:1: entryRuleTypeExpCS returns [EObject current=null] : iv_ruleTypeExpCS= ruleTypeExpCS EOF ;
+    // InternalOCLstdlib.g:6594:1: entryRuleTypeExpCS returns [EObject current=null] : iv_ruleTypeExpCS= ruleTypeExpCS EOF ;
     public final EObject entryRuleTypeExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -19262,8 +19292,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6592:50: (iv_ruleTypeExpCS= ruleTypeExpCS EOF )
-            // InternalOCLstdlib.g:6593:2: iv_ruleTypeExpCS= ruleTypeExpCS EOF
+            // InternalOCLstdlib.g:6594:50: (iv_ruleTypeExpCS= ruleTypeExpCS EOF )
+            // InternalOCLstdlib.g:6595:2: iv_ruleTypeExpCS= ruleTypeExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTypeExpCSRule());
@@ -19294,7 +19324,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTypeExpCS"
-    // InternalOCLstdlib.g:6599:1: ruleTypeExpCS returns [EObject current=null] : (this_TypeExpWithoutMultiplicityCS_0= ruleTypeExpWithoutMultiplicityCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? ) ;
+    // InternalOCLstdlib.g:6601:1: ruleTypeExpCS returns [EObject current=null] : (this_TypeExpWithoutMultiplicityCS_0= ruleTypeExpWithoutMultiplicityCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? ) ;
     public final EObject ruleTypeExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -19307,11 +19337,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6605:2: ( (this_TypeExpWithoutMultiplicityCS_0= ruleTypeExpWithoutMultiplicityCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? ) )
-            // InternalOCLstdlib.g:6606:2: (this_TypeExpWithoutMultiplicityCS_0= ruleTypeExpWithoutMultiplicityCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? )
+            // InternalOCLstdlib.g:6607:2: ( (this_TypeExpWithoutMultiplicityCS_0= ruleTypeExpWithoutMultiplicityCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? ) )
+            // InternalOCLstdlib.g:6608:2: (this_TypeExpWithoutMultiplicityCS_0= ruleTypeExpWithoutMultiplicityCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? )
             {
-            // InternalOCLstdlib.g:6606:2: (this_TypeExpWithoutMultiplicityCS_0= ruleTypeExpWithoutMultiplicityCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? )
-            // InternalOCLstdlib.g:6607:3: this_TypeExpWithoutMultiplicityCS_0= ruleTypeExpWithoutMultiplicityCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )?
+            // InternalOCLstdlib.g:6608:2: (this_TypeExpWithoutMultiplicityCS_0= ruleTypeExpWithoutMultiplicityCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )? )
+            // InternalOCLstdlib.g:6609:3: this_TypeExpWithoutMultiplicityCS_0= ruleTypeExpWithoutMultiplicityCS ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )?
             {
             if ( state.backtracking==0 ) {
 
@@ -19334,19 +19364,19 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			afterParserOrEnumRuleCall();
 
             }
-            // InternalOCLstdlib.g:6618:3: ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )?
-            int alt118=2;
-            int LA118_0 = input.LA(1);
+            // InternalOCLstdlib.g:6620:3: ( (lv_ownedMultiplicity_1_0= ruleMultiplicityCS ) )?
+            int alt119=2;
+            int LA119_0 = input.LA(1);
 
-            if ( (LA118_0==107) ) {
-                alt118=1;
+            if ( (LA119_0==107) ) {
+                alt119=1;
             }
-            switch (alt118) {
+            switch (alt119) {
                 case 1 :
-                    // InternalOCLstdlib.g:6619:4: (lv_ownedMultiplicity_1_0= ruleMultiplicityCS )
+                    // InternalOCLstdlib.g:6621:4: (lv_ownedMultiplicity_1_0= ruleMultiplicityCS )
                     {
-                    // InternalOCLstdlib.g:6619:4: (lv_ownedMultiplicity_1_0= ruleMultiplicityCS )
-                    // InternalOCLstdlib.g:6620:5: lv_ownedMultiplicity_1_0= ruleMultiplicityCS
+                    // InternalOCLstdlib.g:6621:4: (lv_ownedMultiplicity_1_0= ruleMultiplicityCS )
+                    // InternalOCLstdlib.g:6622:5: lv_ownedMultiplicity_1_0= ruleMultiplicityCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -19405,7 +19435,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleExpCS"
-    // InternalOCLstdlib.g:6641:1: entryRuleExpCS returns [EObject current=null] : iv_ruleExpCS= ruleExpCS EOF ;
+    // InternalOCLstdlib.g:6643:1: entryRuleExpCS returns [EObject current=null] : iv_ruleExpCS= ruleExpCS EOF ;
     public final EObject entryRuleExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -19413,8 +19443,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6641:46: (iv_ruleExpCS= ruleExpCS EOF )
-            // InternalOCLstdlib.g:6642:2: iv_ruleExpCS= ruleExpCS EOF
+            // InternalOCLstdlib.g:6643:46: (iv_ruleExpCS= ruleExpCS EOF )
+            // InternalOCLstdlib.g:6644:2: iv_ruleExpCS= ruleExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getExpCSRule());
@@ -19445,7 +19475,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleExpCS"
-    // InternalOCLstdlib.g:6648:1: ruleExpCS returns [EObject current=null] : ( (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? ) | this_PrefixedLetExpCS_4= rulePrefixedLetExpCS ) ;
+    // InternalOCLstdlib.g:6650:1: ruleExpCS returns [EObject current=null] : ( (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? ) | this_PrefixedLetExpCS_4= rulePrefixedLetExpCS ) ;
     public final EObject ruleExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -19462,18 +19492,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6654:2: ( ( (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? ) | this_PrefixedLetExpCS_4= rulePrefixedLetExpCS ) )
-            // InternalOCLstdlib.g:6655:2: ( (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? ) | this_PrefixedLetExpCS_4= rulePrefixedLetExpCS )
+            // InternalOCLstdlib.g:6656:2: ( ( (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? ) | this_PrefixedLetExpCS_4= rulePrefixedLetExpCS ) )
+            // InternalOCLstdlib.g:6657:2: ( (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? ) | this_PrefixedLetExpCS_4= rulePrefixedLetExpCS )
             {
-            // InternalOCLstdlib.g:6655:2: ( (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? ) | this_PrefixedLetExpCS_4= rulePrefixedLetExpCS )
-            int alt120=2;
-            alt120 = dfa120.predict(input);
-            switch (alt120) {
+            // InternalOCLstdlib.g:6657:2: ( (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? ) | this_PrefixedLetExpCS_4= rulePrefixedLetExpCS )
+            int alt121=2;
+            alt121 = dfa121.predict(input);
+            switch (alt121) {
                 case 1 :
-                    // InternalOCLstdlib.g:6656:3: (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? )
+                    // InternalOCLstdlib.g:6658:3: (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? )
                     {
-                    // InternalOCLstdlib.g:6656:3: (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? )
-                    // InternalOCLstdlib.g:6657:4: this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )?
+                    // InternalOCLstdlib.g:6658:3: (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? )
+                    // InternalOCLstdlib.g:6659:4: this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )?
                     {
                     if ( state.backtracking==0 ) {
 
@@ -19485,7 +19515,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				newCompositeNode(grammarAccess.getExpCSAccess().getPrefixedPrimaryExpCSParserRuleCall_0_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_77);
+                    pushFollow(FollowSets000.FOLLOW_76);
                     this_PrefixedPrimaryExpCS_0=rulePrefixedPrimaryExpCS();
 
                     state._fsp--;
@@ -19496,19 +19526,19 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				afterParserOrEnumRuleCall();
 
                     }
-                    // InternalOCLstdlib.g:6668:4: ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )?
-                    int alt119=2;
-                    int LA119_0 = input.LA(1);
+                    // InternalOCLstdlib.g:6670:4: ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )?
+                    int alt120=2;
+                    int LA120_0 = input.LA(1);
 
-                    if ( (LA119_0==50||(LA119_0>=56 && LA119_0<=57)||(LA119_0>=61 && LA119_0<=62)||(LA119_0>=67 && LA119_0<=68)||(LA119_0>=71 && LA119_0<=85)) ) {
-                        alt119=1;
+                    if ( (LA120_0==50||(LA120_0>=56 && LA120_0<=57)||(LA120_0>=61 && LA120_0<=62)||(LA120_0>=67 && LA120_0<=68)||(LA120_0>=71 && LA120_0<=85)) ) {
+                        alt120=1;
                     }
-                    switch (alt119) {
+                    switch (alt120) {
                         case 1 :
-                            // InternalOCLstdlib.g:6669:5: () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:6671:5: () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) )
                             {
-                            // InternalOCLstdlib.g:6669:5: ()
-                            // InternalOCLstdlib.g:6670:6:
+                            // InternalOCLstdlib.g:6671:5: ()
+                            // InternalOCLstdlib.g:6672:6:
                             {
                             if ( state.backtracking==0 ) {
 
@@ -19525,11 +19555,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                             }
 
-                            // InternalOCLstdlib.g:6679:5: ( (lv_name_2_0= ruleBinaryOperatorName ) )
-                            // InternalOCLstdlib.g:6680:6: (lv_name_2_0= ruleBinaryOperatorName )
+                            // InternalOCLstdlib.g:6681:5: ( (lv_name_2_0= ruleBinaryOperatorName ) )
+                            // InternalOCLstdlib.g:6682:6: (lv_name_2_0= ruleBinaryOperatorName )
                             {
-                            // InternalOCLstdlib.g:6680:6: (lv_name_2_0= ruleBinaryOperatorName )
-                            // InternalOCLstdlib.g:6681:7: lv_name_2_0= ruleBinaryOperatorName
+                            // InternalOCLstdlib.g:6682:6: (lv_name_2_0= ruleBinaryOperatorName )
+                            // InternalOCLstdlib.g:6683:7: lv_name_2_0= ruleBinaryOperatorName
                             {
                             if ( state.backtracking==0 ) {
 
@@ -19560,11 +19590,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                             }
 
-                            // InternalOCLstdlib.g:6698:5: ( (lv_ownedRight_3_0= ruleExpCS ) )
-                            // InternalOCLstdlib.g:6699:6: (lv_ownedRight_3_0= ruleExpCS )
+                            // InternalOCLstdlib.g:6700:5: ( (lv_ownedRight_3_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:6701:6: (lv_ownedRight_3_0= ruleExpCS )
                             {
-                            // InternalOCLstdlib.g:6699:6: (lv_ownedRight_3_0= ruleExpCS )
-                            // InternalOCLstdlib.g:6700:7: lv_ownedRight_3_0= ruleExpCS
+                            // InternalOCLstdlib.g:6701:6: (lv_ownedRight_3_0= ruleExpCS )
+                            // InternalOCLstdlib.g:6702:7: lv_ownedRight_3_0= ruleExpCS
                             {
                             if ( state.backtracking==0 ) {
 
@@ -19608,7 +19638,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:6720:3: this_PrefixedLetExpCS_4= rulePrefixedLetExpCS
+                    // InternalOCLstdlib.g:6722:3: this_PrefixedLetExpCS_4= rulePrefixedLetExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -19659,7 +19689,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRulePrefixedLetExpCS"
-    // InternalOCLstdlib.g:6735:1: entryRulePrefixedLetExpCS returns [EObject current=null] : iv_rulePrefixedLetExpCS= rulePrefixedLetExpCS EOF ;
+    // InternalOCLstdlib.g:6737:1: entryRulePrefixedLetExpCS returns [EObject current=null] : iv_rulePrefixedLetExpCS= rulePrefixedLetExpCS EOF ;
     public final EObject entryRulePrefixedLetExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -19667,8 +19697,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6735:57: (iv_rulePrefixedLetExpCS= rulePrefixedLetExpCS EOF )
-            // InternalOCLstdlib.g:6736:2: iv_rulePrefixedLetExpCS= rulePrefixedLetExpCS EOF
+            // InternalOCLstdlib.g:6737:57: (iv_rulePrefixedLetExpCS= rulePrefixedLetExpCS EOF )
+            // InternalOCLstdlib.g:6738:2: iv_rulePrefixedLetExpCS= rulePrefixedLetExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getPrefixedLetExpCSRule());
@@ -19699,7 +19729,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "rulePrefixedLetExpCS"
-    // InternalOCLstdlib.g:6742:1: rulePrefixedLetExpCS returns [EObject current=null] : ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) ) ) | this_LetExpCS_3= ruleLetExpCS ) ;
+    // InternalOCLstdlib.g:6744:1: rulePrefixedLetExpCS returns [EObject current=null] : ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) ) ) | this_LetExpCS_3= ruleLetExpCS ) ;
     public final EObject rulePrefixedLetExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -19714,35 +19744,35 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6748:2: ( ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) ) ) | this_LetExpCS_3= ruleLetExpCS ) )
-            // InternalOCLstdlib.g:6749:2: ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) ) ) | this_LetExpCS_3= ruleLetExpCS )
+            // InternalOCLstdlib.g:6750:2: ( ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) ) ) | this_LetExpCS_3= ruleLetExpCS ) )
+            // InternalOCLstdlib.g:6751:2: ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) ) ) | this_LetExpCS_3= ruleLetExpCS )
             {
-            // InternalOCLstdlib.g:6749:2: ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) ) ) | this_LetExpCS_3= ruleLetExpCS )
-            int alt121=2;
-            int LA121_0 = input.LA(1);
+            // InternalOCLstdlib.g:6751:2: ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) ) ) | this_LetExpCS_3= ruleLetExpCS )
+            int alt122=2;
+            int LA122_0 = input.LA(1);
 
-            if ( ((LA121_0>=65 && LA121_0<=66)||LA121_0==73) ) {
-                alt121=1;
+            if ( ((LA122_0>=65 && LA122_0<=66)||LA122_0==73) ) {
+                alt122=1;
             }
-            else if ( (LA121_0==64) ) {
-                alt121=2;
+            else if ( (LA122_0==64) ) {
+                alt122=2;
             }
             else {
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 121, 0, input);
+                    new NoViableAltException("", 122, 0, input);
 
                 throw nvae;
             }
-            switch (alt121) {
+            switch (alt122) {
                 case 1 :
-                    // InternalOCLstdlib.g:6750:3: ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) ) )
+                    // InternalOCLstdlib.g:6752:3: ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) ) )
                     {
-                    // InternalOCLstdlib.g:6750:3: ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) ) )
-                    // InternalOCLstdlib.g:6751:4: () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) )
+                    // InternalOCLstdlib.g:6752:3: ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) ) )
+                    // InternalOCLstdlib.g:6753:4: () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) )
                     {
-                    // InternalOCLstdlib.g:6751:4: ()
-                    // InternalOCLstdlib.g:6752:5:
+                    // InternalOCLstdlib.g:6753:4: ()
+                    // InternalOCLstdlib.g:6754:5:
                     {
                     if ( state.backtracking==0 ) {
 
@@ -19759,11 +19789,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:6761:4: ( (lv_name_1_0= ruleUnaryOperatorName ) )
-                    // InternalOCLstdlib.g:6762:5: (lv_name_1_0= ruleUnaryOperatorName )
+                    // InternalOCLstdlib.g:6763:4: ( (lv_name_1_0= ruleUnaryOperatorName ) )
+                    // InternalOCLstdlib.g:6764:5: (lv_name_1_0= ruleUnaryOperatorName )
                     {
-                    // InternalOCLstdlib.g:6762:5: (lv_name_1_0= ruleUnaryOperatorName )
-                    // InternalOCLstdlib.g:6763:6: lv_name_1_0= ruleUnaryOperatorName
+                    // InternalOCLstdlib.g:6764:5: (lv_name_1_0= ruleUnaryOperatorName )
+                    // InternalOCLstdlib.g:6765:6: lv_name_1_0= ruleUnaryOperatorName
                     {
                     if ( state.backtracking==0 ) {
 
@@ -19794,11 +19824,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:6780:4: ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) )
-                    // InternalOCLstdlib.g:6781:5: (lv_ownedRight_2_0= rulePrefixedLetExpCS )
+                    // InternalOCLstdlib.g:6782:4: ( (lv_ownedRight_2_0= rulePrefixedLetExpCS ) )
+                    // InternalOCLstdlib.g:6783:5: (lv_ownedRight_2_0= rulePrefixedLetExpCS )
                     {
-                    // InternalOCLstdlib.g:6781:5: (lv_ownedRight_2_0= rulePrefixedLetExpCS )
-                    // InternalOCLstdlib.g:6782:6: lv_ownedRight_2_0= rulePrefixedLetExpCS
+                    // InternalOCLstdlib.g:6783:5: (lv_ownedRight_2_0= rulePrefixedLetExpCS )
+                    // InternalOCLstdlib.g:6784:6: lv_ownedRight_2_0= rulePrefixedLetExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -19836,7 +19866,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:6801:3: this_LetExpCS_3= ruleLetExpCS
+                    // InternalOCLstdlib.g:6803:3: this_LetExpCS_3= ruleLetExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -19887,7 +19917,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRulePrefixedPrimaryExpCS"
-    // InternalOCLstdlib.g:6816:1: entryRulePrefixedPrimaryExpCS returns [EObject current=null] : iv_rulePrefixedPrimaryExpCS= rulePrefixedPrimaryExpCS EOF ;
+    // InternalOCLstdlib.g:6818:1: entryRulePrefixedPrimaryExpCS returns [EObject current=null] : iv_rulePrefixedPrimaryExpCS= rulePrefixedPrimaryExpCS EOF ;
     public final EObject entryRulePrefixedPrimaryExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -19895,8 +19925,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6816:61: (iv_rulePrefixedPrimaryExpCS= rulePrefixedPrimaryExpCS EOF )
-            // InternalOCLstdlib.g:6817:2: iv_rulePrefixedPrimaryExpCS= rulePrefixedPrimaryExpCS EOF
+            // InternalOCLstdlib.g:6818:61: (iv_rulePrefixedPrimaryExpCS= rulePrefixedPrimaryExpCS EOF )
+            // InternalOCLstdlib.g:6819:2: iv_rulePrefixedPrimaryExpCS= rulePrefixedPrimaryExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getPrefixedPrimaryExpCSRule());
@@ -19927,7 +19957,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "rulePrefixedPrimaryExpCS"
-    // InternalOCLstdlib.g:6823:1: rulePrefixedPrimaryExpCS returns [EObject current=null] : ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) ) ) | this_PrimaryExpCS_3= rulePrimaryExpCS ) ;
+    // InternalOCLstdlib.g:6825:1: rulePrefixedPrimaryExpCS returns [EObject current=null] : ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) ) ) | this_PrimaryExpCS_3= rulePrimaryExpCS ) ;
     public final EObject rulePrefixedPrimaryExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -19942,35 +19972,35 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6829:2: ( ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) ) ) | this_PrimaryExpCS_3= rulePrimaryExpCS ) )
-            // InternalOCLstdlib.g:6830:2: ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) ) ) | this_PrimaryExpCS_3= rulePrimaryExpCS )
+            // InternalOCLstdlib.g:6831:2: ( ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) ) ) | this_PrimaryExpCS_3= rulePrimaryExpCS ) )
+            // InternalOCLstdlib.g:6832:2: ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) ) ) | this_PrimaryExpCS_3= rulePrimaryExpCS )
             {
-            // InternalOCLstdlib.g:6830:2: ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) ) ) | this_PrimaryExpCS_3= rulePrimaryExpCS )
-            int alt122=2;
-            int LA122_0 = input.LA(1);
+            // InternalOCLstdlib.g:6832:2: ( ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) ) ) | this_PrimaryExpCS_3= rulePrimaryExpCS )
+            int alt123=2;
+            int LA123_0 = input.LA(1);
 
-            if ( ((LA122_0>=65 && LA122_0<=66)||LA122_0==73) ) {
-                alt122=1;
+            if ( ((LA123_0>=65 && LA123_0<=66)||LA123_0==73) ) {
+                alt123=1;
             }
-            else if ( (LA122_0==RULE_SINGLE_QUOTED_STRING||(LA122_0>=RULE_SIMPLE_ID && LA122_0<=RULE_INT)||(LA122_0>=17 && LA122_0<=41)||LA122_0==44||LA122_0==60||LA122_0==74||(LA122_0>=86 && LA122_0<=98)||(LA122_0>=102 && LA122_0<=105)||LA122_0==110) ) {
-                alt122=2;
+            else if ( (LA123_0==RULE_SINGLE_QUOTED_STRING||(LA123_0>=RULE_SIMPLE_ID && LA123_0<=RULE_INT)||(LA123_0>=17 && LA123_0<=41)||LA123_0==44||LA123_0==60||LA123_0==74||(LA123_0>=86 && LA123_0<=98)||(LA123_0>=102 && LA123_0<=105)||LA123_0==110) ) {
+                alt123=2;
             }
             else {
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 122, 0, input);
+                    new NoViableAltException("", 123, 0, input);
 
                 throw nvae;
             }
-            switch (alt122) {
+            switch (alt123) {
                 case 1 :
-                    // InternalOCLstdlib.g:6831:3: ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) ) )
+                    // InternalOCLstdlib.g:6833:3: ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) ) )
                     {
-                    // InternalOCLstdlib.g:6831:3: ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) ) )
-                    // InternalOCLstdlib.g:6832:4: () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) )
+                    // InternalOCLstdlib.g:6833:3: ( () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) ) )
+                    // InternalOCLstdlib.g:6834:4: () ( (lv_name_1_0= ruleUnaryOperatorName ) ) ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) )
                     {
-                    // InternalOCLstdlib.g:6832:4: ()
-                    // InternalOCLstdlib.g:6833:5:
+                    // InternalOCLstdlib.g:6834:4: ()
+                    // InternalOCLstdlib.g:6835:5:
                     {
                     if ( state.backtracking==0 ) {
 
@@ -19987,11 +20017,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:6842:4: ( (lv_name_1_0= ruleUnaryOperatorName ) )
-                    // InternalOCLstdlib.g:6843:5: (lv_name_1_0= ruleUnaryOperatorName )
+                    // InternalOCLstdlib.g:6844:4: ( (lv_name_1_0= ruleUnaryOperatorName ) )
+                    // InternalOCLstdlib.g:6845:5: (lv_name_1_0= ruleUnaryOperatorName )
                     {
-                    // InternalOCLstdlib.g:6843:5: (lv_name_1_0= ruleUnaryOperatorName )
-                    // InternalOCLstdlib.g:6844:6: lv_name_1_0= ruleUnaryOperatorName
+                    // InternalOCLstdlib.g:6845:5: (lv_name_1_0= ruleUnaryOperatorName )
+                    // InternalOCLstdlib.g:6846:6: lv_name_1_0= ruleUnaryOperatorName
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20022,11 +20052,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:6861:4: ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) )
-                    // InternalOCLstdlib.g:6862:5: (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS )
+                    // InternalOCLstdlib.g:6863:4: ( (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS ) )
+                    // InternalOCLstdlib.g:6864:5: (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS )
                     {
-                    // InternalOCLstdlib.g:6862:5: (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS )
-                    // InternalOCLstdlib.g:6863:6: lv_ownedRight_2_0= rulePrefixedPrimaryExpCS
+                    // InternalOCLstdlib.g:6864:5: (lv_ownedRight_2_0= rulePrefixedPrimaryExpCS )
+                    // InternalOCLstdlib.g:6865:6: lv_ownedRight_2_0= rulePrefixedPrimaryExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20064,7 +20094,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:6882:3: this_PrimaryExpCS_3= rulePrimaryExpCS
+                    // InternalOCLstdlib.g:6884:3: this_PrimaryExpCS_3= rulePrimaryExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20115,7 +20145,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRulePrimaryExpCS"
-    // InternalOCLstdlib.g:6897:1: entryRulePrimaryExpCS returns [EObject current=null] : iv_rulePrimaryExpCS= rulePrimaryExpCS EOF ;
+    // InternalOCLstdlib.g:6899:1: entryRulePrimaryExpCS returns [EObject current=null] : iv_rulePrimaryExpCS= rulePrimaryExpCS EOF ;
     public final EObject entryRulePrimaryExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -20123,8 +20153,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:6897:53: (iv_rulePrimaryExpCS= rulePrimaryExpCS EOF )
-            // InternalOCLstdlib.g:6898:2: iv_rulePrimaryExpCS= rulePrimaryExpCS EOF
+            // InternalOCLstdlib.g:6899:53: (iv_rulePrimaryExpCS= rulePrimaryExpCS EOF )
+            // InternalOCLstdlib.g:6900:2: iv_rulePrimaryExpCS= rulePrimaryExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getPrimaryExpCSRule());
@@ -20155,7 +20185,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "rulePrimaryExpCS"
-    // InternalOCLstdlib.g:6904:1: rulePrimaryExpCS returns [EObject current=null] : (this_NestedExpCS_0= ruleNestedExpCS | this_IfExpCS_1= ruleIfExpCS | this_SelfExpCS_2= ruleSelfExpCS | this_PrimitiveLiteralExpCS_3= rulePrimitiveLiteralExpCS | this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS | this_MapLiteralExpCS_5= ruleMapLiteralExpCS | this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS | this_LambdaLiteralExpCS_7= ruleLambdaLiteralExpCS | this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS | this_NameExpCS_9= ruleNameExpCS ) ;
+    // InternalOCLstdlib.g:6906:1: rulePrimaryExpCS returns [EObject current=null] : (this_NestedExpCS_0= ruleNestedExpCS | this_IfExpCS_1= ruleIfExpCS | this_SelfExpCS_2= ruleSelfExpCS | this_PrimitiveLiteralExpCS_3= rulePrimitiveLiteralExpCS | this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS | this_MapLiteralExpCS_5= ruleMapLiteralExpCS | this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS | this_LambdaLiteralExpCS_7= ruleLambdaLiteralExpCS | this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS | this_NameExpCS_9= ruleNameExpCS ) ;
     public final EObject rulePrimaryExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -20184,15 +20214,15 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:6910:2: ( (this_NestedExpCS_0= ruleNestedExpCS | this_IfExpCS_1= ruleIfExpCS | this_SelfExpCS_2= ruleSelfExpCS | this_PrimitiveLiteralExpCS_3= rulePrimitiveLiteralExpCS | this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS | this_MapLiteralExpCS_5= ruleMapLiteralExpCS | this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS | this_LambdaLiteralExpCS_7= ruleLambdaLiteralExpCS | this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS | this_NameExpCS_9= ruleNameExpCS ) )
-            // InternalOCLstdlib.g:6911:2: (this_NestedExpCS_0= ruleNestedExpCS | this_IfExpCS_1= ruleIfExpCS | this_SelfExpCS_2= ruleSelfExpCS | this_PrimitiveLiteralExpCS_3= rulePrimitiveLiteralExpCS | this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS | this_MapLiteralExpCS_5= ruleMapLiteralExpCS | this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS | this_LambdaLiteralExpCS_7= ruleLambdaLiteralExpCS | this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS | this_NameExpCS_9= ruleNameExpCS )
+            // InternalOCLstdlib.g:6912:2: ( (this_NestedExpCS_0= ruleNestedExpCS | this_IfExpCS_1= ruleIfExpCS | this_SelfExpCS_2= ruleSelfExpCS | this_PrimitiveLiteralExpCS_3= rulePrimitiveLiteralExpCS | this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS | this_MapLiteralExpCS_5= ruleMapLiteralExpCS | this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS | this_LambdaLiteralExpCS_7= ruleLambdaLiteralExpCS | this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS | this_NameExpCS_9= ruleNameExpCS ) )
+            // InternalOCLstdlib.g:6913:2: (this_NestedExpCS_0= ruleNestedExpCS | this_IfExpCS_1= ruleIfExpCS | this_SelfExpCS_2= ruleSelfExpCS | this_PrimitiveLiteralExpCS_3= rulePrimitiveLiteralExpCS | this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS | this_MapLiteralExpCS_5= ruleMapLiteralExpCS | this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS | this_LambdaLiteralExpCS_7= ruleLambdaLiteralExpCS | this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS | this_NameExpCS_9= ruleNameExpCS )
             {
-            // InternalOCLstdlib.g:6911:2: (this_NestedExpCS_0= ruleNestedExpCS | this_IfExpCS_1= ruleIfExpCS | this_SelfExpCS_2= ruleSelfExpCS | this_PrimitiveLiteralExpCS_3= rulePrimitiveLiteralExpCS | this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS | this_MapLiteralExpCS_5= ruleMapLiteralExpCS | this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS | this_LambdaLiteralExpCS_7= ruleLambdaLiteralExpCS | this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS | this_NameExpCS_9= ruleNameExpCS )
-            int alt123=10;
-            alt123 = dfa123.predict(input);
-            switch (alt123) {
+            // InternalOCLstdlib.g:6913:2: (this_NestedExpCS_0= ruleNestedExpCS | this_IfExpCS_1= ruleIfExpCS | this_SelfExpCS_2= ruleSelfExpCS | this_PrimitiveLiteralExpCS_3= rulePrimitiveLiteralExpCS | this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS | this_MapLiteralExpCS_5= ruleMapLiteralExpCS | this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS | this_LambdaLiteralExpCS_7= ruleLambdaLiteralExpCS | this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS | this_NameExpCS_9= ruleNameExpCS )
+            int alt124=10;
+            alt124 = dfa124.predict(input);
+            switch (alt124) {
                 case 1 :
-                    // InternalOCLstdlib.g:6912:3: this_NestedExpCS_0= ruleNestedExpCS
+                    // InternalOCLstdlib.g:6914:3: this_NestedExpCS_0= ruleNestedExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20219,7 +20249,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:6924:3: this_IfExpCS_1= ruleIfExpCS
+                    // InternalOCLstdlib.g:6926:3: this_IfExpCS_1= ruleIfExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20246,7 +20276,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 3 :
-                    // InternalOCLstdlib.g:6936:3: this_SelfExpCS_2= ruleSelfExpCS
+                    // InternalOCLstdlib.g:6938:3: this_SelfExpCS_2= ruleSelfExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20273,7 +20303,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 4 :
-                    // InternalOCLstdlib.g:6948:3: this_PrimitiveLiteralExpCS_3= rulePrimitiveLiteralExpCS
+                    // InternalOCLstdlib.g:6950:3: this_PrimitiveLiteralExpCS_3= rulePrimitiveLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20300,7 +20330,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 5 :
-                    // InternalOCLstdlib.g:6960:3: this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS
+                    // InternalOCLstdlib.g:6962:3: this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20327,7 +20357,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 6 :
-                    // InternalOCLstdlib.g:6972:3: this_MapLiteralExpCS_5= ruleMapLiteralExpCS
+                    // InternalOCLstdlib.g:6974:3: this_MapLiteralExpCS_5= ruleMapLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20354,7 +20384,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 7 :
-                    // InternalOCLstdlib.g:6984:3: this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS
+                    // InternalOCLstdlib.g:6986:3: this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20381,7 +20411,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 8 :
-                    // InternalOCLstdlib.g:6996:3: this_LambdaLiteralExpCS_7= ruleLambdaLiteralExpCS
+                    // InternalOCLstdlib.g:6998:3: this_LambdaLiteralExpCS_7= ruleLambdaLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20408,7 +20438,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 9 :
-                    // InternalOCLstdlib.g:7008:3: this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS
+                    // InternalOCLstdlib.g:7010:3: this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20435,7 +20465,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 10 :
-                    // InternalOCLstdlib.g:7020:3: this_NameExpCS_9= ruleNameExpCS
+                    // InternalOCLstdlib.g:7022:3: this_NameExpCS_9= ruleNameExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -20486,7 +20516,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleNameExpCS"
-    // InternalOCLstdlib.g:7035:1: entryRuleNameExpCS returns [EObject current=null] : iv_ruleNameExpCS= ruleNameExpCS EOF ;
+    // InternalOCLstdlib.g:7037:1: entryRuleNameExpCS returns [EObject current=null] : iv_ruleNameExpCS= ruleNameExpCS EOF ;
     public final EObject entryRuleNameExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -20494,8 +20524,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:7035:50: (iv_ruleNameExpCS= ruleNameExpCS EOF )
-            // InternalOCLstdlib.g:7036:2: iv_ruleNameExpCS= ruleNameExpCS EOF
+            // InternalOCLstdlib.g:7037:50: (iv_ruleNameExpCS= ruleNameExpCS EOF )
+            // InternalOCLstdlib.g:7038:2: iv_ruleNameExpCS= ruleNameExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getNameExpCSRule());
@@ -20526,7 +20556,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleNameExpCS"
-    // InternalOCLstdlib.g:7042:1: ruleNameExpCS returns [EObject current=null] : ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS ) )* ( (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS ) )? ( (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS ) )? ( ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre' )? ) ;
+    // InternalOCLstdlib.g:7044:1: ruleNameExpCS returns [EObject current=null] : ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS ) )* ( (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS ) )? ( (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS ) )? ( ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre' )? ) ;
     public final EObject ruleNameExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -20545,24 +20575,24 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:7048:2: ( ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS ) )* ( (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS ) )? ( (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS ) )? ( ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre' )? ) )
-            // InternalOCLstdlib.g:7049:2: ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS ) )* ( (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS ) )? ( (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS ) )? ( ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre' )? )
+            // InternalOCLstdlib.g:7050:2: ( ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS ) )* ( (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS ) )? ( (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS ) )? ( ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre' )? ) )
+            // InternalOCLstdlib.g:7051:2: ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS ) )* ( (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS ) )? ( (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS ) )? ( ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre' )? )
             {
-            // InternalOCLstdlib.g:7049:2: ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS ) )* ( (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS ) )? ( (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS ) )? ( ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre' )? )
-            // InternalOCLstdlib.g:7050:3: ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS ) )* ( (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS ) )? ( (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS ) )? ( ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre' )?
+            // InternalOCLstdlib.g:7051:2: ( ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS ) )* ( (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS ) )? ( (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS ) )? ( ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre' )? )
+            // InternalOCLstdlib.g:7052:3: ( (lv_ownedPathName_0_0= rulePathNameCS ) ) ( (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS ) )* ( (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS ) )? ( (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS ) )? ( ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre' )?
             {
-            // InternalOCLstdlib.g:7050:3: ( (lv_ownedPathName_0_0= rulePathNameCS ) )
-            // InternalOCLstdlib.g:7051:4: (lv_ownedPathName_0_0= rulePathNameCS )
+            // InternalOCLstdlib.g:7052:3: ( (lv_ownedPathName_0_0= rulePathNameCS ) )
+            // InternalOCLstdlib.g:7053:4: (lv_ownedPathName_0_0= rulePathNameCS )
             {
-            // InternalOCLstdlib.g:7051:4: (lv_ownedPathName_0_0= rulePathNameCS )
-            // InternalOCLstdlib.g:7052:5: lv_ownedPathName_0_0= rulePathNameCS
+            // InternalOCLstdlib.g:7053:4: (lv_ownedPathName_0_0= rulePathNameCS )
+            // InternalOCLstdlib.g:7054:5: lv_ownedPathName_0_0= rulePathNameCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getNameExpCSAccess().getOwnedPathNamePathNameCSParserRuleCall_0_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_78);
+            pushFollow(FollowSets000.FOLLOW_77);
             lv_ownedPathName_0_0=rulePathNameCS();
 
             state._fsp--;
@@ -20586,30 +20616,30 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:7069:3: ( (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS ) )*
-            loop124:
+            // InternalOCLstdlib.g:7071:3: ( (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS ) )*
+            loop125:
             do {
-                int alt124=2;
-                int LA124_0 = input.LA(1);
+                int alt125=2;
+                int LA125_0 = input.LA(1);
 
-                if ( (LA124_0==107) ) {
-                    alt124=1;
+                if ( (LA125_0==107) ) {
+                    alt125=1;
                 }
 
 
-                switch (alt124) {
+                switch (alt125) {
             	case 1 :
-            	    // InternalOCLstdlib.g:7070:4: (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS )
+            	    // InternalOCLstdlib.g:7072:4: (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS )
             	    {
-            	    // InternalOCLstdlib.g:7070:4: (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS )
-            	    // InternalOCLstdlib.g:7071:5: lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS
+            	    // InternalOCLstdlib.g:7072:4: (lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS )
+            	    // InternalOCLstdlib.g:7073:5: lv_ownedSquareBracketedClauses_1_0= ruleSquareBracketedClauseCS
             	    {
             	    if ( state.backtracking==0 ) {
 
             	      					newCompositeNode(grammarAccess.getNameExpCSAccess().getOwnedSquareBracketedClausesSquareBracketedClauseCSParserRuleCall_1_0());
 
             	    }
-            	    pushFollow(FollowSets000.FOLLOW_78);
+            	    pushFollow(FollowSets000.FOLLOW_77);
             	    lv_ownedSquareBracketedClauses_1_0=ruleSquareBracketedClauseCS();
 
             	    state._fsp--;
@@ -20635,30 +20665,30 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	    break;
 
             	default :
-            	    break loop124;
+            	    break loop125;
                 }
             } while (true);
 
-            // InternalOCLstdlib.g:7088:3: ( (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS ) )?
-            int alt125=2;
-            int LA125_0 = input.LA(1);
+            // InternalOCLstdlib.g:7090:3: ( (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS ) )?
+            int alt126=2;
+            int LA126_0 = input.LA(1);
 
-            if ( (LA125_0==44) ) {
-                alt125=1;
+            if ( (LA126_0==44) ) {
+                alt126=1;
             }
-            switch (alt125) {
+            switch (alt126) {
                 case 1 :
-                    // InternalOCLstdlib.g:7089:4: (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS )
+                    // InternalOCLstdlib.g:7091:4: (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS )
                     {
-                    // InternalOCLstdlib.g:7089:4: (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS )
-                    // InternalOCLstdlib.g:7090:5: lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS
+                    // InternalOCLstdlib.g:7091:4: (lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS )
+                    // InternalOCLstdlib.g:7092:5: lv_ownedRoundBracketedClause_2_0= ruleRoundBracketedClauseCS
                     {
                     if ( state.backtracking==0 ) {
 
                       					newCompositeNode(grammarAccess.getNameExpCSAccess().getOwnedRoundBracketedClauseRoundBracketedClauseCSParserRuleCall_2_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_79);
+                    pushFollow(FollowSets000.FOLLOW_78);
                     lv_ownedRoundBracketedClause_2_0=ruleRoundBracketedClauseCS();
 
                     state._fsp--;
@@ -20685,26 +20715,26 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:7107:3: ( (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS ) )?
-            int alt126=2;
-            int LA126_0 = input.LA(1);
+            // InternalOCLstdlib.g:7109:3: ( (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS ) )?
+            int alt127=2;
+            int LA127_0 = input.LA(1);
 
-            if ( (LA126_0==47) ) {
-                alt126=1;
+            if ( (LA127_0==47) ) {
+                alt127=1;
             }
-            switch (alt126) {
+            switch (alt127) {
                 case 1 :
-                    // InternalOCLstdlib.g:7108:4: (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS )
+                    // InternalOCLstdlib.g:7110:4: (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS )
                     {
-                    // InternalOCLstdlib.g:7108:4: (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS )
-                    // InternalOCLstdlib.g:7109:5: lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS
+                    // InternalOCLstdlib.g:7110:4: (lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS )
+                    // InternalOCLstdlib.g:7111:5: lv_ownedCurlyBracketedClause_3_0= ruleCurlyBracketedClauseCS
                     {
                     if ( state.backtracking==0 ) {
 
                       					newCompositeNode(grammarAccess.getNameExpCSAccess().getOwnedCurlyBracketedClauseCurlyBracketedClauseCSParserRuleCall_3_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_80);
+                    pushFollow(FollowSets000.FOLLOW_79);
                     lv_ownedCurlyBracketedClause_3_0=ruleCurlyBracketedClauseCS();
 
                     state._fsp--;
@@ -20731,24 +20761,24 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:7126:3: ( ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre' )?
-            int alt127=2;
-            int LA127_0 = input.LA(1);
+            // InternalOCLstdlib.g:7128:3: ( ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre' )?
+            int alt128=2;
+            int LA128_0 = input.LA(1);
 
-            if ( (LA127_0==106) ) {
-                alt127=1;
+            if ( (LA128_0==106) ) {
+                alt128=1;
             }
-            switch (alt127) {
+            switch (alt128) {
                 case 1 :
-                    // InternalOCLstdlib.g:7127:4: ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre'
+                    // InternalOCLstdlib.g:7129:4: ( (lv_isPre_4_0= '@' ) ) otherlv_5= 'pre'
                     {
-                    // InternalOCLstdlib.g:7127:4: ( (lv_isPre_4_0= '@' ) )
-                    // InternalOCLstdlib.g:7128:5: (lv_isPre_4_0= '@' )
+                    // InternalOCLstdlib.g:7129:4: ( (lv_isPre_4_0= '@' ) )
+                    // InternalOCLstdlib.g:7130:5: (lv_isPre_4_0= '@' )
                     {
-                    // InternalOCLstdlib.g:7128:5: (lv_isPre_4_0= '@' )
-                    // InternalOCLstdlib.g:7129:6: lv_isPre_4_0= '@'
+                    // InternalOCLstdlib.g:7130:5: (lv_isPre_4_0= '@' )
+                    // InternalOCLstdlib.g:7131:6: lv_isPre_4_0= '@'
                     {
-                    lv_isPre_4_0=(Token)match(input,106,FollowSets000.FOLLOW_81); if (state.failed) return current;
+                    lv_isPre_4_0=(Token)match(input,106,FollowSets000.FOLLOW_80); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
 
                       						newLeafNode(lv_isPre_4_0, grammarAccess.getNameExpCSAccess().getIsPreCommercialAtKeyword_4_0_0());
@@ -20805,7 +20835,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleCurlyBracketedClauseCS"
-    // InternalOCLstdlib.g:7150:1: entryRuleCurlyBracketedClauseCS returns [EObject current=null] : iv_ruleCurlyBracketedClauseCS= ruleCurlyBracketedClauseCS EOF ;
+    // InternalOCLstdlib.g:7152:1: entryRuleCurlyBracketedClauseCS returns [EObject current=null] : iv_ruleCurlyBracketedClauseCS= ruleCurlyBracketedClauseCS EOF ;
     public final EObject entryRuleCurlyBracketedClauseCS() throws RecognitionException {
         EObject current = null;
 
@@ -20813,8 +20843,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:7150:63: (iv_ruleCurlyBracketedClauseCS= ruleCurlyBracketedClauseCS EOF )
-            // InternalOCLstdlib.g:7151:2: iv_ruleCurlyBracketedClauseCS= ruleCurlyBracketedClauseCS EOF
+            // InternalOCLstdlib.g:7152:63: (iv_ruleCurlyBracketedClauseCS= ruleCurlyBracketedClauseCS EOF )
+            // InternalOCLstdlib.g:7153:2: iv_ruleCurlyBracketedClauseCS= ruleCurlyBracketedClauseCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getCurlyBracketedClauseCSRule());
@@ -20845,7 +20875,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleCurlyBracketedClauseCS"
-    // InternalOCLstdlib.g:7157:1: ruleCurlyBracketedClauseCS returns [EObject current=null] : ( () otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )* )? otherlv_5= '}' ) ;
+    // InternalOCLstdlib.g:7159:1: ruleCurlyBracketedClauseCS returns [EObject current=null] : ( () otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )* )? otherlv_5= '}' ) ;
     public final EObject ruleCurlyBracketedClauseCS() throws RecognitionException {
         EObject current = null;
 
@@ -20861,14 +20891,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:7163:2: ( ( () otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )* )? otherlv_5= '}' ) )
-            // InternalOCLstdlib.g:7164:2: ( () otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )* )? otherlv_5= '}' )
+            // InternalOCLstdlib.g:7165:2: ( ( () otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )* )? otherlv_5= '}' ) )
+            // InternalOCLstdlib.g:7166:2: ( () otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )* )? otherlv_5= '}' )
             {
-            // InternalOCLstdlib.g:7164:2: ( () otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )* )? otherlv_5= '}' )
-            // InternalOCLstdlib.g:7165:3: () otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )* )? otherlv_5= '}'
+            // InternalOCLstdlib.g:7166:2: ( () otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )* )? otherlv_5= '}' )
+            // InternalOCLstdlib.g:7167:3: () otherlv_1= '{' ( ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )* )? otherlv_5= '}'
             {
-            // InternalOCLstdlib.g:7165:3: ()
-            // InternalOCLstdlib.g:7166:4:
+            // InternalOCLstdlib.g:7167:3: ()
+            // InternalOCLstdlib.g:7168:4:
             {
             if ( state.backtracking==0 ) {
 
@@ -20885,35 +20915,35 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            otherlv_1=(Token)match(input,47,FollowSets000.FOLLOW_82); if (state.failed) return current;
+            otherlv_1=(Token)match(input,47,FollowSets000.FOLLOW_81); if (state.failed) return current;
             if ( state.backtracking==0 ) {
 
               			newLeafNode(otherlv_1, grammarAccess.getCurlyBracketedClauseCSAccess().getLeftCurlyBracketKeyword_1());
 
             }
-            // InternalOCLstdlib.g:7179:3: ( ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )* )?
-            int alt129=2;
-            int LA129_0 = input.LA(1);
+            // InternalOCLstdlib.g:7181:3: ( ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )* )?
+            int alt130=2;
+            int LA130_0 = input.LA(1);
 
-            if ( (LA129_0==RULE_SINGLE_QUOTED_STRING||(LA129_0>=RULE_SIMPLE_ID && LA129_0<=RULE_ESCAPED_ID)||(LA129_0>=17 && LA129_0<=38)) ) {
-                alt129=1;
+            if ( (LA130_0==RULE_SINGLE_QUOTED_STRING||(LA130_0>=RULE_SIMPLE_ID && LA130_0<=RULE_ESCAPED_ID)||(LA130_0>=17 && LA130_0<=38)) ) {
+                alt130=1;
             }
-            switch (alt129) {
+            switch (alt130) {
                 case 1 :
-                    // InternalOCLstdlib.g:7180:4: ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )*
+                    // InternalOCLstdlib.g:7182:4: ( (lv_ownedParts_2_0= ruleShadowPartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )*
                     {
-                    // InternalOCLstdlib.g:7180:4: ( (lv_ownedParts_2_0= ruleShadowPartCS ) )
-                    // InternalOCLstdlib.g:7181:5: (lv_ownedParts_2_0= ruleShadowPartCS )
+                    // InternalOCLstdlib.g:7182:4: ( (lv_ownedParts_2_0= ruleShadowPartCS ) )
+                    // InternalOCLstdlib.g:7183:5: (lv_ownedParts_2_0= ruleShadowPartCS )
                     {
-                    // InternalOCLstdlib.g:7181:5: (lv_ownedParts_2_0= ruleShadowPartCS )
-                    // InternalOCLstdlib.g:7182:6: lv_ownedParts_2_0= ruleShadowPartCS
+                    // InternalOCLstdlib.g:7183:5: (lv_ownedParts_2_0= ruleShadowPartCS )
+                    // InternalOCLstdlib.g:7184:6: lv_ownedParts_2_0= ruleShadowPartCS
                     {
                     if ( state.backtracking==0 ) {
 
                       						newCompositeNode(grammarAccess.getCurlyBracketedClauseCSAccess().getOwnedPartsShadowPartCSParserRuleCall_2_0_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_68);
+                    pushFollow(FollowSets000.FOLLOW_67);
                     lv_ownedParts_2_0=ruleShadowPartCS();
 
                     state._fsp--;
@@ -20937,20 +20967,20 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:7199:4: (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )*
-                    loop128:
+                    // InternalOCLstdlib.g:7201:4: (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) ) )*
+                    loop129:
                     do {
-                        int alt128=2;
-                        int LA128_0 = input.LA(1);
+                        int alt129=2;
+                        int LA129_0 = input.LA(1);
 
-                        if ( (LA128_0==45) ) {
-                            alt128=1;
+                        if ( (LA129_0==45) ) {
+                            alt129=1;
                         }
 
 
-                        switch (alt128) {
+                        switch (alt129) {
                     	case 1 :
-                    	    // InternalOCLstdlib.g:7200:5: otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) )
+                    	    // InternalOCLstdlib.g:7202:5: otherlv_3= ',' ( (lv_ownedParts_4_0= ruleShadowPartCS ) )
                     	    {
                     	    otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_10); if (state.failed) return current;
                     	    if ( state.backtracking==0 ) {
@@ -20958,18 +20988,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     	      					newLeafNode(otherlv_3, grammarAccess.getCurlyBracketedClauseCSAccess().getCommaKeyword_2_1_0());
 
                     	    }
-                    	    // InternalOCLstdlib.g:7204:5: ( (lv_ownedParts_4_0= ruleShadowPartCS ) )
-                    	    // InternalOCLstdlib.g:7205:6: (lv_ownedParts_4_0= ruleShadowPartCS )
+                    	    // InternalOCLstdlib.g:7206:5: ( (lv_ownedParts_4_0= ruleShadowPartCS ) )
+                    	    // InternalOCLstdlib.g:7207:6: (lv_ownedParts_4_0= ruleShadowPartCS )
                     	    {
-                    	    // InternalOCLstdlib.g:7205:6: (lv_ownedParts_4_0= ruleShadowPartCS )
-                    	    // InternalOCLstdlib.g:7206:7: lv_ownedParts_4_0= ruleShadowPartCS
+                    	    // InternalOCLstdlib.g:7207:6: (lv_ownedParts_4_0= ruleShadowPartCS )
+                    	    // InternalOCLstdlib.g:7208:7: lv_ownedParts_4_0= ruleShadowPartCS
                     	    {
                     	    if ( state.backtracking==0 ) {
 
                     	      							newCompositeNode(grammarAccess.getCurlyBracketedClauseCSAccess().getOwnedPartsShadowPartCSParserRuleCall_2_1_1_0());
 
                     	    }
-                    	    pushFollow(FollowSets000.FOLLOW_68);
+                    	    pushFollow(FollowSets000.FOLLOW_67);
                     	    lv_ownedParts_4_0=ruleShadowPartCS();
 
                     	    state._fsp--;
@@ -20998,7 +21028,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     	    break;
 
                     	default :
-                    	    break loop128;
+                    	    break loop129;
                         }
                     } while (true);
 
@@ -21039,7 +21069,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleRoundBracketedClauseCS"
-    // InternalOCLstdlib.g:7233:1: entryRuleRoundBracketedClauseCS returns [EObject current=null] : iv_ruleRoundBracketedClauseCS= ruleRoundBracketedClauseCS EOF ;
+    // InternalOCLstdlib.g:7235:1: entryRuleRoundBracketedClauseCS returns [EObject current=null] : iv_ruleRoundBracketedClauseCS= ruleRoundBracketedClauseCS EOF ;
     public final EObject entryRuleRoundBracketedClauseCS() throws RecognitionException {
         EObject current = null;
 
@@ -21047,8 +21077,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:7233:63: (iv_ruleRoundBracketedClauseCS= ruleRoundBracketedClauseCS EOF )
-            // InternalOCLstdlib.g:7234:2: iv_ruleRoundBracketedClauseCS= ruleRoundBracketedClauseCS EOF
+            // InternalOCLstdlib.g:7235:63: (iv_ruleRoundBracketedClauseCS= ruleRoundBracketedClauseCS EOF )
+            // InternalOCLstdlib.g:7236:2: iv_ruleRoundBracketedClauseCS= ruleRoundBracketedClauseCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getRoundBracketedClauseCSRule());
@@ -21079,7 +21109,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleRoundBracketedClauseCS"
-    // InternalOCLstdlib.g:7240:1: ruleRoundBracketedClauseCS returns [EObject current=null] : ( () otherlv_1= '(' ( ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )* )? otherlv_4= ')' ) ;
+    // InternalOCLstdlib.g:7242:1: ruleRoundBracketedClauseCS returns [EObject current=null] : ( () otherlv_1= '(' ( ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )* )? otherlv_4= ')' ) ;
     public final EObject ruleRoundBracketedClauseCS() throws RecognitionException {
         EObject current = null;
 
@@ -21098,14 +21128,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:7246:2: ( ( () otherlv_1= '(' ( ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )* )? otherlv_4= ')' ) )
-            // InternalOCLstdlib.g:7247:2: ( () otherlv_1= '(' ( ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )* )? otherlv_4= ')' )
+            // InternalOCLstdlib.g:7248:2: ( ( () otherlv_1= '(' ( ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )* )? otherlv_4= ')' ) )
+            // InternalOCLstdlib.g:7249:2: ( () otherlv_1= '(' ( ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )* )? otherlv_4= ')' )
             {
-            // InternalOCLstdlib.g:7247:2: ( () otherlv_1= '(' ( ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )* )? otherlv_4= ')' )
-            // InternalOCLstdlib.g:7248:3: () otherlv_1= '(' ( ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )* )? otherlv_4= ')'
+            // InternalOCLstdlib.g:7249:2: ( () otherlv_1= '(' ( ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )* )? otherlv_4= ')' )
+            // InternalOCLstdlib.g:7250:3: () otherlv_1= '(' ( ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )* )? otherlv_4= ')'
             {
-            // InternalOCLstdlib.g:7248:3: ()
-            // InternalOCLstdlib.g:7249:4:
+            // InternalOCLstdlib.g:7250:3: ()
+            // InternalOCLstdlib.g:7251:4:
             {
             if ( state.backtracking==0 ) {
 
@@ -21122,28 +21152,28 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            otherlv_1=(Token)match(input,44,FollowSets000.FOLLOW_83); if (state.failed) return current;
+            otherlv_1=(Token)match(input,44,FollowSets000.FOLLOW_82); if (state.failed) return current;
             if ( state.backtracking==0 ) {
 
               			newLeafNode(otherlv_1, grammarAccess.getRoundBracketedClauseCSAccess().getLeftParenthesisKeyword_1());
 
             }
-            // InternalOCLstdlib.g:7262:3: ( ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )* )?
-            int alt132=2;
-            int LA132_0 = input.LA(1);
+            // InternalOCLstdlib.g:7264:3: ( ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )* )?
+            int alt133=2;
+            int LA133_0 = input.LA(1);
 
-            if ( (LA132_0==RULE_SINGLE_QUOTED_STRING||(LA132_0>=RULE_SIMPLE_ID && LA132_0<=RULE_INT)||(LA132_0>=17 && LA132_0<=41)||(LA132_0>=43 && LA132_0<=44)||LA132_0==60||(LA132_0>=64 && LA132_0<=66)||(LA132_0>=73 && LA132_0<=74)||(LA132_0>=86 && LA132_0<=98)||(LA132_0>=102 && LA132_0<=105)||LA132_0==110) ) {
-                alt132=1;
+            if ( (LA133_0==RULE_SINGLE_QUOTED_STRING||(LA133_0>=RULE_SIMPLE_ID && LA133_0<=RULE_INT)||(LA133_0>=17 && LA133_0<=41)||(LA133_0>=43 && LA133_0<=44)||LA133_0==60||(LA133_0>=64 && LA133_0<=66)||(LA133_0>=73 && LA133_0<=74)||(LA133_0>=86 && LA133_0<=98)||(LA133_0>=102 && LA133_0<=105)||LA133_0==110) ) {
+                alt133=1;
             }
-            switch (alt132) {
+            switch (alt133) {
                 case 1 :
-                    // InternalOCLstdlib.g:7263:4: ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )*
+                    // InternalOCLstdlib.g:7265:4: ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) ) ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )*
                     {
-                    // InternalOCLstdlib.g:7263:4: ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) )
-                    // InternalOCLstdlib.g:7264:5: (lv_ownedArguments_2_0= ruleNavigatingArgCS )
+                    // InternalOCLstdlib.g:7265:4: ( (lv_ownedArguments_2_0= ruleNavigatingArgCS ) )
+                    // InternalOCLstdlib.g:7266:5: (lv_ownedArguments_2_0= ruleNavigatingArgCS )
                     {
-                    // InternalOCLstdlib.g:7264:5: (lv_ownedArguments_2_0= ruleNavigatingArgCS )
-                    // InternalOCLstdlib.g:7265:6: lv_ownedArguments_2_0= ruleNavigatingArgCS
+                    // InternalOCLstdlib.g:7266:5: (lv_ownedArguments_2_0= ruleNavigatingArgCS )
+                    // InternalOCLstdlib.g:7267:6: lv_ownedArguments_2_0= ruleNavigatingArgCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -21174,53 +21204,53 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:7282:4: ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )*
-                    loop131:
+                    // InternalOCLstdlib.g:7284:4: ( ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) ) )*
+                    loop132:
                     do {
-                        int alt131=2;
-                        int LA131_0 = input.LA(1);
+                        int alt132=2;
+                        int LA132_0 = input.LA(1);
 
-                        if ( (LA131_0==16||LA131_0==45||LA131_0==53) ) {
-                            alt131=1;
+                        if ( (LA132_0==16||LA132_0==45||LA132_0==53) ) {
+                            alt132=1;
                         }
 
 
-                        switch (alt131) {
+                        switch (alt132) {
                     	case 1 :
-                    	    // InternalOCLstdlib.g:7283:5: ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) )
+                    	    // InternalOCLstdlib.g:7285:5: ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) )
                     	    {
-                    	    // InternalOCLstdlib.g:7283:5: ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) )
-                    	    // InternalOCLstdlib.g:7284:6: (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS )
+                    	    // InternalOCLstdlib.g:7285:5: ( (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS ) )
+                    	    // InternalOCLstdlib.g:7286:6: (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS )
                     	    {
-                    	    // InternalOCLstdlib.g:7284:6: (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS )
-                    	    int alt130=3;
+                    	    // InternalOCLstdlib.g:7286:6: (lv_ownedArguments_3_1= ruleNavigatingCommaArgCS | lv_ownedArguments_3_2= ruleNavigatingSemiArgCS | lv_ownedArguments_3_3= ruleNavigatingBarArgCS )
+                    	    int alt131=3;
                     	    switch ( input.LA(1) ) {
                     	    case 45:
                     	        {
-                    	        alt130=1;
+                    	        alt131=1;
                     	        }
                     	        break;
                     	    case 16:
                     	        {
-                    	        alt130=2;
+                    	        alt131=2;
                     	        }
                     	        break;
                     	    case 53:
                     	        {
-                    	        alt130=3;
+                    	        alt131=3;
                     	        }
                     	        break;
                     	    default:
                     	        if (state.backtracking>0) {state.failed=true; return current;}
                     	        NoViableAltException nvae =
-                    	            new NoViableAltException("", 130, 0, input);
+                    	            new NoViableAltException("", 131, 0, input);
 
                     	        throw nvae;
                     	    }
 
-                    	    switch (alt130) {
+                    	    switch (alt131) {
                     	        case 1 :
-                    	            // InternalOCLstdlib.g:7285:7: lv_ownedArguments_3_1= ruleNavigatingCommaArgCS
+                    	            // InternalOCLstdlib.g:7287:7: lv_ownedArguments_3_1= ruleNavigatingCommaArgCS
                     	            {
                     	            if ( state.backtracking==0 ) {
 
@@ -21249,7 +21279,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     	            }
                     	            break;
                     	        case 2 :
-                    	            // InternalOCLstdlib.g:7301:7: lv_ownedArguments_3_2= ruleNavigatingSemiArgCS
+                    	            // InternalOCLstdlib.g:7303:7: lv_ownedArguments_3_2= ruleNavigatingSemiArgCS
                     	            {
                     	            if ( state.backtracking==0 ) {
 
@@ -21278,7 +21308,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     	            }
                     	            break;
                     	        case 3 :
-                    	            // InternalOCLstdlib.g:7317:7: lv_ownedArguments_3_3= ruleNavigatingBarArgCS
+                    	            // InternalOCLstdlib.g:7319:7: lv_ownedArguments_3_3= ruleNavigatingBarArgCS
                     	            {
                     	            if ( state.backtracking==0 ) {
 
@@ -21317,7 +21347,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     	    break;
 
                     	default :
-                    	    break loop131;
+                    	    break loop132;
                         }
                     } while (true);
 
@@ -21358,7 +21388,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleSquareBracketedClauseCS"
-    // InternalOCLstdlib.g:7344:1: entryRuleSquareBracketedClauseCS returns [EObject current=null] : iv_ruleSquareBracketedClauseCS= ruleSquareBracketedClauseCS EOF ;
+    // InternalOCLstdlib.g:7346:1: entryRuleSquareBracketedClauseCS returns [EObject current=null] : iv_ruleSquareBracketedClauseCS= ruleSquareBracketedClauseCS EOF ;
     public final EObject entryRuleSquareBracketedClauseCS() throws RecognitionException {
         EObject current = null;
 
@@ -21366,8 +21396,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:7344:64: (iv_ruleSquareBracketedClauseCS= ruleSquareBracketedClauseCS EOF )
-            // InternalOCLstdlib.g:7345:2: iv_ruleSquareBracketedClauseCS= ruleSquareBracketedClauseCS EOF
+            // InternalOCLstdlib.g:7346:64: (iv_ruleSquareBracketedClauseCS= ruleSquareBracketedClauseCS EOF )
+            // InternalOCLstdlib.g:7347:2: iv_ruleSquareBracketedClauseCS= ruleSquareBracketedClauseCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getSquareBracketedClauseCSRule());
@@ -21398,7 +21428,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleSquareBracketedClauseCS"
-    // InternalOCLstdlib.g:7351:1: ruleSquareBracketedClauseCS returns [EObject current=null] : (otherlv_0= '[' ( (lv_ownedTerms_1_0= ruleExpCS ) ) (otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) ) )* otherlv_4= ']' ) ;
+    // InternalOCLstdlib.g:7353:1: ruleSquareBracketedClauseCS returns [EObject current=null] : (otherlv_0= '[' ( (lv_ownedTerms_1_0= ruleExpCS ) ) (otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) ) )* otherlv_4= ']' ) ;
     public final EObject ruleSquareBracketedClauseCS() throws RecognitionException {
         EObject current = null;
 
@@ -21414,11 +21444,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:7357:2: ( (otherlv_0= '[' ( (lv_ownedTerms_1_0= ruleExpCS ) ) (otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) ) )* otherlv_4= ']' ) )
-            // InternalOCLstdlib.g:7358:2: (otherlv_0= '[' ( (lv_ownedTerms_1_0= ruleExpCS ) ) (otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) ) )* otherlv_4= ']' )
+            // InternalOCLstdlib.g:7359:2: ( (otherlv_0= '[' ( (lv_ownedTerms_1_0= ruleExpCS ) ) (otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) ) )* otherlv_4= ']' ) )
+            // InternalOCLstdlib.g:7360:2: (otherlv_0= '[' ( (lv_ownedTerms_1_0= ruleExpCS ) ) (otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) ) )* otherlv_4= ']' )
             {
-            // InternalOCLstdlib.g:7358:2: (otherlv_0= '[' ( (lv_ownedTerms_1_0= ruleExpCS ) ) (otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) ) )* otherlv_4= ']' )
-            // InternalOCLstdlib.g:7359:3: otherlv_0= '[' ( (lv_ownedTerms_1_0= ruleExpCS ) ) (otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) ) )* otherlv_4= ']'
+            // InternalOCLstdlib.g:7360:2: (otherlv_0= '[' ( (lv_ownedTerms_1_0= ruleExpCS ) ) (otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) ) )* otherlv_4= ']' )
+            // InternalOCLstdlib.g:7361:3: otherlv_0= '[' ( (lv_ownedTerms_1_0= ruleExpCS ) ) (otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) ) )* otherlv_4= ']'
             {
             otherlv_0=(Token)match(input,107,FollowSets000.FOLLOW_33); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -21426,18 +21456,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_0, grammarAccess.getSquareBracketedClauseCSAccess().getLeftSquareBracketKeyword_0());
 
             }
-            // InternalOCLstdlib.g:7363:3: ( (lv_ownedTerms_1_0= ruleExpCS ) )
-            // InternalOCLstdlib.g:7364:4: (lv_ownedTerms_1_0= ruleExpCS )
+            // InternalOCLstdlib.g:7365:3: ( (lv_ownedTerms_1_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:7366:4: (lv_ownedTerms_1_0= ruleExpCS )
             {
-            // InternalOCLstdlib.g:7364:4: (lv_ownedTerms_1_0= ruleExpCS )
-            // InternalOCLstdlib.g:7365:5: lv_ownedTerms_1_0= ruleExpCS
+            // InternalOCLstdlib.g:7366:4: (lv_ownedTerms_1_0= ruleExpCS )
+            // InternalOCLstdlib.g:7367:5: lv_ownedTerms_1_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getSquareBracketedClauseCSAccess().getOwnedTermsExpCSParserRuleCall_1_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_84);
+            pushFollow(FollowSets000.FOLLOW_83);
             lv_ownedTerms_1_0=ruleExpCS();
 
             state._fsp--;
@@ -21461,20 +21491,20 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:7382:3: (otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) ) )*
-            loop133:
+            // InternalOCLstdlib.g:7384:3: (otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) ) )*
+            loop134:
             do {
-                int alt133=2;
-                int LA133_0 = input.LA(1);
+                int alt134=2;
+                int LA134_0 = input.LA(1);
 
-                if ( (LA133_0==45) ) {
-                    alt133=1;
+                if ( (LA134_0==45) ) {
+                    alt134=1;
                 }
 
 
-                switch (alt133) {
+                switch (alt134) {
             	case 1 :
-            	    // InternalOCLstdlib.g:7383:4: otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) )
+            	    // InternalOCLstdlib.g:7385:4: otherlv_2= ',' ( (lv_ownedTerms_3_0= ruleExpCS ) )
             	    {
             	    otherlv_2=(Token)match(input,45,FollowSets000.FOLLOW_33); if (state.failed) return current;
             	    if ( state.backtracking==0 ) {
@@ -21482,18 +21512,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	      				newLeafNode(otherlv_2, grammarAccess.getSquareBracketedClauseCSAccess().getCommaKeyword_2_0());
 
             	    }
-            	    // InternalOCLstdlib.g:7387:4: ( (lv_ownedTerms_3_0= ruleExpCS ) )
-            	    // InternalOCLstdlib.g:7388:5: (lv_ownedTerms_3_0= ruleExpCS )
+            	    // InternalOCLstdlib.g:7389:4: ( (lv_ownedTerms_3_0= ruleExpCS ) )
+            	    // InternalOCLstdlib.g:7390:5: (lv_ownedTerms_3_0= ruleExpCS )
             	    {
-            	    // InternalOCLstdlib.g:7388:5: (lv_ownedTerms_3_0= ruleExpCS )
-            	    // InternalOCLstdlib.g:7389:6: lv_ownedTerms_3_0= ruleExpCS
+            	    // InternalOCLstdlib.g:7390:5: (lv_ownedTerms_3_0= ruleExpCS )
+            	    // InternalOCLstdlib.g:7391:6: lv_ownedTerms_3_0= ruleExpCS
             	    {
             	    if ( state.backtracking==0 ) {
 
             	      						newCompositeNode(grammarAccess.getSquareBracketedClauseCSAccess().getOwnedTermsExpCSParserRuleCall_2_1_0());
 
             	    }
-            	    pushFollow(FollowSets000.FOLLOW_84);
+            	    pushFollow(FollowSets000.FOLLOW_83);
             	    lv_ownedTerms_3_0=ruleExpCS();
 
             	    state._fsp--;
@@ -21522,7 +21552,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	    break;
 
             	default :
-            	    break loop133;
+            	    break loop134;
                 }
             } while (true);
 
@@ -21557,7 +21587,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleNavigatingArgCS"
-    // InternalOCLstdlib.g:7415:1: entryRuleNavigatingArgCS returns [EObject current=null] : iv_ruleNavigatingArgCS= ruleNavigatingArgCS EOF ;
+    // InternalOCLstdlib.g:7417:1: entryRuleNavigatingArgCS returns [EObject current=null] : iv_ruleNavigatingArgCS= ruleNavigatingArgCS EOF ;
     public final EObject entryRuleNavigatingArgCS() throws RecognitionException {
         EObject current = null;
 
@@ -21565,8 +21595,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:7415:56: (iv_ruleNavigatingArgCS= ruleNavigatingArgCS EOF )
-            // InternalOCLstdlib.g:7416:2: iv_ruleNavigatingArgCS= ruleNavigatingArgCS EOF
+            // InternalOCLstdlib.g:7417:56: (iv_ruleNavigatingArgCS= ruleNavigatingArgCS EOF )
+            // InternalOCLstdlib.g:7418:2: iv_ruleNavigatingArgCS= ruleNavigatingArgCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getNavigatingArgCSRule());
@@ -21597,7 +21627,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleNavigatingArgCS"
-    // InternalOCLstdlib.g:7422:1: ruleNavigatingArgCS returns [EObject current=null] : ( ( ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )? ) | (otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) ) ) ) ;
+    // InternalOCLstdlib.g:7424:1: ruleNavigatingArgCS returns [EObject current=null] : ( ( ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )? ) | (otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) ) ) ) ;
     public final EObject ruleNavigatingArgCS() throws RecognitionException {
         EObject current = null;
 
@@ -21638,45 +21668,45 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:7428:2: ( ( ( ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )? ) | (otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) ) ) ) )
-            // InternalOCLstdlib.g:7429:2: ( ( ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )? ) | (otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) ) ) )
+            // InternalOCLstdlib.g:7430:2: ( ( ( ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )? ) | (otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) ) ) ) )
+            // InternalOCLstdlib.g:7431:2: ( ( ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )? ) | (otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) ) ) )
             {
-            // InternalOCLstdlib.g:7429:2: ( ( ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )? ) | (otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) ) ) )
-            int alt143=2;
-            int LA143_0 = input.LA(1);
+            // InternalOCLstdlib.g:7431:2: ( ( ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )? ) | (otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) ) ) )
+            int alt144=2;
+            int LA144_0 = input.LA(1);
 
-            if ( (LA143_0==RULE_SINGLE_QUOTED_STRING||(LA143_0>=RULE_SIMPLE_ID && LA143_0<=RULE_INT)||(LA143_0>=17 && LA143_0<=41)||LA143_0==44||LA143_0==60||(LA143_0>=64 && LA143_0<=66)||(LA143_0>=73 && LA143_0<=74)||(LA143_0>=86 && LA143_0<=98)||(LA143_0>=102 && LA143_0<=105)||LA143_0==110) ) {
-                alt143=1;
+            if ( (LA144_0==RULE_SINGLE_QUOTED_STRING||(LA144_0>=RULE_SIMPLE_ID && LA144_0<=RULE_INT)||(LA144_0>=17 && LA144_0<=41)||LA144_0==44||LA144_0==60||(LA144_0>=64 && LA144_0<=66)||(LA144_0>=73 && LA144_0<=74)||(LA144_0>=86 && LA144_0<=98)||(LA144_0>=102 && LA144_0<=105)||LA144_0==110) ) {
+                alt144=1;
             }
-            else if ( (LA143_0==43) ) {
-                alt143=2;
+            else if ( (LA144_0==43) ) {
+                alt144=2;
             }
             else {
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 143, 0, input);
+                    new NoViableAltException("", 144, 0, input);
 
                 throw nvae;
             }
-            switch (alt143) {
+            switch (alt144) {
                 case 1 :
-                    // InternalOCLstdlib.g:7430:3: ( ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )? )
+                    // InternalOCLstdlib.g:7432:3: ( ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )? )
                     {
-                    // InternalOCLstdlib.g:7430:3: ( ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )? )
-                    // InternalOCLstdlib.g:7431:4: ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )?
+                    // InternalOCLstdlib.g:7432:3: ( ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )? )
+                    // InternalOCLstdlib.g:7433:4: ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )?
                     {
-                    // InternalOCLstdlib.g:7431:4: ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) )
-                    // InternalOCLstdlib.g:7432:5: (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS )
+                    // InternalOCLstdlib.g:7433:4: ( (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS ) )
+                    // InternalOCLstdlib.g:7434:5: (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS )
                     {
-                    // InternalOCLstdlib.g:7432:5: (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS )
-                    // InternalOCLstdlib.g:7433:6: lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS
+                    // InternalOCLstdlib.g:7434:5: (lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS )
+                    // InternalOCLstdlib.g:7435:6: lv_ownedNameExpression_0_0= ruleNavigatingArgExpCS
                     {
                     if ( state.backtracking==0 ) {
 
                       						newCompositeNode(grammarAccess.getNavigatingArgCSAccess().getOwnedNameExpressionNavigatingArgExpCSParserRuleCall_0_0_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_85);
+                    pushFollow(FollowSets000.FOLLOW_84);
                     lv_ownedNameExpression_0_0=ruleNavigatingArgExpCS();
 
                     state._fsp--;
@@ -21700,36 +21730,36 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:7450:4: ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )?
-                    int alt142=4;
-                    alt142 = dfa142.predict(input);
-                    switch (alt142) {
+                    // InternalOCLstdlib.g:7452:4: ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )?
+                    int alt143=4;
+                    alt143 = dfa143.predict(input);
+                    switch (alt143) {
                         case 1 :
-                            // InternalOCLstdlib.g:7451:5: ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )
+                            // InternalOCLstdlib.g:7453:5: ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )
                             {
-                            // InternalOCLstdlib.g:7451:5: ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )
-                            // InternalOCLstdlib.g:7452:6: (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
+                            // InternalOCLstdlib.g:7453:5: ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )
+                            // InternalOCLstdlib.g:7454:6: (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
                             {
-                            // InternalOCLstdlib.g:7452:6: (otherlv_1= 'with' | otherlv_2= '<-' )
-                            int alt134=2;
-                            int LA134_0 = input.LA(1);
+                            // InternalOCLstdlib.g:7454:6: (otherlv_1= 'with' | otherlv_2= '<-' )
+                            int alt135=2;
+                            int LA135_0 = input.LA(1);
 
-                            if ( (LA134_0==70) ) {
-                                alt134=1;
+                            if ( (LA135_0==70) ) {
+                                alt135=1;
                             }
-                            else if ( (LA134_0==101) ) {
-                                alt134=2;
+                            else if ( (LA135_0==101) ) {
+                                alt135=2;
                             }
                             else {
                                 if (state.backtracking>0) {state.failed=true; return current;}
                                 NoViableAltException nvae =
-                                    new NoViableAltException("", 134, 0, input);
+                                    new NoViableAltException("", 135, 0, input);
 
                                 throw nvae;
                             }
-                            switch (alt134) {
+                            switch (alt135) {
                                 case 1 :
-                                    // InternalOCLstdlib.g:7453:7: otherlv_1= 'with'
+                                    // InternalOCLstdlib.g:7455:7: otherlv_1= 'with'
                                     {
                                     otherlv_1=(Token)match(input,70,FollowSets000.FOLLOW_38); if (state.failed) return current;
                                     if ( state.backtracking==0 ) {
@@ -21741,7 +21771,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                                     }
                                     break;
                                 case 2 :
-                                    // InternalOCLstdlib.g:7458:7: otherlv_2= '<-'
+                                    // InternalOCLstdlib.g:7460:7: otherlv_2= '<-'
                                     {
                                     otherlv_2=(Token)match(input,101,FollowSets000.FOLLOW_38); if (state.failed) return current;
                                     if ( state.backtracking==0 ) {
@@ -21755,18 +21785,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                             }
 
-                            // InternalOCLstdlib.g:7463:6: ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) )
-                            // InternalOCLstdlib.g:7464:7: (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS )
+                            // InternalOCLstdlib.g:7465:6: ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) )
+                            // InternalOCLstdlib.g:7466:7: (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS )
                             {
-                            // InternalOCLstdlib.g:7464:7: (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS )
-                            // InternalOCLstdlib.g:7465:8: lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS
+                            // InternalOCLstdlib.g:7466:7: (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS )
+                            // InternalOCLstdlib.g:7467:8: lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS
                             {
                             if ( state.backtracking==0 ) {
 
                               								newCompositeNode(grammarAccess.getNavigatingArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_0_1_0_1_0());
 
                             }
-                            pushFollow(FollowSets000.FOLLOW_86);
+                            pushFollow(FollowSets000.FOLLOW_85);
                             lv_ownedCoIterator_3_0=ruleCoIteratorVariableCS();
 
                             state._fsp--;
@@ -21790,16 +21820,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                             }
 
-                            // InternalOCLstdlib.g:7482:6: (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
-                            int alt135=2;
-                            int LA135_0 = input.LA(1);
+                            // InternalOCLstdlib.g:7484:6: (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
+                            int alt136=2;
+                            int LA136_0 = input.LA(1);
 
-                            if ( (LA135_0==50) ) {
-                                alt135=1;
+                            if ( (LA136_0==50) ) {
+                                alt136=1;
                             }
-                            switch (alt135) {
+                            switch (alt136) {
                                 case 1 :
-                                    // InternalOCLstdlib.g:7483:7: otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
+                                    // InternalOCLstdlib.g:7485:7: otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
                                     {
                                     otherlv_4=(Token)match(input,50,FollowSets000.FOLLOW_33); if (state.failed) return current;
                                     if ( state.backtracking==0 ) {
@@ -21807,11 +21837,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                                       							newLeafNode(otherlv_4, grammarAccess.getNavigatingArgCSAccess().getEqualsSignKeyword_0_1_0_2_0());
 
                                     }
-                                    // InternalOCLstdlib.g:7487:7: ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
-                                    // InternalOCLstdlib.g:7488:8: (lv_ownedInitExpression_5_0= ruleExpCS )
+                                    // InternalOCLstdlib.g:7489:7: ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
+                                    // InternalOCLstdlib.g:7490:8: (lv_ownedInitExpression_5_0= ruleExpCS )
                                     {
-                                    // InternalOCLstdlib.g:7488:8: (lv_ownedInitExpression_5_0= ruleExpCS )
-                                    // InternalOCLstdlib.g:7489:9: lv_ownedInitExpression_5_0= ruleExpCS
+                                    // InternalOCLstdlib.g:7490:8: (lv_ownedInitExpression_5_0= ruleExpCS )
+                                    // InternalOCLstdlib.g:7491:9: lv_ownedInitExpression_5_0= ruleExpCS
                                     {
                                     if ( state.backtracking==0 ) {
 
@@ -21855,10 +21885,10 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                             }
                             break;
                         case 2 :
-                            // InternalOCLstdlib.g:7509:5: (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? )
+                            // InternalOCLstdlib.g:7511:5: (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? )
                             {
-                            // InternalOCLstdlib.g:7509:5: (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? )
-                            // InternalOCLstdlib.g:7510:6: otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )?
+                            // InternalOCLstdlib.g:7511:5: (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? )
+                            // InternalOCLstdlib.g:7512:6: otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )?
                             {
                             otherlv_6=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return current;
                             if ( state.backtracking==0 ) {
@@ -21866,18 +21896,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                               						newLeafNode(otherlv_6, grammarAccess.getNavigatingArgCSAccess().getColonKeyword_0_1_1_0());
 
                             }
-                            // InternalOCLstdlib.g:7514:6: ( (lv_ownedType_7_0= ruleTypeExpCS ) )
-                            // InternalOCLstdlib.g:7515:7: (lv_ownedType_7_0= ruleTypeExpCS )
+                            // InternalOCLstdlib.g:7516:6: ( (lv_ownedType_7_0= ruleTypeExpCS ) )
+                            // InternalOCLstdlib.g:7517:7: (lv_ownedType_7_0= ruleTypeExpCS )
                             {
-                            // InternalOCLstdlib.g:7515:7: (lv_ownedType_7_0= ruleTypeExpCS )
-                            // InternalOCLstdlib.g:7516:8: lv_ownedType_7_0= ruleTypeExpCS
+                            // InternalOCLstdlib.g:7517:7: (lv_ownedType_7_0= ruleTypeExpCS )
+                            // InternalOCLstdlib.g:7518:8: lv_ownedType_7_0= ruleTypeExpCS
                             {
                             if ( state.backtracking==0 ) {
 
                               								newCompositeNode(grammarAccess.getNavigatingArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_0_1_1_1_0());
 
                             }
-                            pushFollow(FollowSets000.FOLLOW_87);
+                            pushFollow(FollowSets000.FOLLOW_86);
                             lv_ownedType_7_0=ruleTypeExpCS();
 
                             state._fsp--;
@@ -21901,37 +21931,37 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                             }
 
-                            // InternalOCLstdlib.g:7533:6: ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )?
-                            int alt137=2;
-                            int LA137_0 = input.LA(1);
+                            // InternalOCLstdlib.g:7535:6: ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )?
+                            int alt138=2;
+                            int LA138_0 = input.LA(1);
 
-                            if ( (LA137_0==70||LA137_0==101) ) {
-                                alt137=1;
+                            if ( (LA138_0==70||LA138_0==101) ) {
+                                alt138=1;
                             }
-                            switch (alt137) {
+                            switch (alt138) {
                                 case 1 :
-                                    // InternalOCLstdlib.g:7534:7: (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) )
+                                    // InternalOCLstdlib.g:7536:7: (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) )
                                     {
-                                    // InternalOCLstdlib.g:7534:7: (otherlv_8= 'with' | otherlv_9= '<-' )
-                                    int alt136=2;
-                                    int LA136_0 = input.LA(1);
+                                    // InternalOCLstdlib.g:7536:7: (otherlv_8= 'with' | otherlv_9= '<-' )
+                                    int alt137=2;
+                                    int LA137_0 = input.LA(1);
 
-                                    if ( (LA136_0==70) ) {
-                                        alt136=1;
+                                    if ( (LA137_0==70) ) {
+                                        alt137=1;
                                     }
-                                    else if ( (LA136_0==101) ) {
-                                        alt136=2;
+                                    else if ( (LA137_0==101) ) {
+                                        alt137=2;
                                     }
                                     else {
                                         if (state.backtracking>0) {state.failed=true; return current;}
                                         NoViableAltException nvae =
-                                            new NoViableAltException("", 136, 0, input);
+                                            new NoViableAltException("", 137, 0, input);
 
                                         throw nvae;
                                     }
-                                    switch (alt136) {
+                                    switch (alt137) {
                                         case 1 :
-                                            // InternalOCLstdlib.g:7535:8: otherlv_8= 'with'
+                                            // InternalOCLstdlib.g:7537:8: otherlv_8= 'with'
                                             {
                                             otherlv_8=(Token)match(input,70,FollowSets000.FOLLOW_38); if (state.failed) return current;
                                             if ( state.backtracking==0 ) {
@@ -21943,7 +21973,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                                             }
                                             break;
                                         case 2 :
-                                            // InternalOCLstdlib.g:7540:8: otherlv_9= '<-'
+                                            // InternalOCLstdlib.g:7542:8: otherlv_9= '<-'
                                             {
                                             otherlv_9=(Token)match(input,101,FollowSets000.FOLLOW_38); if (state.failed) return current;
                                             if ( state.backtracking==0 ) {
@@ -21957,18 +21987,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                                     }
 
-                                    // InternalOCLstdlib.g:7545:7: ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) )
-                                    // InternalOCLstdlib.g:7546:8: (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS )
+                                    // InternalOCLstdlib.g:7547:7: ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) )
+                                    // InternalOCLstdlib.g:7548:8: (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS )
                                     {
-                                    // InternalOCLstdlib.g:7546:8: (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS )
-                                    // InternalOCLstdlib.g:7547:9: lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS
+                                    // InternalOCLstdlib.g:7548:8: (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS )
+                                    // InternalOCLstdlib.g:7549:9: lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS
                                     {
                                     if ( state.backtracking==0 ) {
 
                                       									newCompositeNode(grammarAccess.getNavigatingArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_0_1_1_2_1_0());
 
                                     }
-                                    pushFollow(FollowSets000.FOLLOW_86);
+                                    pushFollow(FollowSets000.FOLLOW_85);
                                     lv_ownedCoIterator_10_0=ruleCoIteratorVariableCS();
 
                                     state._fsp--;
@@ -21998,16 +22028,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                             }
 
-                            // InternalOCLstdlib.g:7565:6: (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )?
-                            int alt138=2;
-                            int LA138_0 = input.LA(1);
+                            // InternalOCLstdlib.g:7567:6: (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )?
+                            int alt139=2;
+                            int LA139_0 = input.LA(1);
 
-                            if ( (LA138_0==50) ) {
-                                alt138=1;
+                            if ( (LA139_0==50) ) {
+                                alt139=1;
                             }
-                            switch (alt138) {
+                            switch (alt139) {
                                 case 1 :
-                                    // InternalOCLstdlib.g:7566:7: otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) )
+                                    // InternalOCLstdlib.g:7568:7: otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) )
                                     {
                                     otherlv_11=(Token)match(input,50,FollowSets000.FOLLOW_33); if (state.failed) return current;
                                     if ( state.backtracking==0 ) {
@@ -22015,11 +22045,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                                       							newLeafNode(otherlv_11, grammarAccess.getNavigatingArgCSAccess().getEqualsSignKeyword_0_1_1_3_0());
 
                                     }
-                                    // InternalOCLstdlib.g:7570:7: ( (lv_ownedInitExpression_12_0= ruleExpCS ) )
-                                    // InternalOCLstdlib.g:7571:8: (lv_ownedInitExpression_12_0= ruleExpCS )
+                                    // InternalOCLstdlib.g:7572:7: ( (lv_ownedInitExpression_12_0= ruleExpCS ) )
+                                    // InternalOCLstdlib.g:7573:8: (lv_ownedInitExpression_12_0= ruleExpCS )
                                     {
-                                    // InternalOCLstdlib.g:7571:8: (lv_ownedInitExpression_12_0= ruleExpCS )
-                                    // InternalOCLstdlib.g:7572:9: lv_ownedInitExpression_12_0= ruleExpCS
+                                    // InternalOCLstdlib.g:7573:8: (lv_ownedInitExpression_12_0= ruleExpCS )
+                                    // InternalOCLstdlib.g:7574:9: lv_ownedInitExpression_12_0= ruleExpCS
                                     {
                                     if ( state.backtracking==0 ) {
 
@@ -22063,21 +22093,21 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                             }
                             break;
                         case 3 :
-                            // InternalOCLstdlib.g:7592:5: ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) )
+                            // InternalOCLstdlib.g:7594:5: ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) )
                             {
-                            // InternalOCLstdlib.g:7592:5: ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) )
-                            // InternalOCLstdlib.g:7593:6: (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:7594:5: ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) )
+                            // InternalOCLstdlib.g:7595:6: (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) )
                             {
-                            // InternalOCLstdlib.g:7593:6: (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )?
-                            int alt139=2;
-                            int LA139_0 = input.LA(1);
+                            // InternalOCLstdlib.g:7595:6: (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )?
+                            int alt140=2;
+                            int LA140_0 = input.LA(1);
 
-                            if ( (LA139_0==43) ) {
-                                alt139=1;
+                            if ( (LA140_0==43) ) {
+                                alt140=1;
                             }
-                            switch (alt139) {
+                            switch (alt140) {
                                 case 1 :
-                                    // InternalOCLstdlib.g:7594:7: otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) )
+                                    // InternalOCLstdlib.g:7596:7: otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) )
                                     {
                                     otherlv_13=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return current;
                                     if ( state.backtracking==0 ) {
@@ -22085,18 +22115,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                                       							newLeafNode(otherlv_13, grammarAccess.getNavigatingArgCSAccess().getColonKeyword_0_1_2_0_0());
 
                                     }
-                                    // InternalOCLstdlib.g:7598:7: ( (lv_ownedType_14_0= ruleTypeExpCS ) )
-                                    // InternalOCLstdlib.g:7599:8: (lv_ownedType_14_0= ruleTypeExpCS )
+                                    // InternalOCLstdlib.g:7600:7: ( (lv_ownedType_14_0= ruleTypeExpCS ) )
+                                    // InternalOCLstdlib.g:7601:8: (lv_ownedType_14_0= ruleTypeExpCS )
                                     {
-                                    // InternalOCLstdlib.g:7599:8: (lv_ownedType_14_0= ruleTypeExpCS )
-                                    // InternalOCLstdlib.g:7600:9: lv_ownedType_14_0= ruleTypeExpCS
+                                    // InternalOCLstdlib.g:7601:8: (lv_ownedType_14_0= ruleTypeExpCS )
+                                    // InternalOCLstdlib.g:7602:9: lv_ownedType_14_0= ruleTypeExpCS
                                     {
                                     if ( state.backtracking==0 ) {
 
                                       									newCompositeNode(grammarAccess.getNavigatingArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_0_1_2_0_1_0());
 
                                     }
-                                    pushFollow(FollowSets000.FOLLOW_88);
+                                    pushFollow(FollowSets000.FOLLOW_87);
                                     lv_ownedType_14_0=ruleTypeExpCS();
 
                                     state._fsp--;
@@ -22126,37 +22156,37 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                             }
 
-                            // InternalOCLstdlib.g:7618:6: ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )?
-                            int alt141=2;
-                            int LA141_0 = input.LA(1);
+                            // InternalOCLstdlib.g:7620:6: ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )?
+                            int alt142=2;
+                            int LA142_0 = input.LA(1);
 
-                            if ( (LA141_0==70||LA141_0==101) ) {
-                                alt141=1;
+                            if ( (LA142_0==70||LA142_0==101) ) {
+                                alt142=1;
                             }
-                            switch (alt141) {
+                            switch (alt142) {
                                 case 1 :
-                                    // InternalOCLstdlib.g:7619:7: (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) )
+                                    // InternalOCLstdlib.g:7621:7: (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) )
                                     {
-                                    // InternalOCLstdlib.g:7619:7: (otherlv_15= 'with' | otherlv_16= '<-' )
-                                    int alt140=2;
-                                    int LA140_0 = input.LA(1);
+                                    // InternalOCLstdlib.g:7621:7: (otherlv_15= 'with' | otherlv_16= '<-' )
+                                    int alt141=2;
+                                    int LA141_0 = input.LA(1);
 
-                                    if ( (LA140_0==70) ) {
-                                        alt140=1;
+                                    if ( (LA141_0==70) ) {
+                                        alt141=1;
                                     }
-                                    else if ( (LA140_0==101) ) {
-                                        alt140=2;
+                                    else if ( (LA141_0==101) ) {
+                                        alt141=2;
                                     }
                                     else {
                                         if (state.backtracking>0) {state.failed=true; return current;}
                                         NoViableAltException nvae =
-                                            new NoViableAltException("", 140, 0, input);
+                                            new NoViableAltException("", 141, 0, input);
 
                                         throw nvae;
                                     }
-                                    switch (alt140) {
+                                    switch (alt141) {
                                         case 1 :
-                                            // InternalOCLstdlib.g:7620:8: otherlv_15= 'with'
+                                            // InternalOCLstdlib.g:7622:8: otherlv_15= 'with'
                                             {
                                             otherlv_15=(Token)match(input,70,FollowSets000.FOLLOW_38); if (state.failed) return current;
                                             if ( state.backtracking==0 ) {
@@ -22168,7 +22198,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                                             }
                                             break;
                                         case 2 :
-                                            // InternalOCLstdlib.g:7625:8: otherlv_16= '<-'
+                                            // InternalOCLstdlib.g:7627:8: otherlv_16= '<-'
                                             {
                                             otherlv_16=(Token)match(input,101,FollowSets000.FOLLOW_38); if (state.failed) return current;
                                             if ( state.backtracking==0 ) {
@@ -22182,18 +22212,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                                     }
 
-                                    // InternalOCLstdlib.g:7630:7: ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) )
-                                    // InternalOCLstdlib.g:7631:8: (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS )
+                                    // InternalOCLstdlib.g:7632:7: ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) )
+                                    // InternalOCLstdlib.g:7633:8: (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS )
                                     {
-                                    // InternalOCLstdlib.g:7631:8: (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS )
-                                    // InternalOCLstdlib.g:7632:9: lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS
+                                    // InternalOCLstdlib.g:7633:8: (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS )
+                                    // InternalOCLstdlib.g:7634:9: lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS
                                     {
                                     if ( state.backtracking==0 ) {
 
                                       									newCompositeNode(grammarAccess.getNavigatingArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_0_1_2_1_1_0());
 
                                     }
-                                    pushFollow(FollowSets000.FOLLOW_89);
+                                    pushFollow(FollowSets000.FOLLOW_88);
                                     lv_ownedCoIterator_17_0=ruleCoIteratorVariableCS();
 
                                     state._fsp--;
@@ -22229,11 +22259,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                               						newLeafNode(otherlv_18, grammarAccess.getNavigatingArgCSAccess().getInKeyword_0_1_2_2());
 
                             }
-                            // InternalOCLstdlib.g:7654:6: ( (lv_ownedInitExpression_19_0= ruleExpCS ) )
-                            // InternalOCLstdlib.g:7655:7: (lv_ownedInitExpression_19_0= ruleExpCS )
+                            // InternalOCLstdlib.g:7656:6: ( (lv_ownedInitExpression_19_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:7657:7: (lv_ownedInitExpression_19_0= ruleExpCS )
                             {
-                            // InternalOCLstdlib.g:7655:7: (lv_ownedInitExpression_19_0= ruleExpCS )
-                            // InternalOCLstdlib.g:7656:8: lv_ownedInitExpression_19_0= ruleExpCS
+                            // InternalOCLstdlib.g:7657:7: (lv_ownedInitExpression_19_0= ruleExpCS )
+                            // InternalOCLstdlib.g:7658:8: lv_ownedInitExpression_19_0= ruleExpCS
                             {
                             if ( state.backtracking==0 ) {
 
@@ -22280,10 +22310,10 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:7677:3: (otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) ) )
+                    // InternalOCLstdlib.g:7679:3: (otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) ) )
                     {
-                    // InternalOCLstdlib.g:7677:3: (otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) ) )
-                    // InternalOCLstdlib.g:7678:4: otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) )
+                    // InternalOCLstdlib.g:7679:3: (otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) ) )
+                    // InternalOCLstdlib.g:7680:4: otherlv_20= ':' ( (lv_ownedType_21_0= ruleTypeExpCS ) )
                     {
                     otherlv_20=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -22291,11 +22321,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				newLeafNode(otherlv_20, grammarAccess.getNavigatingArgCSAccess().getColonKeyword_1_0());
 
                     }
-                    // InternalOCLstdlib.g:7682:4: ( (lv_ownedType_21_0= ruleTypeExpCS ) )
-                    // InternalOCLstdlib.g:7683:5: (lv_ownedType_21_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:7684:4: ( (lv_ownedType_21_0= ruleTypeExpCS ) )
+                    // InternalOCLstdlib.g:7685:5: (lv_ownedType_21_0= ruleTypeExpCS )
                     {
-                    // InternalOCLstdlib.g:7683:5: (lv_ownedType_21_0= ruleTypeExpCS )
-                    // InternalOCLstdlib.g:7684:6: lv_ownedType_21_0= ruleTypeExpCS
+                    // InternalOCLstdlib.g:7685:5: (lv_ownedType_21_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:7686:6: lv_ownedType_21_0= ruleTypeExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -22357,7 +22387,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleNavigatingBarArgCS"
-    // InternalOCLstdlib.g:7706:1: entryRuleNavigatingBarArgCS returns [EObject current=null] : iv_ruleNavigatingBarArgCS= ruleNavigatingBarArgCS EOF ;
+    // InternalOCLstdlib.g:7708:1: entryRuleNavigatingBarArgCS returns [EObject current=null] : iv_ruleNavigatingBarArgCS= ruleNavigatingBarArgCS EOF ;
     public final EObject entryRuleNavigatingBarArgCS() throws RecognitionException {
         EObject current = null;
 
@@ -22365,8 +22395,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:7706:59: (iv_ruleNavigatingBarArgCS= ruleNavigatingBarArgCS EOF )
-            // InternalOCLstdlib.g:7707:2: iv_ruleNavigatingBarArgCS= ruleNavigatingBarArgCS EOF
+            // InternalOCLstdlib.g:7708:59: (iv_ruleNavigatingBarArgCS= ruleNavigatingBarArgCS EOF )
+            // InternalOCLstdlib.g:7709:2: iv_ruleNavigatingBarArgCS= ruleNavigatingBarArgCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getNavigatingBarArgCSRule());
@@ -22397,7 +22427,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleNavigatingBarArgCS"
-    // InternalOCLstdlib.g:7713:1: ruleNavigatingBarArgCS returns [EObject current=null] : ( ( (lv_prefix_0_0= '|' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? ) ;
+    // InternalOCLstdlib.g:7715:1: ruleNavigatingBarArgCS returns [EObject current=null] : ( ( (lv_prefix_0_0= '|' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? ) ;
     public final EObject ruleNavigatingBarArgCS() throws RecognitionException {
         EObject current = null;
 
@@ -22415,17 +22445,17 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:7719:2: ( ( ( (lv_prefix_0_0= '|' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? ) )
-            // InternalOCLstdlib.g:7720:2: ( ( (lv_prefix_0_0= '|' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? )
+            // InternalOCLstdlib.g:7721:2: ( ( ( (lv_prefix_0_0= '|' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? ) )
+            // InternalOCLstdlib.g:7722:2: ( ( (lv_prefix_0_0= '|' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? )
             {
-            // InternalOCLstdlib.g:7720:2: ( ( (lv_prefix_0_0= '|' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? )
-            // InternalOCLstdlib.g:7721:3: ( (lv_prefix_0_0= '|' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )?
+            // InternalOCLstdlib.g:7722:2: ( ( (lv_prefix_0_0= '|' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? )
+            // InternalOCLstdlib.g:7723:3: ( (lv_prefix_0_0= '|' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )?
             {
-            // InternalOCLstdlib.g:7721:3: ( (lv_prefix_0_0= '|' ) )
-            // InternalOCLstdlib.g:7722:4: (lv_prefix_0_0= '|' )
+            // InternalOCLstdlib.g:7723:3: ( (lv_prefix_0_0= '|' ) )
+            // InternalOCLstdlib.g:7724:4: (lv_prefix_0_0= '|' )
             {
-            // InternalOCLstdlib.g:7722:4: (lv_prefix_0_0= '|' )
-            // InternalOCLstdlib.g:7723:5: lv_prefix_0_0= '|'
+            // InternalOCLstdlib.g:7724:4: (lv_prefix_0_0= '|' )
+            // InternalOCLstdlib.g:7725:5: lv_prefix_0_0= '|'
             {
             lv_prefix_0_0=(Token)match(input,53,FollowSets000.FOLLOW_33); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -22447,18 +22477,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:7735:3: ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) )
-            // InternalOCLstdlib.g:7736:4: (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS )
+            // InternalOCLstdlib.g:7737:3: ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) )
+            // InternalOCLstdlib.g:7738:4: (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS )
             {
-            // InternalOCLstdlib.g:7736:4: (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS )
-            // InternalOCLstdlib.g:7737:5: lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS
+            // InternalOCLstdlib.g:7738:4: (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS )
+            // InternalOCLstdlib.g:7739:5: lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getNavigatingBarArgCSAccess().getOwnedNameExpressionNavigatingArgExpCSParserRuleCall_1_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_90);
+            pushFollow(FollowSets000.FOLLOW_89);
             lv_ownedNameExpression_1_0=ruleNavigatingArgExpCS();
 
             state._fsp--;
@@ -22482,16 +22512,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:7754:3: (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )?
-            int alt145=2;
-            int LA145_0 = input.LA(1);
+            // InternalOCLstdlib.g:7756:3: (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )?
+            int alt146=2;
+            int LA146_0 = input.LA(1);
 
-            if ( (LA145_0==43) ) {
-                alt145=1;
+            if ( (LA146_0==43) ) {
+                alt146=1;
             }
-            switch (alt145) {
+            switch (alt146) {
                 case 1 :
-                    // InternalOCLstdlib.g:7755:4: otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
+                    // InternalOCLstdlib.g:7757:4: otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
                     {
                     otherlv_2=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -22499,18 +22529,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				newLeafNode(otherlv_2, grammarAccess.getNavigatingBarArgCSAccess().getColonKeyword_2_0());
 
                     }
-                    // InternalOCLstdlib.g:7759:4: ( (lv_ownedType_3_0= ruleTypeExpCS ) )
-                    // InternalOCLstdlib.g:7760:5: (lv_ownedType_3_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:7761:4: ( (lv_ownedType_3_0= ruleTypeExpCS ) )
+                    // InternalOCLstdlib.g:7762:5: (lv_ownedType_3_0= ruleTypeExpCS )
                     {
-                    // InternalOCLstdlib.g:7760:5: (lv_ownedType_3_0= ruleTypeExpCS )
-                    // InternalOCLstdlib.g:7761:6: lv_ownedType_3_0= ruleTypeExpCS
+                    // InternalOCLstdlib.g:7762:5: (lv_ownedType_3_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:7763:6: lv_ownedType_3_0= ruleTypeExpCS
                     {
                     if ( state.backtracking==0 ) {
 
                       						newCompositeNode(grammarAccess.getNavigatingBarArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_2_1_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_86);
+                    pushFollow(FollowSets000.FOLLOW_85);
                     lv_ownedType_3_0=ruleTypeExpCS();
 
                     state._fsp--;
@@ -22534,16 +22564,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:7778:4: (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
-                    int alt144=2;
-                    int LA144_0 = input.LA(1);
+                    // InternalOCLstdlib.g:7780:4: (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
+                    int alt145=2;
+                    int LA145_0 = input.LA(1);
 
-                    if ( (LA144_0==50) ) {
-                        alt144=1;
+                    if ( (LA145_0==50) ) {
+                        alt145=1;
                     }
-                    switch (alt144) {
+                    switch (alt145) {
                         case 1 :
-                            // InternalOCLstdlib.g:7779:5: otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:7781:5: otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
                             {
                             otherlv_4=(Token)match(input,50,FollowSets000.FOLLOW_33); if (state.failed) return current;
                             if ( state.backtracking==0 ) {
@@ -22551,11 +22581,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                               					newLeafNode(otherlv_4, grammarAccess.getNavigatingBarArgCSAccess().getEqualsSignKeyword_2_2_0());
 
                             }
-                            // InternalOCLstdlib.g:7783:5: ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
-                            // InternalOCLstdlib.g:7784:6: (lv_ownedInitExpression_5_0= ruleExpCS )
+                            // InternalOCLstdlib.g:7785:5: ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:7786:6: (lv_ownedInitExpression_5_0= ruleExpCS )
                             {
-                            // InternalOCLstdlib.g:7784:6: (lv_ownedInitExpression_5_0= ruleExpCS )
-                            // InternalOCLstdlib.g:7785:7: lv_ownedInitExpression_5_0= ruleExpCS
+                            // InternalOCLstdlib.g:7786:6: (lv_ownedInitExpression_5_0= ruleExpCS )
+                            // InternalOCLstdlib.g:7787:7: lv_ownedInitExpression_5_0= ruleExpCS
                             {
                             if ( state.backtracking==0 ) {
 
@@ -22623,7 +22653,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleNavigatingCommaArgCS"
-    // InternalOCLstdlib.g:7808:1: entryRuleNavigatingCommaArgCS returns [EObject current=null] : iv_ruleNavigatingCommaArgCS= ruleNavigatingCommaArgCS EOF ;
+    // InternalOCLstdlib.g:7810:1: entryRuleNavigatingCommaArgCS returns [EObject current=null] : iv_ruleNavigatingCommaArgCS= ruleNavigatingCommaArgCS EOF ;
     public final EObject entryRuleNavigatingCommaArgCS() throws RecognitionException {
         EObject current = null;
 
@@ -22631,8 +22661,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:7808:61: (iv_ruleNavigatingCommaArgCS= ruleNavigatingCommaArgCS EOF )
-            // InternalOCLstdlib.g:7809:2: iv_ruleNavigatingCommaArgCS= ruleNavigatingCommaArgCS EOF
+            // InternalOCLstdlib.g:7810:61: (iv_ruleNavigatingCommaArgCS= ruleNavigatingCommaArgCS EOF )
+            // InternalOCLstdlib.g:7811:2: iv_ruleNavigatingCommaArgCS= ruleNavigatingCommaArgCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getNavigatingCommaArgCSRule());
@@ -22663,7 +22693,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleNavigatingCommaArgCS"
-    // InternalOCLstdlib.g:7815:1: ruleNavigatingCommaArgCS returns [EObject current=null] : ( ( (lv_prefix_0_0= ',' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )? ) ;
+    // InternalOCLstdlib.g:7817:1: ruleNavigatingCommaArgCS returns [EObject current=null] : ( ( (lv_prefix_0_0= ',' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )? ) ;
     public final EObject ruleNavigatingCommaArgCS() throws RecognitionException {
         EObject current = null;
 
@@ -22702,17 +22732,17 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:7821:2: ( ( ( (lv_prefix_0_0= ',' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )? ) )
-            // InternalOCLstdlib.g:7822:2: ( ( (lv_prefix_0_0= ',' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )? )
+            // InternalOCLstdlib.g:7823:2: ( ( ( (lv_prefix_0_0= ',' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )? ) )
+            // InternalOCLstdlib.g:7824:2: ( ( (lv_prefix_0_0= ',' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )? )
             {
-            // InternalOCLstdlib.g:7822:2: ( ( (lv_prefix_0_0= ',' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )? )
-            // InternalOCLstdlib.g:7823:3: ( (lv_prefix_0_0= ',' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )?
+            // InternalOCLstdlib.g:7824:2: ( ( (lv_prefix_0_0= ',' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )? )
+            // InternalOCLstdlib.g:7825:3: ( (lv_prefix_0_0= ',' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )?
             {
-            // InternalOCLstdlib.g:7823:3: ( (lv_prefix_0_0= ',' ) )
-            // InternalOCLstdlib.g:7824:4: (lv_prefix_0_0= ',' )
+            // InternalOCLstdlib.g:7825:3: ( (lv_prefix_0_0= ',' ) )
+            // InternalOCLstdlib.g:7826:4: (lv_prefix_0_0= ',' )
             {
-            // InternalOCLstdlib.g:7824:4: (lv_prefix_0_0= ',' )
-            // InternalOCLstdlib.g:7825:5: lv_prefix_0_0= ','
+            // InternalOCLstdlib.g:7826:4: (lv_prefix_0_0= ',' )
+            // InternalOCLstdlib.g:7827:5: lv_prefix_0_0= ','
             {
             lv_prefix_0_0=(Token)match(input,45,FollowSets000.FOLLOW_33); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -22734,18 +22764,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:7837:3: ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) )
-            // InternalOCLstdlib.g:7838:4: (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS )
+            // InternalOCLstdlib.g:7839:3: ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) )
+            // InternalOCLstdlib.g:7840:4: (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS )
             {
-            // InternalOCLstdlib.g:7838:4: (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS )
-            // InternalOCLstdlib.g:7839:5: lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS
+            // InternalOCLstdlib.g:7840:4: (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS )
+            // InternalOCLstdlib.g:7841:5: lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedNameExpressionNavigatingArgExpCSParserRuleCall_1_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_85);
+            pushFollow(FollowSets000.FOLLOW_84);
             lv_ownedNameExpression_1_0=ruleNavigatingArgExpCS();
 
             state._fsp--;
@@ -22769,36 +22799,36 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:7856:3: ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )?
-            int alt154=4;
-            alt154 = dfa154.predict(input);
-            switch (alt154) {
+            // InternalOCLstdlib.g:7858:3: ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )?
+            int alt155=4;
+            alt155 = dfa155.predict(input);
+            switch (alt155) {
                 case 1 :
-                    // InternalOCLstdlib.g:7857:4: ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? )
+                    // InternalOCLstdlib.g:7859:4: ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? )
                     {
-                    // InternalOCLstdlib.g:7857:4: ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? )
-                    // InternalOCLstdlib.g:7858:5: (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )?
+                    // InternalOCLstdlib.g:7859:4: ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? )
+                    // InternalOCLstdlib.g:7860:5: (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )?
                     {
-                    // InternalOCLstdlib.g:7858:5: (otherlv_2= 'with' | otherlv_3= '<-' )
-                    int alt146=2;
-                    int LA146_0 = input.LA(1);
+                    // InternalOCLstdlib.g:7860:5: (otherlv_2= 'with' | otherlv_3= '<-' )
+                    int alt147=2;
+                    int LA147_0 = input.LA(1);
 
-                    if ( (LA146_0==70) ) {
-                        alt146=1;
+                    if ( (LA147_0==70) ) {
+                        alt147=1;
                     }
-                    else if ( (LA146_0==101) ) {
-                        alt146=2;
+                    else if ( (LA147_0==101) ) {
+                        alt147=2;
                     }
                     else {
                         if (state.backtracking>0) {state.failed=true; return current;}
                         NoViableAltException nvae =
-                            new NoViableAltException("", 146, 0, input);
+                            new NoViableAltException("", 147, 0, input);
 
                         throw nvae;
                     }
-                    switch (alt146) {
+                    switch (alt147) {
                         case 1 :
-                            // InternalOCLstdlib.g:7859:6: otherlv_2= 'with'
+                            // InternalOCLstdlib.g:7861:6: otherlv_2= 'with'
                             {
                             otherlv_2=(Token)match(input,70,FollowSets000.FOLLOW_38); if (state.failed) return current;
                             if ( state.backtracking==0 ) {
@@ -22810,7 +22840,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                             }
                             break;
                         case 2 :
-                            // InternalOCLstdlib.g:7864:6: otherlv_3= '<-'
+                            // InternalOCLstdlib.g:7866:6: otherlv_3= '<-'
                             {
                             otherlv_3=(Token)match(input,101,FollowSets000.FOLLOW_38); if (state.failed) return current;
                             if ( state.backtracking==0 ) {
@@ -22824,18 +22854,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:7869:5: ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) )
-                    // InternalOCLstdlib.g:7870:6: (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS )
+                    // InternalOCLstdlib.g:7871:5: ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) )
+                    // InternalOCLstdlib.g:7872:6: (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS )
                     {
-                    // InternalOCLstdlib.g:7870:6: (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS )
-                    // InternalOCLstdlib.g:7871:7: lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS
+                    // InternalOCLstdlib.g:7872:6: (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS )
+                    // InternalOCLstdlib.g:7873:7: lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS
                     {
                     if ( state.backtracking==0 ) {
 
                       							newCompositeNode(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_2_0_1_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_86);
+                    pushFollow(FollowSets000.FOLLOW_85);
                     lv_ownedCoIterator_4_0=ruleCoIteratorVariableCS();
 
                     state._fsp--;
@@ -22859,16 +22889,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:7888:5: (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )?
-                    int alt147=2;
-                    int LA147_0 = input.LA(1);
+                    // InternalOCLstdlib.g:7890:5: (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )?
+                    int alt148=2;
+                    int LA148_0 = input.LA(1);
 
-                    if ( (LA147_0==50) ) {
-                        alt147=1;
+                    if ( (LA148_0==50) ) {
+                        alt148=1;
                     }
-                    switch (alt147) {
+                    switch (alt148) {
                         case 1 :
-                            // InternalOCLstdlib.g:7889:6: otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:7891:6: otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) )
                             {
                             otherlv_5=(Token)match(input,50,FollowSets000.FOLLOW_33); if (state.failed) return current;
                             if ( state.backtracking==0 ) {
@@ -22876,11 +22906,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                               						newLeafNode(otherlv_5, grammarAccess.getNavigatingCommaArgCSAccess().getEqualsSignKeyword_2_0_2_0());
 
                             }
-                            // InternalOCLstdlib.g:7893:6: ( (lv_ownedInitExpression_6_0= ruleExpCS ) )
-                            // InternalOCLstdlib.g:7894:7: (lv_ownedInitExpression_6_0= ruleExpCS )
+                            // InternalOCLstdlib.g:7895:6: ( (lv_ownedInitExpression_6_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:7896:7: (lv_ownedInitExpression_6_0= ruleExpCS )
                             {
-                            // InternalOCLstdlib.g:7894:7: (lv_ownedInitExpression_6_0= ruleExpCS )
-                            // InternalOCLstdlib.g:7895:8: lv_ownedInitExpression_6_0= ruleExpCS
+                            // InternalOCLstdlib.g:7896:7: (lv_ownedInitExpression_6_0= ruleExpCS )
+                            // InternalOCLstdlib.g:7897:8: lv_ownedInitExpression_6_0= ruleExpCS
                             {
                             if ( state.backtracking==0 ) {
 
@@ -22924,10 +22954,10 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:7915:4: (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? )
+                    // InternalOCLstdlib.g:7917:4: (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? )
                     {
-                    // InternalOCLstdlib.g:7915:4: (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? )
-                    // InternalOCLstdlib.g:7916:5: otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )?
+                    // InternalOCLstdlib.g:7917:4: (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? )
+                    // InternalOCLstdlib.g:7918:5: otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )?
                     {
                     otherlv_7=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -22935,18 +22965,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       					newLeafNode(otherlv_7, grammarAccess.getNavigatingCommaArgCSAccess().getColonKeyword_2_1_0());
 
                     }
-                    // InternalOCLstdlib.g:7920:5: ( (lv_ownedType_8_0= ruleTypeExpCS ) )
-                    // InternalOCLstdlib.g:7921:6: (lv_ownedType_8_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:7922:5: ( (lv_ownedType_8_0= ruleTypeExpCS ) )
+                    // InternalOCLstdlib.g:7923:6: (lv_ownedType_8_0= ruleTypeExpCS )
                     {
-                    // InternalOCLstdlib.g:7921:6: (lv_ownedType_8_0= ruleTypeExpCS )
-                    // InternalOCLstdlib.g:7922:7: lv_ownedType_8_0= ruleTypeExpCS
+                    // InternalOCLstdlib.g:7923:6: (lv_ownedType_8_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:7924:7: lv_ownedType_8_0= ruleTypeExpCS
                     {
                     if ( state.backtracking==0 ) {
 
                       							newCompositeNode(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_2_1_1_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_87);
+                    pushFollow(FollowSets000.FOLLOW_86);
                     lv_ownedType_8_0=ruleTypeExpCS();
 
                     state._fsp--;
@@ -22970,37 +23000,37 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:7939:5: ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )?
-                    int alt149=2;
-                    int LA149_0 = input.LA(1);
+                    // InternalOCLstdlib.g:7941:5: ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )?
+                    int alt150=2;
+                    int LA150_0 = input.LA(1);
 
-                    if ( (LA149_0==70||LA149_0==101) ) {
-                        alt149=1;
+                    if ( (LA150_0==70||LA150_0==101) ) {
+                        alt150=1;
                     }
-                    switch (alt149) {
+                    switch (alt150) {
                         case 1 :
-                            // InternalOCLstdlib.g:7940:6: (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) )
+                            // InternalOCLstdlib.g:7942:6: (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) )
                             {
-                            // InternalOCLstdlib.g:7940:6: (otherlv_9= 'with' | otherlv_10= '<-' )
-                            int alt148=2;
-                            int LA148_0 = input.LA(1);
+                            // InternalOCLstdlib.g:7942:6: (otherlv_9= 'with' | otherlv_10= '<-' )
+                            int alt149=2;
+                            int LA149_0 = input.LA(1);
 
-                            if ( (LA148_0==70) ) {
-                                alt148=1;
+                            if ( (LA149_0==70) ) {
+                                alt149=1;
                             }
-                            else if ( (LA148_0==101) ) {
-                                alt148=2;
+                            else if ( (LA149_0==101) ) {
+                                alt149=2;
                             }
                             else {
                                 if (state.backtracking>0) {state.failed=true; return current;}
                                 NoViableAltException nvae =
-                                    new NoViableAltException("", 148, 0, input);
+                                    new NoViableAltException("", 149, 0, input);
 
                                 throw nvae;
                             }
-                            switch (alt148) {
+                            switch (alt149) {
                                 case 1 :
-                                    // InternalOCLstdlib.g:7941:7: otherlv_9= 'with'
+                                    // InternalOCLstdlib.g:7943:7: otherlv_9= 'with'
                                     {
                                     otherlv_9=(Token)match(input,70,FollowSets000.FOLLOW_38); if (state.failed) return current;
                                     if ( state.backtracking==0 ) {
@@ -23012,7 +23042,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                                     }
                                     break;
                                 case 2 :
-                                    // InternalOCLstdlib.g:7946:7: otherlv_10= '<-'
+                                    // InternalOCLstdlib.g:7948:7: otherlv_10= '<-'
                                     {
                                     otherlv_10=(Token)match(input,101,FollowSets000.FOLLOW_38); if (state.failed) return current;
                                     if ( state.backtracking==0 ) {
@@ -23026,18 +23056,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                             }
 
-                            // InternalOCLstdlib.g:7951:6: ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) )
-                            // InternalOCLstdlib.g:7952:7: (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS )
+                            // InternalOCLstdlib.g:7953:6: ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) )
+                            // InternalOCLstdlib.g:7954:7: (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS )
                             {
-                            // InternalOCLstdlib.g:7952:7: (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS )
-                            // InternalOCLstdlib.g:7953:8: lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS
+                            // InternalOCLstdlib.g:7954:7: (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS )
+                            // InternalOCLstdlib.g:7955:8: lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS
                             {
                             if ( state.backtracking==0 ) {
 
                               								newCompositeNode(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_2_1_2_1_0());
 
                             }
-                            pushFollow(FollowSets000.FOLLOW_86);
+                            pushFollow(FollowSets000.FOLLOW_85);
                             lv_ownedCoIterator_11_0=ruleCoIteratorVariableCS();
 
                             state._fsp--;
@@ -23067,16 +23097,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:7971:5: (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )?
-                    int alt150=2;
-                    int LA150_0 = input.LA(1);
+                    // InternalOCLstdlib.g:7973:5: (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )?
+                    int alt151=2;
+                    int LA151_0 = input.LA(1);
 
-                    if ( (LA150_0==50) ) {
-                        alt150=1;
+                    if ( (LA151_0==50) ) {
+                        alt151=1;
                     }
-                    switch (alt150) {
+                    switch (alt151) {
                         case 1 :
-                            // InternalOCLstdlib.g:7972:6: otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:7974:6: otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) )
                             {
                             otherlv_12=(Token)match(input,50,FollowSets000.FOLLOW_33); if (state.failed) return current;
                             if ( state.backtracking==0 ) {
@@ -23084,11 +23114,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                               						newLeafNode(otherlv_12, grammarAccess.getNavigatingCommaArgCSAccess().getEqualsSignKeyword_2_1_3_0());
 
                             }
-                            // InternalOCLstdlib.g:7976:6: ( (lv_ownedInitExpression_13_0= ruleExpCS ) )
-                            // InternalOCLstdlib.g:7977:7: (lv_ownedInitExpression_13_0= ruleExpCS )
+                            // InternalOCLstdlib.g:7978:6: ( (lv_ownedInitExpression_13_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:7979:7: (lv_ownedInitExpression_13_0= ruleExpCS )
                             {
-                            // InternalOCLstdlib.g:7977:7: (lv_ownedInitExpression_13_0= ruleExpCS )
-                            // InternalOCLstdlib.g:7978:8: lv_ownedInitExpression_13_0= ruleExpCS
+                            // InternalOCLstdlib.g:7979:7: (lv_ownedInitExpression_13_0= ruleExpCS )
+                            // InternalOCLstdlib.g:7980:8: lv_ownedInitExpression_13_0= ruleExpCS
                             {
                             if ( state.backtracking==0 ) {
 
@@ -23132,21 +23162,21 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 3 :
-                    // InternalOCLstdlib.g:7998:4: ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) )
+                    // InternalOCLstdlib.g:8000:4: ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) )
                     {
-                    // InternalOCLstdlib.g:7998:4: ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) )
-                    // InternalOCLstdlib.g:7999:5: (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) )
+                    // InternalOCLstdlib.g:8000:4: ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) )
+                    // InternalOCLstdlib.g:8001:5: (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) )
                     {
-                    // InternalOCLstdlib.g:7999:5: (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )?
-                    int alt151=2;
-                    int LA151_0 = input.LA(1);
+                    // InternalOCLstdlib.g:8001:5: (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )?
+                    int alt152=2;
+                    int LA152_0 = input.LA(1);
 
-                    if ( (LA151_0==43) ) {
-                        alt151=1;
+                    if ( (LA152_0==43) ) {
+                        alt152=1;
                     }
-                    switch (alt151) {
+                    switch (alt152) {
                         case 1 :
-                            // InternalOCLstdlib.g:8000:6: otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) )
+                            // InternalOCLstdlib.g:8002:6: otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) )
                             {
                             otherlv_14=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return current;
                             if ( state.backtracking==0 ) {
@@ -23154,18 +23184,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                               						newLeafNode(otherlv_14, grammarAccess.getNavigatingCommaArgCSAccess().getColonKeyword_2_2_0_0());
 
                             }
-                            // InternalOCLstdlib.g:8004:6: ( (lv_ownedType_15_0= ruleTypeExpCS ) )
-                            // InternalOCLstdlib.g:8005:7: (lv_ownedType_15_0= ruleTypeExpCS )
+                            // InternalOCLstdlib.g:8006:6: ( (lv_ownedType_15_0= ruleTypeExpCS ) )
+                            // InternalOCLstdlib.g:8007:7: (lv_ownedType_15_0= ruleTypeExpCS )
                             {
-                            // InternalOCLstdlib.g:8005:7: (lv_ownedType_15_0= ruleTypeExpCS )
-                            // InternalOCLstdlib.g:8006:8: lv_ownedType_15_0= ruleTypeExpCS
+                            // InternalOCLstdlib.g:8007:7: (lv_ownedType_15_0= ruleTypeExpCS )
+                            // InternalOCLstdlib.g:8008:8: lv_ownedType_15_0= ruleTypeExpCS
                             {
                             if ( state.backtracking==0 ) {
 
                               								newCompositeNode(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_2_2_0_1_0());
 
                             }
-                            pushFollow(FollowSets000.FOLLOW_88);
+                            pushFollow(FollowSets000.FOLLOW_87);
                             lv_ownedType_15_0=ruleTypeExpCS();
 
                             state._fsp--;
@@ -23195,37 +23225,37 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:8024:5: ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )?
-                    int alt153=2;
-                    int LA153_0 = input.LA(1);
+                    // InternalOCLstdlib.g:8026:5: ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )?
+                    int alt154=2;
+                    int LA154_0 = input.LA(1);
 
-                    if ( (LA153_0==70||LA153_0==101) ) {
-                        alt153=1;
+                    if ( (LA154_0==70||LA154_0==101) ) {
+                        alt154=1;
                     }
-                    switch (alt153) {
+                    switch (alt154) {
                         case 1 :
-                            // InternalOCLstdlib.g:8025:6: (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) )
+                            // InternalOCLstdlib.g:8027:6: (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) )
                             {
-                            // InternalOCLstdlib.g:8025:6: (otherlv_16= 'with' | otherlv_17= '<-' )
-                            int alt152=2;
-                            int LA152_0 = input.LA(1);
+                            // InternalOCLstdlib.g:8027:6: (otherlv_16= 'with' | otherlv_17= '<-' )
+                            int alt153=2;
+                            int LA153_0 = input.LA(1);
 
-                            if ( (LA152_0==70) ) {
-                                alt152=1;
+                            if ( (LA153_0==70) ) {
+                                alt153=1;
                             }
-                            else if ( (LA152_0==101) ) {
-                                alt152=2;
+                            else if ( (LA153_0==101) ) {
+                                alt153=2;
                             }
                             else {
                                 if (state.backtracking>0) {state.failed=true; return current;}
                                 NoViableAltException nvae =
-                                    new NoViableAltException("", 152, 0, input);
+                                    new NoViableAltException("", 153, 0, input);
 
                                 throw nvae;
                             }
-                            switch (alt152) {
+                            switch (alt153) {
                                 case 1 :
-                                    // InternalOCLstdlib.g:8026:7: otherlv_16= 'with'
+                                    // InternalOCLstdlib.g:8028:7: otherlv_16= 'with'
                                     {
                                     otherlv_16=(Token)match(input,70,FollowSets000.FOLLOW_38); if (state.failed) return current;
                                     if ( state.backtracking==0 ) {
@@ -23237,7 +23267,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                                     }
                                     break;
                                 case 2 :
-                                    // InternalOCLstdlib.g:8031:7: otherlv_17= '<-'
+                                    // InternalOCLstdlib.g:8033:7: otherlv_17= '<-'
                                     {
                                     otherlv_17=(Token)match(input,101,FollowSets000.FOLLOW_38); if (state.failed) return current;
                                     if ( state.backtracking==0 ) {
@@ -23251,18 +23281,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                             }
 
-                            // InternalOCLstdlib.g:8036:6: ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) )
-                            // InternalOCLstdlib.g:8037:7: (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS )
+                            // InternalOCLstdlib.g:8038:6: ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) )
+                            // InternalOCLstdlib.g:8039:7: (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS )
                             {
-                            // InternalOCLstdlib.g:8037:7: (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS )
-                            // InternalOCLstdlib.g:8038:8: lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS
+                            // InternalOCLstdlib.g:8039:7: (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS )
+                            // InternalOCLstdlib.g:8040:8: lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS
                             {
                             if ( state.backtracking==0 ) {
 
                               								newCompositeNode(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_2_2_1_1_0());
 
                             }
-                            pushFollow(FollowSets000.FOLLOW_89);
+                            pushFollow(FollowSets000.FOLLOW_88);
                             lv_ownedCoIterator_18_0=ruleCoIteratorVariableCS();
 
                             state._fsp--;
@@ -23298,11 +23328,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       					newLeafNode(otherlv_19, grammarAccess.getNavigatingCommaArgCSAccess().getInKeyword_2_2_2());
 
                     }
-                    // InternalOCLstdlib.g:8060:5: ( (lv_ownedInitExpression_20_0= ruleExpCS ) )
-                    // InternalOCLstdlib.g:8061:6: (lv_ownedInitExpression_20_0= ruleExpCS )
+                    // InternalOCLstdlib.g:8062:5: ( (lv_ownedInitExpression_20_0= ruleExpCS ) )
+                    // InternalOCLstdlib.g:8063:6: (lv_ownedInitExpression_20_0= ruleExpCS )
                     {
-                    // InternalOCLstdlib.g:8061:6: (lv_ownedInitExpression_20_0= ruleExpCS )
-                    // InternalOCLstdlib.g:8062:7: lv_ownedInitExpression_20_0= ruleExpCS
+                    // InternalOCLstdlib.g:8063:6: (lv_ownedInitExpression_20_0= ruleExpCS )
+                    // InternalOCLstdlib.g:8064:7: lv_ownedInitExpression_20_0= ruleExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -23367,7 +23397,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleNavigatingSemiArgCS"
-    // InternalOCLstdlib.g:8085:1: entryRuleNavigatingSemiArgCS returns [EObject current=null] : iv_ruleNavigatingSemiArgCS= ruleNavigatingSemiArgCS EOF ;
+    // InternalOCLstdlib.g:8087:1: entryRuleNavigatingSemiArgCS returns [EObject current=null] : iv_ruleNavigatingSemiArgCS= ruleNavigatingSemiArgCS EOF ;
     public final EObject entryRuleNavigatingSemiArgCS() throws RecognitionException {
         EObject current = null;
 
@@ -23375,8 +23405,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8085:60: (iv_ruleNavigatingSemiArgCS= ruleNavigatingSemiArgCS EOF )
-            // InternalOCLstdlib.g:8086:2: iv_ruleNavigatingSemiArgCS= ruleNavigatingSemiArgCS EOF
+            // InternalOCLstdlib.g:8087:60: (iv_ruleNavigatingSemiArgCS= ruleNavigatingSemiArgCS EOF )
+            // InternalOCLstdlib.g:8088:2: iv_ruleNavigatingSemiArgCS= ruleNavigatingSemiArgCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getNavigatingSemiArgCSRule());
@@ -23407,7 +23437,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleNavigatingSemiArgCS"
-    // InternalOCLstdlib.g:8092:1: ruleNavigatingSemiArgCS returns [EObject current=null] : ( ( (lv_prefix_0_0= ';' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? ) ;
+    // InternalOCLstdlib.g:8094:1: ruleNavigatingSemiArgCS returns [EObject current=null] : ( ( (lv_prefix_0_0= ';' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? ) ;
     public final EObject ruleNavigatingSemiArgCS() throws RecognitionException {
         EObject current = null;
 
@@ -23425,17 +23455,17 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8098:2: ( ( ( (lv_prefix_0_0= ';' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? ) )
-            // InternalOCLstdlib.g:8099:2: ( ( (lv_prefix_0_0= ';' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? )
+            // InternalOCLstdlib.g:8100:2: ( ( ( (lv_prefix_0_0= ';' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? ) )
+            // InternalOCLstdlib.g:8101:2: ( ( (lv_prefix_0_0= ';' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? )
             {
-            // InternalOCLstdlib.g:8099:2: ( ( (lv_prefix_0_0= ';' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? )
-            // InternalOCLstdlib.g:8100:3: ( (lv_prefix_0_0= ';' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )?
+            // InternalOCLstdlib.g:8101:2: ( ( (lv_prefix_0_0= ';' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )? )
+            // InternalOCLstdlib.g:8102:3: ( (lv_prefix_0_0= ';' ) ) ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) ) (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )?
             {
-            // InternalOCLstdlib.g:8100:3: ( (lv_prefix_0_0= ';' ) )
-            // InternalOCLstdlib.g:8101:4: (lv_prefix_0_0= ';' )
+            // InternalOCLstdlib.g:8102:3: ( (lv_prefix_0_0= ';' ) )
+            // InternalOCLstdlib.g:8103:4: (lv_prefix_0_0= ';' )
             {
-            // InternalOCLstdlib.g:8101:4: (lv_prefix_0_0= ';' )
-            // InternalOCLstdlib.g:8102:5: lv_prefix_0_0= ';'
+            // InternalOCLstdlib.g:8103:4: (lv_prefix_0_0= ';' )
+            // InternalOCLstdlib.g:8104:5: lv_prefix_0_0= ';'
             {
             lv_prefix_0_0=(Token)match(input,16,FollowSets000.FOLLOW_33); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -23457,18 +23487,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:8114:3: ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) )
-            // InternalOCLstdlib.g:8115:4: (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS )
+            // InternalOCLstdlib.g:8116:3: ( (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS ) )
+            // InternalOCLstdlib.g:8117:4: (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS )
             {
-            // InternalOCLstdlib.g:8115:4: (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS )
-            // InternalOCLstdlib.g:8116:5: lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS
+            // InternalOCLstdlib.g:8117:4: (lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS )
+            // InternalOCLstdlib.g:8118:5: lv_ownedNameExpression_1_0= ruleNavigatingArgExpCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getNavigatingSemiArgCSAccess().getOwnedNameExpressionNavigatingArgExpCSParserRuleCall_1_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_90);
+            pushFollow(FollowSets000.FOLLOW_89);
             lv_ownedNameExpression_1_0=ruleNavigatingArgExpCS();
 
             state._fsp--;
@@ -23492,16 +23522,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:8133:3: (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )?
-            int alt156=2;
-            int LA156_0 = input.LA(1);
+            // InternalOCLstdlib.g:8135:3: (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )?
+            int alt157=2;
+            int LA157_0 = input.LA(1);
 
-            if ( (LA156_0==43) ) {
-                alt156=1;
+            if ( (LA157_0==43) ) {
+                alt157=1;
             }
-            switch (alt156) {
+            switch (alt157) {
                 case 1 :
-                    // InternalOCLstdlib.g:8134:4: otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
+                    // InternalOCLstdlib.g:8136:4: otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
                     {
                     otherlv_2=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -23509,18 +23539,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				newLeafNode(otherlv_2, grammarAccess.getNavigatingSemiArgCSAccess().getColonKeyword_2_0());
 
                     }
-                    // InternalOCLstdlib.g:8138:4: ( (lv_ownedType_3_0= ruleTypeExpCS ) )
-                    // InternalOCLstdlib.g:8139:5: (lv_ownedType_3_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:8140:4: ( (lv_ownedType_3_0= ruleTypeExpCS ) )
+                    // InternalOCLstdlib.g:8141:5: (lv_ownedType_3_0= ruleTypeExpCS )
                     {
-                    // InternalOCLstdlib.g:8139:5: (lv_ownedType_3_0= ruleTypeExpCS )
-                    // InternalOCLstdlib.g:8140:6: lv_ownedType_3_0= ruleTypeExpCS
+                    // InternalOCLstdlib.g:8141:5: (lv_ownedType_3_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:8142:6: lv_ownedType_3_0= ruleTypeExpCS
                     {
                     if ( state.backtracking==0 ) {
 
                       						newCompositeNode(grammarAccess.getNavigatingSemiArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_2_1_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_86);
+                    pushFollow(FollowSets000.FOLLOW_85);
                     lv_ownedType_3_0=ruleTypeExpCS();
 
                     state._fsp--;
@@ -23544,16 +23574,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:8157:4: (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
-                    int alt155=2;
-                    int LA155_0 = input.LA(1);
+                    // InternalOCLstdlib.g:8159:4: (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
+                    int alt156=2;
+                    int LA156_0 = input.LA(1);
 
-                    if ( (LA155_0==50) ) {
-                        alt155=1;
+                    if ( (LA156_0==50) ) {
+                        alt156=1;
                     }
-                    switch (alt155) {
+                    switch (alt156) {
                         case 1 :
-                            // InternalOCLstdlib.g:8158:5: otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:8160:5: otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
                             {
                             otherlv_4=(Token)match(input,50,FollowSets000.FOLLOW_33); if (state.failed) return current;
                             if ( state.backtracking==0 ) {
@@ -23561,11 +23591,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                               					newLeafNode(otherlv_4, grammarAccess.getNavigatingSemiArgCSAccess().getEqualsSignKeyword_2_2_0());
 
                             }
-                            // InternalOCLstdlib.g:8162:5: ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
-                            // InternalOCLstdlib.g:8163:6: (lv_ownedInitExpression_5_0= ruleExpCS )
+                            // InternalOCLstdlib.g:8164:5: ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
+                            // InternalOCLstdlib.g:8165:6: (lv_ownedInitExpression_5_0= ruleExpCS )
                             {
-                            // InternalOCLstdlib.g:8163:6: (lv_ownedInitExpression_5_0= ruleExpCS )
-                            // InternalOCLstdlib.g:8164:7: lv_ownedInitExpression_5_0= ruleExpCS
+                            // InternalOCLstdlib.g:8165:6: (lv_ownedInitExpression_5_0= ruleExpCS )
+                            // InternalOCLstdlib.g:8166:7: lv_ownedInitExpression_5_0= ruleExpCS
                             {
                             if ( state.backtracking==0 ) {
 
@@ -23633,7 +23663,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleNavigatingArgExpCS"
-    // InternalOCLstdlib.g:8187:1: entryRuleNavigatingArgExpCS returns [EObject current=null] : iv_ruleNavigatingArgExpCS= ruleNavigatingArgExpCS EOF ;
+    // InternalOCLstdlib.g:8189:1: entryRuleNavigatingArgExpCS returns [EObject current=null] : iv_ruleNavigatingArgExpCS= ruleNavigatingArgExpCS EOF ;
     public final EObject entryRuleNavigatingArgExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -23641,8 +23671,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8187:59: (iv_ruleNavigatingArgExpCS= ruleNavigatingArgExpCS EOF )
-            // InternalOCLstdlib.g:8188:2: iv_ruleNavigatingArgExpCS= ruleNavigatingArgExpCS EOF
+            // InternalOCLstdlib.g:8189:59: (iv_ruleNavigatingArgExpCS= ruleNavigatingArgExpCS EOF )
+            // InternalOCLstdlib.g:8190:2: iv_ruleNavigatingArgExpCS= ruleNavigatingArgExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getNavigatingArgExpCSRule());
@@ -23673,7 +23703,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleNavigatingArgExpCS"
-    // InternalOCLstdlib.g:8194:1: ruleNavigatingArgExpCS returns [EObject current=null] : this_ExpCS_0= ruleExpCS ;
+    // InternalOCLstdlib.g:8196:1: ruleNavigatingArgExpCS returns [EObject current=null] : this_ExpCS_0= ruleExpCS ;
     public final EObject ruleNavigatingArgExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -23684,8 +23714,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8200:2: (this_ExpCS_0= ruleExpCS )
-            // InternalOCLstdlib.g:8201:2: this_ExpCS_0= ruleExpCS
+            // InternalOCLstdlib.g:8202:2: (this_ExpCS_0= ruleExpCS )
+            // InternalOCLstdlib.g:8203:2: this_ExpCS_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
@@ -23730,7 +23760,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleCoIteratorVariableCS"
-    // InternalOCLstdlib.g:8215:1: entryRuleCoIteratorVariableCS returns [EObject current=null] : iv_ruleCoIteratorVariableCS= ruleCoIteratorVariableCS EOF ;
+    // InternalOCLstdlib.g:8217:1: entryRuleCoIteratorVariableCS returns [EObject current=null] : iv_ruleCoIteratorVariableCS= ruleCoIteratorVariableCS EOF ;
     public final EObject entryRuleCoIteratorVariableCS() throws RecognitionException {
         EObject current = null;
 
@@ -23738,8 +23768,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8215:61: (iv_ruleCoIteratorVariableCS= ruleCoIteratorVariableCS EOF )
-            // InternalOCLstdlib.g:8216:2: iv_ruleCoIteratorVariableCS= ruleCoIteratorVariableCS EOF
+            // InternalOCLstdlib.g:8217:61: (iv_ruleCoIteratorVariableCS= ruleCoIteratorVariableCS EOF )
+            // InternalOCLstdlib.g:8218:2: iv_ruleCoIteratorVariableCS= ruleCoIteratorVariableCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getCoIteratorVariableCSRule());
@@ -23770,7 +23800,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleCoIteratorVariableCS"
-    // InternalOCLstdlib.g:8222:1: ruleCoIteratorVariableCS returns [EObject current=null] : ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? ) ;
+    // InternalOCLstdlib.g:8224:1: ruleCoIteratorVariableCS returns [EObject current=null] : ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? ) ;
     public final EObject ruleCoIteratorVariableCS() throws RecognitionException {
         EObject current = null;
 
@@ -23784,24 +23814,24 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8228:2: ( ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? ) )
-            // InternalOCLstdlib.g:8229:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? )
+            // InternalOCLstdlib.g:8230:2: ( ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? ) )
+            // InternalOCLstdlib.g:8231:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? )
             {
-            // InternalOCLstdlib.g:8229:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? )
-            // InternalOCLstdlib.g:8230:3: ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )?
+            // InternalOCLstdlib.g:8231:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )? )
+            // InternalOCLstdlib.g:8232:3: ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )?
             {
-            // InternalOCLstdlib.g:8230:3: ( (lv_name_0_0= ruleUnrestrictedName ) )
-            // InternalOCLstdlib.g:8231:4: (lv_name_0_0= ruleUnrestrictedName )
+            // InternalOCLstdlib.g:8232:3: ( (lv_name_0_0= ruleUnrestrictedName ) )
+            // InternalOCLstdlib.g:8233:4: (lv_name_0_0= ruleUnrestrictedName )
             {
-            // InternalOCLstdlib.g:8231:4: (lv_name_0_0= ruleUnrestrictedName )
-            // InternalOCLstdlib.g:8232:5: lv_name_0_0= ruleUnrestrictedName
+            // InternalOCLstdlib.g:8233:4: (lv_name_0_0= ruleUnrestrictedName )
+            // InternalOCLstdlib.g:8234:5: lv_name_0_0= ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getCoIteratorVariableCSAccess().getNameUnrestrictedNameParserRuleCall_0_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_90);
+            pushFollow(FollowSets000.FOLLOW_89);
             lv_name_0_0=ruleUnrestrictedName();
 
             state._fsp--;
@@ -23825,16 +23855,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:8249:3: (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )?
-            int alt157=2;
-            int LA157_0 = input.LA(1);
+            // InternalOCLstdlib.g:8251:3: (otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) ) )?
+            int alt158=2;
+            int LA158_0 = input.LA(1);
 
-            if ( (LA157_0==43) ) {
-                alt157=1;
+            if ( (LA158_0==43) ) {
+                alt158=1;
             }
-            switch (alt157) {
+            switch (alt158) {
                 case 1 :
-                    // InternalOCLstdlib.g:8250:4: otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) )
+                    // InternalOCLstdlib.g:8252:4: otherlv_1= ':' ( (lv_ownedType_2_0= ruleTypeExpCS ) )
                     {
                     otherlv_1=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -23842,11 +23872,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				newLeafNode(otherlv_1, grammarAccess.getCoIteratorVariableCSAccess().getColonKeyword_1_0());
 
                     }
-                    // InternalOCLstdlib.g:8254:4: ( (lv_ownedType_2_0= ruleTypeExpCS ) )
-                    // InternalOCLstdlib.g:8255:5: (lv_ownedType_2_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:8256:4: ( (lv_ownedType_2_0= ruleTypeExpCS ) )
+                    // InternalOCLstdlib.g:8257:5: (lv_ownedType_2_0= ruleTypeExpCS )
                     {
-                    // InternalOCLstdlib.g:8255:5: (lv_ownedType_2_0= ruleTypeExpCS )
-                    // InternalOCLstdlib.g:8256:6: lv_ownedType_2_0= ruleTypeExpCS
+                    // InternalOCLstdlib.g:8257:5: (lv_ownedType_2_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:8258:6: lv_ownedType_2_0= ruleTypeExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -23908,7 +23938,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleIfExpCS"
-    // InternalOCLstdlib.g:8278:1: entryRuleIfExpCS returns [EObject current=null] : iv_ruleIfExpCS= ruleIfExpCS EOF ;
+    // InternalOCLstdlib.g:8280:1: entryRuleIfExpCS returns [EObject current=null] : iv_ruleIfExpCS= ruleIfExpCS EOF ;
     public final EObject entryRuleIfExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -23916,8 +23946,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8278:48: (iv_ruleIfExpCS= ruleIfExpCS EOF )
-            // InternalOCLstdlib.g:8279:2: iv_ruleIfExpCS= ruleIfExpCS EOF
+            // InternalOCLstdlib.g:8280:48: (iv_ruleIfExpCS= ruleIfExpCS EOF )
+            // InternalOCLstdlib.g:8281:2: iv_ruleIfExpCS= ruleIfExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getIfExpCSRule());
@@ -23948,7 +23978,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleIfExpCS"
-    // InternalOCLstdlib.g:8285:1: ruleIfExpCS returns [EObject current=null] : (otherlv_0= 'if' ( ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ( (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS ) )* otherlv_5= 'else' ( (lv_ownedElseExpression_6_0= ruleExpCS ) ) otherlv_7= 'endif' ) ;
+    // InternalOCLstdlib.g:8287:1: ruleIfExpCS returns [EObject current=null] : (otherlv_0= 'if' ( ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ( (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS ) )* otherlv_5= 'else' ( (lv_ownedElseExpression_6_0= ruleExpCS ) ) otherlv_7= 'endif' ) ;
     public final EObject ruleIfExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -23971,37 +24001,37 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8291:2: ( (otherlv_0= 'if' ( ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ( (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS ) )* otherlv_5= 'else' ( (lv_ownedElseExpression_6_0= ruleExpCS ) ) otherlv_7= 'endif' ) )
-            // InternalOCLstdlib.g:8292:2: (otherlv_0= 'if' ( ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ( (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS ) )* otherlv_5= 'else' ( (lv_ownedElseExpression_6_0= ruleExpCS ) ) otherlv_7= 'endif' )
+            // InternalOCLstdlib.g:8293:2: ( (otherlv_0= 'if' ( ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ( (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS ) )* otherlv_5= 'else' ( (lv_ownedElseExpression_6_0= ruleExpCS ) ) otherlv_7= 'endif' ) )
+            // InternalOCLstdlib.g:8294:2: (otherlv_0= 'if' ( ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ( (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS ) )* otherlv_5= 'else' ( (lv_ownedElseExpression_6_0= ruleExpCS ) ) otherlv_7= 'endif' )
             {
-            // InternalOCLstdlib.g:8292:2: (otherlv_0= 'if' ( ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ( (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS ) )* otherlv_5= 'else' ( (lv_ownedElseExpression_6_0= ruleExpCS ) ) otherlv_7= 'endif' )
-            // InternalOCLstdlib.g:8293:3: otherlv_0= 'if' ( ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ( (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS ) )* otherlv_5= 'else' ( (lv_ownedElseExpression_6_0= ruleExpCS ) ) otherlv_7= 'endif'
+            // InternalOCLstdlib.g:8294:2: (otherlv_0= 'if' ( ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ( (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS ) )* otherlv_5= 'else' ( (lv_ownedElseExpression_6_0= ruleExpCS ) ) otherlv_7= 'endif' )
+            // InternalOCLstdlib.g:8295:3: otherlv_0= 'if' ( ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ( (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS ) )* otherlv_5= 'else' ( (lv_ownedElseExpression_6_0= ruleExpCS ) ) otherlv_7= 'endif'
             {
-            otherlv_0=(Token)match(input,60,FollowSets000.FOLLOW_69); if (state.failed) return current;
+            otherlv_0=(Token)match(input,60,FollowSets000.FOLLOW_68); if (state.failed) return current;
             if ( state.backtracking==0 ) {
 
               			newLeafNode(otherlv_0, grammarAccess.getIfExpCSAccess().getIfKeyword_0());
 
             }
-            // InternalOCLstdlib.g:8297:3: ( ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) ) )
-            // InternalOCLstdlib.g:8298:4: ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) )
+            // InternalOCLstdlib.g:8299:3: ( ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) ) )
+            // InternalOCLstdlib.g:8300:4: ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) )
             {
-            // InternalOCLstdlib.g:8298:4: ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) )
-            // InternalOCLstdlib.g:8299:5: (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS )
+            // InternalOCLstdlib.g:8300:4: ( (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS ) )
+            // InternalOCLstdlib.g:8301:5: (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS )
             {
-            // InternalOCLstdlib.g:8299:5: (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS )
-            int alt158=2;
-            alt158 = dfa158.predict(input);
-            switch (alt158) {
+            // InternalOCLstdlib.g:8301:5: (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS )
+            int alt159=2;
+            alt159 = dfa159.predict(input);
+            switch (alt159) {
                 case 1 :
-                    // InternalOCLstdlib.g:8300:6: lv_ownedCondition_1_1= ruleExpCS
+                    // InternalOCLstdlib.g:8302:6: lv_ownedCondition_1_1= ruleExpCS
                     {
                     if ( state.backtracking==0 ) {
 
                       						newCompositeNode(grammarAccess.getIfExpCSAccess().getOwnedConditionExpCSParserRuleCall_1_0_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_91);
+                    pushFollow(FollowSets000.FOLLOW_90);
                     lv_ownedCondition_1_1=ruleExpCS();
 
                     state._fsp--;
@@ -24023,14 +24053,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:8316:6: lv_ownedCondition_1_2= rulePatternExpCS
+                    // InternalOCLstdlib.g:8318:6: lv_ownedCondition_1_2= rulePatternExpCS
                     {
                     if ( state.backtracking==0 ) {
 
                       						newCompositeNode(grammarAccess.getIfExpCSAccess().getOwnedConditionPatternExpCSParserRuleCall_1_0_1());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_91);
+                    pushFollow(FollowSets000.FOLLOW_90);
                     lv_ownedCondition_1_2=rulePatternExpCS();
 
                     state._fsp--;
@@ -24066,18 +24096,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_2, grammarAccess.getIfExpCSAccess().getThenKeyword_2());
 
             }
-            // InternalOCLstdlib.g:8338:3: ( (lv_ownedThenExpression_3_0= ruleExpCS ) )
-            // InternalOCLstdlib.g:8339:4: (lv_ownedThenExpression_3_0= ruleExpCS )
+            // InternalOCLstdlib.g:8340:3: ( (lv_ownedThenExpression_3_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:8341:4: (lv_ownedThenExpression_3_0= ruleExpCS )
             {
-            // InternalOCLstdlib.g:8339:4: (lv_ownedThenExpression_3_0= ruleExpCS )
-            // InternalOCLstdlib.g:8340:5: lv_ownedThenExpression_3_0= ruleExpCS
+            // InternalOCLstdlib.g:8341:4: (lv_ownedThenExpression_3_0= ruleExpCS )
+            // InternalOCLstdlib.g:8342:5: lv_ownedThenExpression_3_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getIfExpCSAccess().getOwnedThenExpressionExpCSParserRuleCall_3_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_92);
+            pushFollow(FollowSets000.FOLLOW_91);
             lv_ownedThenExpression_3_0=ruleExpCS();
 
             state._fsp--;
@@ -24101,30 +24131,30 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:8357:3: ( (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS ) )*
-            loop159:
+            // InternalOCLstdlib.g:8359:3: ( (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS ) )*
+            loop160:
             do {
-                int alt159=2;
-                int LA159_0 = input.LA(1);
+                int alt160=2;
+                int LA160_0 = input.LA(1);
 
-                if ( (LA159_0==109) ) {
-                    alt159=1;
+                if ( (LA160_0==109) ) {
+                    alt160=1;
                 }
 
 
-                switch (alt159) {
+                switch (alt160) {
             	case 1 :
-            	    // InternalOCLstdlib.g:8358:4: (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS )
+            	    // InternalOCLstdlib.g:8360:4: (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS )
             	    {
-            	    // InternalOCLstdlib.g:8358:4: (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS )
-            	    // InternalOCLstdlib.g:8359:5: lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS
+            	    // InternalOCLstdlib.g:8360:4: (lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS )
+            	    // InternalOCLstdlib.g:8361:5: lv_ownedIfThenExpressions_4_0= ruleElseIfThenExpCS
             	    {
             	    if ( state.backtracking==0 ) {
 
             	      					newCompositeNode(grammarAccess.getIfExpCSAccess().getOwnedIfThenExpressionsElseIfThenExpCSParserRuleCall_4_0());
 
             	    }
-            	    pushFollow(FollowSets000.FOLLOW_92);
+            	    pushFollow(FollowSets000.FOLLOW_91);
             	    lv_ownedIfThenExpressions_4_0=ruleElseIfThenExpCS();
 
             	    state._fsp--;
@@ -24150,7 +24180,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	    break;
 
             	default :
-            	    break loop159;
+            	    break loop160;
                 }
             } while (true);
 
@@ -24160,18 +24190,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_5, grammarAccess.getIfExpCSAccess().getElseKeyword_5());
 
             }
-            // InternalOCLstdlib.g:8380:3: ( (lv_ownedElseExpression_6_0= ruleExpCS ) )
-            // InternalOCLstdlib.g:8381:4: (lv_ownedElseExpression_6_0= ruleExpCS )
+            // InternalOCLstdlib.g:8382:3: ( (lv_ownedElseExpression_6_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:8383:4: (lv_ownedElseExpression_6_0= ruleExpCS )
             {
-            // InternalOCLstdlib.g:8381:4: (lv_ownedElseExpression_6_0= ruleExpCS )
-            // InternalOCLstdlib.g:8382:5: lv_ownedElseExpression_6_0= ruleExpCS
+            // InternalOCLstdlib.g:8383:4: (lv_ownedElseExpression_6_0= ruleExpCS )
+            // InternalOCLstdlib.g:8384:5: lv_ownedElseExpression_6_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getIfExpCSAccess().getOwnedElseExpressionExpCSParserRuleCall_6_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_93);
+            pushFollow(FollowSets000.FOLLOW_92);
             lv_ownedElseExpression_6_0=ruleExpCS();
 
             state._fsp--;
@@ -24226,7 +24256,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleElseIfThenExpCS"
-    // InternalOCLstdlib.g:8407:1: entryRuleElseIfThenExpCS returns [EObject current=null] : iv_ruleElseIfThenExpCS= ruleElseIfThenExpCS EOF ;
+    // InternalOCLstdlib.g:8409:1: entryRuleElseIfThenExpCS returns [EObject current=null] : iv_ruleElseIfThenExpCS= ruleElseIfThenExpCS EOF ;
     public final EObject entryRuleElseIfThenExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -24234,8 +24264,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8407:56: (iv_ruleElseIfThenExpCS= ruleElseIfThenExpCS EOF )
-            // InternalOCLstdlib.g:8408:2: iv_ruleElseIfThenExpCS= ruleElseIfThenExpCS EOF
+            // InternalOCLstdlib.g:8409:56: (iv_ruleElseIfThenExpCS= ruleElseIfThenExpCS EOF )
+            // InternalOCLstdlib.g:8410:2: iv_ruleElseIfThenExpCS= ruleElseIfThenExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getElseIfThenExpCSRule());
@@ -24266,7 +24296,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleElseIfThenExpCS"
-    // InternalOCLstdlib.g:8414:1: ruleElseIfThenExpCS returns [EObject current=null] : (otherlv_0= 'elseif' ( (lv_ownedCondition_1_0= ruleExpCS ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ) ;
+    // InternalOCLstdlib.g:8416:1: ruleElseIfThenExpCS returns [EObject current=null] : (otherlv_0= 'elseif' ( (lv_ownedCondition_1_0= ruleExpCS ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ) ;
     public final EObject ruleElseIfThenExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -24281,11 +24311,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8420:2: ( (otherlv_0= 'elseif' ( (lv_ownedCondition_1_0= ruleExpCS ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ) )
-            // InternalOCLstdlib.g:8421:2: (otherlv_0= 'elseif' ( (lv_ownedCondition_1_0= ruleExpCS ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) )
+            // InternalOCLstdlib.g:8422:2: ( (otherlv_0= 'elseif' ( (lv_ownedCondition_1_0= ruleExpCS ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) ) )
+            // InternalOCLstdlib.g:8423:2: (otherlv_0= 'elseif' ( (lv_ownedCondition_1_0= ruleExpCS ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) )
             {
-            // InternalOCLstdlib.g:8421:2: (otherlv_0= 'elseif' ( (lv_ownedCondition_1_0= ruleExpCS ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) )
-            // InternalOCLstdlib.g:8422:3: otherlv_0= 'elseif' ( (lv_ownedCondition_1_0= ruleExpCS ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:8423:2: (otherlv_0= 'elseif' ( (lv_ownedCondition_1_0= ruleExpCS ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) ) )
+            // InternalOCLstdlib.g:8424:3: otherlv_0= 'elseif' ( (lv_ownedCondition_1_0= ruleExpCS ) ) otherlv_2= 'then' ( (lv_ownedThenExpression_3_0= ruleExpCS ) )
             {
             otherlv_0=(Token)match(input,109,FollowSets000.FOLLOW_33); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -24293,18 +24323,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_0, grammarAccess.getElseIfThenExpCSAccess().getElseifKeyword_0());
 
             }
-            // InternalOCLstdlib.g:8426:3: ( (lv_ownedCondition_1_0= ruleExpCS ) )
-            // InternalOCLstdlib.g:8427:4: (lv_ownedCondition_1_0= ruleExpCS )
+            // InternalOCLstdlib.g:8428:3: ( (lv_ownedCondition_1_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:8429:4: (lv_ownedCondition_1_0= ruleExpCS )
             {
-            // InternalOCLstdlib.g:8427:4: (lv_ownedCondition_1_0= ruleExpCS )
-            // InternalOCLstdlib.g:8428:5: lv_ownedCondition_1_0= ruleExpCS
+            // InternalOCLstdlib.g:8429:4: (lv_ownedCondition_1_0= ruleExpCS )
+            // InternalOCLstdlib.g:8430:5: lv_ownedCondition_1_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getElseIfThenExpCSAccess().getOwnedConditionExpCSParserRuleCall_1_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_91);
+            pushFollow(FollowSets000.FOLLOW_90);
             lv_ownedCondition_1_0=ruleExpCS();
 
             state._fsp--;
@@ -24334,11 +24364,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_2, grammarAccess.getElseIfThenExpCSAccess().getThenKeyword_2());
 
             }
-            // InternalOCLstdlib.g:8449:3: ( (lv_ownedThenExpression_3_0= ruleExpCS ) )
-            // InternalOCLstdlib.g:8450:4: (lv_ownedThenExpression_3_0= ruleExpCS )
+            // InternalOCLstdlib.g:8451:3: ( (lv_ownedThenExpression_3_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:8452:4: (lv_ownedThenExpression_3_0= ruleExpCS )
             {
-            // InternalOCLstdlib.g:8450:4: (lv_ownedThenExpression_3_0= ruleExpCS )
-            // InternalOCLstdlib.g:8451:5: lv_ownedThenExpression_3_0= ruleExpCS
+            // InternalOCLstdlib.g:8452:4: (lv_ownedThenExpression_3_0= ruleExpCS )
+            // InternalOCLstdlib.g:8453:5: lv_ownedThenExpression_3_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
@@ -24394,7 +24424,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleLetExpCS"
-    // InternalOCLstdlib.g:8472:1: entryRuleLetExpCS returns [EObject current=null] : iv_ruleLetExpCS= ruleLetExpCS EOF ;
+    // InternalOCLstdlib.g:8474:1: entryRuleLetExpCS returns [EObject current=null] : iv_ruleLetExpCS= ruleLetExpCS EOF ;
     public final EObject entryRuleLetExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -24402,8 +24432,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8472:49: (iv_ruleLetExpCS= ruleLetExpCS EOF )
-            // InternalOCLstdlib.g:8473:2: iv_ruleLetExpCS= ruleLetExpCS EOF
+            // InternalOCLstdlib.g:8474:49: (iv_ruleLetExpCS= ruleLetExpCS EOF )
+            // InternalOCLstdlib.g:8475:2: iv_ruleLetExpCS= ruleLetExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getLetExpCSRule());
@@ -24434,7 +24464,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleLetExpCS"
-    // InternalOCLstdlib.g:8479:1: ruleLetExpCS returns [EObject current=null] : (otherlv_0= 'let' ( (lv_ownedVariables_1_0= ruleLetVariableCS ) ) (otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) ) )* otherlv_4= 'in' ( (lv_ownedInExpression_5_0= ruleExpCS ) ) ) ;
+    // InternalOCLstdlib.g:8481:1: ruleLetExpCS returns [EObject current=null] : (otherlv_0= 'let' ( (lv_ownedVariables_1_0= ruleLetVariableCS ) ) (otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) ) )* otherlv_4= 'in' ( (lv_ownedInExpression_5_0= ruleExpCS ) ) ) ;
     public final EObject ruleLetExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -24452,11 +24482,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8485:2: ( (otherlv_0= 'let' ( (lv_ownedVariables_1_0= ruleLetVariableCS ) ) (otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) ) )* otherlv_4= 'in' ( (lv_ownedInExpression_5_0= ruleExpCS ) ) ) )
-            // InternalOCLstdlib.g:8486:2: (otherlv_0= 'let' ( (lv_ownedVariables_1_0= ruleLetVariableCS ) ) (otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) ) )* otherlv_4= 'in' ( (lv_ownedInExpression_5_0= ruleExpCS ) ) )
+            // InternalOCLstdlib.g:8487:2: ( (otherlv_0= 'let' ( (lv_ownedVariables_1_0= ruleLetVariableCS ) ) (otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) ) )* otherlv_4= 'in' ( (lv_ownedInExpression_5_0= ruleExpCS ) ) ) )
+            // InternalOCLstdlib.g:8488:2: (otherlv_0= 'let' ( (lv_ownedVariables_1_0= ruleLetVariableCS ) ) (otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) ) )* otherlv_4= 'in' ( (lv_ownedInExpression_5_0= ruleExpCS ) ) )
             {
-            // InternalOCLstdlib.g:8486:2: (otherlv_0= 'let' ( (lv_ownedVariables_1_0= ruleLetVariableCS ) ) (otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) ) )* otherlv_4= 'in' ( (lv_ownedInExpression_5_0= ruleExpCS ) ) )
-            // InternalOCLstdlib.g:8487:3: otherlv_0= 'let' ( (lv_ownedVariables_1_0= ruleLetVariableCS ) ) (otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) ) )* otherlv_4= 'in' ( (lv_ownedInExpression_5_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:8488:2: (otherlv_0= 'let' ( (lv_ownedVariables_1_0= ruleLetVariableCS ) ) (otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) ) )* otherlv_4= 'in' ( (lv_ownedInExpression_5_0= ruleExpCS ) ) )
+            // InternalOCLstdlib.g:8489:3: otherlv_0= 'let' ( (lv_ownedVariables_1_0= ruleLetVariableCS ) ) (otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) ) )* otherlv_4= 'in' ( (lv_ownedInExpression_5_0= ruleExpCS ) )
             {
             otherlv_0=(Token)match(input,64,FollowSets000.FOLLOW_38); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -24464,18 +24494,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_0, grammarAccess.getLetExpCSAccess().getLetKeyword_0());
 
             }
-            // InternalOCLstdlib.g:8491:3: ( (lv_ownedVariables_1_0= ruleLetVariableCS ) )
-            // InternalOCLstdlib.g:8492:4: (lv_ownedVariables_1_0= ruleLetVariableCS )
+            // InternalOCLstdlib.g:8493:3: ( (lv_ownedVariables_1_0= ruleLetVariableCS ) )
+            // InternalOCLstdlib.g:8494:4: (lv_ownedVariables_1_0= ruleLetVariableCS )
             {
-            // InternalOCLstdlib.g:8492:4: (lv_ownedVariables_1_0= ruleLetVariableCS )
-            // InternalOCLstdlib.g:8493:5: lv_ownedVariables_1_0= ruleLetVariableCS
+            // InternalOCLstdlib.g:8494:4: (lv_ownedVariables_1_0= ruleLetVariableCS )
+            // InternalOCLstdlib.g:8495:5: lv_ownedVariables_1_0= ruleLetVariableCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getLetExpCSAccess().getOwnedVariablesLetVariableCSParserRuleCall_1_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_94);
+            pushFollow(FollowSets000.FOLLOW_93);
             lv_ownedVariables_1_0=ruleLetVariableCS();
 
             state._fsp--;
@@ -24499,20 +24529,20 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:8510:3: (otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) ) )*
-            loop160:
+            // InternalOCLstdlib.g:8512:3: (otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) ) )*
+            loop161:
             do {
-                int alt160=2;
-                int LA160_0 = input.LA(1);
+                int alt161=2;
+                int LA161_0 = input.LA(1);
 
-                if ( (LA160_0==45) ) {
-                    alt160=1;
+                if ( (LA161_0==45) ) {
+                    alt161=1;
                 }
 
 
-                switch (alt160) {
+                switch (alt161) {
             	case 1 :
-            	    // InternalOCLstdlib.g:8511:4: otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) )
+            	    // InternalOCLstdlib.g:8513:4: otherlv_2= ',' ( (lv_ownedVariables_3_0= ruleLetVariableCS ) )
             	    {
             	    otherlv_2=(Token)match(input,45,FollowSets000.FOLLOW_38); if (state.failed) return current;
             	    if ( state.backtracking==0 ) {
@@ -24520,18 +24550,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	      				newLeafNode(otherlv_2, grammarAccess.getLetExpCSAccess().getCommaKeyword_2_0());
 
             	    }
-            	    // InternalOCLstdlib.g:8515:4: ( (lv_ownedVariables_3_0= ruleLetVariableCS ) )
-            	    // InternalOCLstdlib.g:8516:5: (lv_ownedVariables_3_0= ruleLetVariableCS )
+            	    // InternalOCLstdlib.g:8517:4: ( (lv_ownedVariables_3_0= ruleLetVariableCS ) )
+            	    // InternalOCLstdlib.g:8518:5: (lv_ownedVariables_3_0= ruleLetVariableCS )
             	    {
-            	    // InternalOCLstdlib.g:8516:5: (lv_ownedVariables_3_0= ruleLetVariableCS )
-            	    // InternalOCLstdlib.g:8517:6: lv_ownedVariables_3_0= ruleLetVariableCS
+            	    // InternalOCLstdlib.g:8518:5: (lv_ownedVariables_3_0= ruleLetVariableCS )
+            	    // InternalOCLstdlib.g:8519:6: lv_ownedVariables_3_0= ruleLetVariableCS
             	    {
             	    if ( state.backtracking==0 ) {
 
             	      						newCompositeNode(grammarAccess.getLetExpCSAccess().getOwnedVariablesLetVariableCSParserRuleCall_2_1_0());
 
             	    }
-            	    pushFollow(FollowSets000.FOLLOW_94);
+            	    pushFollow(FollowSets000.FOLLOW_93);
             	    lv_ownedVariables_3_0=ruleLetVariableCS();
 
             	    state._fsp--;
@@ -24560,7 +24590,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	    break;
 
             	default :
-            	    break loop160;
+            	    break loop161;
                 }
             } while (true);
 
@@ -24570,11 +24600,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_4, grammarAccess.getLetExpCSAccess().getInKeyword_3());
 
             }
-            // InternalOCLstdlib.g:8539:3: ( (lv_ownedInExpression_5_0= ruleExpCS ) )
-            // InternalOCLstdlib.g:8540:4: (lv_ownedInExpression_5_0= ruleExpCS )
+            // InternalOCLstdlib.g:8541:3: ( (lv_ownedInExpression_5_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:8542:4: (lv_ownedInExpression_5_0= ruleExpCS )
             {
-            // InternalOCLstdlib.g:8540:4: (lv_ownedInExpression_5_0= ruleExpCS )
-            // InternalOCLstdlib.g:8541:5: lv_ownedInExpression_5_0= ruleExpCS
+            // InternalOCLstdlib.g:8542:4: (lv_ownedInExpression_5_0= ruleExpCS )
+            // InternalOCLstdlib.g:8543:5: lv_ownedInExpression_5_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
@@ -24630,7 +24660,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleLetVariableCS"
-    // InternalOCLstdlib.g:8562:1: entryRuleLetVariableCS returns [EObject current=null] : iv_ruleLetVariableCS= ruleLetVariableCS EOF ;
+    // InternalOCLstdlib.g:8564:1: entryRuleLetVariableCS returns [EObject current=null] : iv_ruleLetVariableCS= ruleLetVariableCS EOF ;
     public final EObject entryRuleLetVariableCS() throws RecognitionException {
         EObject current = null;
 
@@ -24638,8 +24668,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8562:54: (iv_ruleLetVariableCS= ruleLetVariableCS EOF )
-            // InternalOCLstdlib.g:8563:2: iv_ruleLetVariableCS= ruleLetVariableCS EOF
+            // InternalOCLstdlib.g:8564:54: (iv_ruleLetVariableCS= ruleLetVariableCS EOF )
+            // InternalOCLstdlib.g:8565:2: iv_ruleLetVariableCS= ruleLetVariableCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getLetVariableCSRule());
@@ -24670,7 +24700,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleLetVariableCS"
-    // InternalOCLstdlib.g:8569:1: ruleLetVariableCS returns [EObject current=null] : ( ( (lv_name_0_0= ruleUnrestrictedName ) ) ( (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS ) )? (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) )? otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) ) ;
+    // InternalOCLstdlib.g:8571:1: ruleLetVariableCS returns [EObject current=null] : ( ( (lv_name_0_0= ruleUnrestrictedName ) ) ( (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS ) )? (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) )? otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) ) ;
     public final EObject ruleLetVariableCS() throws RecognitionException {
         EObject current = null;
 
@@ -24689,24 +24719,24 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8575:2: ( ( ( (lv_name_0_0= ruleUnrestrictedName ) ) ( (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS ) )? (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) )? otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) ) )
-            // InternalOCLstdlib.g:8576:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) ( (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS ) )? (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) )? otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )
+            // InternalOCLstdlib.g:8577:2: ( ( ( (lv_name_0_0= ruleUnrestrictedName ) ) ( (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS ) )? (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) )? otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) ) )
+            // InternalOCLstdlib.g:8578:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) ( (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS ) )? (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) )? otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )
             {
-            // InternalOCLstdlib.g:8576:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) ( (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS ) )? (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) )? otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )
-            // InternalOCLstdlib.g:8577:3: ( (lv_name_0_0= ruleUnrestrictedName ) ) ( (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS ) )? (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) )? otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:8578:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) ( (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS ) )? (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) )? otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )
+            // InternalOCLstdlib.g:8579:3: ( (lv_name_0_0= ruleUnrestrictedName ) ) ( (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS ) )? (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) )? otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
             {
-            // InternalOCLstdlib.g:8577:3: ( (lv_name_0_0= ruleUnrestrictedName ) )
-            // InternalOCLstdlib.g:8578:4: (lv_name_0_0= ruleUnrestrictedName )
+            // InternalOCLstdlib.g:8579:3: ( (lv_name_0_0= ruleUnrestrictedName ) )
+            // InternalOCLstdlib.g:8580:4: (lv_name_0_0= ruleUnrestrictedName )
             {
-            // InternalOCLstdlib.g:8578:4: (lv_name_0_0= ruleUnrestrictedName )
-            // InternalOCLstdlib.g:8579:5: lv_name_0_0= ruleUnrestrictedName
+            // InternalOCLstdlib.g:8580:4: (lv_name_0_0= ruleUnrestrictedName )
+            // InternalOCLstdlib.g:8581:5: lv_name_0_0= ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getLetVariableCSAccess().getNameUnrestrictedNameParserRuleCall_0_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_95);
+            pushFollow(FollowSets000.FOLLOW_94);
             lv_name_0_0=ruleUnrestrictedName();
 
             state._fsp--;
@@ -24730,26 +24760,26 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:8596:3: ( (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS ) )?
-            int alt161=2;
-            int LA161_0 = input.LA(1);
+            // InternalOCLstdlib.g:8598:3: ( (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS ) )?
+            int alt162=2;
+            int LA162_0 = input.LA(1);
 
-            if ( (LA161_0==44) ) {
-                alt161=1;
+            if ( (LA162_0==44) ) {
+                alt162=1;
             }
-            switch (alt161) {
+            switch (alt162) {
                 case 1 :
-                    // InternalOCLstdlib.g:8597:4: (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS )
+                    // InternalOCLstdlib.g:8599:4: (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS )
                     {
-                    // InternalOCLstdlib.g:8597:4: (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS )
-                    // InternalOCLstdlib.g:8598:5: lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS
+                    // InternalOCLstdlib.g:8599:4: (lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS )
+                    // InternalOCLstdlib.g:8600:5: lv_ownedRoundBracketedClause_1_0= ruleRoundBracketedClauseCS
                     {
                     if ( state.backtracking==0 ) {
 
                       					newCompositeNode(grammarAccess.getLetVariableCSAccess().getOwnedRoundBracketedClauseRoundBracketedClauseCSParserRuleCall_1_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_74);
+                    pushFollow(FollowSets000.FOLLOW_73);
                     lv_ownedRoundBracketedClause_1_0=ruleRoundBracketedClauseCS();
 
                     state._fsp--;
@@ -24776,16 +24806,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:8615:3: (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) )?
-            int alt162=2;
-            int LA162_0 = input.LA(1);
+            // InternalOCLstdlib.g:8617:3: (otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) ) )?
+            int alt163=2;
+            int LA163_0 = input.LA(1);
 
-            if ( (LA162_0==43) ) {
-                alt162=1;
+            if ( (LA163_0==43) ) {
+                alt163=1;
             }
-            switch (alt162) {
+            switch (alt163) {
                 case 1 :
-                    // InternalOCLstdlib.g:8616:4: otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) )
+                    // InternalOCLstdlib.g:8618:4: otherlv_2= ':' ( (lv_ownedType_3_0= ruleTypeExpCS ) )
                     {
                     otherlv_2=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -24793,11 +24823,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				newLeafNode(otherlv_2, grammarAccess.getLetVariableCSAccess().getColonKeyword_2_0());
 
                     }
-                    // InternalOCLstdlib.g:8620:4: ( (lv_ownedType_3_0= ruleTypeExpCS ) )
-                    // InternalOCLstdlib.g:8621:5: (lv_ownedType_3_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:8622:4: ( (lv_ownedType_3_0= ruleTypeExpCS ) )
+                    // InternalOCLstdlib.g:8623:5: (lv_ownedType_3_0= ruleTypeExpCS )
                     {
-                    // InternalOCLstdlib.g:8621:5: (lv_ownedType_3_0= ruleTypeExpCS )
-                    // InternalOCLstdlib.g:8622:6: lv_ownedType_3_0= ruleTypeExpCS
+                    // InternalOCLstdlib.g:8623:5: (lv_ownedType_3_0= ruleTypeExpCS )
+                    // InternalOCLstdlib.g:8624:6: lv_ownedType_3_0= ruleTypeExpCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -24840,11 +24870,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_4, grammarAccess.getLetVariableCSAccess().getEqualsSignKeyword_3());
 
             }
-            // InternalOCLstdlib.g:8644:3: ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
-            // InternalOCLstdlib.g:8645:4: (lv_ownedInitExpression_5_0= ruleExpCS )
+            // InternalOCLstdlib.g:8646:3: ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:8647:4: (lv_ownedInitExpression_5_0= ruleExpCS )
             {
-            // InternalOCLstdlib.g:8645:4: (lv_ownedInitExpression_5_0= ruleExpCS )
-            // InternalOCLstdlib.g:8646:5: lv_ownedInitExpression_5_0= ruleExpCS
+            // InternalOCLstdlib.g:8647:4: (lv_ownedInitExpression_5_0= ruleExpCS )
+            // InternalOCLstdlib.g:8648:5: lv_ownedInitExpression_5_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
@@ -24900,7 +24930,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleNestedExpCS"
-    // InternalOCLstdlib.g:8667:1: entryRuleNestedExpCS returns [EObject current=null] : iv_ruleNestedExpCS= ruleNestedExpCS EOF ;
+    // InternalOCLstdlib.g:8669:1: entryRuleNestedExpCS returns [EObject current=null] : iv_ruleNestedExpCS= ruleNestedExpCS EOF ;
     public final EObject entryRuleNestedExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -24908,8 +24938,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8667:52: (iv_ruleNestedExpCS= ruleNestedExpCS EOF )
-            // InternalOCLstdlib.g:8668:2: iv_ruleNestedExpCS= ruleNestedExpCS EOF
+            // InternalOCLstdlib.g:8669:52: (iv_ruleNestedExpCS= ruleNestedExpCS EOF )
+            // InternalOCLstdlib.g:8670:2: iv_ruleNestedExpCS= ruleNestedExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getNestedExpCSRule());
@@ -24940,7 +24970,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleNestedExpCS"
-    // InternalOCLstdlib.g:8674:1: ruleNestedExpCS returns [EObject current=null] : (otherlv_0= '(' ( (lv_ownedExpression_1_0= ruleExpCS ) ) otherlv_2= ')' ) ;
+    // InternalOCLstdlib.g:8676:1: ruleNestedExpCS returns [EObject current=null] : (otherlv_0= '(' ( (lv_ownedExpression_1_0= ruleExpCS ) ) otherlv_2= ')' ) ;
     public final EObject ruleNestedExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -24953,11 +24983,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8680:2: ( (otherlv_0= '(' ( (lv_ownedExpression_1_0= ruleExpCS ) ) otherlv_2= ')' ) )
-            // InternalOCLstdlib.g:8681:2: (otherlv_0= '(' ( (lv_ownedExpression_1_0= ruleExpCS ) ) otherlv_2= ')' )
+            // InternalOCLstdlib.g:8682:2: ( (otherlv_0= '(' ( (lv_ownedExpression_1_0= ruleExpCS ) ) otherlv_2= ')' ) )
+            // InternalOCLstdlib.g:8683:2: (otherlv_0= '(' ( (lv_ownedExpression_1_0= ruleExpCS ) ) otherlv_2= ')' )
             {
-            // InternalOCLstdlib.g:8681:2: (otherlv_0= '(' ( (lv_ownedExpression_1_0= ruleExpCS ) ) otherlv_2= ')' )
-            // InternalOCLstdlib.g:8682:3: otherlv_0= '(' ( (lv_ownedExpression_1_0= ruleExpCS ) ) otherlv_2= ')'
+            // InternalOCLstdlib.g:8683:2: (otherlv_0= '(' ( (lv_ownedExpression_1_0= ruleExpCS ) ) otherlv_2= ')' )
+            // InternalOCLstdlib.g:8684:3: otherlv_0= '(' ( (lv_ownedExpression_1_0= ruleExpCS ) ) otherlv_2= ')'
             {
             otherlv_0=(Token)match(input,44,FollowSets000.FOLLOW_33); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -24965,11 +24995,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_0, grammarAccess.getNestedExpCSAccess().getLeftParenthesisKeyword_0());
 
             }
-            // InternalOCLstdlib.g:8686:3: ( (lv_ownedExpression_1_0= ruleExpCS ) )
-            // InternalOCLstdlib.g:8687:4: (lv_ownedExpression_1_0= ruleExpCS )
+            // InternalOCLstdlib.g:8688:3: ( (lv_ownedExpression_1_0= ruleExpCS ) )
+            // InternalOCLstdlib.g:8689:4: (lv_ownedExpression_1_0= ruleExpCS )
             {
-            // InternalOCLstdlib.g:8687:4: (lv_ownedExpression_1_0= ruleExpCS )
-            // InternalOCLstdlib.g:8688:5: lv_ownedExpression_1_0= ruleExpCS
+            // InternalOCLstdlib.g:8689:4: (lv_ownedExpression_1_0= ruleExpCS )
+            // InternalOCLstdlib.g:8690:5: lv_ownedExpression_1_0= ruleExpCS
             {
             if ( state.backtracking==0 ) {
 
@@ -25031,7 +25061,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleSelfExpCS"
-    // InternalOCLstdlib.g:8713:1: entryRuleSelfExpCS returns [EObject current=null] : iv_ruleSelfExpCS= ruleSelfExpCS EOF ;
+    // InternalOCLstdlib.g:8715:1: entryRuleSelfExpCS returns [EObject current=null] : iv_ruleSelfExpCS= ruleSelfExpCS EOF ;
     public final EObject entryRuleSelfExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -25039,8 +25069,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8713:50: (iv_ruleSelfExpCS= ruleSelfExpCS EOF )
-            // InternalOCLstdlib.g:8714:2: iv_ruleSelfExpCS= ruleSelfExpCS EOF
+            // InternalOCLstdlib.g:8715:50: (iv_ruleSelfExpCS= ruleSelfExpCS EOF )
+            // InternalOCLstdlib.g:8716:2: iv_ruleSelfExpCS= ruleSelfExpCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getSelfExpCSRule());
@@ -25071,7 +25101,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleSelfExpCS"
-    // InternalOCLstdlib.g:8720:1: ruleSelfExpCS returns [EObject current=null] : ( () otherlv_1= 'self' ) ;
+    // InternalOCLstdlib.g:8722:1: ruleSelfExpCS returns [EObject current=null] : ( () otherlv_1= 'self' ) ;
     public final EObject ruleSelfExpCS() throws RecognitionException {
         EObject current = null;
 
@@ -25081,14 +25111,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8726:2: ( ( () otherlv_1= 'self' ) )
-            // InternalOCLstdlib.g:8727:2: ( () otherlv_1= 'self' )
+            // InternalOCLstdlib.g:8728:2: ( ( () otherlv_1= 'self' ) )
+            // InternalOCLstdlib.g:8729:2: ( () otherlv_1= 'self' )
             {
-            // InternalOCLstdlib.g:8727:2: ( () otherlv_1= 'self' )
-            // InternalOCLstdlib.g:8728:3: () otherlv_1= 'self'
+            // InternalOCLstdlib.g:8729:2: ( () otherlv_1= 'self' )
+            // InternalOCLstdlib.g:8730:3: () otherlv_1= 'self'
             {
-            // InternalOCLstdlib.g:8728:3: ()
-            // InternalOCLstdlib.g:8729:4:
+            // InternalOCLstdlib.g:8730:3: ()
+            // InternalOCLstdlib.g:8731:4:
             {
             if ( state.backtracking==0 ) {
 
@@ -25136,7 +25166,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleMultiplicityBoundsCS"
-    // InternalOCLstdlib.g:8746:1: entryRuleMultiplicityBoundsCS returns [EObject current=null] : iv_ruleMultiplicityBoundsCS= ruleMultiplicityBoundsCS EOF ;
+    // InternalOCLstdlib.g:8748:1: entryRuleMultiplicityBoundsCS returns [EObject current=null] : iv_ruleMultiplicityBoundsCS= ruleMultiplicityBoundsCS EOF ;
     public final EObject entryRuleMultiplicityBoundsCS() throws RecognitionException {
         EObject current = null;
 
@@ -25144,8 +25174,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8746:61: (iv_ruleMultiplicityBoundsCS= ruleMultiplicityBoundsCS EOF )
-            // InternalOCLstdlib.g:8747:2: iv_ruleMultiplicityBoundsCS= ruleMultiplicityBoundsCS EOF
+            // InternalOCLstdlib.g:8748:61: (iv_ruleMultiplicityBoundsCS= ruleMultiplicityBoundsCS EOF )
+            // InternalOCLstdlib.g:8749:2: iv_ruleMultiplicityBoundsCS= ruleMultiplicityBoundsCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getMultiplicityBoundsCSRule());
@@ -25176,7 +25206,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleMultiplicityBoundsCS"
-    // InternalOCLstdlib.g:8753:1: ruleMultiplicityBoundsCS returns [EObject current=null] : ( ( (lv_lowerBound_0_0= ruleLOWER ) ) (otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) ) )? ) ;
+    // InternalOCLstdlib.g:8755:1: ruleMultiplicityBoundsCS returns [EObject current=null] : ( ( (lv_lowerBound_0_0= ruleLOWER ) ) (otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) ) )? ) ;
     public final EObject ruleMultiplicityBoundsCS() throws RecognitionException {
         EObject current = null;
 
@@ -25190,24 +25220,24 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8759:2: ( ( ( (lv_lowerBound_0_0= ruleLOWER ) ) (otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) ) )? ) )
-            // InternalOCLstdlib.g:8760:2: ( ( (lv_lowerBound_0_0= ruleLOWER ) ) (otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) ) )? )
+            // InternalOCLstdlib.g:8761:2: ( ( ( (lv_lowerBound_0_0= ruleLOWER ) ) (otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) ) )? ) )
+            // InternalOCLstdlib.g:8762:2: ( ( (lv_lowerBound_0_0= ruleLOWER ) ) (otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) ) )? )
             {
-            // InternalOCLstdlib.g:8760:2: ( ( (lv_lowerBound_0_0= ruleLOWER ) ) (otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) ) )? )
-            // InternalOCLstdlib.g:8761:3: ( (lv_lowerBound_0_0= ruleLOWER ) ) (otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) ) )?
+            // InternalOCLstdlib.g:8762:2: ( ( (lv_lowerBound_0_0= ruleLOWER ) ) (otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) ) )? )
+            // InternalOCLstdlib.g:8763:3: ( (lv_lowerBound_0_0= ruleLOWER ) ) (otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) ) )?
             {
-            // InternalOCLstdlib.g:8761:3: ( (lv_lowerBound_0_0= ruleLOWER ) )
-            // InternalOCLstdlib.g:8762:4: (lv_lowerBound_0_0= ruleLOWER )
+            // InternalOCLstdlib.g:8763:3: ( (lv_lowerBound_0_0= ruleLOWER ) )
+            // InternalOCLstdlib.g:8764:4: (lv_lowerBound_0_0= ruleLOWER )
             {
-            // InternalOCLstdlib.g:8762:4: (lv_lowerBound_0_0= ruleLOWER )
-            // InternalOCLstdlib.g:8763:5: lv_lowerBound_0_0= ruleLOWER
+            // InternalOCLstdlib.g:8764:4: (lv_lowerBound_0_0= ruleLOWER )
+            // InternalOCLstdlib.g:8765:5: lv_lowerBound_0_0= ruleLOWER
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getMultiplicityBoundsCSAccess().getLowerBoundLOWERParserRuleCall_0_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_70);
+            pushFollow(FollowSets000.FOLLOW_69);
             lv_lowerBound_0_0=ruleLOWER();
 
             state._fsp--;
@@ -25231,28 +25261,28 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:8780:3: (otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) ) )?
-            int alt163=2;
-            int LA163_0 = input.LA(1);
+            // InternalOCLstdlib.g:8782:3: (otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) ) )?
+            int alt164=2;
+            int LA164_0 = input.LA(1);
 
-            if ( (LA163_0==99) ) {
-                alt163=1;
+            if ( (LA164_0==99) ) {
+                alt164=1;
             }
-            switch (alt163) {
+            switch (alt164) {
                 case 1 :
-                    // InternalOCLstdlib.g:8781:4: otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) )
+                    // InternalOCLstdlib.g:8783:4: otherlv_1= '..' ( (lv_upperBound_2_0= ruleUPPER ) )
                     {
-                    otherlv_1=(Token)match(input,99,FollowSets000.FOLLOW_96); if (state.failed) return current;
+                    otherlv_1=(Token)match(input,99,FollowSets000.FOLLOW_95); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
 
                       				newLeafNode(otherlv_1, grammarAccess.getMultiplicityBoundsCSAccess().getFullStopFullStopKeyword_1_0());
 
                     }
-                    // InternalOCLstdlib.g:8785:4: ( (lv_upperBound_2_0= ruleUPPER ) )
-                    // InternalOCLstdlib.g:8786:5: (lv_upperBound_2_0= ruleUPPER )
+                    // InternalOCLstdlib.g:8787:4: ( (lv_upperBound_2_0= ruleUPPER ) )
+                    // InternalOCLstdlib.g:8788:5: (lv_upperBound_2_0= ruleUPPER )
                     {
-                    // InternalOCLstdlib.g:8786:5: (lv_upperBound_2_0= ruleUPPER )
-                    // InternalOCLstdlib.g:8787:6: lv_upperBound_2_0= ruleUPPER
+                    // InternalOCLstdlib.g:8788:5: (lv_upperBound_2_0= ruleUPPER )
+                    // InternalOCLstdlib.g:8789:6: lv_upperBound_2_0= ruleUPPER
                     {
                     if ( state.backtracking==0 ) {
 
@@ -25314,7 +25344,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleMultiplicityCS"
-    // InternalOCLstdlib.g:8809:1: entryRuleMultiplicityCS returns [EObject current=null] : iv_ruleMultiplicityCS= ruleMultiplicityCS EOF ;
+    // InternalOCLstdlib.g:8811:1: entryRuleMultiplicityCS returns [EObject current=null] : iv_ruleMultiplicityCS= ruleMultiplicityCS EOF ;
     public final EObject entryRuleMultiplicityCS() throws RecognitionException {
         EObject current = null;
 
@@ -25322,8 +25352,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8809:55: (iv_ruleMultiplicityCS= ruleMultiplicityCS EOF )
-            // InternalOCLstdlib.g:8810:2: iv_ruleMultiplicityCS= ruleMultiplicityCS EOF
+            // InternalOCLstdlib.g:8811:55: (iv_ruleMultiplicityCS= ruleMultiplicityCS EOF )
+            // InternalOCLstdlib.g:8812:2: iv_ruleMultiplicityCS= ruleMultiplicityCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getMultiplicityCSRule());
@@ -25354,7 +25384,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleMultiplicityCS"
-    // InternalOCLstdlib.g:8816:1: ruleMultiplicityCS returns [EObject current=null] : (otherlv_0= '[' (this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS | this_MultiplicityStringCS_2= ruleMultiplicityStringCS ) (otherlv_3= '|?' | ( (lv_isNullFree_4_0= '|1' ) ) )? otherlv_5= ']' ) ;
+    // InternalOCLstdlib.g:8818:1: ruleMultiplicityCS returns [EObject current=null] : (otherlv_0= '[' (this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS | this_MultiplicityStringCS_2= ruleMultiplicityStringCS ) (otherlv_3= '|?' | ( (lv_isNullFree_4_0= '|1' ) ) )? otherlv_5= ']' ) ;
     public final EObject ruleMultiplicityCS() throws RecognitionException {
         EObject current = null;
 
@@ -25371,38 +25401,38 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8822:2: ( (otherlv_0= '[' (this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS | this_MultiplicityStringCS_2= ruleMultiplicityStringCS ) (otherlv_3= '|?' | ( (lv_isNullFree_4_0= '|1' ) ) )? otherlv_5= ']' ) )
-            // InternalOCLstdlib.g:8823:2: (otherlv_0= '[' (this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS | this_MultiplicityStringCS_2= ruleMultiplicityStringCS ) (otherlv_3= '|?' | ( (lv_isNullFree_4_0= '|1' ) ) )? otherlv_5= ']' )
+            // InternalOCLstdlib.g:8824:2: ( (otherlv_0= '[' (this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS | this_MultiplicityStringCS_2= ruleMultiplicityStringCS ) (otherlv_3= '|?' | ( (lv_isNullFree_4_0= '|1' ) ) )? otherlv_5= ']' ) )
+            // InternalOCLstdlib.g:8825:2: (otherlv_0= '[' (this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS | this_MultiplicityStringCS_2= ruleMultiplicityStringCS ) (otherlv_3= '|?' | ( (lv_isNullFree_4_0= '|1' ) ) )? otherlv_5= ']' )
             {
-            // InternalOCLstdlib.g:8823:2: (otherlv_0= '[' (this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS | this_MultiplicityStringCS_2= ruleMultiplicityStringCS ) (otherlv_3= '|?' | ( (lv_isNullFree_4_0= '|1' ) ) )? otherlv_5= ']' )
-            // InternalOCLstdlib.g:8824:3: otherlv_0= '[' (this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS | this_MultiplicityStringCS_2= ruleMultiplicityStringCS ) (otherlv_3= '|?' | ( (lv_isNullFree_4_0= '|1' ) ) )? otherlv_5= ']'
+            // InternalOCLstdlib.g:8825:2: (otherlv_0= '[' (this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS | this_MultiplicityStringCS_2= ruleMultiplicityStringCS ) (otherlv_3= '|?' | ( (lv_isNullFree_4_0= '|1' ) ) )? otherlv_5= ']' )
+            // InternalOCLstdlib.g:8826:3: otherlv_0= '[' (this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS | this_MultiplicityStringCS_2= ruleMultiplicityStringCS ) (otherlv_3= '|?' | ( (lv_isNullFree_4_0= '|1' ) ) )? otherlv_5= ']'
             {
-            otherlv_0=(Token)match(input,107,FollowSets000.FOLLOW_97); if (state.failed) return current;
+            otherlv_0=(Token)match(input,107,FollowSets000.FOLLOW_96); if (state.failed) return current;
             if ( state.backtracking==0 ) {
 
               			newLeafNode(otherlv_0, grammarAccess.getMultiplicityCSAccess().getLeftSquareBracketKeyword_0());
 
             }
-            // InternalOCLstdlib.g:8828:3: (this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS | this_MultiplicityStringCS_2= ruleMultiplicityStringCS )
-            int alt164=2;
-            int LA164_0 = input.LA(1);
+            // InternalOCLstdlib.g:8830:3: (this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS | this_MultiplicityStringCS_2= ruleMultiplicityStringCS )
+            int alt165=2;
+            int LA165_0 = input.LA(1);
 
-            if ( (LA164_0==RULE_INT) ) {
-                alt164=1;
+            if ( (LA165_0==RULE_INT) ) {
+                alt165=1;
             }
-            else if ( (LA164_0==74||LA164_0==76||LA164_0==113) ) {
-                alt164=2;
+            else if ( (LA165_0==74||LA165_0==76||LA165_0==113) ) {
+                alt165=2;
             }
             else {
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 164, 0, input);
+                    new NoViableAltException("", 165, 0, input);
 
                 throw nvae;
             }
-            switch (alt164) {
+            switch (alt165) {
                 case 1 :
-                    // InternalOCLstdlib.g:8829:4: this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS
+                    // InternalOCLstdlib.g:8831:4: this_MultiplicityBoundsCS_1= ruleMultiplicityBoundsCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -25414,7 +25444,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				newCompositeNode(grammarAccess.getMultiplicityCSAccess().getMultiplicityBoundsCSParserRuleCall_1_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_98);
+                    pushFollow(FollowSets000.FOLLOW_97);
                     this_MultiplicityBoundsCS_1=ruleMultiplicityBoundsCS();
 
                     state._fsp--;
@@ -25429,7 +25459,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:8841:4: this_MultiplicityStringCS_2= ruleMultiplicityStringCS
+                    // InternalOCLstdlib.g:8843:4: this_MultiplicityStringCS_2= ruleMultiplicityStringCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -25441,7 +25471,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				newCompositeNode(grammarAccess.getMultiplicityCSAccess().getMultiplicityStringCSParserRuleCall_1_1());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_98);
+                    pushFollow(FollowSets000.FOLLOW_97);
                     this_MultiplicityStringCS_2=ruleMultiplicityStringCS();
 
                     state._fsp--;
@@ -25458,21 +25488,21 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:8853:3: (otherlv_3= '|?' | ( (lv_isNullFree_4_0= '|1' ) ) )?
-            int alt165=3;
-            int LA165_0 = input.LA(1);
+            // InternalOCLstdlib.g:8855:3: (otherlv_3= '|?' | ( (lv_isNullFree_4_0= '|1' ) ) )?
+            int alt166=3;
+            int LA166_0 = input.LA(1);
 
-            if ( (LA165_0==111) ) {
-                alt165=1;
+            if ( (LA166_0==111) ) {
+                alt166=1;
             }
-            else if ( (LA165_0==112) ) {
-                alt165=2;
+            else if ( (LA166_0==112) ) {
+                alt166=2;
             }
-            switch (alt165) {
+            switch (alt166) {
                 case 1 :
-                    // InternalOCLstdlib.g:8854:4: otherlv_3= '|?'
+                    // InternalOCLstdlib.g:8856:4: otherlv_3= '|?'
                     {
-                    otherlv_3=(Token)match(input,111,FollowSets000.FOLLOW_99); if (state.failed) return current;
+                    otherlv_3=(Token)match(input,111,FollowSets000.FOLLOW_98); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
 
                       				newLeafNode(otherlv_3, grammarAccess.getMultiplicityCSAccess().getVerticalLineQuestionMarkKeyword_2_0());
@@ -25482,15 +25512,15 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:8859:4: ( (lv_isNullFree_4_0= '|1' ) )
+                    // InternalOCLstdlib.g:8861:4: ( (lv_isNullFree_4_0= '|1' ) )
                     {
-                    // InternalOCLstdlib.g:8859:4: ( (lv_isNullFree_4_0= '|1' ) )
-                    // InternalOCLstdlib.g:8860:5: (lv_isNullFree_4_0= '|1' )
+                    // InternalOCLstdlib.g:8861:4: ( (lv_isNullFree_4_0= '|1' ) )
+                    // InternalOCLstdlib.g:8862:5: (lv_isNullFree_4_0= '|1' )
                     {
-                    // InternalOCLstdlib.g:8860:5: (lv_isNullFree_4_0= '|1' )
-                    // InternalOCLstdlib.g:8861:6: lv_isNullFree_4_0= '|1'
+                    // InternalOCLstdlib.g:8862:5: (lv_isNullFree_4_0= '|1' )
+                    // InternalOCLstdlib.g:8863:6: lv_isNullFree_4_0= '|1'
                     {
-                    lv_isNullFree_4_0=(Token)match(input,112,FollowSets000.FOLLOW_99); if (state.failed) return current;
+                    lv_isNullFree_4_0=(Token)match(input,112,FollowSets000.FOLLOW_98); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
 
                       						newLeafNode(lv_isNullFree_4_0, grammarAccess.getMultiplicityCSAccess().getIsNullFree1Keyword_2_1_0());
@@ -25547,7 +25577,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleMultiplicityStringCS"
-    // InternalOCLstdlib.g:8882:1: entryRuleMultiplicityStringCS returns [EObject current=null] : iv_ruleMultiplicityStringCS= ruleMultiplicityStringCS EOF ;
+    // InternalOCLstdlib.g:8884:1: entryRuleMultiplicityStringCS returns [EObject current=null] : iv_ruleMultiplicityStringCS= ruleMultiplicityStringCS EOF ;
     public final EObject entryRuleMultiplicityStringCS() throws RecognitionException {
         EObject current = null;
 
@@ -25555,8 +25585,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8882:61: (iv_ruleMultiplicityStringCS= ruleMultiplicityStringCS EOF )
-            // InternalOCLstdlib.g:8883:2: iv_ruleMultiplicityStringCS= ruleMultiplicityStringCS EOF
+            // InternalOCLstdlib.g:8884:61: (iv_ruleMultiplicityStringCS= ruleMultiplicityStringCS EOF )
+            // InternalOCLstdlib.g:8885:2: iv_ruleMultiplicityStringCS= ruleMultiplicityStringCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getMultiplicityStringCSRule());
@@ -25587,7 +25617,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleMultiplicityStringCS"
-    // InternalOCLstdlib.g:8889:1: ruleMultiplicityStringCS returns [EObject current=null] : ( ( (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' ) ) ) ;
+    // InternalOCLstdlib.g:8891:1: ruleMultiplicityStringCS returns [EObject current=null] : ( ( (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' ) ) ) ;
     public final EObject ruleMultiplicityStringCS() throws RecognitionException {
         EObject current = null;
 
@@ -25599,44 +25629,44 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8895:2: ( ( ( (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' ) ) ) )
-            // InternalOCLstdlib.g:8896:2: ( ( (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' ) ) )
+            // InternalOCLstdlib.g:8897:2: ( ( ( (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' ) ) ) )
+            // InternalOCLstdlib.g:8898:2: ( ( (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' ) ) )
             {
-            // InternalOCLstdlib.g:8896:2: ( ( (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' ) ) )
-            // InternalOCLstdlib.g:8897:3: ( (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' ) )
+            // InternalOCLstdlib.g:8898:2: ( ( (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' ) ) )
+            // InternalOCLstdlib.g:8899:3: ( (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' ) )
             {
-            // InternalOCLstdlib.g:8897:3: ( (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' ) )
-            // InternalOCLstdlib.g:8898:4: (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' )
+            // InternalOCLstdlib.g:8899:3: ( (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' ) )
+            // InternalOCLstdlib.g:8900:4: (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' )
             {
-            // InternalOCLstdlib.g:8898:4: (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' )
-            int alt166=3;
+            // InternalOCLstdlib.g:8900:4: (lv_stringBounds_0_1= '*' | lv_stringBounds_0_2= '+' | lv_stringBounds_0_3= '?' )
+            int alt167=3;
             switch ( input.LA(1) ) {
             case 74:
                 {
-                alt166=1;
+                alt167=1;
                 }
                 break;
             case 76:
                 {
-                alt166=2;
+                alt167=2;
                 }
                 break;
             case 113:
                 {
-                alt166=3;
+                alt167=3;
                 }
                 break;
             default:
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 166, 0, input);
+                    new NoViableAltException("", 167, 0, input);
 
                 throw nvae;
             }
 
-            switch (alt166) {
+            switch (alt167) {
                 case 1 :
-                    // InternalOCLstdlib.g:8899:5: lv_stringBounds_0_1= '*'
+                    // InternalOCLstdlib.g:8901:5: lv_stringBounds_0_1= '*'
                     {
                     lv_stringBounds_0_1=(Token)match(input,74,FollowSets000.FOLLOW_2); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -25656,7 +25686,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:8910:5: lv_stringBounds_0_2= '+'
+                    // InternalOCLstdlib.g:8912:5: lv_stringBounds_0_2= '+'
                     {
                     lv_stringBounds_0_2=(Token)match(input,76,FollowSets000.FOLLOW_2); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -25676,7 +25706,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 3 :
-                    // InternalOCLstdlib.g:8921:5: lv_stringBounds_0_3= '?'
+                    // InternalOCLstdlib.g:8923:5: lv_stringBounds_0_3= '?'
                     {
                     lv_stringBounds_0_3=(Token)match(input,113,FollowSets000.FOLLOW_2); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -25726,7 +25756,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRulePathNameCS"
-    // InternalOCLstdlib.g:8937:1: entryRulePathNameCS returns [EObject current=null] : iv_rulePathNameCS= rulePathNameCS EOF ;
+    // InternalOCLstdlib.g:8939:1: entryRulePathNameCS returns [EObject current=null] : iv_rulePathNameCS= rulePathNameCS EOF ;
     public final EObject entryRulePathNameCS() throws RecognitionException {
         EObject current = null;
 
@@ -25734,8 +25764,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:8937:51: (iv_rulePathNameCS= rulePathNameCS EOF )
-            // InternalOCLstdlib.g:8938:2: iv_rulePathNameCS= rulePathNameCS EOF
+            // InternalOCLstdlib.g:8939:51: (iv_rulePathNameCS= rulePathNameCS EOF )
+            // InternalOCLstdlib.g:8940:2: iv_rulePathNameCS= rulePathNameCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getPathNameCSRule());
@@ -25766,7 +25796,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "rulePathNameCS"
-    // InternalOCLstdlib.g:8944:1: rulePathNameCS returns [EObject current=null] : ( ( (lv_ownedPathElements_0_0= ruleFirstPathElementCS ) ) (otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) ) )* ) ;
+    // InternalOCLstdlib.g:8946:1: rulePathNameCS returns [EObject current=null] : ( ( (lv_ownedPathElements_0_0= ruleFirstPathElementCS ) ) (otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) ) )* ) ;
     public final EObject rulePathNameCS() throws RecognitionException {
         EObject current = null;
 
@@ -25780,17 +25810,17 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:8950:2: ( ( ( (lv_ownedPathElements_0_0= ruleFirstPathElementCS ) ) (otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) ) )* ) )
-            // InternalOCLstdlib.g:8951:2: ( ( (lv_ownedPathElements_0_0= ruleFirstPathElementCS ) ) (otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) ) )* )
+            // InternalOCLstdlib.g:8952:2: ( ( ( (lv_ownedPathElements_0_0= ruleFirstPathElementCS ) ) (otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) ) )* ) )
+            // InternalOCLstdlib.g:8953:2: ( ( (lv_ownedPathElements_0_0= ruleFirstPathElementCS ) ) (otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) ) )* )
             {
-            // InternalOCLstdlib.g:8951:2: ( ( (lv_ownedPathElements_0_0= ruleFirstPathElementCS ) ) (otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) ) )* )
-            // InternalOCLstdlib.g:8952:3: ( (lv_ownedPathElements_0_0= ruleFirstPathElementCS ) ) (otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) ) )*
+            // InternalOCLstdlib.g:8953:2: ( ( (lv_ownedPathElements_0_0= ruleFirstPathElementCS ) ) (otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) ) )* )
+            // InternalOCLstdlib.g:8954:3: ( (lv_ownedPathElements_0_0= ruleFirstPathElementCS ) ) (otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) ) )*
             {
-            // InternalOCLstdlib.g:8952:3: ( (lv_ownedPathElements_0_0= ruleFirstPathElementCS ) )
-            // InternalOCLstdlib.g:8953:4: (lv_ownedPathElements_0_0= ruleFirstPathElementCS )
+            // InternalOCLstdlib.g:8954:3: ( (lv_ownedPathElements_0_0= ruleFirstPathElementCS ) )
+            // InternalOCLstdlib.g:8955:4: (lv_ownedPathElements_0_0= ruleFirstPathElementCS )
             {
-            // InternalOCLstdlib.g:8953:4: (lv_ownedPathElements_0_0= ruleFirstPathElementCS )
-            // InternalOCLstdlib.g:8954:5: lv_ownedPathElements_0_0= ruleFirstPathElementCS
+            // InternalOCLstdlib.g:8955:4: (lv_ownedPathElements_0_0= ruleFirstPathElementCS )
+            // InternalOCLstdlib.g:8956:5: lv_ownedPathElements_0_0= ruleFirstPathElementCS
             {
             if ( state.backtracking==0 ) {
 
@@ -25821,20 +25851,20 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:8971:3: (otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) ) )*
-            loop167:
+            // InternalOCLstdlib.g:8973:3: (otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) ) )*
+            loop168:
             do {
-                int alt167=2;
-                int LA167_0 = input.LA(1);
+                int alt168=2;
+                int LA168_0 = input.LA(1);
 
-                if ( (LA167_0==42) ) {
-                    alt167=1;
+                if ( (LA168_0==42) ) {
+                    alt168=1;
                 }
 
 
-                switch (alt167) {
+                switch (alt168) {
             	case 1 :
-            	    // InternalOCLstdlib.g:8972:4: otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) )
+            	    // InternalOCLstdlib.g:8974:4: otherlv_1= '::' ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) )
             	    {
             	    otherlv_1=(Token)match(input,42,FollowSets000.FOLLOW_64); if (state.failed) return current;
             	    if ( state.backtracking==0 ) {
@@ -25842,11 +25872,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	      				newLeafNode(otherlv_1, grammarAccess.getPathNameCSAccess().getColonColonKeyword_1_0());
 
             	    }
-            	    // InternalOCLstdlib.g:8976:4: ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) )
-            	    // InternalOCLstdlib.g:8977:5: (lv_ownedPathElements_2_0= ruleNextPathElementCS )
+            	    // InternalOCLstdlib.g:8978:4: ( (lv_ownedPathElements_2_0= ruleNextPathElementCS ) )
+            	    // InternalOCLstdlib.g:8979:5: (lv_ownedPathElements_2_0= ruleNextPathElementCS )
             	    {
-            	    // InternalOCLstdlib.g:8977:5: (lv_ownedPathElements_2_0= ruleNextPathElementCS )
-            	    // InternalOCLstdlib.g:8978:6: lv_ownedPathElements_2_0= ruleNextPathElementCS
+            	    // InternalOCLstdlib.g:8979:5: (lv_ownedPathElements_2_0= ruleNextPathElementCS )
+            	    // InternalOCLstdlib.g:8980:6: lv_ownedPathElements_2_0= ruleNextPathElementCS
             	    {
             	    if ( state.backtracking==0 ) {
 
@@ -25882,7 +25912,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	    break;
 
             	default :
-            	    break loop167;
+            	    break loop168;
                 }
             } while (true);
 
@@ -25911,7 +25941,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleFirstPathElementCS"
-    // InternalOCLstdlib.g:9000:1: entryRuleFirstPathElementCS returns [EObject current=null] : iv_ruleFirstPathElementCS= ruleFirstPathElementCS EOF ;
+    // InternalOCLstdlib.g:9002:1: entryRuleFirstPathElementCS returns [EObject current=null] : iv_ruleFirstPathElementCS= ruleFirstPathElementCS EOF ;
     public final EObject entryRuleFirstPathElementCS() throws RecognitionException {
         EObject current = null;
 
@@ -25919,8 +25949,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9000:59: (iv_ruleFirstPathElementCS= ruleFirstPathElementCS EOF )
-            // InternalOCLstdlib.g:9001:2: iv_ruleFirstPathElementCS= ruleFirstPathElementCS EOF
+            // InternalOCLstdlib.g:9002:59: (iv_ruleFirstPathElementCS= ruleFirstPathElementCS EOF )
+            // InternalOCLstdlib.g:9003:2: iv_ruleFirstPathElementCS= ruleFirstPathElementCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getFirstPathElementCSRule());
@@ -25951,7 +25981,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleFirstPathElementCS"
-    // InternalOCLstdlib.g:9007:1: ruleFirstPathElementCS returns [EObject current=null] : ( ( ruleUnrestrictedName ) ) ;
+    // InternalOCLstdlib.g:9009:1: ruleFirstPathElementCS returns [EObject current=null] : ( ( ruleUnrestrictedName ) ) ;
     public final EObject ruleFirstPathElementCS() throws RecognitionException {
         EObject current = null;
 
@@ -25959,14 +25989,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9013:2: ( ( ( ruleUnrestrictedName ) ) )
-            // InternalOCLstdlib.g:9014:2: ( ( ruleUnrestrictedName ) )
+            // InternalOCLstdlib.g:9015:2: ( ( ( ruleUnrestrictedName ) ) )
+            // InternalOCLstdlib.g:9016:2: ( ( ruleUnrestrictedName ) )
             {
-            // InternalOCLstdlib.g:9014:2: ( ( ruleUnrestrictedName ) )
-            // InternalOCLstdlib.g:9015:3: ( ruleUnrestrictedName )
+            // InternalOCLstdlib.g:9016:2: ( ( ruleUnrestrictedName ) )
+            // InternalOCLstdlib.g:9017:3: ( ruleUnrestrictedName )
             {
-            // InternalOCLstdlib.g:9015:3: ( ruleUnrestrictedName )
-            // InternalOCLstdlib.g:9016:4: ruleUnrestrictedName
+            // InternalOCLstdlib.g:9017:3: ( ruleUnrestrictedName )
+            // InternalOCLstdlib.g:9018:4: ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
 
@@ -26023,7 +26053,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleNextPathElementCS"
-    // InternalOCLstdlib.g:9036:1: entryRuleNextPathElementCS returns [EObject current=null] : iv_ruleNextPathElementCS= ruleNextPathElementCS EOF ;
+    // InternalOCLstdlib.g:9038:1: entryRuleNextPathElementCS returns [EObject current=null] : iv_ruleNextPathElementCS= ruleNextPathElementCS EOF ;
     public final EObject entryRuleNextPathElementCS() throws RecognitionException {
         EObject current = null;
 
@@ -26031,8 +26061,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9036:58: (iv_ruleNextPathElementCS= ruleNextPathElementCS EOF )
-            // InternalOCLstdlib.g:9037:2: iv_ruleNextPathElementCS= ruleNextPathElementCS EOF
+            // InternalOCLstdlib.g:9038:58: (iv_ruleNextPathElementCS= ruleNextPathElementCS EOF )
+            // InternalOCLstdlib.g:9039:2: iv_ruleNextPathElementCS= ruleNextPathElementCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getNextPathElementCSRule());
@@ -26063,7 +26093,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleNextPathElementCS"
-    // InternalOCLstdlib.g:9043:1: ruleNextPathElementCS returns [EObject current=null] : ( ( ruleUnreservedName ) ) ;
+    // InternalOCLstdlib.g:9045:1: ruleNextPathElementCS returns [EObject current=null] : ( ( ruleUnreservedName ) ) ;
     public final EObject ruleNextPathElementCS() throws RecognitionException {
         EObject current = null;
 
@@ -26071,14 +26101,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9049:2: ( ( ( ruleUnreservedName ) ) )
-            // InternalOCLstdlib.g:9050:2: ( ( ruleUnreservedName ) )
+            // InternalOCLstdlib.g:9051:2: ( ( ( ruleUnreservedName ) ) )
+            // InternalOCLstdlib.g:9052:2: ( ( ruleUnreservedName ) )
             {
-            // InternalOCLstdlib.g:9050:2: ( ( ruleUnreservedName ) )
-            // InternalOCLstdlib.g:9051:3: ( ruleUnreservedName )
+            // InternalOCLstdlib.g:9052:2: ( ( ruleUnreservedName ) )
+            // InternalOCLstdlib.g:9053:3: ( ruleUnreservedName )
             {
-            // InternalOCLstdlib.g:9051:3: ( ruleUnreservedName )
-            // InternalOCLstdlib.g:9052:4: ruleUnreservedName
+            // InternalOCLstdlib.g:9053:3: ( ruleUnreservedName )
+            // InternalOCLstdlib.g:9054:4: ruleUnreservedName
             {
             if ( state.backtracking==0 ) {
 
@@ -26135,7 +26165,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTemplateBindingCS"
-    // InternalOCLstdlib.g:9072:1: entryRuleTemplateBindingCS returns [EObject current=null] : iv_ruleTemplateBindingCS= ruleTemplateBindingCS EOF ;
+    // InternalOCLstdlib.g:9074:1: entryRuleTemplateBindingCS returns [EObject current=null] : iv_ruleTemplateBindingCS= ruleTemplateBindingCS EOF ;
     public final EObject entryRuleTemplateBindingCS() throws RecognitionException {
         EObject current = null;
 
@@ -26143,8 +26173,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9072:58: (iv_ruleTemplateBindingCS= ruleTemplateBindingCS EOF )
-            // InternalOCLstdlib.g:9073:2: iv_ruleTemplateBindingCS= ruleTemplateBindingCS EOF
+            // InternalOCLstdlib.g:9074:58: (iv_ruleTemplateBindingCS= ruleTemplateBindingCS EOF )
+            // InternalOCLstdlib.g:9075:2: iv_ruleTemplateBindingCS= ruleTemplateBindingCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTemplateBindingCSRule());
@@ -26175,7 +26205,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTemplateBindingCS"
-    // InternalOCLstdlib.g:9079:1: ruleTemplateBindingCS returns [EObject current=null] : ( ( (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS ) ) (otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) ) )* ( (lv_ownedMultiplicity_3_0= ruleMultiplicityCS ) )? ) ;
+    // InternalOCLstdlib.g:9081:1: ruleTemplateBindingCS returns [EObject current=null] : ( ( (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS ) ) (otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) ) )* ( (lv_ownedMultiplicity_3_0= ruleMultiplicityCS ) )? ) ;
     public final EObject ruleTemplateBindingCS() throws RecognitionException {
         EObject current = null;
 
@@ -26191,24 +26221,24 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9085:2: ( ( ( (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS ) ) (otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) ) )* ( (lv_ownedMultiplicity_3_0= ruleMultiplicityCS ) )? ) )
-            // InternalOCLstdlib.g:9086:2: ( ( (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS ) ) (otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) ) )* ( (lv_ownedMultiplicity_3_0= ruleMultiplicityCS ) )? )
+            // InternalOCLstdlib.g:9087:2: ( ( ( (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS ) ) (otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) ) )* ( (lv_ownedMultiplicity_3_0= ruleMultiplicityCS ) )? ) )
+            // InternalOCLstdlib.g:9088:2: ( ( (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS ) ) (otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) ) )* ( (lv_ownedMultiplicity_3_0= ruleMultiplicityCS ) )? )
             {
-            // InternalOCLstdlib.g:9086:2: ( ( (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS ) ) (otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) ) )* ( (lv_ownedMultiplicity_3_0= ruleMultiplicityCS ) )? )
-            // InternalOCLstdlib.g:9087:3: ( (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS ) ) (otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) ) )* ( (lv_ownedMultiplicity_3_0= ruleMultiplicityCS ) )?
+            // InternalOCLstdlib.g:9088:2: ( ( (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS ) ) (otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) ) )* ( (lv_ownedMultiplicity_3_0= ruleMultiplicityCS ) )? )
+            // InternalOCLstdlib.g:9089:3: ( (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS ) ) (otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) ) )* ( (lv_ownedMultiplicity_3_0= ruleMultiplicityCS ) )?
             {
-            // InternalOCLstdlib.g:9087:3: ( (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS ) )
-            // InternalOCLstdlib.g:9088:4: (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS )
+            // InternalOCLstdlib.g:9089:3: ( (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS ) )
+            // InternalOCLstdlib.g:9090:4: (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS )
             {
-            // InternalOCLstdlib.g:9088:4: (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS )
-            // InternalOCLstdlib.g:9089:5: lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS
+            // InternalOCLstdlib.g:9090:4: (lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS )
+            // InternalOCLstdlib.g:9091:5: lv_ownedSubstitutions_0_0= ruleTemplateParameterSubstitutionCS
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getTemplateBindingCSAccess().getOwnedSubstitutionsTemplateParameterSubstitutionCSParserRuleCall_0_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_100);
+            pushFollow(FollowSets000.FOLLOW_99);
             lv_ownedSubstitutions_0_0=ruleTemplateParameterSubstitutionCS();
 
             state._fsp--;
@@ -26232,20 +26262,20 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:9106:3: (otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) ) )*
-            loop168:
+            // InternalOCLstdlib.g:9108:3: (otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) ) )*
+            loop169:
             do {
-                int alt168=2;
-                int LA168_0 = input.LA(1);
+                int alt169=2;
+                int LA169_0 = input.LA(1);
 
-                if ( (LA168_0==45) ) {
-                    alt168=1;
+                if ( (LA169_0==45) ) {
+                    alt169=1;
                 }
 
 
-                switch (alt168) {
+                switch (alt169) {
             	case 1 :
-            	    // InternalOCLstdlib.g:9107:4: otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) )
+            	    // InternalOCLstdlib.g:9109:4: otherlv_1= ',' ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) )
             	    {
             	    otherlv_1=(Token)match(input,45,FollowSets000.FOLLOW_63); if (state.failed) return current;
             	    if ( state.backtracking==0 ) {
@@ -26253,18 +26283,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	      				newLeafNode(otherlv_1, grammarAccess.getTemplateBindingCSAccess().getCommaKeyword_1_0());
 
             	    }
-            	    // InternalOCLstdlib.g:9111:4: ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) )
-            	    // InternalOCLstdlib.g:9112:5: (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS )
+            	    // InternalOCLstdlib.g:9113:4: ( (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS ) )
+            	    // InternalOCLstdlib.g:9114:5: (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS )
             	    {
-            	    // InternalOCLstdlib.g:9112:5: (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS )
-            	    // InternalOCLstdlib.g:9113:6: lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS
+            	    // InternalOCLstdlib.g:9114:5: (lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS )
+            	    // InternalOCLstdlib.g:9115:6: lv_ownedSubstitutions_2_0= ruleTemplateParameterSubstitutionCS
             	    {
             	    if ( state.backtracking==0 ) {
 
             	      						newCompositeNode(grammarAccess.getTemplateBindingCSAccess().getOwnedSubstitutionsTemplateParameterSubstitutionCSParserRuleCall_1_1_0());
 
             	    }
-            	    pushFollow(FollowSets000.FOLLOW_100);
+            	    pushFollow(FollowSets000.FOLLOW_99);
             	    lv_ownedSubstitutions_2_0=ruleTemplateParameterSubstitutionCS();
 
             	    state._fsp--;
@@ -26293,23 +26323,23 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	    break;
 
             	default :
-            	    break loop168;
+            	    break loop169;
                 }
             } while (true);
 
-            // InternalOCLstdlib.g:9131:3: ( (lv_ownedMultiplicity_3_0= ruleMultiplicityCS ) )?
-            int alt169=2;
-            int LA169_0 = input.LA(1);
+            // InternalOCLstdlib.g:9133:3: ( (lv_ownedMultiplicity_3_0= ruleMultiplicityCS ) )?
+            int alt170=2;
+            int LA170_0 = input.LA(1);
 
-            if ( (LA169_0==107) ) {
-                alt169=1;
+            if ( (LA170_0==107) ) {
+                alt170=1;
             }
-            switch (alt169) {
+            switch (alt170) {
                 case 1 :
-                    // InternalOCLstdlib.g:9132:4: (lv_ownedMultiplicity_3_0= ruleMultiplicityCS )
+                    // InternalOCLstdlib.g:9134:4: (lv_ownedMultiplicity_3_0= ruleMultiplicityCS )
                     {
-                    // InternalOCLstdlib.g:9132:4: (lv_ownedMultiplicity_3_0= ruleMultiplicityCS )
-                    // InternalOCLstdlib.g:9133:5: lv_ownedMultiplicity_3_0= ruleMultiplicityCS
+                    // InternalOCLstdlib.g:9134:4: (lv_ownedMultiplicity_3_0= ruleMultiplicityCS )
+                    // InternalOCLstdlib.g:9135:5: lv_ownedMultiplicity_3_0= ruleMultiplicityCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -26368,7 +26398,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTemplateParameterSubstitutionCS"
-    // InternalOCLstdlib.g:9154:1: entryRuleTemplateParameterSubstitutionCS returns [EObject current=null] : iv_ruleTemplateParameterSubstitutionCS= ruleTemplateParameterSubstitutionCS EOF ;
+    // InternalOCLstdlib.g:9156:1: entryRuleTemplateParameterSubstitutionCS returns [EObject current=null] : iv_ruleTemplateParameterSubstitutionCS= ruleTemplateParameterSubstitutionCS EOF ;
     public final EObject entryRuleTemplateParameterSubstitutionCS() throws RecognitionException {
         EObject current = null;
 
@@ -26376,8 +26406,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9154:72: (iv_ruleTemplateParameterSubstitutionCS= ruleTemplateParameterSubstitutionCS EOF )
-            // InternalOCLstdlib.g:9155:2: iv_ruleTemplateParameterSubstitutionCS= ruleTemplateParameterSubstitutionCS EOF
+            // InternalOCLstdlib.g:9156:72: (iv_ruleTemplateParameterSubstitutionCS= ruleTemplateParameterSubstitutionCS EOF )
+            // InternalOCLstdlib.g:9157:2: iv_ruleTemplateParameterSubstitutionCS= ruleTemplateParameterSubstitutionCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTemplateParameterSubstitutionCSRule());
@@ -26408,7 +26438,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTemplateParameterSubstitutionCS"
-    // InternalOCLstdlib.g:9161:1: ruleTemplateParameterSubstitutionCS returns [EObject current=null] : ( (lv_ownedActualParameter_0_0= ruleTypeRefCS ) ) ;
+    // InternalOCLstdlib.g:9163:1: ruleTemplateParameterSubstitutionCS returns [EObject current=null] : ( (lv_ownedActualParameter_0_0= ruleTypeRefCS ) ) ;
     public final EObject ruleTemplateParameterSubstitutionCS() throws RecognitionException {
         EObject current = null;
 
@@ -26419,14 +26449,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9167:2: ( ( (lv_ownedActualParameter_0_0= ruleTypeRefCS ) ) )
-            // InternalOCLstdlib.g:9168:2: ( (lv_ownedActualParameter_0_0= ruleTypeRefCS ) )
+            // InternalOCLstdlib.g:9169:2: ( ( (lv_ownedActualParameter_0_0= ruleTypeRefCS ) ) )
+            // InternalOCLstdlib.g:9170:2: ( (lv_ownedActualParameter_0_0= ruleTypeRefCS ) )
             {
-            // InternalOCLstdlib.g:9168:2: ( (lv_ownedActualParameter_0_0= ruleTypeRefCS ) )
-            // InternalOCLstdlib.g:9169:3: (lv_ownedActualParameter_0_0= ruleTypeRefCS )
+            // InternalOCLstdlib.g:9170:2: ( (lv_ownedActualParameter_0_0= ruleTypeRefCS ) )
+            // InternalOCLstdlib.g:9171:3: (lv_ownedActualParameter_0_0= ruleTypeRefCS )
             {
-            // InternalOCLstdlib.g:9169:3: (lv_ownedActualParameter_0_0= ruleTypeRefCS )
-            // InternalOCLstdlib.g:9170:4: lv_ownedActualParameter_0_0= ruleTypeRefCS
+            // InternalOCLstdlib.g:9171:3: (lv_ownedActualParameter_0_0= ruleTypeRefCS )
+            // InternalOCLstdlib.g:9172:4: lv_ownedActualParameter_0_0= ruleTypeRefCS
             {
             if ( state.backtracking==0 ) {
 
@@ -26479,7 +26509,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTemplateSignatureCS"
-    // InternalOCLstdlib.g:9190:1: entryRuleTemplateSignatureCS returns [EObject current=null] : iv_ruleTemplateSignatureCS= ruleTemplateSignatureCS EOF ;
+    // InternalOCLstdlib.g:9192:1: entryRuleTemplateSignatureCS returns [EObject current=null] : iv_ruleTemplateSignatureCS= ruleTemplateSignatureCS EOF ;
     public final EObject entryRuleTemplateSignatureCS() throws RecognitionException {
         EObject current = null;
 
@@ -26487,8 +26517,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9190:60: (iv_ruleTemplateSignatureCS= ruleTemplateSignatureCS EOF )
-            // InternalOCLstdlib.g:9191:2: iv_ruleTemplateSignatureCS= ruleTemplateSignatureCS EOF
+            // InternalOCLstdlib.g:9192:60: (iv_ruleTemplateSignatureCS= ruleTemplateSignatureCS EOF )
+            // InternalOCLstdlib.g:9193:2: iv_ruleTemplateSignatureCS= ruleTemplateSignatureCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTemplateSignatureCSRule());
@@ -26519,7 +26549,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTemplateSignatureCS"
-    // InternalOCLstdlib.g:9197:1: ruleTemplateSignatureCS returns [EObject current=null] : (otherlv_0= '(' ( (lv_ownedParameters_1_0= ruleTypeParameterCS ) ) (otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) ) )* otherlv_4= ')' ) ;
+    // InternalOCLstdlib.g:9199:1: ruleTemplateSignatureCS returns [EObject current=null] : (otherlv_0= '(' ( (lv_ownedParameters_1_0= ruleTypeParameterCS ) ) (otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) ) )* otherlv_4= ')' ) ;
     public final EObject ruleTemplateSignatureCS() throws RecognitionException {
         EObject current = null;
 
@@ -26535,11 +26565,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9203:2: ( (otherlv_0= '(' ( (lv_ownedParameters_1_0= ruleTypeParameterCS ) ) (otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) ) )* otherlv_4= ')' ) )
-            // InternalOCLstdlib.g:9204:2: (otherlv_0= '(' ( (lv_ownedParameters_1_0= ruleTypeParameterCS ) ) (otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) ) )* otherlv_4= ')' )
+            // InternalOCLstdlib.g:9205:2: ( (otherlv_0= '(' ( (lv_ownedParameters_1_0= ruleTypeParameterCS ) ) (otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) ) )* otherlv_4= ')' ) )
+            // InternalOCLstdlib.g:9206:2: (otherlv_0= '(' ( (lv_ownedParameters_1_0= ruleTypeParameterCS ) ) (otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) ) )* otherlv_4= ')' )
             {
-            // InternalOCLstdlib.g:9204:2: (otherlv_0= '(' ( (lv_ownedParameters_1_0= ruleTypeParameterCS ) ) (otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) ) )* otherlv_4= ')' )
-            // InternalOCLstdlib.g:9205:3: otherlv_0= '(' ( (lv_ownedParameters_1_0= ruleTypeParameterCS ) ) (otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) ) )* otherlv_4= ')'
+            // InternalOCLstdlib.g:9206:2: (otherlv_0= '(' ( (lv_ownedParameters_1_0= ruleTypeParameterCS ) ) (otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) ) )* otherlv_4= ')' )
+            // InternalOCLstdlib.g:9207:3: otherlv_0= '(' ( (lv_ownedParameters_1_0= ruleTypeParameterCS ) ) (otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) ) )* otherlv_4= ')'
             {
             otherlv_0=(Token)match(input,44,FollowSets000.FOLLOW_38); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -26547,11 +26577,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
               			newLeafNode(otherlv_0, grammarAccess.getTemplateSignatureCSAccess().getLeftParenthesisKeyword_0());
 
             }
-            // InternalOCLstdlib.g:9209:3: ( (lv_ownedParameters_1_0= ruleTypeParameterCS ) )
-            // InternalOCLstdlib.g:9210:4: (lv_ownedParameters_1_0= ruleTypeParameterCS )
+            // InternalOCLstdlib.g:9211:3: ( (lv_ownedParameters_1_0= ruleTypeParameterCS ) )
+            // InternalOCLstdlib.g:9212:4: (lv_ownedParameters_1_0= ruleTypeParameterCS )
             {
-            // InternalOCLstdlib.g:9210:4: (lv_ownedParameters_1_0= ruleTypeParameterCS )
-            // InternalOCLstdlib.g:9211:5: lv_ownedParameters_1_0= ruleTypeParameterCS
+            // InternalOCLstdlib.g:9212:4: (lv_ownedParameters_1_0= ruleTypeParameterCS )
+            // InternalOCLstdlib.g:9213:5: lv_ownedParameters_1_0= ruleTypeParameterCS
             {
             if ( state.backtracking==0 ) {
 
@@ -26582,20 +26612,20 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:9228:3: (otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) ) )*
-            loop170:
+            // InternalOCLstdlib.g:9230:3: (otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) ) )*
+            loop171:
             do {
-                int alt170=2;
-                int LA170_0 = input.LA(1);
+                int alt171=2;
+                int LA171_0 = input.LA(1);
 
-                if ( (LA170_0==45) ) {
-                    alt170=1;
+                if ( (LA171_0==45) ) {
+                    alt171=1;
                 }
 
 
-                switch (alt170) {
+                switch (alt171) {
             	case 1 :
-            	    // InternalOCLstdlib.g:9229:4: otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) )
+            	    // InternalOCLstdlib.g:9231:4: otherlv_2= ',' ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) )
             	    {
             	    otherlv_2=(Token)match(input,45,FollowSets000.FOLLOW_38); if (state.failed) return current;
             	    if ( state.backtracking==0 ) {
@@ -26603,11 +26633,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	      				newLeafNode(otherlv_2, grammarAccess.getTemplateSignatureCSAccess().getCommaKeyword_2_0());
 
             	    }
-            	    // InternalOCLstdlib.g:9233:4: ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) )
-            	    // InternalOCLstdlib.g:9234:5: (lv_ownedParameters_3_0= ruleTypeParameterCS )
+            	    // InternalOCLstdlib.g:9235:4: ( (lv_ownedParameters_3_0= ruleTypeParameterCS ) )
+            	    // InternalOCLstdlib.g:9236:5: (lv_ownedParameters_3_0= ruleTypeParameterCS )
             	    {
-            	    // InternalOCLstdlib.g:9234:5: (lv_ownedParameters_3_0= ruleTypeParameterCS )
-            	    // InternalOCLstdlib.g:9235:6: lv_ownedParameters_3_0= ruleTypeParameterCS
+            	    // InternalOCLstdlib.g:9236:5: (lv_ownedParameters_3_0= ruleTypeParameterCS )
+            	    // InternalOCLstdlib.g:9237:6: lv_ownedParameters_3_0= ruleTypeParameterCS
             	    {
             	    if ( state.backtracking==0 ) {
 
@@ -26643,7 +26673,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             	    break;
 
             	default :
-            	    break loop170;
+            	    break loop171;
                 }
             } while (true);
 
@@ -26678,7 +26708,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTypeParameterCS"
-    // InternalOCLstdlib.g:9261:1: entryRuleTypeParameterCS returns [EObject current=null] : iv_ruleTypeParameterCS= ruleTypeParameterCS EOF ;
+    // InternalOCLstdlib.g:9263:1: entryRuleTypeParameterCS returns [EObject current=null] : iv_ruleTypeParameterCS= ruleTypeParameterCS EOF ;
     public final EObject entryRuleTypeParameterCS() throws RecognitionException {
         EObject current = null;
 
@@ -26686,8 +26716,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9261:56: (iv_ruleTypeParameterCS= ruleTypeParameterCS EOF )
-            // InternalOCLstdlib.g:9262:2: iv_ruleTypeParameterCS= ruleTypeParameterCS EOF
+            // InternalOCLstdlib.g:9263:56: (iv_ruleTypeParameterCS= ruleTypeParameterCS EOF )
+            // InternalOCLstdlib.g:9264:2: iv_ruleTypeParameterCS= ruleTypeParameterCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTypeParameterCSRule());
@@ -26718,7 +26748,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTypeParameterCS"
-    // InternalOCLstdlib.g:9268:1: ruleTypeParameterCS returns [EObject current=null] : ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )* )? ) ;
+    // InternalOCLstdlib.g:9270:1: ruleTypeParameterCS returns [EObject current=null] : ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )* )? ) ;
     public final EObject ruleTypeParameterCS() throws RecognitionException {
         EObject current = null;
 
@@ -26735,24 +26765,24 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9274:2: ( ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )* )? ) )
-            // InternalOCLstdlib.g:9275:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )* )? )
+            // InternalOCLstdlib.g:9276:2: ( ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )* )? ) )
+            // InternalOCLstdlib.g:9277:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )* )? )
             {
-            // InternalOCLstdlib.g:9275:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )* )? )
-            // InternalOCLstdlib.g:9276:3: ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )* )?
+            // InternalOCLstdlib.g:9277:2: ( ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )* )? )
+            // InternalOCLstdlib.g:9278:3: ( (lv_name_0_0= ruleUnrestrictedName ) ) (otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )* )?
             {
-            // InternalOCLstdlib.g:9276:3: ( (lv_name_0_0= ruleUnrestrictedName ) )
-            // InternalOCLstdlib.g:9277:4: (lv_name_0_0= ruleUnrestrictedName )
+            // InternalOCLstdlib.g:9278:3: ( (lv_name_0_0= ruleUnrestrictedName ) )
+            // InternalOCLstdlib.g:9279:4: (lv_name_0_0= ruleUnrestrictedName )
             {
-            // InternalOCLstdlib.g:9277:4: (lv_name_0_0= ruleUnrestrictedName )
-            // InternalOCLstdlib.g:9278:5: lv_name_0_0= ruleUnrestrictedName
+            // InternalOCLstdlib.g:9279:4: (lv_name_0_0= ruleUnrestrictedName )
+            // InternalOCLstdlib.g:9280:5: lv_name_0_0= ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
 
               					newCompositeNode(grammarAccess.getTypeParameterCSAccess().getNameUnrestrictedNameParserRuleCall_0_0());
 
             }
-            pushFollow(FollowSets000.FOLLOW_101);
+            pushFollow(FollowSets000.FOLLOW_100);
             lv_name_0_0=ruleUnrestrictedName();
 
             state._fsp--;
@@ -26776,16 +26806,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            // InternalOCLstdlib.g:9295:3: (otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )* )?
-            int alt172=2;
-            int LA172_0 = input.LA(1);
+            // InternalOCLstdlib.g:9297:3: (otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )* )?
+            int alt173=2;
+            int LA173_0 = input.LA(1);
 
-            if ( (LA172_0==21) ) {
-                alt172=1;
+            if ( (LA173_0==21) ) {
+                alt173=1;
             }
-            switch (alt172) {
+            switch (alt173) {
                 case 1 :
-                    // InternalOCLstdlib.g:9296:4: otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )*
+                    // InternalOCLstdlib.g:9298:4: otherlv_1= 'extends' ( (lv_ownedExtends_2_0= ruleTypedRefCS ) ) (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )*
                     {
                     otherlv_1=(Token)match(input,21,FollowSets000.FOLLOW_9); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -26793,18 +26823,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				newLeafNode(otherlv_1, grammarAccess.getTypeParameterCSAccess().getExtendsKeyword_1_0());
 
                     }
-                    // InternalOCLstdlib.g:9300:4: ( (lv_ownedExtends_2_0= ruleTypedRefCS ) )
-                    // InternalOCLstdlib.g:9301:5: (lv_ownedExtends_2_0= ruleTypedRefCS )
+                    // InternalOCLstdlib.g:9302:4: ( (lv_ownedExtends_2_0= ruleTypedRefCS ) )
+                    // InternalOCLstdlib.g:9303:5: (lv_ownedExtends_2_0= ruleTypedRefCS )
                     {
-                    // InternalOCLstdlib.g:9301:5: (lv_ownedExtends_2_0= ruleTypedRefCS )
-                    // InternalOCLstdlib.g:9302:6: lv_ownedExtends_2_0= ruleTypedRefCS
+                    // InternalOCLstdlib.g:9303:5: (lv_ownedExtends_2_0= ruleTypedRefCS )
+                    // InternalOCLstdlib.g:9304:6: lv_ownedExtends_2_0= ruleTypedRefCS
                     {
                     if ( state.backtracking==0 ) {
 
                       						newCompositeNode(grammarAccess.getTypeParameterCSAccess().getOwnedExtendsTypedRefCSParserRuleCall_1_1_0());
 
                     }
-                    pushFollow(FollowSets000.FOLLOW_102);
+                    pushFollow(FollowSets000.FOLLOW_101);
                     lv_ownedExtends_2_0=ruleTypedRefCS();
 
                     state._fsp--;
@@ -26828,20 +26858,20 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                     }
 
-                    // InternalOCLstdlib.g:9319:4: (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )*
-                    loop171:
+                    // InternalOCLstdlib.g:9321:4: (otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) ) )*
+                    loop172:
                     do {
-                        int alt171=2;
-                        int LA171_0 = input.LA(1);
+                        int alt172=2;
+                        int LA172_0 = input.LA(1);
 
-                        if ( (LA171_0==114) ) {
-                            alt171=1;
+                        if ( (LA172_0==114) ) {
+                            alt172=1;
                         }
 
 
-                        switch (alt171) {
+                        switch (alt172) {
                     	case 1 :
-                    	    // InternalOCLstdlib.g:9320:5: otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) )
+                    	    // InternalOCLstdlib.g:9322:5: otherlv_3= '&&' ( (lv_ownedExtends_4_0= ruleTypedRefCS ) )
                     	    {
                     	    otherlv_3=(Token)match(input,114,FollowSets000.FOLLOW_9); if (state.failed) return current;
                     	    if ( state.backtracking==0 ) {
@@ -26849,18 +26879,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     	      					newLeafNode(otherlv_3, grammarAccess.getTypeParameterCSAccess().getAmpersandAmpersandKeyword_1_2_0());
 
                     	    }
-                    	    // InternalOCLstdlib.g:9324:5: ( (lv_ownedExtends_4_0= ruleTypedRefCS ) )
-                    	    // InternalOCLstdlib.g:9325:6: (lv_ownedExtends_4_0= ruleTypedRefCS )
+                    	    // InternalOCLstdlib.g:9326:5: ( (lv_ownedExtends_4_0= ruleTypedRefCS ) )
+                    	    // InternalOCLstdlib.g:9327:6: (lv_ownedExtends_4_0= ruleTypedRefCS )
                     	    {
-                    	    // InternalOCLstdlib.g:9325:6: (lv_ownedExtends_4_0= ruleTypedRefCS )
-                    	    // InternalOCLstdlib.g:9326:7: lv_ownedExtends_4_0= ruleTypedRefCS
+                    	    // InternalOCLstdlib.g:9327:6: (lv_ownedExtends_4_0= ruleTypedRefCS )
+                    	    // InternalOCLstdlib.g:9328:7: lv_ownedExtends_4_0= ruleTypedRefCS
                     	    {
                     	    if ( state.backtracking==0 ) {
 
                     	      							newCompositeNode(grammarAccess.getTypeParameterCSAccess().getOwnedExtendsTypedRefCSParserRuleCall_1_2_1_0());
 
                     	    }
-                    	    pushFollow(FollowSets000.FOLLOW_102);
+                    	    pushFollow(FollowSets000.FOLLOW_101);
                     	    lv_ownedExtends_4_0=ruleTypedRefCS();
 
                     	    state._fsp--;
@@ -26889,7 +26919,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     	    break;
 
                     	default :
-                    	    break loop171;
+                    	    break loop172;
                         }
                     } while (true);
 
@@ -26924,7 +26954,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleTypeRefCS"
-    // InternalOCLstdlib.g:9349:1: entryRuleTypeRefCS returns [EObject current=null] : iv_ruleTypeRefCS= ruleTypeRefCS EOF ;
+    // InternalOCLstdlib.g:9351:1: entryRuleTypeRefCS returns [EObject current=null] : iv_ruleTypeRefCS= ruleTypeRefCS EOF ;
     public final EObject entryRuleTypeRefCS() throws RecognitionException {
         EObject current = null;
 
@@ -26932,8 +26962,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9349:50: (iv_ruleTypeRefCS= ruleTypeRefCS EOF )
-            // InternalOCLstdlib.g:9350:2: iv_ruleTypeRefCS= ruleTypeRefCS EOF
+            // InternalOCLstdlib.g:9351:50: (iv_ruleTypeRefCS= ruleTypeRefCS EOF )
+            // InternalOCLstdlib.g:9352:2: iv_ruleTypeRefCS= ruleTypeRefCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getTypeRefCSRule());
@@ -26964,7 +26994,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleTypeRefCS"
-    // InternalOCLstdlib.g:9356:1: ruleTypeRefCS returns [EObject current=null] : (this_TypedRefCS_0= ruleTypedRefCS | this_WildcardTypeRefCS_1= ruleWildcardTypeRefCS ) ;
+    // InternalOCLstdlib.g:9358:1: ruleTypeRefCS returns [EObject current=null] : (this_TypedRefCS_0= ruleTypedRefCS | this_WildcardTypeRefCS_1= ruleWildcardTypeRefCS ) ;
     public final EObject ruleTypeRefCS() throws RecognitionException {
         EObject current = null;
 
@@ -26977,29 +27007,29 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9362:2: ( (this_TypedRefCS_0= ruleTypedRefCS | this_WildcardTypeRefCS_1= ruleWildcardTypeRefCS ) )
-            // InternalOCLstdlib.g:9363:2: (this_TypedRefCS_0= ruleTypedRefCS | this_WildcardTypeRefCS_1= ruleWildcardTypeRefCS )
+            // InternalOCLstdlib.g:9364:2: ( (this_TypedRefCS_0= ruleTypedRefCS | this_WildcardTypeRefCS_1= ruleWildcardTypeRefCS ) )
+            // InternalOCLstdlib.g:9365:2: (this_TypedRefCS_0= ruleTypedRefCS | this_WildcardTypeRefCS_1= ruleWildcardTypeRefCS )
             {
-            // InternalOCLstdlib.g:9363:2: (this_TypedRefCS_0= ruleTypedRefCS | this_WildcardTypeRefCS_1= ruleWildcardTypeRefCS )
-            int alt173=2;
-            int LA173_0 = input.LA(1);
+            // InternalOCLstdlib.g:9365:2: (this_TypedRefCS_0= ruleTypedRefCS | this_WildcardTypeRefCS_1= ruleWildcardTypeRefCS )
+            int alt174=2;
+            int LA174_0 = input.LA(1);
 
-            if ( (LA173_0==RULE_DOUBLE_QUOTED_STRING||(LA173_0>=RULE_SIMPLE_ID && LA173_0<=RULE_ESCAPED_ID)||(LA173_0>=17 && LA173_0<=41)||(LA173_0>=55 && LA173_0<=72)||(LA173_0>=86 && LA173_0<=98)) ) {
-                alt173=1;
+            if ( (LA174_0==RULE_DOUBLE_QUOTED_STRING||(LA174_0>=RULE_SIMPLE_ID && LA174_0<=RULE_ESCAPED_ID)||(LA174_0>=17 && LA174_0<=41)||(LA174_0>=55 && LA174_0<=72)||(LA174_0>=86 && LA174_0<=98)) ) {
+                alt174=1;
             }
-            else if ( (LA173_0==113) ) {
-                alt173=2;
+            else if ( (LA174_0==113) ) {
+                alt174=2;
             }
             else {
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 173, 0, input);
+                    new NoViableAltException("", 174, 0, input);
 
                 throw nvae;
             }
-            switch (alt173) {
+            switch (alt174) {
                 case 1 :
-                    // InternalOCLstdlib.g:9364:3: this_TypedRefCS_0= ruleTypedRefCS
+                    // InternalOCLstdlib.g:9366:3: this_TypedRefCS_0= ruleTypedRefCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -27026,7 +27056,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:9376:3: this_WildcardTypeRefCS_1= ruleWildcardTypeRefCS
+                    // InternalOCLstdlib.g:9378:3: this_WildcardTypeRefCS_1= ruleWildcardTypeRefCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -27077,7 +27107,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleWildcardTypeRefCS"
-    // InternalOCLstdlib.g:9391:1: entryRuleWildcardTypeRefCS returns [EObject current=null] : iv_ruleWildcardTypeRefCS= ruleWildcardTypeRefCS EOF ;
+    // InternalOCLstdlib.g:9393:1: entryRuleWildcardTypeRefCS returns [EObject current=null] : iv_ruleWildcardTypeRefCS= ruleWildcardTypeRefCS EOF ;
     public final EObject entryRuleWildcardTypeRefCS() throws RecognitionException {
         EObject current = null;
 
@@ -27085,8 +27115,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9391:58: (iv_ruleWildcardTypeRefCS= ruleWildcardTypeRefCS EOF )
-            // InternalOCLstdlib.g:9392:2: iv_ruleWildcardTypeRefCS= ruleWildcardTypeRefCS EOF
+            // InternalOCLstdlib.g:9393:58: (iv_ruleWildcardTypeRefCS= ruleWildcardTypeRefCS EOF )
+            // InternalOCLstdlib.g:9394:2: iv_ruleWildcardTypeRefCS= ruleWildcardTypeRefCS EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getWildcardTypeRefCSRule());
@@ -27117,7 +27147,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleWildcardTypeRefCS"
-    // InternalOCLstdlib.g:9398:1: ruleWildcardTypeRefCS returns [EObject current=null] : ( () otherlv_1= '?' (otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) ) )? ) ;
+    // InternalOCLstdlib.g:9400:1: ruleWildcardTypeRefCS returns [EObject current=null] : ( () otherlv_1= '?' (otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) ) )? ) ;
     public final EObject ruleWildcardTypeRefCS() throws RecognitionException {
         EObject current = null;
 
@@ -27130,14 +27160,14 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9404:2: ( ( () otherlv_1= '?' (otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) ) )? ) )
-            // InternalOCLstdlib.g:9405:2: ( () otherlv_1= '?' (otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) ) )? )
+            // InternalOCLstdlib.g:9406:2: ( ( () otherlv_1= '?' (otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) ) )? ) )
+            // InternalOCLstdlib.g:9407:2: ( () otherlv_1= '?' (otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) ) )? )
             {
-            // InternalOCLstdlib.g:9405:2: ( () otherlv_1= '?' (otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) ) )? )
-            // InternalOCLstdlib.g:9406:3: () otherlv_1= '?' (otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) ) )?
+            // InternalOCLstdlib.g:9407:2: ( () otherlv_1= '?' (otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) ) )? )
+            // InternalOCLstdlib.g:9408:3: () otherlv_1= '?' (otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) ) )?
             {
-            // InternalOCLstdlib.g:9406:3: ()
-            // InternalOCLstdlib.g:9407:4:
+            // InternalOCLstdlib.g:9408:3: ()
+            // InternalOCLstdlib.g:9409:4:
             {
             if ( state.backtracking==0 ) {
 
@@ -27154,22 +27184,22 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
             }
 
-            otherlv_1=(Token)match(input,113,FollowSets000.FOLLOW_101); if (state.failed) return current;
+            otherlv_1=(Token)match(input,113,FollowSets000.FOLLOW_100); if (state.failed) return current;
             if ( state.backtracking==0 ) {
 
               			newLeafNode(otherlv_1, grammarAccess.getWildcardTypeRefCSAccess().getQuestionMarkKeyword_1());
 
             }
-            // InternalOCLstdlib.g:9420:3: (otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) ) )?
-            int alt174=2;
-            int LA174_0 = input.LA(1);
+            // InternalOCLstdlib.g:9422:3: (otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) ) )?
+            int alt175=2;
+            int LA175_0 = input.LA(1);
 
-            if ( (LA174_0==21) ) {
-                alt174=1;
+            if ( (LA175_0==21) ) {
+                alt175=1;
             }
-            switch (alt174) {
+            switch (alt175) {
                 case 1 :
-                    // InternalOCLstdlib.g:9421:4: otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) )
+                    // InternalOCLstdlib.g:9423:4: otherlv_2= 'extends' ( (lv_ownedExtends_3_0= ruleTypedRefCS ) )
                     {
                     otherlv_2=(Token)match(input,21,FollowSets000.FOLLOW_9); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -27177,11 +27207,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                       				newLeafNode(otherlv_2, grammarAccess.getWildcardTypeRefCSAccess().getExtendsKeyword_2_0());
 
                     }
-                    // InternalOCLstdlib.g:9425:4: ( (lv_ownedExtends_3_0= ruleTypedRefCS ) )
-                    // InternalOCLstdlib.g:9426:5: (lv_ownedExtends_3_0= ruleTypedRefCS )
+                    // InternalOCLstdlib.g:9427:4: ( (lv_ownedExtends_3_0= ruleTypedRefCS ) )
+                    // InternalOCLstdlib.g:9428:5: (lv_ownedExtends_3_0= ruleTypedRefCS )
                     {
-                    // InternalOCLstdlib.g:9426:5: (lv_ownedExtends_3_0= ruleTypedRefCS )
-                    // InternalOCLstdlib.g:9427:6: lv_ownedExtends_3_0= ruleTypedRefCS
+                    // InternalOCLstdlib.g:9428:5: (lv_ownedExtends_3_0= ruleTypedRefCS )
+                    // InternalOCLstdlib.g:9429:6: lv_ownedExtends_3_0= ruleTypedRefCS
                     {
                     if ( state.backtracking==0 ) {
 
@@ -27243,7 +27273,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleID"
-    // InternalOCLstdlib.g:9449:1: entryRuleID returns [String current=null] : iv_ruleID= ruleID EOF ;
+    // InternalOCLstdlib.g:9451:1: entryRuleID returns [String current=null] : iv_ruleID= ruleID EOF ;
     public final String entryRuleID() throws RecognitionException {
         String current = null;
 
@@ -27251,8 +27281,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9449:42: (iv_ruleID= ruleID EOF )
-            // InternalOCLstdlib.g:9450:2: iv_ruleID= ruleID EOF
+            // InternalOCLstdlib.g:9451:42: (iv_ruleID= ruleID EOF )
+            // InternalOCLstdlib.g:9452:2: iv_ruleID= ruleID EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getIDRule());
@@ -27283,7 +27313,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleID"
-    // InternalOCLstdlib.g:9456:1: ruleID returns [AntlrDatatypeRuleToken current=new AntlrDatatypeRuleToken()] : (this_SIMPLE_ID_0= RULE_SIMPLE_ID | this_ESCAPED_ID_1= RULE_ESCAPED_ID ) ;
+    // InternalOCLstdlib.g:9458:1: ruleID returns [AntlrDatatypeRuleToken current=new AntlrDatatypeRuleToken()] : (this_SIMPLE_ID_0= RULE_SIMPLE_ID | this_ESCAPED_ID_1= RULE_ESCAPED_ID ) ;
     public final AntlrDatatypeRuleToken ruleID() throws RecognitionException {
         AntlrDatatypeRuleToken current = new AntlrDatatypeRuleToken();
 
@@ -27294,29 +27324,29 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9462:2: ( (this_SIMPLE_ID_0= RULE_SIMPLE_ID | this_ESCAPED_ID_1= RULE_ESCAPED_ID ) )
-            // InternalOCLstdlib.g:9463:2: (this_SIMPLE_ID_0= RULE_SIMPLE_ID | this_ESCAPED_ID_1= RULE_ESCAPED_ID )
+            // InternalOCLstdlib.g:9464:2: ( (this_SIMPLE_ID_0= RULE_SIMPLE_ID | this_ESCAPED_ID_1= RULE_ESCAPED_ID ) )
+            // InternalOCLstdlib.g:9465:2: (this_SIMPLE_ID_0= RULE_SIMPLE_ID | this_ESCAPED_ID_1= RULE_ESCAPED_ID )
             {
-            // InternalOCLstdlib.g:9463:2: (this_SIMPLE_ID_0= RULE_SIMPLE_ID | this_ESCAPED_ID_1= RULE_ESCAPED_ID )
-            int alt175=2;
-            int LA175_0 = input.LA(1);
+            // InternalOCLstdlib.g:9465:2: (this_SIMPLE_ID_0= RULE_SIMPLE_ID | this_ESCAPED_ID_1= RULE_ESCAPED_ID )
+            int alt176=2;
+            int LA176_0 = input.LA(1);
 
-            if ( (LA175_0==RULE_SIMPLE_ID) ) {
-                alt175=1;
+            if ( (LA176_0==RULE_SIMPLE_ID) ) {
+                alt176=1;
             }
-            else if ( (LA175_0==RULE_ESCAPED_ID) ) {
-                alt175=2;
+            else if ( (LA176_0==RULE_ESCAPED_ID) ) {
+                alt176=2;
             }
             else {
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 175, 0, input);
+                    new NoViableAltException("", 176, 0, input);
 
                 throw nvae;
             }
-            switch (alt175) {
+            switch (alt176) {
                 case 1 :
-                    // InternalOCLstdlib.g:9464:3: this_SIMPLE_ID_0= RULE_SIMPLE_ID
+                    // InternalOCLstdlib.g:9466:3: this_SIMPLE_ID_0= RULE_SIMPLE_ID
                     {
                     this_SIMPLE_ID_0=(Token)match(input,RULE_SIMPLE_ID,FollowSets000.FOLLOW_2); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -27333,7 +27363,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:9472:3: this_ESCAPED_ID_1= RULE_ESCAPED_ID
+                    // InternalOCLstdlib.g:9474:3: this_ESCAPED_ID_1= RULE_ESCAPED_ID
                     {
                     this_ESCAPED_ID_1=(Token)match(input,RULE_ESCAPED_ID,FollowSets000.FOLLOW_2); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -27374,7 +27404,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleLOWER"
-    // InternalOCLstdlib.g:9483:1: entryRuleLOWER returns [String current=null] : iv_ruleLOWER= ruleLOWER EOF ;
+    // InternalOCLstdlib.g:9485:1: entryRuleLOWER returns [String current=null] : iv_ruleLOWER= ruleLOWER EOF ;
     public final String entryRuleLOWER() throws RecognitionException {
         String current = null;
 
@@ -27382,8 +27412,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9483:45: (iv_ruleLOWER= ruleLOWER EOF )
-            // InternalOCLstdlib.g:9484:2: iv_ruleLOWER= ruleLOWER EOF
+            // InternalOCLstdlib.g:9485:45: (iv_ruleLOWER= ruleLOWER EOF )
+            // InternalOCLstdlib.g:9486:2: iv_ruleLOWER= ruleLOWER EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getLOWERRule());
@@ -27414,7 +27444,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleLOWER"
-    // InternalOCLstdlib.g:9490:1: ruleLOWER returns [AntlrDatatypeRuleToken current=new AntlrDatatypeRuleToken()] : this_INT_0= RULE_INT ;
+    // InternalOCLstdlib.g:9492:1: ruleLOWER returns [AntlrDatatypeRuleToken current=new AntlrDatatypeRuleToken()] : this_INT_0= RULE_INT ;
     public final AntlrDatatypeRuleToken ruleLOWER() throws RecognitionException {
         AntlrDatatypeRuleToken current = new AntlrDatatypeRuleToken();
 
@@ -27424,8 +27454,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9496:2: (this_INT_0= RULE_INT )
-            // InternalOCLstdlib.g:9497:2: this_INT_0= RULE_INT
+            // InternalOCLstdlib.g:9498:2: (this_INT_0= RULE_INT )
+            // InternalOCLstdlib.g:9499:2: this_INT_0= RULE_INT
             {
             this_INT_0=(Token)match(input,RULE_INT,FollowSets000.FOLLOW_2); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -27460,7 +27490,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleNUMBER_LITERAL"
-    // InternalOCLstdlib.g:9507:1: entryRuleNUMBER_LITERAL returns [String current=null] : iv_ruleNUMBER_LITERAL= ruleNUMBER_LITERAL EOF ;
+    // InternalOCLstdlib.g:9509:1: entryRuleNUMBER_LITERAL returns [String current=null] : iv_ruleNUMBER_LITERAL= ruleNUMBER_LITERAL EOF ;
     public final String entryRuleNUMBER_LITERAL() throws RecognitionException {
         String current = null;
 
@@ -27468,8 +27498,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9507:54: (iv_ruleNUMBER_LITERAL= ruleNUMBER_LITERAL EOF )
-            // InternalOCLstdlib.g:9508:2: iv_ruleNUMBER_LITERAL= ruleNUMBER_LITERAL EOF
+            // InternalOCLstdlib.g:9509:54: (iv_ruleNUMBER_LITERAL= ruleNUMBER_LITERAL EOF )
+            // InternalOCLstdlib.g:9510:2: iv_ruleNUMBER_LITERAL= ruleNUMBER_LITERAL EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getNUMBER_LITERALRule());
@@ -27500,7 +27530,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleNUMBER_LITERAL"
-    // InternalOCLstdlib.g:9514:1: ruleNUMBER_LITERAL returns [AntlrDatatypeRuleToken current=new AntlrDatatypeRuleToken()] : this_INT_0= RULE_INT ;
+    // InternalOCLstdlib.g:9516:1: ruleNUMBER_LITERAL returns [AntlrDatatypeRuleToken current=new AntlrDatatypeRuleToken()] : this_INT_0= RULE_INT ;
     public final AntlrDatatypeRuleToken ruleNUMBER_LITERAL() throws RecognitionException {
         AntlrDatatypeRuleToken current = new AntlrDatatypeRuleToken();
 
@@ -27510,8 +27540,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9520:2: (this_INT_0= RULE_INT )
-            // InternalOCLstdlib.g:9521:2: this_INT_0= RULE_INT
+            // InternalOCLstdlib.g:9522:2: (this_INT_0= RULE_INT )
+            // InternalOCLstdlib.g:9523:2: this_INT_0= RULE_INT
             {
             this_INT_0=(Token)match(input,RULE_INT,FollowSets000.FOLLOW_2); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -27546,7 +27576,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleStringLiteral"
-    // InternalOCLstdlib.g:9531:1: entryRuleStringLiteral returns [String current=null] : iv_ruleStringLiteral= ruleStringLiteral EOF ;
+    // InternalOCLstdlib.g:9533:1: entryRuleStringLiteral returns [String current=null] : iv_ruleStringLiteral= ruleStringLiteral EOF ;
     public final String entryRuleStringLiteral() throws RecognitionException {
         String current = null;
 
@@ -27554,8 +27584,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9531:53: (iv_ruleStringLiteral= ruleStringLiteral EOF )
-            // InternalOCLstdlib.g:9532:2: iv_ruleStringLiteral= ruleStringLiteral EOF
+            // InternalOCLstdlib.g:9533:53: (iv_ruleStringLiteral= ruleStringLiteral EOF )
+            // InternalOCLstdlib.g:9534:2: iv_ruleStringLiteral= ruleStringLiteral EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getStringLiteralRule());
@@ -27586,7 +27616,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleStringLiteral"
-    // InternalOCLstdlib.g:9538:1: ruleStringLiteral returns [AntlrDatatypeRuleToken current=new AntlrDatatypeRuleToken()] : this_SINGLE_QUOTED_STRING_0= RULE_SINGLE_QUOTED_STRING ;
+    // InternalOCLstdlib.g:9540:1: ruleStringLiteral returns [AntlrDatatypeRuleToken current=new AntlrDatatypeRuleToken()] : this_SINGLE_QUOTED_STRING_0= RULE_SINGLE_QUOTED_STRING ;
     public final AntlrDatatypeRuleToken ruleStringLiteral() throws RecognitionException {
         AntlrDatatypeRuleToken current = new AntlrDatatypeRuleToken();
 
@@ -27596,8 +27626,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9544:2: (this_SINGLE_QUOTED_STRING_0= RULE_SINGLE_QUOTED_STRING )
-            // InternalOCLstdlib.g:9545:2: this_SINGLE_QUOTED_STRING_0= RULE_SINGLE_QUOTED_STRING
+            // InternalOCLstdlib.g:9546:2: (this_SINGLE_QUOTED_STRING_0= RULE_SINGLE_QUOTED_STRING )
+            // InternalOCLstdlib.g:9547:2: this_SINGLE_QUOTED_STRING_0= RULE_SINGLE_QUOTED_STRING
             {
             this_SINGLE_QUOTED_STRING_0=(Token)match(input,RULE_SINGLE_QUOTED_STRING,FollowSets000.FOLLOW_2); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -27632,7 +27662,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleUPPER"
-    // InternalOCLstdlib.g:9555:1: entryRuleUPPER returns [String current=null] : iv_ruleUPPER= ruleUPPER EOF ;
+    // InternalOCLstdlib.g:9557:1: entryRuleUPPER returns [String current=null] : iv_ruleUPPER= ruleUPPER EOF ;
     public final String entryRuleUPPER() throws RecognitionException {
         String current = null;
 
@@ -27640,8 +27670,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9555:45: (iv_ruleUPPER= ruleUPPER EOF )
-            // InternalOCLstdlib.g:9556:2: iv_ruleUPPER= ruleUPPER EOF
+            // InternalOCLstdlib.g:9557:45: (iv_ruleUPPER= ruleUPPER EOF )
+            // InternalOCLstdlib.g:9558:2: iv_ruleUPPER= ruleUPPER EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getUPPERRule());
@@ -27672,7 +27702,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleUPPER"
-    // InternalOCLstdlib.g:9562:1: ruleUPPER returns [AntlrDatatypeRuleToken current=new AntlrDatatypeRuleToken()] : (this_INT_0= RULE_INT | kw= '*' ) ;
+    // InternalOCLstdlib.g:9564:1: ruleUPPER returns [AntlrDatatypeRuleToken current=new AntlrDatatypeRuleToken()] : (this_INT_0= RULE_INT | kw= '*' ) ;
     public final AntlrDatatypeRuleToken ruleUPPER() throws RecognitionException {
         AntlrDatatypeRuleToken current = new AntlrDatatypeRuleToken();
 
@@ -27683,29 +27713,29 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9568:2: ( (this_INT_0= RULE_INT | kw= '*' ) )
-            // InternalOCLstdlib.g:9569:2: (this_INT_0= RULE_INT | kw= '*' )
+            // InternalOCLstdlib.g:9570:2: ( (this_INT_0= RULE_INT | kw= '*' ) )
+            // InternalOCLstdlib.g:9571:2: (this_INT_0= RULE_INT | kw= '*' )
             {
-            // InternalOCLstdlib.g:9569:2: (this_INT_0= RULE_INT | kw= '*' )
-            int alt176=2;
-            int LA176_0 = input.LA(1);
+            // InternalOCLstdlib.g:9571:2: (this_INT_0= RULE_INT | kw= '*' )
+            int alt177=2;
+            int LA177_0 = input.LA(1);
 
-            if ( (LA176_0==RULE_INT) ) {
-                alt176=1;
+            if ( (LA177_0==RULE_INT) ) {
+                alt177=1;
             }
-            else if ( (LA176_0==74) ) {
-                alt176=2;
+            else if ( (LA177_0==74) ) {
+                alt177=2;
             }
             else {
                 if (state.backtracking>0) {state.failed=true; return current;}
                 NoViableAltException nvae =
-                    new NoViableAltException("", 176, 0, input);
+                    new NoViableAltException("", 177, 0, input);
 
                 throw nvae;
             }
-            switch (alt176) {
+            switch (alt177) {
                 case 1 :
-                    // InternalOCLstdlib.g:9570:3: this_INT_0= RULE_INT
+                    // InternalOCLstdlib.g:9572:3: this_INT_0= RULE_INT
                     {
                     this_INT_0=(Token)match(input,RULE_INT,FollowSets000.FOLLOW_2); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -27722,7 +27752,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                     }
                     break;
                 case 2 :
-                    // InternalOCLstdlib.g:9578:3: kw= '*'
+                    // InternalOCLstdlib.g:9580:3: kw= '*'
                     {
                     kw=(Token)match(input,74,FollowSets000.FOLLOW_2); if (state.failed) return current;
                     if ( state.backtracking==0 ) {
@@ -27759,7 +27789,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "entryRuleURI"
-    // InternalOCLstdlib.g:9587:1: entryRuleURI returns [String current=null] : iv_ruleURI= ruleURI EOF ;
+    // InternalOCLstdlib.g:9589:1: entryRuleURI returns [String current=null] : iv_ruleURI= ruleURI EOF ;
     public final String entryRuleURI() throws RecognitionException {
         String current = null;
 
@@ -27767,8 +27797,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
         try {
-            // InternalOCLstdlib.g:9587:43: (iv_ruleURI= ruleURI EOF )
-            // InternalOCLstdlib.g:9588:2: iv_ruleURI= ruleURI EOF
+            // InternalOCLstdlib.g:9589:43: (iv_ruleURI= ruleURI EOF )
+            // InternalOCLstdlib.g:9590:2: iv_ruleURI= ruleURI EOF
             {
             if ( state.backtracking==0 ) {
                newCompositeNode(grammarAccess.getURIRule());
@@ -27799,7 +27829,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
 
     // $ANTLR start "ruleURI"
-    // InternalOCLstdlib.g:9594:1: ruleURI returns [AntlrDatatypeRuleToken current=new AntlrDatatypeRuleToken()] : this_SINGLE_QUOTED_STRING_0= RULE_SINGLE_QUOTED_STRING ;
+    // InternalOCLstdlib.g:9596:1: ruleURI returns [AntlrDatatypeRuleToken current=new AntlrDatatypeRuleToken()] : this_SINGLE_QUOTED_STRING_0= RULE_SINGLE_QUOTED_STRING ;
     public final AntlrDatatypeRuleToken ruleURI() throws RecognitionException {
         AntlrDatatypeRuleToken current = new AntlrDatatypeRuleToken();
 
@@ -27809,8 +27839,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         	enterRule();
 
         try {
-            // InternalOCLstdlib.g:9600:2: (this_SINGLE_QUOTED_STRING_0= RULE_SINGLE_QUOTED_STRING )
-            // InternalOCLstdlib.g:9601:2: this_SINGLE_QUOTED_STRING_0= RULE_SINGLE_QUOTED_STRING
+            // InternalOCLstdlib.g:9602:2: (this_SINGLE_QUOTED_STRING_0= RULE_SINGLE_QUOTED_STRING )
+            // InternalOCLstdlib.g:9603:2: this_SINGLE_QUOTED_STRING_0= RULE_SINGLE_QUOTED_STRING
             {
             this_SINGLE_QUOTED_STRING_0=(Token)match(input,RULE_SINGLE_QUOTED_STRING,FollowSets000.FOLLOW_2); if (state.failed) return current;
             if ( state.backtracking==0 ) {
@@ -27911,8 +27941,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
     }
     // $ANTLR end synpred124_InternalOCLstdlib
 
-    // $ANTLR start synpred183_InternalOCLstdlib
-    public final void synpred183_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred184_InternalOCLstdlib
+    public final void synpred184_InternalOCLstdlib_fragment() throws RecognitionException {
         Token otherlv_1=null;
         Token otherlv_3=null;
         Token otherlv_5=null;
@@ -27921,8 +27951,8 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         EObject lv_ownedValueType_4_0 = null;
 
 
-        // InternalOCLstdlib.g:5019:4: (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) otherlv_5= ')' )
-        // InternalOCLstdlib.g:5019:4: otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) otherlv_5= ')'
+        // InternalOCLstdlib.g:5019:4: (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) (otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) )? otherlv_5= ')' )
+        // InternalOCLstdlib.g:5019:4: otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) (otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) )? otherlv_5= ')'
         {
         otherlv_1=(Token)match(input,44,FollowSets000.FOLLOW_33); if (state.failed) return ;
         // InternalOCLstdlib.g:5023:4: ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) )
@@ -27936,7 +27966,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
           						newCompositeNode(grammarAccess.getMapTypeCSAccess().getOwnedKeyTypeTypeExpCSParserRuleCall_1_1_0());
 
         }
-        pushFollow(FollowSets000.FOLLOW_66);
+        pushFollow(FollowSets000.FOLLOW_13);
         lv_ownedKeyType_2_0=ruleTypeExpCS();
 
         state._fsp--;
@@ -27947,26 +27977,43 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
 
-        otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_33); if (state.failed) return ;
-        // InternalOCLstdlib.g:5046:4: ( (lv_ownedValueType_4_0= ruleTypeExpCS ) )
-        // InternalOCLstdlib.g:5047:5: (lv_ownedValueType_4_0= ruleTypeExpCS )
-        {
-        // InternalOCLstdlib.g:5047:5: (lv_ownedValueType_4_0= ruleTypeExpCS )
-        // InternalOCLstdlib.g:5048:6: lv_ownedValueType_4_0= ruleTypeExpCS
-        {
-        if ( state.backtracking==0 ) {
+        // InternalOCLstdlib.g:5042:4: (otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) )?
+        int alt197=2;
+        int LA197_0 = input.LA(1);
 
-          						newCompositeNode(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_3_0());
-
+        if ( (LA197_0==45) ) {
+            alt197=1;
         }
-        pushFollow(FollowSets000.FOLLOW_34);
-        lv_ownedValueType_4_0=ruleTypeExpCS();
+        switch (alt197) {
+            case 1 :
+                // InternalOCLstdlib.g:5043:5: otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) )
+                {
+                otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_33); if (state.failed) return ;
+                // InternalOCLstdlib.g:5047:5: ( (lv_ownedValueType_4_0= ruleTypeExpCS ) )
+                // InternalOCLstdlib.g:5048:6: (lv_ownedValueType_4_0= ruleTypeExpCS )
+                {
+                // InternalOCLstdlib.g:5048:6: (lv_ownedValueType_4_0= ruleTypeExpCS )
+                // InternalOCLstdlib.g:5049:7: lv_ownedValueType_4_0= ruleTypeExpCS
+                {
+                if ( state.backtracking==0 ) {
 
-        state._fsp--;
-        if (state.failed) return ;
+                  							newCompositeNode(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_2_1_0());
 
-        }
+                }
+                pushFollow(FollowSets000.FOLLOW_34);
+                lv_ownedValueType_4_0=ruleTypeExpCS();
 
+                state._fsp--;
+                if (state.failed) return ;
+
+                }
+
+
+                }
+
+
+                }
+                break;
 
         }
 
@@ -27974,10 +28021,10 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred183_InternalOCLstdlib
+    // $ANTLR end synpred184_InternalOCLstdlib
 
-    // $ANTLR start synpred186_InternalOCLstdlib
-    public final void synpred186_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred187_InternalOCLstdlib
+    public final void synpred187_InternalOCLstdlib_fragment() throws RecognitionException {
         Token otherlv_1=null;
         Token otherlv_3=null;
         Token otherlv_5=null;
@@ -27986,26 +28033,26 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         EObject lv_ownedParts_4_0 = null;
 
 
-        // InternalOCLstdlib.g:5104:4: (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )
-        // InternalOCLstdlib.g:5104:4: otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')'
+        // InternalOCLstdlib.g:5106:4: (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )
+        // InternalOCLstdlib.g:5106:4: otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')'
         {
         otherlv_1=(Token)match(input,44,FollowSets000.FOLLOW_44); if (state.failed) return ;
-        // InternalOCLstdlib.g:5108:4: ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )?
-        int alt198=2;
-        int LA198_0 = input.LA(1);
+        // InternalOCLstdlib.g:5110:4: ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )?
+        int alt200=2;
+        int LA200_0 = input.LA(1);
 
-        if ( ((LA198_0>=RULE_SIMPLE_ID && LA198_0<=RULE_ESCAPED_ID)||(LA198_0>=17 && LA198_0<=38)) ) {
-            alt198=1;
+        if ( ((LA200_0>=RULE_SIMPLE_ID && LA200_0<=RULE_ESCAPED_ID)||(LA200_0>=17 && LA200_0<=38)) ) {
+            alt200=1;
         }
-        switch (alt198) {
+        switch (alt200) {
             case 1 :
-                // InternalOCLstdlib.g:5109:5: ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )*
+                // InternalOCLstdlib.g:5111:5: ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )*
                 {
-                // InternalOCLstdlib.g:5109:5: ( (lv_ownedParts_2_0= ruleTuplePartCS ) )
-                // InternalOCLstdlib.g:5110:6: (lv_ownedParts_2_0= ruleTuplePartCS )
+                // InternalOCLstdlib.g:5111:5: ( (lv_ownedParts_2_0= ruleTuplePartCS ) )
+                // InternalOCLstdlib.g:5112:6: (lv_ownedParts_2_0= ruleTuplePartCS )
                 {
-                // InternalOCLstdlib.g:5110:6: (lv_ownedParts_2_0= ruleTuplePartCS )
-                // InternalOCLstdlib.g:5111:7: lv_ownedParts_2_0= ruleTuplePartCS
+                // InternalOCLstdlib.g:5112:6: (lv_ownedParts_2_0= ruleTuplePartCS )
+                // InternalOCLstdlib.g:5113:7: lv_ownedParts_2_0= ruleTuplePartCS
                 {
                 if ( state.backtracking==0 ) {
 
@@ -28023,27 +28070,27 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                 }
 
-                // InternalOCLstdlib.g:5128:5: (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )*
-                loop197:
+                // InternalOCLstdlib.g:5130:5: (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )*
+                loop199:
                 do {
-                    int alt197=2;
-                    int LA197_0 = input.LA(1);
+                    int alt199=2;
+                    int LA199_0 = input.LA(1);
 
-                    if ( (LA197_0==45) ) {
-                        alt197=1;
+                    if ( (LA199_0==45) ) {
+                        alt199=1;
                     }
 
 
-                    switch (alt197) {
+                    switch (alt199) {
                 	case 1 :
-                	    // InternalOCLstdlib.g:5129:6: otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) )
+                	    // InternalOCLstdlib.g:5131:6: otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) )
                 	    {
                 	    otherlv_3=(Token)match(input,45,FollowSets000.FOLLOW_38); if (state.failed) return ;
-                	    // InternalOCLstdlib.g:5133:6: ( (lv_ownedParts_4_0= ruleTuplePartCS ) )
-                	    // InternalOCLstdlib.g:5134:7: (lv_ownedParts_4_0= ruleTuplePartCS )
+                	    // InternalOCLstdlib.g:5135:6: ( (lv_ownedParts_4_0= ruleTuplePartCS ) )
+                	    // InternalOCLstdlib.g:5136:7: (lv_ownedParts_4_0= ruleTuplePartCS )
                 	    {
-                	    // InternalOCLstdlib.g:5134:7: (lv_ownedParts_4_0= ruleTuplePartCS )
-                	    // InternalOCLstdlib.g:5135:8: lv_ownedParts_4_0= ruleTuplePartCS
+                	    // InternalOCLstdlib.g:5136:7: (lv_ownedParts_4_0= ruleTuplePartCS )
+                	    // InternalOCLstdlib.g:5137:8: lv_ownedParts_4_0= ruleTuplePartCS
                 	    {
                 	    if ( state.backtracking==0 ) {
 
@@ -28066,7 +28113,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
                 	    break;
 
                 	default :
-                	    break loop197;
+                	    break loop199;
                     }
                 } while (true);
 
@@ -28080,15 +28127,15 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred186_InternalOCLstdlib
+    // $ANTLR end synpred187_InternalOCLstdlib
 
-    // $ANTLR start synpred215_InternalOCLstdlib
-    public final void synpred215_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred216_InternalOCLstdlib
+    public final void synpred216_InternalOCLstdlib_fragment() throws RecognitionException {
         EObject this_TypeLiteralCS_1 = null;
 
 
-        // InternalOCLstdlib.g:6565:3: (this_TypeLiteralCS_1= ruleTypeLiteralCS )
-        // InternalOCLstdlib.g:6565:3: this_TypeLiteralCS_1= ruleTypeLiteralCS
+        // InternalOCLstdlib.g:6567:3: (this_TypeLiteralCS_1= ruleTypeLiteralCS )
+        // InternalOCLstdlib.g:6567:3: this_TypeLiteralCS_1= ruleTypeLiteralCS
         {
         if ( state.backtracking==0 ) {
 
@@ -28103,10 +28150,10 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred215_InternalOCLstdlib
+    // $ANTLR end synpred216_InternalOCLstdlib
 
-    // $ANTLR start synpred218_InternalOCLstdlib
-    public final void synpred218_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred219_InternalOCLstdlib
+    public final void synpred219_InternalOCLstdlib_fragment() throws RecognitionException {
         EObject this_PrefixedPrimaryExpCS_0 = null;
 
         AntlrDatatypeRuleToken lv_name_2_0 = null;
@@ -28114,35 +28161,35 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         EObject lv_ownedRight_3_0 = null;
 
 
-        // InternalOCLstdlib.g:6656:3: ( (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? ) )
-        // InternalOCLstdlib.g:6656:3: (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? )
+        // InternalOCLstdlib.g:6658:3: ( (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? ) )
+        // InternalOCLstdlib.g:6658:3: (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? )
         {
-        // InternalOCLstdlib.g:6656:3: (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? )
-        // InternalOCLstdlib.g:6657:4: this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )?
+        // InternalOCLstdlib.g:6658:3: (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? )
+        // InternalOCLstdlib.g:6659:4: this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )?
         {
         if ( state.backtracking==0 ) {
 
           				/* */
 
         }
-        pushFollow(FollowSets000.FOLLOW_77);
+        pushFollow(FollowSets000.FOLLOW_76);
         this_PrefixedPrimaryExpCS_0=rulePrefixedPrimaryExpCS();
 
         state._fsp--;
         if (state.failed) return ;
-        // InternalOCLstdlib.g:6668:4: ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )?
-        int alt205=2;
-        int LA205_0 = input.LA(1);
+        // InternalOCLstdlib.g:6670:4: ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )?
+        int alt207=2;
+        int LA207_0 = input.LA(1);
 
-        if ( (LA205_0==50||(LA205_0>=56 && LA205_0<=57)||(LA205_0>=61 && LA205_0<=62)||(LA205_0>=67 && LA205_0<=68)||(LA205_0>=71 && LA205_0<=85)) ) {
-            alt205=1;
+        if ( (LA207_0==50||(LA207_0>=56 && LA207_0<=57)||(LA207_0>=61 && LA207_0<=62)||(LA207_0>=67 && LA207_0<=68)||(LA207_0>=71 && LA207_0<=85)) ) {
+            alt207=1;
         }
-        switch (alt205) {
+        switch (alt207) {
             case 1 :
-                // InternalOCLstdlib.g:6669:5: () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) )
+                // InternalOCLstdlib.g:6671:5: () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) )
                 {
-                // InternalOCLstdlib.g:6669:5: ()
-                // InternalOCLstdlib.g:6670:6:
+                // InternalOCLstdlib.g:6671:5: ()
+                // InternalOCLstdlib.g:6672:6:
                 {
                 if ( state.backtracking==0 ) {
 
@@ -28152,11 +28199,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                 }
 
-                // InternalOCLstdlib.g:6679:5: ( (lv_name_2_0= ruleBinaryOperatorName ) )
-                // InternalOCLstdlib.g:6680:6: (lv_name_2_0= ruleBinaryOperatorName )
+                // InternalOCLstdlib.g:6681:5: ( (lv_name_2_0= ruleBinaryOperatorName ) )
+                // InternalOCLstdlib.g:6682:6: (lv_name_2_0= ruleBinaryOperatorName )
                 {
-                // InternalOCLstdlib.g:6680:6: (lv_name_2_0= ruleBinaryOperatorName )
-                // InternalOCLstdlib.g:6681:7: lv_name_2_0= ruleBinaryOperatorName
+                // InternalOCLstdlib.g:6682:6: (lv_name_2_0= ruleBinaryOperatorName )
+                // InternalOCLstdlib.g:6683:7: lv_name_2_0= ruleBinaryOperatorName
                 {
                 if ( state.backtracking==0 ) {
 
@@ -28174,11 +28221,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                 }
 
-                // InternalOCLstdlib.g:6698:5: ( (lv_ownedRight_3_0= ruleExpCS ) )
-                // InternalOCLstdlib.g:6699:6: (lv_ownedRight_3_0= ruleExpCS )
+                // InternalOCLstdlib.g:6700:5: ( (lv_ownedRight_3_0= ruleExpCS ) )
+                // InternalOCLstdlib.g:6701:6: (lv_ownedRight_3_0= ruleExpCS )
                 {
-                // InternalOCLstdlib.g:6699:6: (lv_ownedRight_3_0= ruleExpCS )
-                // InternalOCLstdlib.g:6700:7: lv_ownedRight_3_0= ruleExpCS
+                // InternalOCLstdlib.g:6701:6: (lv_ownedRight_3_0= ruleExpCS )
+                // InternalOCLstdlib.g:6702:7: lv_ownedRight_3_0= ruleExpCS
                 {
                 if ( state.backtracking==0 ) {
 
@@ -28208,15 +28255,15 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred218_InternalOCLstdlib
+    // $ANTLR end synpred219_InternalOCLstdlib
 
-    // $ANTLR start synpred225_InternalOCLstdlib
-    public final void synpred225_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred226_InternalOCLstdlib
+    public final void synpred226_InternalOCLstdlib_fragment() throws RecognitionException {
         EObject this_TupleLiteralExpCS_4 = null;
 
 
-        // InternalOCLstdlib.g:6960:3: (this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS )
-        // InternalOCLstdlib.g:6960:3: this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS
+        // InternalOCLstdlib.g:6962:3: (this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS )
+        // InternalOCLstdlib.g:6962:3: this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS
         {
         if ( state.backtracking==0 ) {
 
@@ -28231,15 +28278,15 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred225_InternalOCLstdlib
+    // $ANTLR end synpred226_InternalOCLstdlib
 
-    // $ANTLR start synpred226_InternalOCLstdlib
-    public final void synpred226_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred227_InternalOCLstdlib
+    public final void synpred227_InternalOCLstdlib_fragment() throws RecognitionException {
         EObject this_MapLiteralExpCS_5 = null;
 
 
-        // InternalOCLstdlib.g:6972:3: (this_MapLiteralExpCS_5= ruleMapLiteralExpCS )
-        // InternalOCLstdlib.g:6972:3: this_MapLiteralExpCS_5= ruleMapLiteralExpCS
+        // InternalOCLstdlib.g:6974:3: (this_MapLiteralExpCS_5= ruleMapLiteralExpCS )
+        // InternalOCLstdlib.g:6974:3: this_MapLiteralExpCS_5= ruleMapLiteralExpCS
         {
         if ( state.backtracking==0 ) {
 
@@ -28254,15 +28301,15 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred226_InternalOCLstdlib
+    // $ANTLR end synpred227_InternalOCLstdlib
 
-    // $ANTLR start synpred227_InternalOCLstdlib
-    public final void synpred227_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred228_InternalOCLstdlib
+    public final void synpred228_InternalOCLstdlib_fragment() throws RecognitionException {
         EObject this_CollectionLiteralExpCS_6 = null;
 
 
-        // InternalOCLstdlib.g:6984:3: (this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS )
-        // InternalOCLstdlib.g:6984:3: this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS
+        // InternalOCLstdlib.g:6986:3: (this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS )
+        // InternalOCLstdlib.g:6986:3: this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS
         {
         if ( state.backtracking==0 ) {
 
@@ -28277,15 +28324,15 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred227_InternalOCLstdlib
+    // $ANTLR end synpred228_InternalOCLstdlib
 
-    // $ANTLR start synpred229_InternalOCLstdlib
-    public final void synpred229_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred230_InternalOCLstdlib
+    public final void synpred230_InternalOCLstdlib_fragment() throws RecognitionException {
         EObject this_TypeLiteralExpCS_8 = null;
 
 
-        // InternalOCLstdlib.g:7008:3: (this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS )
-        // InternalOCLstdlib.g:7008:3: this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS
+        // InternalOCLstdlib.g:7010:3: (this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS )
+        // InternalOCLstdlib.g:7010:3: this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS
         {
         if ( state.backtracking==0 ) {
 
@@ -28300,10 +28347,10 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred229_InternalOCLstdlib
+    // $ANTLR end synpred230_InternalOCLstdlib
 
-    // $ANTLR start synpred243_InternalOCLstdlib
-    public final void synpred243_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred244_InternalOCLstdlib
+    public final void synpred244_InternalOCLstdlib_fragment() throws RecognitionException {
         Token otherlv_1=null;
         Token otherlv_2=null;
         Token otherlv_4=null;
@@ -28312,39 +28359,39 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         EObject lv_ownedInitExpression_5_0 = null;
 
 
-        // InternalOCLstdlib.g:7451:5: ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) )
-        // InternalOCLstdlib.g:7451:5: ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )
+        // InternalOCLstdlib.g:7453:5: ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) )
+        // InternalOCLstdlib.g:7453:5: ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )
         {
-        // InternalOCLstdlib.g:7451:5: ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )
-        // InternalOCLstdlib.g:7452:6: (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
+        // InternalOCLstdlib.g:7453:5: ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? )
+        // InternalOCLstdlib.g:7454:6: (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
         {
-        // InternalOCLstdlib.g:7452:6: (otherlv_1= 'with' | otherlv_2= '<-' )
-        int alt210=2;
-        int LA210_0 = input.LA(1);
+        // InternalOCLstdlib.g:7454:6: (otherlv_1= 'with' | otherlv_2= '<-' )
+        int alt212=2;
+        int LA212_0 = input.LA(1);
 
-        if ( (LA210_0==70) ) {
-            alt210=1;
+        if ( (LA212_0==70) ) {
+            alt212=1;
         }
-        else if ( (LA210_0==101) ) {
-            alt210=2;
+        else if ( (LA212_0==101) ) {
+            alt212=2;
         }
         else {
             if (state.backtracking>0) {state.failed=true; return ;}
             NoViableAltException nvae =
-                new NoViableAltException("", 210, 0, input);
+                new NoViableAltException("", 212, 0, input);
 
             throw nvae;
         }
-        switch (alt210) {
+        switch (alt212) {
             case 1 :
-                // InternalOCLstdlib.g:7453:7: otherlv_1= 'with'
+                // InternalOCLstdlib.g:7455:7: otherlv_1= 'with'
                 {
                 otherlv_1=(Token)match(input,70,FollowSets000.FOLLOW_38); if (state.failed) return ;
 
                 }
                 break;
             case 2 :
-                // InternalOCLstdlib.g:7458:7: otherlv_2= '<-'
+                // InternalOCLstdlib.g:7460:7: otherlv_2= '<-'
                 {
                 otherlv_2=(Token)match(input,101,FollowSets000.FOLLOW_38); if (state.failed) return ;
 
@@ -28353,18 +28400,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
 
-        // InternalOCLstdlib.g:7463:6: ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) )
-        // InternalOCLstdlib.g:7464:7: (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS )
+        // InternalOCLstdlib.g:7465:6: ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) )
+        // InternalOCLstdlib.g:7466:7: (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS )
         {
-        // InternalOCLstdlib.g:7464:7: (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS )
-        // InternalOCLstdlib.g:7465:8: lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS
+        // InternalOCLstdlib.g:7466:7: (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS )
+        // InternalOCLstdlib.g:7467:8: lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS
         {
         if ( state.backtracking==0 ) {
 
           								newCompositeNode(grammarAccess.getNavigatingArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_0_1_0_1_0());
 
         }
-        pushFollow(FollowSets000.FOLLOW_86);
+        pushFollow(FollowSets000.FOLLOW_85);
         lv_ownedCoIterator_3_0=ruleCoIteratorVariableCS();
 
         state._fsp--;
@@ -28375,23 +28422,23 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
 
-        // InternalOCLstdlib.g:7482:6: (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
-        int alt211=2;
-        int LA211_0 = input.LA(1);
+        // InternalOCLstdlib.g:7484:6: (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )?
+        int alt213=2;
+        int LA213_0 = input.LA(1);
 
-        if ( (LA211_0==50) ) {
-            alt211=1;
+        if ( (LA213_0==50) ) {
+            alt213=1;
         }
-        switch (alt211) {
+        switch (alt213) {
             case 1 :
-                // InternalOCLstdlib.g:7483:7: otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
+                // InternalOCLstdlib.g:7485:7: otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
                 {
                 otherlv_4=(Token)match(input,50,FollowSets000.FOLLOW_33); if (state.failed) return ;
-                // InternalOCLstdlib.g:7487:7: ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
-                // InternalOCLstdlib.g:7488:8: (lv_ownedInitExpression_5_0= ruleExpCS )
+                // InternalOCLstdlib.g:7489:7: ( (lv_ownedInitExpression_5_0= ruleExpCS ) )
+                // InternalOCLstdlib.g:7490:8: (lv_ownedInitExpression_5_0= ruleExpCS )
                 {
-                // InternalOCLstdlib.g:7488:8: (lv_ownedInitExpression_5_0= ruleExpCS )
-                // InternalOCLstdlib.g:7489:9: lv_ownedInitExpression_5_0= ruleExpCS
+                // InternalOCLstdlib.g:7490:8: (lv_ownedInitExpression_5_0= ruleExpCS )
+                // InternalOCLstdlib.g:7491:9: lv_ownedInitExpression_5_0= ruleExpCS
                 {
                 if ( state.backtracking==0 ) {
 
@@ -28421,10 +28468,10 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred243_InternalOCLstdlib
+    // $ANTLR end synpred244_InternalOCLstdlib
 
-    // $ANTLR start synpred247_InternalOCLstdlib
-    public final void synpred247_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred248_InternalOCLstdlib
+    public final void synpred248_InternalOCLstdlib_fragment() throws RecognitionException {
         Token otherlv_6=null;
         Token otherlv_8=null;
         Token otherlv_9=null;
@@ -28436,25 +28483,25 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         EObject lv_ownedInitExpression_12_0 = null;
 
 
-        // InternalOCLstdlib.g:7509:5: ( (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) )
-        // InternalOCLstdlib.g:7509:5: (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? )
+        // InternalOCLstdlib.g:7511:5: ( (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) )
+        // InternalOCLstdlib.g:7511:5: (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? )
         {
-        // InternalOCLstdlib.g:7509:5: (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? )
-        // InternalOCLstdlib.g:7510:6: otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )?
+        // InternalOCLstdlib.g:7511:5: (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? )
+        // InternalOCLstdlib.g:7512:6: otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )?
         {
         otherlv_6=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return ;
-        // InternalOCLstdlib.g:7514:6: ( (lv_ownedType_7_0= ruleTypeExpCS ) )
-        // InternalOCLstdlib.g:7515:7: (lv_ownedType_7_0= ruleTypeExpCS )
+        // InternalOCLstdlib.g:7516:6: ( (lv_ownedType_7_0= ruleTypeExpCS ) )
+        // InternalOCLstdlib.g:7517:7: (lv_ownedType_7_0= ruleTypeExpCS )
         {
-        // InternalOCLstdlib.g:7515:7: (lv_ownedType_7_0= ruleTypeExpCS )
-        // InternalOCLstdlib.g:7516:8: lv_ownedType_7_0= ruleTypeExpCS
+        // InternalOCLstdlib.g:7517:7: (lv_ownedType_7_0= ruleTypeExpCS )
+        // InternalOCLstdlib.g:7518:8: lv_ownedType_7_0= ruleTypeExpCS
         {
         if ( state.backtracking==0 ) {
 
           								newCompositeNode(grammarAccess.getNavigatingArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_0_1_1_1_0());
 
         }
-        pushFollow(FollowSets000.FOLLOW_87);
+        pushFollow(FollowSets000.FOLLOW_86);
         lv_ownedType_7_0=ruleTypeExpCS();
 
         state._fsp--;
@@ -28465,44 +28512,44 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
 
-        // InternalOCLstdlib.g:7533:6: ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )?
-        int alt214=2;
-        int LA214_0 = input.LA(1);
+        // InternalOCLstdlib.g:7535:6: ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )?
+        int alt216=2;
+        int LA216_0 = input.LA(1);
 
-        if ( (LA214_0==70||LA214_0==101) ) {
-            alt214=1;
+        if ( (LA216_0==70||LA216_0==101) ) {
+            alt216=1;
         }
-        switch (alt214) {
+        switch (alt216) {
             case 1 :
-                // InternalOCLstdlib.g:7534:7: (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) )
+                // InternalOCLstdlib.g:7536:7: (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) )
                 {
-                // InternalOCLstdlib.g:7534:7: (otherlv_8= 'with' | otherlv_9= '<-' )
-                int alt213=2;
-                int LA213_0 = input.LA(1);
+                // InternalOCLstdlib.g:7536:7: (otherlv_8= 'with' | otherlv_9= '<-' )
+                int alt215=2;
+                int LA215_0 = input.LA(1);
 
-                if ( (LA213_0==70) ) {
-                    alt213=1;
+                if ( (LA215_0==70) ) {
+                    alt215=1;
                 }
-                else if ( (LA213_0==101) ) {
-                    alt213=2;
+                else if ( (LA215_0==101) ) {
+                    alt215=2;
                 }
                 else {
                     if (state.backtracking>0) {state.failed=true; return ;}
                     NoViableAltException nvae =
-                        new NoViableAltException("", 213, 0, input);
+                        new NoViableAltException("", 215, 0, input);
 
                     throw nvae;
                 }
-                switch (alt213) {
+                switch (alt215) {
                     case 1 :
-                        // InternalOCLstdlib.g:7535:8: otherlv_8= 'with'
+                        // InternalOCLstdlib.g:7537:8: otherlv_8= 'with'
                         {
                         otherlv_8=(Token)match(input,70,FollowSets000.FOLLOW_38); if (state.failed) return ;
 
                         }
                         break;
                     case 2 :
-                        // InternalOCLstdlib.g:7540:8: otherlv_9= '<-'
+                        // InternalOCLstdlib.g:7542:8: otherlv_9= '<-'
                         {
                         otherlv_9=(Token)match(input,101,FollowSets000.FOLLOW_38); if (state.failed) return ;
 
@@ -28511,18 +28558,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                 }
 
-                // InternalOCLstdlib.g:7545:7: ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) )
-                // InternalOCLstdlib.g:7546:8: (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS )
+                // InternalOCLstdlib.g:7547:7: ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) )
+                // InternalOCLstdlib.g:7548:8: (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS )
                 {
-                // InternalOCLstdlib.g:7546:8: (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS )
-                // InternalOCLstdlib.g:7547:9: lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS
+                // InternalOCLstdlib.g:7548:8: (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS )
+                // InternalOCLstdlib.g:7549:9: lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS
                 {
                 if ( state.backtracking==0 ) {
 
                   									newCompositeNode(grammarAccess.getNavigatingArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_0_1_1_2_1_0());
 
                 }
-                pushFollow(FollowSets000.FOLLOW_86);
+                pushFollow(FollowSets000.FOLLOW_85);
                 lv_ownedCoIterator_10_0=ruleCoIteratorVariableCS();
 
                 state._fsp--;
@@ -28539,23 +28586,23 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
 
-        // InternalOCLstdlib.g:7565:6: (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )?
-        int alt215=2;
-        int LA215_0 = input.LA(1);
+        // InternalOCLstdlib.g:7567:6: (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )?
+        int alt217=2;
+        int LA217_0 = input.LA(1);
 
-        if ( (LA215_0==50) ) {
-            alt215=1;
+        if ( (LA217_0==50) ) {
+            alt217=1;
         }
-        switch (alt215) {
+        switch (alt217) {
             case 1 :
-                // InternalOCLstdlib.g:7566:7: otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) )
+                // InternalOCLstdlib.g:7568:7: otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) )
                 {
                 otherlv_11=(Token)match(input,50,FollowSets000.FOLLOW_33); if (state.failed) return ;
-                // InternalOCLstdlib.g:7570:7: ( (lv_ownedInitExpression_12_0= ruleExpCS ) )
-                // InternalOCLstdlib.g:7571:8: (lv_ownedInitExpression_12_0= ruleExpCS )
+                // InternalOCLstdlib.g:7572:7: ( (lv_ownedInitExpression_12_0= ruleExpCS ) )
+                // InternalOCLstdlib.g:7573:8: (lv_ownedInitExpression_12_0= ruleExpCS )
                 {
-                // InternalOCLstdlib.g:7571:8: (lv_ownedInitExpression_12_0= ruleExpCS )
-                // InternalOCLstdlib.g:7572:9: lv_ownedInitExpression_12_0= ruleExpCS
+                // InternalOCLstdlib.g:7573:8: (lv_ownedInitExpression_12_0= ruleExpCS )
+                // InternalOCLstdlib.g:7574:9: lv_ownedInitExpression_12_0= ruleExpCS
                 {
                 if ( state.backtracking==0 ) {
 
@@ -28585,10 +28632,10 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred247_InternalOCLstdlib
+    // $ANTLR end synpred248_InternalOCLstdlib
 
-    // $ANTLR start synpred251_InternalOCLstdlib
-    public final void synpred251_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred252_InternalOCLstdlib
+    public final void synpred252_InternalOCLstdlib_fragment() throws RecognitionException {
         Token otherlv_13=null;
         Token otherlv_15=null;
         Token otherlv_16=null;
@@ -28600,36 +28647,36 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         EObject lv_ownedInitExpression_19_0 = null;
 
 
-        // InternalOCLstdlib.g:7592:5: ( ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )
-        // InternalOCLstdlib.g:7592:5: ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) )
+        // InternalOCLstdlib.g:7594:5: ( ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )
+        // InternalOCLstdlib.g:7594:5: ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) )
         {
-        // InternalOCLstdlib.g:7592:5: ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) )
-        // InternalOCLstdlib.g:7593:6: (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) )
+        // InternalOCLstdlib.g:7594:5: ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) )
+        // InternalOCLstdlib.g:7595:6: (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) )
         {
-        // InternalOCLstdlib.g:7593:6: (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )?
-        int alt217=2;
-        int LA217_0 = input.LA(1);
+        // InternalOCLstdlib.g:7595:6: (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )?
+        int alt219=2;
+        int LA219_0 = input.LA(1);
 
-        if ( (LA217_0==43) ) {
-            alt217=1;
+        if ( (LA219_0==43) ) {
+            alt219=1;
         }
-        switch (alt217) {
+        switch (alt219) {
             case 1 :
-                // InternalOCLstdlib.g:7594:7: otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) )
+                // InternalOCLstdlib.g:7596:7: otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) )
                 {
                 otherlv_13=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return ;
-                // InternalOCLstdlib.g:7598:7: ( (lv_ownedType_14_0= ruleTypeExpCS ) )
-                // InternalOCLstdlib.g:7599:8: (lv_ownedType_14_0= ruleTypeExpCS )
+                // InternalOCLstdlib.g:7600:7: ( (lv_ownedType_14_0= ruleTypeExpCS ) )
+                // InternalOCLstdlib.g:7601:8: (lv_ownedType_14_0= ruleTypeExpCS )
                 {
-                // InternalOCLstdlib.g:7599:8: (lv_ownedType_14_0= ruleTypeExpCS )
-                // InternalOCLstdlib.g:7600:9: lv_ownedType_14_0= ruleTypeExpCS
+                // InternalOCLstdlib.g:7601:8: (lv_ownedType_14_0= ruleTypeExpCS )
+                // InternalOCLstdlib.g:7602:9: lv_ownedType_14_0= ruleTypeExpCS
                 {
                 if ( state.backtracking==0 ) {
 
                   									newCompositeNode(grammarAccess.getNavigatingArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_0_1_2_0_1_0());
 
                 }
-                pushFollow(FollowSets000.FOLLOW_88);
+                pushFollow(FollowSets000.FOLLOW_87);
                 lv_ownedType_14_0=ruleTypeExpCS();
 
                 state._fsp--;
@@ -28646,44 +28693,44 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
 
-        // InternalOCLstdlib.g:7618:6: ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )?
-        int alt219=2;
-        int LA219_0 = input.LA(1);
+        // InternalOCLstdlib.g:7620:6: ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )?
+        int alt221=2;
+        int LA221_0 = input.LA(1);
 
-        if ( (LA219_0==70||LA219_0==101) ) {
-            alt219=1;
+        if ( (LA221_0==70||LA221_0==101) ) {
+            alt221=1;
         }
-        switch (alt219) {
+        switch (alt221) {
             case 1 :
-                // InternalOCLstdlib.g:7619:7: (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) )
+                // InternalOCLstdlib.g:7621:7: (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) )
                 {
-                // InternalOCLstdlib.g:7619:7: (otherlv_15= 'with' | otherlv_16= '<-' )
-                int alt218=2;
-                int LA218_0 = input.LA(1);
+                // InternalOCLstdlib.g:7621:7: (otherlv_15= 'with' | otherlv_16= '<-' )
+                int alt220=2;
+                int LA220_0 = input.LA(1);
 
-                if ( (LA218_0==70) ) {
-                    alt218=1;
+                if ( (LA220_0==70) ) {
+                    alt220=1;
                 }
-                else if ( (LA218_0==101) ) {
-                    alt218=2;
+                else if ( (LA220_0==101) ) {
+                    alt220=2;
                 }
                 else {
                     if (state.backtracking>0) {state.failed=true; return ;}
                     NoViableAltException nvae =
-                        new NoViableAltException("", 218, 0, input);
+                        new NoViableAltException("", 220, 0, input);
 
                     throw nvae;
                 }
-                switch (alt218) {
+                switch (alt220) {
                     case 1 :
-                        // InternalOCLstdlib.g:7620:8: otherlv_15= 'with'
+                        // InternalOCLstdlib.g:7622:8: otherlv_15= 'with'
                         {
                         otherlv_15=(Token)match(input,70,FollowSets000.FOLLOW_38); if (state.failed) return ;
 
                         }
                         break;
                     case 2 :
-                        // InternalOCLstdlib.g:7625:8: otherlv_16= '<-'
+                        // InternalOCLstdlib.g:7627:8: otherlv_16= '<-'
                         {
                         otherlv_16=(Token)match(input,101,FollowSets000.FOLLOW_38); if (state.failed) return ;
 
@@ -28692,18 +28739,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                 }
 
-                // InternalOCLstdlib.g:7630:7: ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) )
-                // InternalOCLstdlib.g:7631:8: (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS )
+                // InternalOCLstdlib.g:7632:7: ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) )
+                // InternalOCLstdlib.g:7633:8: (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS )
                 {
-                // InternalOCLstdlib.g:7631:8: (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS )
-                // InternalOCLstdlib.g:7632:9: lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS
+                // InternalOCLstdlib.g:7633:8: (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS )
+                // InternalOCLstdlib.g:7634:9: lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS
                 {
                 if ( state.backtracking==0 ) {
 
                   									newCompositeNode(grammarAccess.getNavigatingArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_0_1_2_1_1_0());
 
                 }
-                pushFollow(FollowSets000.FOLLOW_89);
+                pushFollow(FollowSets000.FOLLOW_88);
                 lv_ownedCoIterator_17_0=ruleCoIteratorVariableCS();
 
                 state._fsp--;
@@ -28721,11 +28768,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         }
 
         otherlv_18=(Token)match(input,63,FollowSets000.FOLLOW_33); if (state.failed) return ;
-        // InternalOCLstdlib.g:7654:6: ( (lv_ownedInitExpression_19_0= ruleExpCS ) )
-        // InternalOCLstdlib.g:7655:7: (lv_ownedInitExpression_19_0= ruleExpCS )
+        // InternalOCLstdlib.g:7656:6: ( (lv_ownedInitExpression_19_0= ruleExpCS ) )
+        // InternalOCLstdlib.g:7657:7: (lv_ownedInitExpression_19_0= ruleExpCS )
         {
-        // InternalOCLstdlib.g:7655:7: (lv_ownedInitExpression_19_0= ruleExpCS )
-        // InternalOCLstdlib.g:7656:8: lv_ownedInitExpression_19_0= ruleExpCS
+        // InternalOCLstdlib.g:7657:7: (lv_ownedInitExpression_19_0= ruleExpCS )
+        // InternalOCLstdlib.g:7658:8: lv_ownedInitExpression_19_0= ruleExpCS
         {
         if ( state.backtracking==0 ) {
 
@@ -28749,10 +28796,10 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred251_InternalOCLstdlib
+    // $ANTLR end synpred252_InternalOCLstdlib
 
-    // $ANTLR start synpred257_InternalOCLstdlib
-    public final void synpred257_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred258_InternalOCLstdlib
+    public final void synpred258_InternalOCLstdlib_fragment() throws RecognitionException {
         Token otherlv_2=null;
         Token otherlv_3=null;
         Token otherlv_5=null;
@@ -28761,39 +28808,39 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         EObject lv_ownedInitExpression_6_0 = null;
 
 
-        // InternalOCLstdlib.g:7857:4: ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) )
-        // InternalOCLstdlib.g:7857:4: ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? )
+        // InternalOCLstdlib.g:7859:4: ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) )
+        // InternalOCLstdlib.g:7859:4: ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? )
         {
-        // InternalOCLstdlib.g:7857:4: ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? )
-        // InternalOCLstdlib.g:7858:5: (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )?
+        // InternalOCLstdlib.g:7859:4: ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? )
+        // InternalOCLstdlib.g:7860:5: (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )?
         {
-        // InternalOCLstdlib.g:7858:5: (otherlv_2= 'with' | otherlv_3= '<-' )
-        int alt230=2;
-        int LA230_0 = input.LA(1);
+        // InternalOCLstdlib.g:7860:5: (otherlv_2= 'with' | otherlv_3= '<-' )
+        int alt232=2;
+        int LA232_0 = input.LA(1);
 
-        if ( (LA230_0==70) ) {
-            alt230=1;
+        if ( (LA232_0==70) ) {
+            alt232=1;
         }
-        else if ( (LA230_0==101) ) {
-            alt230=2;
+        else if ( (LA232_0==101) ) {
+            alt232=2;
         }
         else {
             if (state.backtracking>0) {state.failed=true; return ;}
             NoViableAltException nvae =
-                new NoViableAltException("", 230, 0, input);
+                new NoViableAltException("", 232, 0, input);
 
             throw nvae;
         }
-        switch (alt230) {
+        switch (alt232) {
             case 1 :
-                // InternalOCLstdlib.g:7859:6: otherlv_2= 'with'
+                // InternalOCLstdlib.g:7861:6: otherlv_2= 'with'
                 {
                 otherlv_2=(Token)match(input,70,FollowSets000.FOLLOW_38); if (state.failed) return ;
 
                 }
                 break;
             case 2 :
-                // InternalOCLstdlib.g:7864:6: otherlv_3= '<-'
+                // InternalOCLstdlib.g:7866:6: otherlv_3= '<-'
                 {
                 otherlv_3=(Token)match(input,101,FollowSets000.FOLLOW_38); if (state.failed) return ;
 
@@ -28802,18 +28849,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
 
-        // InternalOCLstdlib.g:7869:5: ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) )
-        // InternalOCLstdlib.g:7870:6: (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS )
+        // InternalOCLstdlib.g:7871:5: ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) )
+        // InternalOCLstdlib.g:7872:6: (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS )
         {
-        // InternalOCLstdlib.g:7870:6: (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS )
-        // InternalOCLstdlib.g:7871:7: lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS
+        // InternalOCLstdlib.g:7872:6: (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS )
+        // InternalOCLstdlib.g:7873:7: lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS
         {
         if ( state.backtracking==0 ) {
 
           							newCompositeNode(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_2_0_1_0());
 
         }
-        pushFollow(FollowSets000.FOLLOW_86);
+        pushFollow(FollowSets000.FOLLOW_85);
         lv_ownedCoIterator_4_0=ruleCoIteratorVariableCS();
 
         state._fsp--;
@@ -28824,23 +28871,23 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
 
-        // InternalOCLstdlib.g:7888:5: (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )?
-        int alt231=2;
-        int LA231_0 = input.LA(1);
+        // InternalOCLstdlib.g:7890:5: (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )?
+        int alt233=2;
+        int LA233_0 = input.LA(1);
 
-        if ( (LA231_0==50) ) {
-            alt231=1;
+        if ( (LA233_0==50) ) {
+            alt233=1;
         }
-        switch (alt231) {
+        switch (alt233) {
             case 1 :
-                // InternalOCLstdlib.g:7889:6: otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) )
+                // InternalOCLstdlib.g:7891:6: otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) )
                 {
                 otherlv_5=(Token)match(input,50,FollowSets000.FOLLOW_33); if (state.failed) return ;
-                // InternalOCLstdlib.g:7893:6: ( (lv_ownedInitExpression_6_0= ruleExpCS ) )
-                // InternalOCLstdlib.g:7894:7: (lv_ownedInitExpression_6_0= ruleExpCS )
+                // InternalOCLstdlib.g:7895:6: ( (lv_ownedInitExpression_6_0= ruleExpCS ) )
+                // InternalOCLstdlib.g:7896:7: (lv_ownedInitExpression_6_0= ruleExpCS )
                 {
-                // InternalOCLstdlib.g:7894:7: (lv_ownedInitExpression_6_0= ruleExpCS )
-                // InternalOCLstdlib.g:7895:8: lv_ownedInitExpression_6_0= ruleExpCS
+                // InternalOCLstdlib.g:7896:7: (lv_ownedInitExpression_6_0= ruleExpCS )
+                // InternalOCLstdlib.g:7897:8: lv_ownedInitExpression_6_0= ruleExpCS
                 {
                 if ( state.backtracking==0 ) {
 
@@ -28870,10 +28917,10 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred257_InternalOCLstdlib
+    // $ANTLR end synpred258_InternalOCLstdlib
 
-    // $ANTLR start synpred261_InternalOCLstdlib
-    public final void synpred261_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred262_InternalOCLstdlib
+    public final void synpred262_InternalOCLstdlib_fragment() throws RecognitionException {
         Token otherlv_7=null;
         Token otherlv_9=null;
         Token otherlv_10=null;
@@ -28885,25 +28932,25 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         EObject lv_ownedInitExpression_13_0 = null;
 
 
-        // InternalOCLstdlib.g:7915:4: ( (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) )
-        // InternalOCLstdlib.g:7915:4: (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? )
+        // InternalOCLstdlib.g:7917:4: ( (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) )
+        // InternalOCLstdlib.g:7917:4: (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? )
         {
-        // InternalOCLstdlib.g:7915:4: (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? )
-        // InternalOCLstdlib.g:7916:5: otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )?
+        // InternalOCLstdlib.g:7917:4: (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? )
+        // InternalOCLstdlib.g:7918:5: otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )?
         {
         otherlv_7=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return ;
-        // InternalOCLstdlib.g:7920:5: ( (lv_ownedType_8_0= ruleTypeExpCS ) )
-        // InternalOCLstdlib.g:7921:6: (lv_ownedType_8_0= ruleTypeExpCS )
+        // InternalOCLstdlib.g:7922:5: ( (lv_ownedType_8_0= ruleTypeExpCS ) )
+        // InternalOCLstdlib.g:7923:6: (lv_ownedType_8_0= ruleTypeExpCS )
         {
-        // InternalOCLstdlib.g:7921:6: (lv_ownedType_8_0= ruleTypeExpCS )
-        // InternalOCLstdlib.g:7922:7: lv_ownedType_8_0= ruleTypeExpCS
+        // InternalOCLstdlib.g:7923:6: (lv_ownedType_8_0= ruleTypeExpCS )
+        // InternalOCLstdlib.g:7924:7: lv_ownedType_8_0= ruleTypeExpCS
         {
         if ( state.backtracking==0 ) {
 
           							newCompositeNode(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_2_1_1_0());
 
         }
-        pushFollow(FollowSets000.FOLLOW_87);
+        pushFollow(FollowSets000.FOLLOW_86);
         lv_ownedType_8_0=ruleTypeExpCS();
 
         state._fsp--;
@@ -28914,44 +28961,44 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
 
-        // InternalOCLstdlib.g:7939:5: ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )?
-        int alt234=2;
-        int LA234_0 = input.LA(1);
+        // InternalOCLstdlib.g:7941:5: ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )?
+        int alt236=2;
+        int LA236_0 = input.LA(1);
 
-        if ( (LA234_0==70||LA234_0==101) ) {
-            alt234=1;
+        if ( (LA236_0==70||LA236_0==101) ) {
+            alt236=1;
         }
-        switch (alt234) {
+        switch (alt236) {
             case 1 :
-                // InternalOCLstdlib.g:7940:6: (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) )
+                // InternalOCLstdlib.g:7942:6: (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) )
                 {
-                // InternalOCLstdlib.g:7940:6: (otherlv_9= 'with' | otherlv_10= '<-' )
-                int alt233=2;
-                int LA233_0 = input.LA(1);
+                // InternalOCLstdlib.g:7942:6: (otherlv_9= 'with' | otherlv_10= '<-' )
+                int alt235=2;
+                int LA235_0 = input.LA(1);
 
-                if ( (LA233_0==70) ) {
-                    alt233=1;
+                if ( (LA235_0==70) ) {
+                    alt235=1;
                 }
-                else if ( (LA233_0==101) ) {
-                    alt233=2;
+                else if ( (LA235_0==101) ) {
+                    alt235=2;
                 }
                 else {
                     if (state.backtracking>0) {state.failed=true; return ;}
                     NoViableAltException nvae =
-                        new NoViableAltException("", 233, 0, input);
+                        new NoViableAltException("", 235, 0, input);
 
                     throw nvae;
                 }
-                switch (alt233) {
+                switch (alt235) {
                     case 1 :
-                        // InternalOCLstdlib.g:7941:7: otherlv_9= 'with'
+                        // InternalOCLstdlib.g:7943:7: otherlv_9= 'with'
                         {
                         otherlv_9=(Token)match(input,70,FollowSets000.FOLLOW_38); if (state.failed) return ;
 
                         }
                         break;
                     case 2 :
-                        // InternalOCLstdlib.g:7946:7: otherlv_10= '<-'
+                        // InternalOCLstdlib.g:7948:7: otherlv_10= '<-'
                         {
                         otherlv_10=(Token)match(input,101,FollowSets000.FOLLOW_38); if (state.failed) return ;
 
@@ -28960,18 +29007,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                 }
 
-                // InternalOCLstdlib.g:7951:6: ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) )
-                // InternalOCLstdlib.g:7952:7: (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS )
+                // InternalOCLstdlib.g:7953:6: ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) )
+                // InternalOCLstdlib.g:7954:7: (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS )
                 {
-                // InternalOCLstdlib.g:7952:7: (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS )
-                // InternalOCLstdlib.g:7953:8: lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS
+                // InternalOCLstdlib.g:7954:7: (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS )
+                // InternalOCLstdlib.g:7955:8: lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS
                 {
                 if ( state.backtracking==0 ) {
 
                   								newCompositeNode(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_2_1_2_1_0());
 
                 }
-                pushFollow(FollowSets000.FOLLOW_86);
+                pushFollow(FollowSets000.FOLLOW_85);
                 lv_ownedCoIterator_11_0=ruleCoIteratorVariableCS();
 
                 state._fsp--;
@@ -28988,23 +29035,23 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
 
-        // InternalOCLstdlib.g:7971:5: (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )?
-        int alt235=2;
-        int LA235_0 = input.LA(1);
+        // InternalOCLstdlib.g:7973:5: (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )?
+        int alt237=2;
+        int LA237_0 = input.LA(1);
 
-        if ( (LA235_0==50) ) {
-            alt235=1;
+        if ( (LA237_0==50) ) {
+            alt237=1;
         }
-        switch (alt235) {
+        switch (alt237) {
             case 1 :
-                // InternalOCLstdlib.g:7972:6: otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) )
+                // InternalOCLstdlib.g:7974:6: otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) )
                 {
                 otherlv_12=(Token)match(input,50,FollowSets000.FOLLOW_33); if (state.failed) return ;
-                // InternalOCLstdlib.g:7976:6: ( (lv_ownedInitExpression_13_0= ruleExpCS ) )
-                // InternalOCLstdlib.g:7977:7: (lv_ownedInitExpression_13_0= ruleExpCS )
+                // InternalOCLstdlib.g:7978:6: ( (lv_ownedInitExpression_13_0= ruleExpCS ) )
+                // InternalOCLstdlib.g:7979:7: (lv_ownedInitExpression_13_0= ruleExpCS )
                 {
-                // InternalOCLstdlib.g:7977:7: (lv_ownedInitExpression_13_0= ruleExpCS )
-                // InternalOCLstdlib.g:7978:8: lv_ownedInitExpression_13_0= ruleExpCS
+                // InternalOCLstdlib.g:7979:7: (lv_ownedInitExpression_13_0= ruleExpCS )
+                // InternalOCLstdlib.g:7980:8: lv_ownedInitExpression_13_0= ruleExpCS
                 {
                 if ( state.backtracking==0 ) {
 
@@ -29034,10 +29081,10 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred261_InternalOCLstdlib
+    // $ANTLR end synpred262_InternalOCLstdlib
 
-    // $ANTLR start synpred265_InternalOCLstdlib
-    public final void synpred265_InternalOCLstdlib_fragment() throws RecognitionException {
+    // $ANTLR start synpred266_InternalOCLstdlib
+    public final void synpred266_InternalOCLstdlib_fragment() throws RecognitionException {
         Token otherlv_14=null;
         Token otherlv_16=null;
         Token otherlv_17=null;
@@ -29049,36 +29096,36 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         EObject lv_ownedInitExpression_20_0 = null;
 
 
-        // InternalOCLstdlib.g:7998:4: ( ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )
-        // InternalOCLstdlib.g:7998:4: ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) )
+        // InternalOCLstdlib.g:8000:4: ( ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )
+        // InternalOCLstdlib.g:8000:4: ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) )
         {
-        // InternalOCLstdlib.g:7998:4: ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) )
-        // InternalOCLstdlib.g:7999:5: (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) )
+        // InternalOCLstdlib.g:8000:4: ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) )
+        // InternalOCLstdlib.g:8001:5: (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) )
         {
-        // InternalOCLstdlib.g:7999:5: (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )?
-        int alt237=2;
-        int LA237_0 = input.LA(1);
+        // InternalOCLstdlib.g:8001:5: (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )?
+        int alt239=2;
+        int LA239_0 = input.LA(1);
 
-        if ( (LA237_0==43) ) {
-            alt237=1;
+        if ( (LA239_0==43) ) {
+            alt239=1;
         }
-        switch (alt237) {
+        switch (alt239) {
             case 1 :
-                // InternalOCLstdlib.g:8000:6: otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) )
+                // InternalOCLstdlib.g:8002:6: otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) )
                 {
                 otherlv_14=(Token)match(input,43,FollowSets000.FOLLOW_33); if (state.failed) return ;
-                // InternalOCLstdlib.g:8004:6: ( (lv_ownedType_15_0= ruleTypeExpCS ) )
-                // InternalOCLstdlib.g:8005:7: (lv_ownedType_15_0= ruleTypeExpCS )
+                // InternalOCLstdlib.g:8006:6: ( (lv_ownedType_15_0= ruleTypeExpCS ) )
+                // InternalOCLstdlib.g:8007:7: (lv_ownedType_15_0= ruleTypeExpCS )
                 {
-                // InternalOCLstdlib.g:8005:7: (lv_ownedType_15_0= ruleTypeExpCS )
-                // InternalOCLstdlib.g:8006:8: lv_ownedType_15_0= ruleTypeExpCS
+                // InternalOCLstdlib.g:8007:7: (lv_ownedType_15_0= ruleTypeExpCS )
+                // InternalOCLstdlib.g:8008:8: lv_ownedType_15_0= ruleTypeExpCS
                 {
                 if ( state.backtracking==0 ) {
 
                   								newCompositeNode(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_2_2_0_1_0());
 
                 }
-                pushFollow(FollowSets000.FOLLOW_88);
+                pushFollow(FollowSets000.FOLLOW_87);
                 lv_ownedType_15_0=ruleTypeExpCS();
 
                 state._fsp--;
@@ -29095,44 +29142,44 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
 
-        // InternalOCLstdlib.g:8024:5: ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )?
-        int alt239=2;
-        int LA239_0 = input.LA(1);
+        // InternalOCLstdlib.g:8026:5: ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )?
+        int alt241=2;
+        int LA241_0 = input.LA(1);
 
-        if ( (LA239_0==70||LA239_0==101) ) {
-            alt239=1;
+        if ( (LA241_0==70||LA241_0==101) ) {
+            alt241=1;
         }
-        switch (alt239) {
+        switch (alt241) {
             case 1 :
-                // InternalOCLstdlib.g:8025:6: (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) )
+                // InternalOCLstdlib.g:8027:6: (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) )
                 {
-                // InternalOCLstdlib.g:8025:6: (otherlv_16= 'with' | otherlv_17= '<-' )
-                int alt238=2;
-                int LA238_0 = input.LA(1);
+                // InternalOCLstdlib.g:8027:6: (otherlv_16= 'with' | otherlv_17= '<-' )
+                int alt240=2;
+                int LA240_0 = input.LA(1);
 
-                if ( (LA238_0==70) ) {
-                    alt238=1;
+                if ( (LA240_0==70) ) {
+                    alt240=1;
                 }
-                else if ( (LA238_0==101) ) {
-                    alt238=2;
+                else if ( (LA240_0==101) ) {
+                    alt240=2;
                 }
                 else {
                     if (state.backtracking>0) {state.failed=true; return ;}
                     NoViableAltException nvae =
-                        new NoViableAltException("", 238, 0, input);
+                        new NoViableAltException("", 240, 0, input);
 
                     throw nvae;
                 }
-                switch (alt238) {
+                switch (alt240) {
                     case 1 :
-                        // InternalOCLstdlib.g:8026:7: otherlv_16= 'with'
+                        // InternalOCLstdlib.g:8028:7: otherlv_16= 'with'
                         {
                         otherlv_16=(Token)match(input,70,FollowSets000.FOLLOW_38); if (state.failed) return ;
 
                         }
                         break;
                     case 2 :
-                        // InternalOCLstdlib.g:8031:7: otherlv_17= '<-'
+                        // InternalOCLstdlib.g:8033:7: otherlv_17= '<-'
                         {
                         otherlv_17=(Token)match(input,101,FollowSets000.FOLLOW_38); if (state.failed) return ;
 
@@ -29141,18 +29188,18 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
                 }
 
-                // InternalOCLstdlib.g:8036:6: ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) )
-                // InternalOCLstdlib.g:8037:7: (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS )
+                // InternalOCLstdlib.g:8038:6: ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) )
+                // InternalOCLstdlib.g:8039:7: (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS )
                 {
-                // InternalOCLstdlib.g:8037:7: (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS )
-                // InternalOCLstdlib.g:8038:8: lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS
+                // InternalOCLstdlib.g:8039:7: (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS )
+                // InternalOCLstdlib.g:8040:8: lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS
                 {
                 if ( state.backtracking==0 ) {
 
                   								newCompositeNode(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_2_2_1_1_0());
 
                 }
-                pushFollow(FollowSets000.FOLLOW_89);
+                pushFollow(FollowSets000.FOLLOW_88);
                 lv_ownedCoIterator_18_0=ruleCoIteratorVariableCS();
 
                 state._fsp--;
@@ -29170,11 +29217,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         }
 
         otherlv_19=(Token)match(input,63,FollowSets000.FOLLOW_33); if (state.failed) return ;
-        // InternalOCLstdlib.g:8060:5: ( (lv_ownedInitExpression_20_0= ruleExpCS ) )
-        // InternalOCLstdlib.g:8061:6: (lv_ownedInitExpression_20_0= ruleExpCS )
+        // InternalOCLstdlib.g:8062:5: ( (lv_ownedInitExpression_20_0= ruleExpCS ) )
+        // InternalOCLstdlib.g:8063:6: (lv_ownedInitExpression_20_0= ruleExpCS )
         {
-        // InternalOCLstdlib.g:8061:6: (lv_ownedInitExpression_20_0= ruleExpCS )
-        // InternalOCLstdlib.g:8062:7: lv_ownedInitExpression_20_0= ruleExpCS
+        // InternalOCLstdlib.g:8063:6: (lv_ownedInitExpression_20_0= ruleExpCS )
+        // InternalOCLstdlib.g:8064:7: lv_ownedInitExpression_20_0= ruleExpCS
         {
         if ( state.backtracking==0 ) {
 
@@ -29198,66 +29245,10 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
 
         }
     }
-    // $ANTLR end synpred265_InternalOCLstdlib
+    // $ANTLR end synpred266_InternalOCLstdlib
 
     // Delegated rules
 
-    public final boolean synpred218_InternalOCLstdlib() {
-        state.backtracking++;
-        int start = input.mark();
-        try {
-            synpred218_InternalOCLstdlib_fragment(); // can never throw exception
-        } catch (RecognitionException re) {
-            System.err.println("impossible: "+re);
-        }
-        boolean success = !state.failed;
-        input.rewind(start);
-        state.backtracking--;
-        state.failed=false;
-        return success;
-    }
-    public final boolean synpred257_InternalOCLstdlib() {
-        state.backtracking++;
-        int start = input.mark();
-        try {
-            synpred257_InternalOCLstdlib_fragment(); // can never throw exception
-        } catch (RecognitionException re) {
-            System.err.println("impossible: "+re);
-        }
-        boolean success = !state.failed;
-        input.rewind(start);
-        state.backtracking--;
-        state.failed=false;
-        return success;
-    }
-    public final boolean synpred247_InternalOCLstdlib() {
-        state.backtracking++;
-        int start = input.mark();
-        try {
-            synpred247_InternalOCLstdlib_fragment(); // can never throw exception
-        } catch (RecognitionException re) {
-            System.err.println("impossible: "+re);
-        }
-        boolean success = !state.failed;
-        input.rewind(start);
-        state.backtracking--;
-        state.failed=false;
-        return success;
-    }
-    public final boolean synpred215_InternalOCLstdlib() {
-        state.backtracking++;
-        int start = input.mark();
-        try {
-            synpred215_InternalOCLstdlib_fragment(); // can never throw exception
-        } catch (RecognitionException re) {
-            System.err.println("impossible: "+re);
-        }
-        boolean success = !state.failed;
-        input.rewind(start);
-        state.backtracking--;
-        state.failed=false;
-        return success;
-    }
     public final boolean synpred124_InternalOCLstdlib() {
         state.backtracking++;
         int start = input.mark();
@@ -29272,11 +29263,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         state.failed=false;
         return success;
     }
-    public final boolean synpred186_InternalOCLstdlib() {
+    public final boolean synpred266_InternalOCLstdlib() {
         state.backtracking++;
         int start = input.mark();
         try {
-            synpred186_InternalOCLstdlib_fragment(); // can never throw exception
+            synpred266_InternalOCLstdlib_fragment(); // can never throw exception
         } catch (RecognitionException re) {
             System.err.println("impossible: "+re);
         }
@@ -29300,39 +29291,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         state.failed=false;
         return success;
     }
-    public final boolean synpred261_InternalOCLstdlib() {
+    public final boolean synpred244_InternalOCLstdlib() {
         state.backtracking++;
         int start = input.mark();
         try {
-            synpred261_InternalOCLstdlib_fragment(); // can never throw exception
-        } catch (RecognitionException re) {
-            System.err.println("impossible: "+re);
-        }
-        boolean success = !state.failed;
-        input.rewind(start);
-        state.backtracking--;
-        state.failed=false;
-        return success;
-    }
-    public final boolean synpred183_InternalOCLstdlib() {
-        state.backtracking++;
-        int start = input.mark();
-        try {
-            synpred183_InternalOCLstdlib_fragment(); // can never throw exception
-        } catch (RecognitionException re) {
-            System.err.println("impossible: "+re);
-        }
-        boolean success = !state.failed;
-        input.rewind(start);
-        state.backtracking--;
-        state.failed=false;
-        return success;
-    }
-    public final boolean synpred251_InternalOCLstdlib() {
-        state.backtracking++;
-        int start = input.mark();
-        try {
-            synpred251_InternalOCLstdlib_fragment(); // can never throw exception
+            synpred244_InternalOCLstdlib_fragment(); // can never throw exception
         } catch (RecognitionException re) {
             System.err.println("impossible: "+re);
         }
@@ -29370,11 +29333,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         state.failed=false;
         return success;
     }
-    public final boolean synpred229_InternalOCLstdlib() {
+    public final boolean synpred187_InternalOCLstdlib() {
         state.backtracking++;
         int start = input.mark();
         try {
-            synpred229_InternalOCLstdlib_fragment(); // can never throw exception
+            synpred187_InternalOCLstdlib_fragment(); // can never throw exception
         } catch (RecognitionException re) {
             System.err.println("impossible: "+re);
         }
@@ -29384,11 +29347,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         state.failed=false;
         return success;
     }
-    public final boolean synpred243_InternalOCLstdlib() {
+    public final boolean synpred252_InternalOCLstdlib() {
         state.backtracking++;
         int start = input.mark();
         try {
-            synpred243_InternalOCLstdlib_fragment(); // can never throw exception
+            synpred252_InternalOCLstdlib_fragment(); // can never throw exception
         } catch (RecognitionException re) {
             System.err.println("impossible: "+re);
         }
@@ -29398,11 +29361,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         state.failed=false;
         return success;
     }
-    public final boolean synpred225_InternalOCLstdlib() {
+    public final boolean synpred216_InternalOCLstdlib() {
         state.backtracking++;
         int start = input.mark();
         try {
-            synpred225_InternalOCLstdlib_fragment(); // can never throw exception
+            synpred216_InternalOCLstdlib_fragment(); // can never throw exception
         } catch (RecognitionException re) {
             System.err.println("impossible: "+re);
         }
@@ -29412,11 +29375,95 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         state.failed=false;
         return success;
     }
-    public final boolean synpred265_InternalOCLstdlib() {
+    public final boolean synpred219_InternalOCLstdlib() {
         state.backtracking++;
         int start = input.mark();
         try {
-            synpred265_InternalOCLstdlib_fragment(); // can never throw exception
+            synpred219_InternalOCLstdlib_fragment(); // can never throw exception
+        } catch (RecognitionException re) {
+            System.err.println("impossible: "+re);
+        }
+        boolean success = !state.failed;
+        input.rewind(start);
+        state.backtracking--;
+        state.failed=false;
+        return success;
+    }
+    public final boolean synpred248_InternalOCLstdlib() {
+        state.backtracking++;
+        int start = input.mark();
+        try {
+            synpred248_InternalOCLstdlib_fragment(); // can never throw exception
+        } catch (RecognitionException re) {
+            System.err.println("impossible: "+re);
+        }
+        boolean success = !state.failed;
+        input.rewind(start);
+        state.backtracking--;
+        state.failed=false;
+        return success;
+    }
+    public final boolean synpred184_InternalOCLstdlib() {
+        state.backtracking++;
+        int start = input.mark();
+        try {
+            synpred184_InternalOCLstdlib_fragment(); // can never throw exception
+        } catch (RecognitionException re) {
+            System.err.println("impossible: "+re);
+        }
+        boolean success = !state.failed;
+        input.rewind(start);
+        state.backtracking--;
+        state.failed=false;
+        return success;
+    }
+    public final boolean synpred230_InternalOCLstdlib() {
+        state.backtracking++;
+        int start = input.mark();
+        try {
+            synpred230_InternalOCLstdlib_fragment(); // can never throw exception
+        } catch (RecognitionException re) {
+            System.err.println("impossible: "+re);
+        }
+        boolean success = !state.failed;
+        input.rewind(start);
+        state.backtracking--;
+        state.failed=false;
+        return success;
+    }
+    public final boolean synpred262_InternalOCLstdlib() {
+        state.backtracking++;
+        int start = input.mark();
+        try {
+            synpred262_InternalOCLstdlib_fragment(); // can never throw exception
+        } catch (RecognitionException re) {
+            System.err.println("impossible: "+re);
+        }
+        boolean success = !state.failed;
+        input.rewind(start);
+        state.backtracking--;
+        state.failed=false;
+        return success;
+    }
+    public final boolean synpred228_InternalOCLstdlib() {
+        state.backtracking++;
+        int start = input.mark();
+        try {
+            synpred228_InternalOCLstdlib_fragment(); // can never throw exception
+        } catch (RecognitionException re) {
+            System.err.println("impossible: "+re);
+        }
+        boolean success = !state.failed;
+        input.rewind(start);
+        state.backtracking--;
+        state.failed=false;
+        return success;
+    }
+    public final boolean synpred258_InternalOCLstdlib() {
+        state.backtracking++;
+        int start = input.mark();
+        try {
+            synpred258_InternalOCLstdlib_fragment(); // can never throw exception
         } catch (RecognitionException re) {
             System.err.println("impossible: "+re);
         }
@@ -29432,16 +29479,16 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
     protected DFA33 dfa33 = new DFA33(this);
     protected DFA50 dfa50 = new DFA50(this);
     protected DFA78 dfa78 = new DFA78(this);
-    protected DFA92 dfa92 = new DFA92(this);
-    protected DFA95 dfa95 = new DFA95(this);
-    protected DFA99 dfa99 = new DFA99(this);
-    protected DFA102 dfa102 = new DFA102(this);
-    protected DFA117 dfa117 = new DFA117(this);
-    protected DFA120 dfa120 = new DFA120(this);
-    protected DFA123 dfa123 = new DFA123(this);
-    protected DFA142 dfa142 = new DFA142(this);
-    protected DFA154 dfa154 = new DFA154(this);
-    protected DFA158 dfa158 = new DFA158(this);
+    protected DFA93 dfa93 = new DFA93(this);
+    protected DFA96 dfa96 = new DFA96(this);
+    protected DFA100 dfa100 = new DFA100(this);
+    protected DFA103 dfa103 = new DFA103(this);
+    protected DFA118 dfa118 = new DFA118(this);
+    protected DFA121 dfa121 = new DFA121(this);
+    protected DFA124 dfa124 = new DFA124(this);
+    protected DFA143 dfa143 = new DFA143(this);
+    protected DFA155 dfa155 = new DFA155(this);
+    protected DFA159 dfa159 = new DFA159(this);
     static final String dfa_1s = "\33\uffff";
     static final String dfa_2s = "\1\uffff\30\31\2\uffff";
     static final String dfa_3s = "\1\5\30\20\2\uffff";
@@ -29759,11 +29806,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
     static final short[] dfa_29 = DFA.unpackEncodedString(dfa_29s);
     static final short[][] dfa_30 = unpackEncodedStringArray(dfa_30s);
 
-    class DFA92 extends DFA {
+    class DFA93 extends DFA {
 
-        public DFA92(BaseRecognizer recognizer) {
+        public DFA93(BaseRecognizer recognizer) {
             this.recognizer = recognizer;
-            this.decisionNumber = 92;
+            this.decisionNumber = 93;
             this.eot = dfa_24;
             this.eof = dfa_25;
             this.min = dfa_26;
@@ -29773,41 +29820,41 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             this.transition = dfa_30;
         }
         public String getDescription() {
-            return "5018:3: (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) otherlv_5= ')' )?";
+            return "5018:3: (otherlv_1= '(' ( (lv_ownedKeyType_2_0= ruleTypeExpCS ) ) (otherlv_3= ',' ( (lv_ownedValueType_4_0= ruleTypeExpCS ) ) )? otherlv_5= ')' )?";
         }
         public int specialStateTransition(int s, IntStream _input) throws NoViableAltException {
             TokenStream input = (TokenStream)_input;
         	int _s = s;
             switch ( s ) {
                     case 0 :
-                        int LA92_1 = input.LA(1);
+                        int LA93_1 = input.LA(1);
 
 
-                        int index92_1 = input.index();
+                        int index93_1 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred183_InternalOCLstdlib()) ) {s = 49;}
+                        if ( (synpred184_InternalOCLstdlib()) ) {s = 49;}
 
                         else if ( (true) ) {s = 2;}
 
 
-                        input.seek(index92_1);
+                        input.seek(index93_1);
                         if ( s>=0 ) return s;
                         break;
             }
             if (state.backtracking>0) {state.failed=true; return -1;}
             NoViableAltException nvae =
-                new NoViableAltException(getDescription(), 92, _s, input);
+                new NoViableAltException(getDescription(), 93, _s, input);
             error(nvae);
             throw nvae;
         }
     }
 
-    class DFA95 extends DFA {
+    class DFA96 extends DFA {
 
-        public DFA95(BaseRecognizer recognizer) {
+        public DFA96(BaseRecognizer recognizer) {
             this.recognizer = recognizer;
-            this.decisionNumber = 95;
+            this.decisionNumber = 96;
             this.eot = dfa_24;
             this.eof = dfa_25;
             this.min = dfa_26;
@@ -29817,31 +29864,31 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             this.transition = dfa_30;
         }
         public String getDescription() {
-            return "5103:3: (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )?";
+            return "5105:3: (otherlv_1= '(' ( ( (lv_ownedParts_2_0= ruleTuplePartCS ) ) (otherlv_3= ',' ( (lv_ownedParts_4_0= ruleTuplePartCS ) ) )* )? otherlv_5= ')' )?";
         }
         public int specialStateTransition(int s, IntStream _input) throws NoViableAltException {
             TokenStream input = (TokenStream)_input;
         	int _s = s;
             switch ( s ) {
                     case 0 :
-                        int LA95_1 = input.LA(1);
+                        int LA96_1 = input.LA(1);
 
 
-                        int index95_1 = input.index();
+                        int index96_1 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred186_InternalOCLstdlib()) ) {s = 49;}
+                        if ( (synpred187_InternalOCLstdlib()) ) {s = 49;}
 
                         else if ( (true) ) {s = 2;}
 
 
-                        input.seek(index95_1);
+                        input.seek(index96_1);
                         if ( s>=0 ) return s;
                         break;
             }
             if (state.backtracking>0) {state.failed=true; return -1;}
             NoViableAltException nvae =
-                new NoViableAltException(getDescription(), 95, _s, input);
+                new NoViableAltException(getDescription(), 96, _s, input);
             error(nvae);
             throw nvae;
         }
@@ -29885,11 +29932,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
     static final short[] dfa_34 = DFA.unpackEncodedString(dfa_34s);
     static final short[][] dfa_35 = unpackEncodedStringArray(dfa_35s);
 
-    class DFA99 extends DFA {
+    class DFA100 extends DFA {
 
-        public DFA99(BaseRecognizer recognizer) {
+        public DFA100(BaseRecognizer recognizer) {
             this.recognizer = recognizer;
-            this.decisionNumber = 99;
+            this.decisionNumber = 100;
             this.eot = dfa_1;
             this.eof = dfa_31;
             this.min = dfa_32;
@@ -29899,7 +29946,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             this.transition = dfa_35;
         }
         public String getDescription() {
-            return "5269:2: ( ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? ) | ( (lv_ownedExpression_3_0= rulePatternExpCS ) ) )";
+            return "5271:2: ( ( ( (lv_ownedExpression_0_0= ruleExpCS ) ) (otherlv_1= '..' ( (lv_ownedLastExpression_2_0= ruleExpCS ) ) )? ) | ( (lv_ownedExpression_3_0= rulePatternExpCS ) ) )";
         }
     }
     static final String[] dfa_36s = {
@@ -29933,11 +29980,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
     };
     static final short[][] dfa_36 = unpackEncodedStringArray(dfa_36s);
 
-    class DFA102 extends DFA {
+    class DFA103 extends DFA {
 
-        public DFA102(BaseRecognizer recognizer) {
+        public DFA103(BaseRecognizer recognizer) {
             this.recognizer = recognizer;
-            this.decisionNumber = 102;
+            this.decisionNumber = 103;
             this.eot = dfa_1;
             this.eof = dfa_31;
             this.min = dfa_32;
@@ -29947,7 +29994,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             this.transition = dfa_36;
         }
         public String getDescription() {
-            return "5498:6: (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS )";
+            return "5500:6: (lv_ownedInitExpression_2_1= ruleExpCS | lv_ownedInitExpression_2_2= rulePatternExpCS )";
         }
     }
     static final String dfa_37s = "\51\uffff";
@@ -30006,11 +30053,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
     static final short[] dfa_41 = DFA.unpackEncodedString(dfa_41s);
     static final short[][] dfa_42 = unpackEncodedStringArray(dfa_42s);
 
-    class DFA117 extends DFA {
+    class DFA118 extends DFA {
 
-        public DFA117(BaseRecognizer recognizer) {
+        public DFA118(BaseRecognizer recognizer) {
             this.recognizer = recognizer;
-            this.decisionNumber = 117;
+            this.decisionNumber = 118;
             this.eot = dfa_37;
             this.eof = dfa_37;
             this.min = dfa_38;
@@ -30020,91 +30067,91 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             this.transition = dfa_42;
         }
         public String getDescription() {
-            return "6552:2: (this_TypeNameExpCS_0= ruleTypeNameExpCS | this_TypeLiteralCS_1= ruleTypeLiteralCS | this_CollectionPatternCS_2= ruleCollectionPatternCS )";
+            return "6554:2: (this_TypeNameExpCS_0= ruleTypeNameExpCS | this_TypeLiteralCS_1= ruleTypeLiteralCS | this_CollectionPatternCS_2= ruleCollectionPatternCS )";
         }
         public int specialStateTransition(int s, IntStream _input) throws NoViableAltException {
             TokenStream input = (TokenStream)_input;
         	int _s = s;
             switch ( s ) {
                     case 0 :
-                        int LA117_33 = input.LA(1);
+                        int LA118_33 = input.LA(1);
 
 
-                        int index117_33 = input.index();
+                        int index118_33 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred215_InternalOCLstdlib()) ) {s = 25;}
+                        if ( (synpred216_InternalOCLstdlib()) ) {s = 25;}
 
                         else if ( (true) ) {s = 40;}
 
 
-                        input.seek(index117_33);
+                        input.seek(index118_33);
                         if ( s>=0 ) return s;
                         break;
                     case 1 :
-                        int LA117_34 = input.LA(1);
+                        int LA118_34 = input.LA(1);
 
 
-                        int index117_34 = input.index();
+                        int index118_34 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred215_InternalOCLstdlib()) ) {s = 25;}
+                        if ( (synpred216_InternalOCLstdlib()) ) {s = 25;}
 
                         else if ( (true) ) {s = 40;}
 
 
-                        input.seek(index117_34);
+                        input.seek(index118_34);
                         if ( s>=0 ) return s;
                         break;
                     case 2 :
-                        int LA117_35 = input.LA(1);
+                        int LA118_35 = input.LA(1);
 
 
-                        int index117_35 = input.index();
+                        int index118_35 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred215_InternalOCLstdlib()) ) {s = 25;}
+                        if ( (synpred216_InternalOCLstdlib()) ) {s = 25;}
 
                         else if ( (true) ) {s = 40;}
 
 
-                        input.seek(index117_35);
+                        input.seek(index118_35);
                         if ( s>=0 ) return s;
                         break;
                     case 3 :
-                        int LA117_36 = input.LA(1);
+                        int LA118_36 = input.LA(1);
 
 
-                        int index117_36 = input.index();
+                        int index118_36 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred215_InternalOCLstdlib()) ) {s = 25;}
+                        if ( (synpred216_InternalOCLstdlib()) ) {s = 25;}
 
                         else if ( (true) ) {s = 40;}
 
 
-                        input.seek(index117_36);
+                        input.seek(index118_36);
                         if ( s>=0 ) return s;
                         break;
                     case 4 :
-                        int LA117_37 = input.LA(1);
+                        int LA118_37 = input.LA(1);
 
 
-                        int index117_37 = input.index();
+                        int index118_37 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred215_InternalOCLstdlib()) ) {s = 25;}
+                        if ( (synpred216_InternalOCLstdlib()) ) {s = 25;}
 
                         else if ( (true) ) {s = 40;}
 
 
-                        input.seek(index117_37);
+                        input.seek(index118_37);
                         if ( s>=0 ) return s;
                         break;
             }
             if (state.backtracking>0) {state.failed=true; return -1;}
             NoViableAltException nvae =
-                new NoViableAltException(getDescription(), 117, _s, input);
+                new NoViableAltException(getDescription(), 118, _s, input);
             error(nvae);
             throw nvae;
         }
@@ -30179,11 +30226,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
     static final short[] dfa_47 = DFA.unpackEncodedString(dfa_47s);
     static final short[][] dfa_48 = unpackEncodedStringArray(dfa_48s);
 
-    class DFA120 extends DFA {
+    class DFA121 extends DFA {
 
-        public DFA120(BaseRecognizer recognizer) {
+        public DFA121(BaseRecognizer recognizer) {
             this.recognizer = recognizer;
-            this.decisionNumber = 120;
+            this.decisionNumber = 121;
             this.eot = dfa_43;
             this.eof = dfa_43;
             this.min = dfa_44;
@@ -30193,61 +30240,61 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             this.transition = dfa_48;
         }
         public String getDescription() {
-            return "6655:2: ( (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? ) | this_PrefixedLetExpCS_4= rulePrefixedLetExpCS )";
+            return "6657:2: ( (this_PrefixedPrimaryExpCS_0= rulePrefixedPrimaryExpCS ( () ( (lv_name_2_0= ruleBinaryOperatorName ) ) ( (lv_ownedRight_3_0= ruleExpCS ) ) )? ) | this_PrefixedLetExpCS_4= rulePrefixedLetExpCS )";
         }
         public int specialStateTransition(int s, IntStream _input) throws NoViableAltException {
             TokenStream input = (TokenStream)_input;
         	int _s = s;
             switch ( s ) {
                     case 0 :
-                        int LA120_1 = input.LA(1);
+                        int LA121_1 = input.LA(1);
 
 
-                        int index120_1 = input.index();
+                        int index121_1 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred218_InternalOCLstdlib()) ) {s = 4;}
+                        if ( (synpred219_InternalOCLstdlib()) ) {s = 4;}
 
                         else if ( (true) ) {s = 54;}
 
 
-                        input.seek(index120_1);
+                        input.seek(index121_1);
                         if ( s>=0 ) return s;
                         break;
                     case 1 :
-                        int LA120_2 = input.LA(1);
+                        int LA121_2 = input.LA(1);
 
 
-                        int index120_2 = input.index();
+                        int index121_2 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred218_InternalOCLstdlib()) ) {s = 4;}
+                        if ( (synpred219_InternalOCLstdlib()) ) {s = 4;}
 
                         else if ( (true) ) {s = 54;}
 
 
-                        input.seek(index120_2);
+                        input.seek(index121_2);
                         if ( s>=0 ) return s;
                         break;
                     case 2 :
-                        int LA120_3 = input.LA(1);
+                        int LA121_3 = input.LA(1);
 
 
-                        int index120_3 = input.index();
+                        int index121_3 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred218_InternalOCLstdlib()) ) {s = 4;}
+                        if ( (synpred219_InternalOCLstdlib()) ) {s = 4;}
 
                         else if ( (true) ) {s = 54;}
 
 
-                        input.seek(index120_3);
+                        input.seek(index121_3);
                         if ( s>=0 ) return s;
                         break;
             }
             if (state.backtracking>0) {state.failed=true; return -1;}
             NoViableAltException nvae =
-                new NoViableAltException(getDescription(), 120, _s, input);
+                new NoViableAltException(getDescription(), 121, _s, input);
             error(nvae);
             throw nvae;
         }
@@ -30321,11 +30368,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
     static final short[] dfa_53 = DFA.unpackEncodedString(dfa_53s);
     static final short[][] dfa_54 = unpackEncodedStringArray(dfa_54s);
 
-    class DFA123 extends DFA {
+    class DFA124 extends DFA {
 
-        public DFA123(BaseRecognizer recognizer) {
+        public DFA124(BaseRecognizer recognizer) {
             this.recognizer = recognizer;
-            this.decisionNumber = 123;
+            this.decisionNumber = 124;
             this.eot = dfa_49;
             this.eof = dfa_49;
             this.min = dfa_50;
@@ -30335,121 +30382,121 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             this.transition = dfa_54;
         }
         public String getDescription() {
-            return "6911:2: (this_NestedExpCS_0= ruleNestedExpCS | this_IfExpCS_1= ruleIfExpCS | this_SelfExpCS_2= ruleSelfExpCS | this_PrimitiveLiteralExpCS_3= rulePrimitiveLiteralExpCS | this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS | this_MapLiteralExpCS_5= ruleMapLiteralExpCS | this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS | this_LambdaLiteralExpCS_7= ruleLambdaLiteralExpCS | this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS | this_NameExpCS_9= ruleNameExpCS )";
+            return "6913:2: (this_NestedExpCS_0= ruleNestedExpCS | this_IfExpCS_1= ruleIfExpCS | this_SelfExpCS_2= ruleSelfExpCS | this_PrimitiveLiteralExpCS_3= rulePrimitiveLiteralExpCS | this_TupleLiteralExpCS_4= ruleTupleLiteralExpCS | this_MapLiteralExpCS_5= ruleMapLiteralExpCS | this_CollectionLiteralExpCS_6= ruleCollectionLiteralExpCS | this_LambdaLiteralExpCS_7= ruleLambdaLiteralExpCS | this_TypeLiteralExpCS_8= ruleTypeLiteralExpCS | this_NameExpCS_9= ruleNameExpCS )";
         }
         public int specialStateTransition(int s, IntStream _input) throws NoViableAltException {
             TokenStream input = (TokenStream)_input;
         	int _s = s;
             switch ( s ) {
                     case 0 :
-                        int LA123_11 = input.LA(1);
+                        int LA124_11 = input.LA(1);
 
 
-                        int index123_11 = input.index();
+                        int index124_11 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred225_InternalOCLstdlib()) ) {s = 51;}
+                        if ( (synpred226_InternalOCLstdlib()) ) {s = 51;}
 
-                        else if ( (synpred229_InternalOCLstdlib()) ) {s = 19;}
+                        else if ( (synpred230_InternalOCLstdlib()) ) {s = 19;}
 
 
-                        input.seek(index123_11);
+                        input.seek(index124_11);
                         if ( s>=0 ) return s;
                         break;
                     case 1 :
-                        int LA123_12 = input.LA(1);
+                        int LA124_12 = input.LA(1);
 
 
-                        int index123_12 = input.index();
+                        int index124_12 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred226_InternalOCLstdlib()) ) {s = 52;}
+                        if ( (synpred227_InternalOCLstdlib()) ) {s = 52;}
 
-                        else if ( (synpred229_InternalOCLstdlib()) ) {s = 19;}
+                        else if ( (synpred230_InternalOCLstdlib()) ) {s = 19;}
 
 
-                        input.seek(index123_12);
+                        input.seek(index124_12);
                         if ( s>=0 ) return s;
                         break;
                     case 2 :
-                        int LA123_13 = input.LA(1);
+                        int LA124_13 = input.LA(1);
 
 
-                        int index123_13 = input.index();
+                        int index124_13 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred227_InternalOCLstdlib()) ) {s = 53;}
+                        if ( (synpred228_InternalOCLstdlib()) ) {s = 53;}
 
-                        else if ( (synpred229_InternalOCLstdlib()) ) {s = 19;}
+                        else if ( (synpred230_InternalOCLstdlib()) ) {s = 19;}
 
 
-                        input.seek(index123_13);
+                        input.seek(index124_13);
                         if ( s>=0 ) return s;
                         break;
                     case 3 :
-                        int LA123_14 = input.LA(1);
+                        int LA124_14 = input.LA(1);
 
 
-                        int index123_14 = input.index();
+                        int index124_14 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred227_InternalOCLstdlib()) ) {s = 53;}
+                        if ( (synpred228_InternalOCLstdlib()) ) {s = 53;}
 
-                        else if ( (synpred229_InternalOCLstdlib()) ) {s = 19;}
+                        else if ( (synpred230_InternalOCLstdlib()) ) {s = 19;}
 
 
-                        input.seek(index123_14);
+                        input.seek(index124_14);
                         if ( s>=0 ) return s;
                         break;
                     case 4 :
-                        int LA123_15 = input.LA(1);
+                        int LA124_15 = input.LA(1);
 
 
-                        int index123_15 = input.index();
+                        int index124_15 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred227_InternalOCLstdlib()) ) {s = 53;}
+                        if ( (synpred228_InternalOCLstdlib()) ) {s = 53;}
 
-                        else if ( (synpred229_InternalOCLstdlib()) ) {s = 19;}
+                        else if ( (synpred230_InternalOCLstdlib()) ) {s = 19;}
 
 
-                        input.seek(index123_15);
+                        input.seek(index124_15);
                         if ( s>=0 ) return s;
                         break;
                     case 5 :
-                        int LA123_16 = input.LA(1);
+                        int LA124_16 = input.LA(1);
 
 
-                        int index123_16 = input.index();
+                        int index124_16 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred227_InternalOCLstdlib()) ) {s = 53;}
+                        if ( (synpred228_InternalOCLstdlib()) ) {s = 53;}
 
-                        else if ( (synpred229_InternalOCLstdlib()) ) {s = 19;}
+                        else if ( (synpred230_InternalOCLstdlib()) ) {s = 19;}
 
 
-                        input.seek(index123_16);
+                        input.seek(index124_16);
                         if ( s>=0 ) return s;
                         break;
                     case 6 :
-                        int LA123_17 = input.LA(1);
+                        int LA124_17 = input.LA(1);
 
 
-                        int index123_17 = input.index();
+                        int index124_17 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred227_InternalOCLstdlib()) ) {s = 53;}
+                        if ( (synpred228_InternalOCLstdlib()) ) {s = 53;}
 
-                        else if ( (synpred229_InternalOCLstdlib()) ) {s = 19;}
+                        else if ( (synpred230_InternalOCLstdlib()) ) {s = 19;}
 
 
-                        input.seek(index123_17);
+                        input.seek(index124_17);
                         if ( s>=0 ) return s;
                         break;
             }
             if (state.backtracking>0) {state.failed=true; return -1;}
             NoViableAltException nvae =
-                new NoViableAltException(getDescription(), 123, _s, input);
+                new NoViableAltException(getDescription(), 124, _s, input);
             error(nvae);
             throw nvae;
         }
@@ -30483,11 +30530,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
     static final short[] dfa_60 = DFA.unpackEncodedString(dfa_60s);
     static final short[][] dfa_61 = unpackEncodedStringArray(dfa_61s);
 
-    class DFA142 extends DFA {
+    class DFA143 extends DFA {
 
-        public DFA142(BaseRecognizer recognizer) {
+        public DFA143(BaseRecognizer recognizer) {
             this.recognizer = recognizer;
-            this.decisionNumber = 142;
+            this.decisionNumber = 143;
             this.eot = dfa_55;
             this.eof = dfa_56;
             this.min = dfa_57;
@@ -30497,71 +30544,71 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             this.transition = dfa_61;
         }
         public String getDescription() {
-            return "7450:4: ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )?";
+            return "7452:4: ( ( (otherlv_1= 'with' | otherlv_2= '<-' ) ( (lv_ownedCoIterator_3_0= ruleCoIteratorVariableCS ) ) (otherlv_4= '=' ( (lv_ownedInitExpression_5_0= ruleExpCS ) ) )? ) | (otherlv_6= ':' ( (lv_ownedType_7_0= ruleTypeExpCS ) ) ( (otherlv_8= 'with' | otherlv_9= '<-' ) ( (lv_ownedCoIterator_10_0= ruleCoIteratorVariableCS ) ) )? (otherlv_11= '=' ( (lv_ownedInitExpression_12_0= ruleExpCS ) ) )? ) | ( (otherlv_13= ':' ( (lv_ownedType_14_0= ruleTypeExpCS ) ) )? ( (otherlv_15= 'with' | otherlv_16= '<-' ) ( (lv_ownedCoIterator_17_0= ruleCoIteratorVariableCS ) ) )? otherlv_18= 'in' ( (lv_ownedInitExpression_19_0= ruleExpCS ) ) ) )?";
         }
         public int specialStateTransition(int s, IntStream _input) throws NoViableAltException {
             TokenStream input = (TokenStream)_input;
         	int _s = s;
             switch ( s ) {
                     case 0 :
-                        int LA142_1 = input.LA(1);
+                        int LA143_1 = input.LA(1);
 
 
-                        int index142_1 = input.index();
+                        int index143_1 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred243_InternalOCLstdlib()) ) {s = 10;}
+                        if ( (synpred244_InternalOCLstdlib()) ) {s = 10;}
 
-                        else if ( (synpred251_InternalOCLstdlib()) ) {s = 4;}
+                        else if ( (synpred252_InternalOCLstdlib()) ) {s = 4;}
 
 
-                        input.seek(index142_1);
+                        input.seek(index143_1);
                         if ( s>=0 ) return s;
                         break;
                     case 1 :
-                        int LA142_2 = input.LA(1);
+                        int LA143_2 = input.LA(1);
 
 
-                        int index142_2 = input.index();
+                        int index143_2 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred243_InternalOCLstdlib()) ) {s = 10;}
+                        if ( (synpred244_InternalOCLstdlib()) ) {s = 10;}
 
-                        else if ( (synpred251_InternalOCLstdlib()) ) {s = 4;}
+                        else if ( (synpred252_InternalOCLstdlib()) ) {s = 4;}
 
 
-                        input.seek(index142_2);
+                        input.seek(index143_2);
                         if ( s>=0 ) return s;
                         break;
                     case 2 :
-                        int LA142_3 = input.LA(1);
+                        int LA143_3 = input.LA(1);
 
 
-                        int index142_3 = input.index();
+                        int index143_3 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred247_InternalOCLstdlib()) ) {s = 11;}
+                        if ( (synpred248_InternalOCLstdlib()) ) {s = 11;}
 
-                        else if ( (synpred251_InternalOCLstdlib()) ) {s = 4;}
+                        else if ( (synpred252_InternalOCLstdlib()) ) {s = 4;}
 
 
-                        input.seek(index142_3);
+                        input.seek(index143_3);
                         if ( s>=0 ) return s;
                         break;
             }
             if (state.backtracking>0) {state.failed=true; return -1;}
             NoViableAltException nvae =
-                new NoViableAltException(getDescription(), 142, _s, input);
+                new NoViableAltException(getDescription(), 143, _s, input);
             error(nvae);
             throw nvae;
         }
     }
 
-    class DFA154 extends DFA {
+    class DFA155 extends DFA {
 
-        public DFA154(BaseRecognizer recognizer) {
+        public DFA155(BaseRecognizer recognizer) {
             this.recognizer = recognizer;
-            this.decisionNumber = 154;
+            this.decisionNumber = 155;
             this.eot = dfa_55;
             this.eof = dfa_56;
             this.min = dfa_57;
@@ -30571,61 +30618,61 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             this.transition = dfa_61;
         }
         public String getDescription() {
-            return "7856:3: ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )?";
+            return "7858:3: ( ( (otherlv_2= 'with' | otherlv_3= '<-' ) ( (lv_ownedCoIterator_4_0= ruleCoIteratorVariableCS ) ) (otherlv_5= '=' ( (lv_ownedInitExpression_6_0= ruleExpCS ) ) )? ) | (otherlv_7= ':' ( (lv_ownedType_8_0= ruleTypeExpCS ) ) ( (otherlv_9= 'with' | otherlv_10= '<-' ) ( (lv_ownedCoIterator_11_0= ruleCoIteratorVariableCS ) ) )? (otherlv_12= '=' ( (lv_ownedInitExpression_13_0= ruleExpCS ) ) )? ) | ( (otherlv_14= ':' ( (lv_ownedType_15_0= ruleTypeExpCS ) ) )? ( (otherlv_16= 'with' | otherlv_17= '<-' ) ( (lv_ownedCoIterator_18_0= ruleCoIteratorVariableCS ) ) )? otherlv_19= 'in' ( (lv_ownedInitExpression_20_0= ruleExpCS ) ) ) )?";
         }
         public int specialStateTransition(int s, IntStream _input) throws NoViableAltException {
             TokenStream input = (TokenStream)_input;
         	int _s = s;
             switch ( s ) {
                     case 0 :
-                        int LA154_1 = input.LA(1);
+                        int LA155_1 = input.LA(1);
 
 
-                        int index154_1 = input.index();
+                        int index155_1 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred257_InternalOCLstdlib()) ) {s = 10;}
+                        if ( (synpred258_InternalOCLstdlib()) ) {s = 10;}
 
-                        else if ( (synpred265_InternalOCLstdlib()) ) {s = 4;}
+                        else if ( (synpred266_InternalOCLstdlib()) ) {s = 4;}
 
 
-                        input.seek(index154_1);
+                        input.seek(index155_1);
                         if ( s>=0 ) return s;
                         break;
                     case 1 :
-                        int LA154_2 = input.LA(1);
+                        int LA155_2 = input.LA(1);
 
 
-                        int index154_2 = input.index();
+                        int index155_2 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred257_InternalOCLstdlib()) ) {s = 10;}
+                        if ( (synpred258_InternalOCLstdlib()) ) {s = 10;}
 
-                        else if ( (synpred265_InternalOCLstdlib()) ) {s = 4;}
+                        else if ( (synpred266_InternalOCLstdlib()) ) {s = 4;}
 
 
-                        input.seek(index154_2);
+                        input.seek(index155_2);
                         if ( s>=0 ) return s;
                         break;
                     case 2 :
-                        int LA154_3 = input.LA(1);
+                        int LA155_3 = input.LA(1);
 
 
-                        int index154_3 = input.index();
+                        int index155_3 = input.index();
                         input.rewind();
                         s = -1;
-                        if ( (synpred261_InternalOCLstdlib()) ) {s = 11;}
+                        if ( (synpred262_InternalOCLstdlib()) ) {s = 11;}
 
-                        else if ( (synpred265_InternalOCLstdlib()) ) {s = 4;}
+                        else if ( (synpred266_InternalOCLstdlib()) ) {s = 4;}
 
 
-                        input.seek(index154_3);
+                        input.seek(index155_3);
                         if ( s>=0 ) return s;
                         break;
             }
             if (state.backtracking>0) {state.failed=true; return -1;}
             NoViableAltException nvae =
-                new NoViableAltException(getDescription(), 154, _s, input);
+                new NoViableAltException(getDescription(), 155, _s, input);
             error(nvae);
             throw nvae;
         }
@@ -30661,11 +30708,11 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
     };
     static final short[][] dfa_62 = unpackEncodedStringArray(dfa_62s);
 
-    class DFA158 extends DFA {
+    class DFA159 extends DFA {
 
-        public DFA158(BaseRecognizer recognizer) {
+        public DFA159(BaseRecognizer recognizer) {
             this.recognizer = recognizer;
-            this.decisionNumber = 158;
+            this.decisionNumber = 159;
             this.eot = dfa_1;
             this.eof = dfa_1;
             this.min = dfa_32;
@@ -30675,7 +30722,7 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
             this.transition = dfa_62;
         }
         public String getDescription() {
-            return "8299:5: (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS )";
+            return "8301:5: (lv_ownedCondition_1_1= ruleExpCS | lv_ownedCondition_1_2= rulePatternExpCS )";
         }
     }
 
@@ -30747,43 +30794,42 @@ public class InternalOCLstdlibParser extends org.eclipse.ocl.xtext.base.utilitie
         public static final BitSet FOLLOW_63 = new BitSet(new long[]{0xFF8003FFFFFE0190L,0x00020007FFC001FFL});
         public static final BitSet FOLLOW_64 = new BitSet(new long[]{0xFF00037FFFFE0190L,0x00000007FFC001FFL});
         public static final BitSet FOLLOW_65 = new BitSet(new long[]{0x0000400000000000L,0x0000080000000000L});
-        public static final BitSet FOLLOW_66 = new BitSet(new long[]{0x0000200000000000L});
-        public static final BitSet FOLLOW_67 = new BitSet(new long[]{0xFF011BFFFFFE03B0L,0x000043C7FFC007FFL});
-        public static final BitSet FOLLOW_68 = new BitSet(new long[]{0x0001200000000000L});
-        public static final BitSet FOLLOW_69 = new BitSet(new long[]{0xFF001BFFFFFE03B0L,0x000043C7FFC007FFL});
-        public static final BitSet FOLLOW_70 = new BitSet(new long[]{0x0000000000000002L,0x0000000800000000L});
-        public static final BitSet FOLLOW_71 = new BitSet(new long[]{0x0000200000000000L,0x0000001000000000L});
-        public static final BitSet FOLLOW_72 = new BitSet(new long[]{0xFF0113FFFFFE03B0L,0x000043C7FFC007FFL});
-        public static final BitSet FOLLOW_73 = new BitSet(new long[]{0x0000000000000000L,0x0000002000000040L});
-        public static final BitSet FOLLOW_74 = new BitSet(new long[]{0x0004080000000000L});
-        public static final BitSet FOLLOW_75 = new BitSet(new long[]{0x0000000000000022L});
-        public static final BitSet FOLLOW_76 = new BitSet(new long[]{0x0000800000000002L});
-        public static final BitSet FOLLOW_77 = new BitSet(new long[]{0x6304000000000002L,0x00000000003FFF98L});
-        public static final BitSet FOLLOW_78 = new BitSet(new long[]{0x0000900000000002L,0x00000C0000000000L});
-        public static final BitSet FOLLOW_79 = new BitSet(new long[]{0x0000800000000002L,0x0000040000000000L});
-        public static final BitSet FOLLOW_80 = new BitSet(new long[]{0x0000000000000002L,0x0000040000000000L});
-        public static final BitSet FOLLOW_81 = new BitSet(new long[]{0x0000000100000000L});
-        public static final BitSet FOLLOW_82 = new BitSet(new long[]{0x0001007FFFFE01A0L});
-        public static final BitSet FOLLOW_83 = new BitSet(new long[]{0xFF005BFFFFFE03B0L,0x000043C7FFC007FFL});
-        public static final BitSet FOLLOW_84 = new BitSet(new long[]{0x0000200000000000L,0x0000100000000000L});
-        public static final BitSet FOLLOW_85 = new BitSet(new long[]{0x8000080000000002L,0x0000002000000040L});
-        public static final BitSet FOLLOW_86 = new BitSet(new long[]{0x0004000000000002L});
-        public static final BitSet FOLLOW_87 = new BitSet(new long[]{0x0004000000000002L,0x0000002000000040L});
-        public static final BitSet FOLLOW_88 = new BitSet(new long[]{0x8000000000000000L,0x0000002000000040L});
-        public static final BitSet FOLLOW_89 = new BitSet(new long[]{0x8000000000000000L});
-        public static final BitSet FOLLOW_90 = new BitSet(new long[]{0x0000080000000002L});
-        public static final BitSet FOLLOW_91 = new BitSet(new long[]{0x0000000000000000L,0x0000000000000020L});
-        public static final BitSet FOLLOW_92 = new BitSet(new long[]{0x0400000000000000L,0x0000200000000000L});
-        public static final BitSet FOLLOW_93 = new BitSet(new long[]{0x0800000000000000L});
-        public static final BitSet FOLLOW_94 = new BitSet(new long[]{0x8000200000000000L});
-        public static final BitSet FOLLOW_95 = new BitSet(new long[]{0x0004180000000000L});
-        public static final BitSet FOLLOW_96 = new BitSet(new long[]{0x0000000000000200L,0x0000000000000400L});
-        public static final BitSet FOLLOW_97 = new BitSet(new long[]{0x0000000000000200L,0x0002000000001400L});
-        public static final BitSet FOLLOW_98 = new BitSet(new long[]{0x0000000000000000L,0x0001900000000000L});
-        public static final BitSet FOLLOW_99 = new BitSet(new long[]{0x0000000000000000L,0x0000100000000000L});
-        public static final BitSet FOLLOW_100 = new BitSet(new long[]{0x0000200000000002L,0x0000080000000000L});
-        public static final BitSet FOLLOW_101 = new BitSet(new long[]{0x0000000000200002L});
-        public static final BitSet FOLLOW_102 = new BitSet(new long[]{0x0000000000000002L,0x0004000000000000L});
+        public static final BitSet FOLLOW_66 = new BitSet(new long[]{0xFF011BFFFFFE03B0L,0x000043C7FFC007FFL});
+        public static final BitSet FOLLOW_67 = new BitSet(new long[]{0x0001200000000000L});
+        public static final BitSet FOLLOW_68 = new BitSet(new long[]{0xFF001BFFFFFE03B0L,0x000043C7FFC007FFL});
+        public static final BitSet FOLLOW_69 = new BitSet(new long[]{0x0000000000000002L,0x0000000800000000L});
+        public static final BitSet FOLLOW_70 = new BitSet(new long[]{0x0000200000000000L,0x0000001000000000L});
+        public static final BitSet FOLLOW_71 = new BitSet(new long[]{0xFF0113FFFFFE03B0L,0x000043C7FFC007FFL});
+        public static final BitSet FOLLOW_72 = new BitSet(new long[]{0x0000000000000000L,0x0000002000000040L});
+        public static final BitSet FOLLOW_73 = new BitSet(new long[]{0x0004080000000000L});
+        public static final BitSet FOLLOW_74 = new BitSet(new long[]{0x0000000000000022L});
+        public static final BitSet FOLLOW_75 = new BitSet(new long[]{0x0000800000000002L});
+        public static final BitSet FOLLOW_76 = new BitSet(new long[]{0x6304000000000002L,0x00000000003FFF98L});
+        public static final BitSet FOLLOW_77 = new BitSet(new long[]{0x0000900000000002L,0x00000C0000000000L});
+        public static final BitSet FOLLOW_78 = new BitSet(new long[]{0x0000800000000002L,0x0000040000000000L});
+        public static final BitSet FOLLOW_79 = new BitSet(new long[]{0x0000000000000002L,0x0000040000000000L});
+        public static final BitSet FOLLOW_80 = new BitSet(new long[]{0x0000000100000000L});
+        public static final BitSet FOLLOW_81 = new BitSet(new long[]{0x0001007FFFFE01A0L});
+        public static final BitSet FOLLOW_82 = new BitSet(new long[]{0xFF005BFFFFFE03B0L,0x000043C7FFC007FFL});
+        public static final BitSet FOLLOW_83 = new BitSet(new long[]{0x0000200000000000L,0x0000100000000000L});
+        public static final BitSet FOLLOW_84 = new BitSet(new long[]{0x8000080000000002L,0x0000002000000040L});
+        public static final BitSet FOLLOW_85 = new BitSet(new long[]{0x0004000000000002L});
+        public static final BitSet FOLLOW_86 = new BitSet(new long[]{0x0004000000000002L,0x0000002000000040L});
+        public static final BitSet FOLLOW_87 = new BitSet(new long[]{0x8000000000000000L,0x0000002000000040L});
+        public static final BitSet FOLLOW_88 = new BitSet(new long[]{0x8000000000000000L});
+        public static final BitSet FOLLOW_89 = new BitSet(new long[]{0x0000080000000002L});
+        public static final BitSet FOLLOW_90 = new BitSet(new long[]{0x0000000000000000L,0x0000000000000020L});
+        public static final BitSet FOLLOW_91 = new BitSet(new long[]{0x0400000000000000L,0x0000200000000000L});
+        public static final BitSet FOLLOW_92 = new BitSet(new long[]{0x0800000000000000L});
+        public static final BitSet FOLLOW_93 = new BitSet(new long[]{0x8000200000000000L});
+        public static final BitSet FOLLOW_94 = new BitSet(new long[]{0x0004180000000000L});
+        public static final BitSet FOLLOW_95 = new BitSet(new long[]{0x0000000000000200L,0x0000000000000400L});
+        public static final BitSet FOLLOW_96 = new BitSet(new long[]{0x0000000000000200L,0x0002000000001400L});
+        public static final BitSet FOLLOW_97 = new BitSet(new long[]{0x0000000000000000L,0x0001900000000000L});
+        public static final BitSet FOLLOW_98 = new BitSet(new long[]{0x0000000000000000L,0x0000100000000000L});
+        public static final BitSet FOLLOW_99 = new BitSet(new long[]{0x0000200000000002L,0x0000080000000000L});
+        public static final BitSet FOLLOW_100 = new BitSet(new long[]{0x0000000000200002L});
+        public static final BitSet FOLLOW_101 = new BitSet(new long[]{0x0000000000000002L,0x0004000000000000L});
     }
 
 

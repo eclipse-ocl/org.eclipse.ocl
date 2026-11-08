@@ -1,3 +1,16 @@
+/*******************************************************************************
+ * Copyright (c) 2026 Willink Transformations and others.
+ *
+ * This program and the accompanying materials
+ * are made available under the terms of the Eclipse Public License 2.0
+ * which accompanies this distribution, and is available at
+ * https://www.eclipse.org/legal/epl-2.0/
+ *
+ * SPDX-License-Identifier: EPL-2.0
+ *
+ * Contributors:
+ *     E.D.Willink - initial API and implementation
+ *******************************************************************************/
 package org.eclipse.ocl.xtext.essentialocl.ide.contentassist.antlr.internal;
 
 import java.io.InputStream;
@@ -8676,11 +8689,11 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
                 {
                 int LA10_2 = input.LA(2);
 
-                if ( (LA10_2==62) ) {
-                    alt10=2;
-                }
-                else if ( (LA10_2==EOF||LA10_2==16||(LA10_2>=19 && LA10_2<=39)||LA10_2==59||LA10_2==61||(LA10_2>=63 && LA10_2<=65)||LA10_2==71||LA10_2==81||LA10_2==86) ) {
+                if ( (LA10_2==EOF||LA10_2==16||(LA10_2>=19 && LA10_2<=39)||LA10_2==59||LA10_2==61||(LA10_2>=63 && LA10_2<=65)||LA10_2==71||LA10_2==81||LA10_2==86) ) {
                     alt10=1;
+                }
+                else if ( (LA10_2==62) ) {
+                    alt10=2;
                 }
                 else {
                     if (state.backtracking>0) {state.failed=true; return ;}
@@ -8947,11 +8960,11 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
                 {
                 int LA12_2 = input.LA(2);
 
-                if ( (LA12_2==62) ) {
-                    alt12=2;
-                }
-                else if ( (LA12_2==EOF||LA12_2==16||(LA12_2>=19 && LA12_2<=39)||LA12_2==59||LA12_2==61||(LA12_2>=63 && LA12_2<=64)||LA12_2==71||LA12_2==81||LA12_2==86) ) {
+                if ( (LA12_2==EOF||LA12_2==16||(LA12_2>=19 && LA12_2<=39)||LA12_2==59||LA12_2==61||(LA12_2>=63 && LA12_2<=64)||LA12_2==71||LA12_2==81||LA12_2==86) ) {
                     alt12=1;
+                }
+                else if ( (LA12_2==62) ) {
+                    alt12=2;
                 }
                 else {
                     if (state.backtracking>0) {state.failed=true; return ;}
@@ -13039,7 +13052,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             // InternalEssentialOCL.g:3549:1: ( rule__MapTypeCS__Group_1__2__Impl rule__MapTypeCS__Group_1__3 )
             // InternalEssentialOCL.g:3550:2: rule__MapTypeCS__Group_1__2__Impl rule__MapTypeCS__Group_1__3
             {
-            pushFollow(FollowSets000.FOLLOW_6);
+            pushFollow(FollowSets000.FOLLOW_8);
             rule__MapTypeCS__Group_1__2__Impl();
 
             state._fsp--;
@@ -13068,24 +13081,45 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapTypeCS__Group_1__2__Impl"
-    // InternalEssentialOCL.g:3557:1: rule__MapTypeCS__Group_1__2__Impl : ( ',' ) ;
+    // InternalEssentialOCL.g:3557:1: rule__MapTypeCS__Group_1__2__Impl : ( ( rule__MapTypeCS__Group_1_2__0 )? ) ;
     public final void rule__MapTypeCS__Group_1__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3561:1: ( ( ',' ) )
-            // InternalEssentialOCL.g:3562:1: ( ',' )
+            // InternalEssentialOCL.g:3561:1: ( ( ( rule__MapTypeCS__Group_1_2__0 )? ) )
+            // InternalEssentialOCL.g:3562:1: ( ( rule__MapTypeCS__Group_1_2__0 )? )
             {
-            // InternalEssentialOCL.g:3562:1: ( ',' )
-            // InternalEssentialOCL.g:3563:2: ','
+            // InternalEssentialOCL.g:3562:1: ( ( rule__MapTypeCS__Group_1_2__0 )? )
+            // InternalEssentialOCL.g:3563:2: ( rule__MapTypeCS__Group_1_2__0 )?
             {
             if ( state.backtracking==0 ) {
-               before(grammarAccess.getMapTypeCSAccess().getCommaKeyword_1_2());
+               before(grammarAccess.getMapTypeCSAccess().getGroup_1_2());
             }
-            match(input,61,FollowSets000.FOLLOW_2); if (state.failed) return ;
+            // InternalEssentialOCL.g:3564:2: ( rule__MapTypeCS__Group_1_2__0 )?
+            int alt42=2;
+            int LA42_0 = input.LA(1);
+
+            if ( (LA42_0==61) ) {
+                alt42=1;
+            }
+            switch (alt42) {
+                case 1 :
+                    // InternalEssentialOCL.g:3564:3: rule__MapTypeCS__Group_1_2__0
+                    {
+                    pushFollow(FollowSets000.FOLLOW_2);
+                    rule__MapTypeCS__Group_1_2__0();
+
+                    state._fsp--;
+                    if (state.failed) return ;
+
+                    }
+                    break;
+
+            }
+
             if ( state.backtracking==0 ) {
-               after(grammarAccess.getMapTypeCSAccess().getCommaKeyword_1_2());
+               after(grammarAccess.getMapTypeCSAccess().getGroup_1_2());
             }
 
             }
@@ -13109,22 +13143,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapTypeCS__Group_1__3"
-    // InternalEssentialOCL.g:3572:1: rule__MapTypeCS__Group_1__3 : rule__MapTypeCS__Group_1__3__Impl rule__MapTypeCS__Group_1__4 ;
+    // InternalEssentialOCL.g:3572:1: rule__MapTypeCS__Group_1__3 : rule__MapTypeCS__Group_1__3__Impl ;
     public final void rule__MapTypeCS__Group_1__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3576:1: ( rule__MapTypeCS__Group_1__3__Impl rule__MapTypeCS__Group_1__4 )
-            // InternalEssentialOCL.g:3577:2: rule__MapTypeCS__Group_1__3__Impl rule__MapTypeCS__Group_1__4
+            // InternalEssentialOCL.g:3576:1: ( rule__MapTypeCS__Group_1__3__Impl )
+            // InternalEssentialOCL.g:3577:2: rule__MapTypeCS__Group_1__3__Impl
             {
-            pushFollow(FollowSets000.FOLLOW_9);
-            rule__MapTypeCS__Group_1__3__Impl();
-
-            state._fsp--;
-            if (state.failed) return ;
             pushFollow(FollowSets000.FOLLOW_2);
-            rule__MapTypeCS__Group_1__4();
+            rule__MapTypeCS__Group_1__3__Impl();
 
             state._fsp--;
             if (state.failed) return ;
@@ -13147,34 +13176,24 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapTypeCS__Group_1__3__Impl"
-    // InternalEssentialOCL.g:3584:1: rule__MapTypeCS__Group_1__3__Impl : ( ( rule__MapTypeCS__OwnedValueTypeAssignment_1_3 ) ) ;
+    // InternalEssentialOCL.g:3583:1: rule__MapTypeCS__Group_1__3__Impl : ( ')' ) ;
     public final void rule__MapTypeCS__Group_1__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3588:1: ( ( ( rule__MapTypeCS__OwnedValueTypeAssignment_1_3 ) ) )
-            // InternalEssentialOCL.g:3589:1: ( ( rule__MapTypeCS__OwnedValueTypeAssignment_1_3 ) )
+            // InternalEssentialOCL.g:3587:1: ( ( ')' ) )
+            // InternalEssentialOCL.g:3588:1: ( ')' )
             {
-            // InternalEssentialOCL.g:3589:1: ( ( rule__MapTypeCS__OwnedValueTypeAssignment_1_3 ) )
-            // InternalEssentialOCL.g:3590:2: ( rule__MapTypeCS__OwnedValueTypeAssignment_1_3 )
+            // InternalEssentialOCL.g:3588:1: ( ')' )
+            // InternalEssentialOCL.g:3589:2: ')'
             {
             if ( state.backtracking==0 ) {
-               before(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeAssignment_1_3());
+               before(grammarAccess.getMapTypeCSAccess().getRightParenthesisKeyword_1_3());
             }
-            // InternalEssentialOCL.g:3591:2: ( rule__MapTypeCS__OwnedValueTypeAssignment_1_3 )
-            // InternalEssentialOCL.g:3591:3: rule__MapTypeCS__OwnedValueTypeAssignment_1_3
-            {
-            pushFollow(FollowSets000.FOLLOW_2);
-            rule__MapTypeCS__OwnedValueTypeAssignment_1_3();
-
-            state._fsp--;
-            if (state.failed) return ;
-
-            }
-
+            match(input,60,FollowSets000.FOLLOW_2); if (state.failed) return ;
             if ( state.backtracking==0 ) {
-               after(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeAssignment_1_3());
+               after(grammarAccess.getMapTypeCSAccess().getRightParenthesisKeyword_1_3());
             }
 
             }
@@ -13197,18 +13216,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
     // $ANTLR end "rule__MapTypeCS__Group_1__3__Impl"
 
 
-    // $ANTLR start "rule__MapTypeCS__Group_1__4"
-    // InternalEssentialOCL.g:3599:1: rule__MapTypeCS__Group_1__4 : rule__MapTypeCS__Group_1__4__Impl ;
-    public final void rule__MapTypeCS__Group_1__4() throws RecognitionException {
+    // $ANTLR start "rule__MapTypeCS__Group_1_2__0"
+    // InternalEssentialOCL.g:3599:1: rule__MapTypeCS__Group_1_2__0 : rule__MapTypeCS__Group_1_2__0__Impl rule__MapTypeCS__Group_1_2__1 ;
+    public final void rule__MapTypeCS__Group_1_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3603:1: ( rule__MapTypeCS__Group_1__4__Impl )
-            // InternalEssentialOCL.g:3604:2: rule__MapTypeCS__Group_1__4__Impl
+            // InternalEssentialOCL.g:3603:1: ( rule__MapTypeCS__Group_1_2__0__Impl rule__MapTypeCS__Group_1_2__1 )
+            // InternalEssentialOCL.g:3604:2: rule__MapTypeCS__Group_1_2__0__Impl rule__MapTypeCS__Group_1_2__1
             {
+            pushFollow(FollowSets000.FOLLOW_6);
+            rule__MapTypeCS__Group_1_2__0__Impl();
+
+            state._fsp--;
+            if (state.failed) return ;
             pushFollow(FollowSets000.FOLLOW_2);
-            rule__MapTypeCS__Group_1__4__Impl();
+            rule__MapTypeCS__Group_1_2__1();
 
             state._fsp--;
             if (state.failed) return ;
@@ -13227,28 +13251,28 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
         }
         return ;
     }
-    // $ANTLR end "rule__MapTypeCS__Group_1__4"
+    // $ANTLR end "rule__MapTypeCS__Group_1_2__0"
 
 
-    // $ANTLR start "rule__MapTypeCS__Group_1__4__Impl"
-    // InternalEssentialOCL.g:3610:1: rule__MapTypeCS__Group_1__4__Impl : ( ')' ) ;
-    public final void rule__MapTypeCS__Group_1__4__Impl() throws RecognitionException {
+    // $ANTLR start "rule__MapTypeCS__Group_1_2__0__Impl"
+    // InternalEssentialOCL.g:3611:1: rule__MapTypeCS__Group_1_2__0__Impl : ( ',' ) ;
+    public final void rule__MapTypeCS__Group_1_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3614:1: ( ( ')' ) )
-            // InternalEssentialOCL.g:3615:1: ( ')' )
+            // InternalEssentialOCL.g:3615:1: ( ( ',' ) )
+            // InternalEssentialOCL.g:3616:1: ( ',' )
             {
-            // InternalEssentialOCL.g:3615:1: ( ')' )
-            // InternalEssentialOCL.g:3616:2: ')'
+            // InternalEssentialOCL.g:3616:1: ( ',' )
+            // InternalEssentialOCL.g:3617:2: ','
             {
             if ( state.backtracking==0 ) {
-               before(grammarAccess.getMapTypeCSAccess().getRightParenthesisKeyword_1_4());
+               before(grammarAccess.getMapTypeCSAccess().getCommaKeyword_1_2_0());
             }
-            match(input,60,FollowSets000.FOLLOW_2); if (state.failed) return ;
+            match(input,61,FollowSets000.FOLLOW_2); if (state.failed) return ;
             if ( state.backtracking==0 ) {
-               after(grammarAccess.getMapTypeCSAccess().getRightParenthesisKeyword_1_4());
+               after(grammarAccess.getMapTypeCSAccess().getCommaKeyword_1_2_0());
             }
 
             }
@@ -13268,18 +13292,102 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
         }
         return ;
     }
-    // $ANTLR end "rule__MapTypeCS__Group_1__4__Impl"
+    // $ANTLR end "rule__MapTypeCS__Group_1_2__0__Impl"
+
+
+    // $ANTLR start "rule__MapTypeCS__Group_1_2__1"
+    // InternalEssentialOCL.g:3626:1: rule__MapTypeCS__Group_1_2__1 : rule__MapTypeCS__Group_1_2__1__Impl ;
+    public final void rule__MapTypeCS__Group_1_2__1() throws RecognitionException {
+
+        		int stackSize = keepStackSize();
+
+        try {
+            // InternalEssentialOCL.g:3630:1: ( rule__MapTypeCS__Group_1_2__1__Impl )
+            // InternalEssentialOCL.g:3631:2: rule__MapTypeCS__Group_1_2__1__Impl
+            {
+            pushFollow(FollowSets000.FOLLOW_2);
+            rule__MapTypeCS__Group_1_2__1__Impl();
+
+            state._fsp--;
+            if (state.failed) return ;
+
+            }
+
+        }
+        catch (RecognitionException re) {
+            reportError(re);
+            recover(input,re);
+        }
+        finally {
+
+            	restoreStackSize(stackSize);
+
+        }
+        return ;
+    }
+    // $ANTLR end "rule__MapTypeCS__Group_1_2__1"
+
+
+    // $ANTLR start "rule__MapTypeCS__Group_1_2__1__Impl"
+    // InternalEssentialOCL.g:3637:1: rule__MapTypeCS__Group_1_2__1__Impl : ( ( rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1 ) ) ;
+    public final void rule__MapTypeCS__Group_1_2__1__Impl() throws RecognitionException {
+
+        		int stackSize = keepStackSize();
+
+        try {
+            // InternalEssentialOCL.g:3641:1: ( ( ( rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1 ) ) )
+            // InternalEssentialOCL.g:3642:1: ( ( rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1 ) )
+            {
+            // InternalEssentialOCL.g:3642:1: ( ( rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1 ) )
+            // InternalEssentialOCL.g:3643:2: ( rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1 )
+            {
+            if ( state.backtracking==0 ) {
+               before(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeAssignment_1_2_1());
+            }
+            // InternalEssentialOCL.g:3644:2: ( rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1 )
+            // InternalEssentialOCL.g:3644:3: rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1
+            {
+            pushFollow(FollowSets000.FOLLOW_2);
+            rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1();
+
+            state._fsp--;
+            if (state.failed) return ;
+
+            }
+
+            if ( state.backtracking==0 ) {
+               after(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeAssignment_1_2_1());
+            }
+
+            }
+
+
+            }
+
+        }
+        catch (RecognitionException re) {
+            reportError(re);
+            recover(input,re);
+        }
+        finally {
+
+            	restoreStackSize(stackSize);
+
+        }
+        return ;
+    }
+    // $ANTLR end "rule__MapTypeCS__Group_1_2__1__Impl"
 
 
     // $ANTLR start "rule__TupleTypeCS__Group__0"
-    // InternalEssentialOCL.g:3626:1: rule__TupleTypeCS__Group__0 : rule__TupleTypeCS__Group__0__Impl rule__TupleTypeCS__Group__1 ;
+    // InternalEssentialOCL.g:3653:1: rule__TupleTypeCS__Group__0 : rule__TupleTypeCS__Group__0__Impl rule__TupleTypeCS__Group__1 ;
     public final void rule__TupleTypeCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3630:1: ( rule__TupleTypeCS__Group__0__Impl rule__TupleTypeCS__Group__1 )
-            // InternalEssentialOCL.g:3631:2: rule__TupleTypeCS__Group__0__Impl rule__TupleTypeCS__Group__1
+            // InternalEssentialOCL.g:3657:1: ( rule__TupleTypeCS__Group__0__Impl rule__TupleTypeCS__Group__1 )
+            // InternalEssentialOCL.g:3658:2: rule__TupleTypeCS__Group__0__Impl rule__TupleTypeCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_5);
             rule__TupleTypeCS__Group__0__Impl();
@@ -13310,23 +13418,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group__0__Impl"
-    // InternalEssentialOCL.g:3638:1: rule__TupleTypeCS__Group__0__Impl : ( ( rule__TupleTypeCS__NameAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:3665:1: rule__TupleTypeCS__Group__0__Impl : ( ( rule__TupleTypeCS__NameAssignment_0 ) ) ;
     public final void rule__TupleTypeCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3642:1: ( ( ( rule__TupleTypeCS__NameAssignment_0 ) ) )
-            // InternalEssentialOCL.g:3643:1: ( ( rule__TupleTypeCS__NameAssignment_0 ) )
+            // InternalEssentialOCL.g:3669:1: ( ( ( rule__TupleTypeCS__NameAssignment_0 ) ) )
+            // InternalEssentialOCL.g:3670:1: ( ( rule__TupleTypeCS__NameAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:3643:1: ( ( rule__TupleTypeCS__NameAssignment_0 ) )
-            // InternalEssentialOCL.g:3644:2: ( rule__TupleTypeCS__NameAssignment_0 )
+            // InternalEssentialOCL.g:3670:1: ( ( rule__TupleTypeCS__NameAssignment_0 ) )
+            // InternalEssentialOCL.g:3671:2: ( rule__TupleTypeCS__NameAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getNameAssignment_0());
             }
-            // InternalEssentialOCL.g:3645:2: ( rule__TupleTypeCS__NameAssignment_0 )
-            // InternalEssentialOCL.g:3645:3: rule__TupleTypeCS__NameAssignment_0
+            // InternalEssentialOCL.g:3672:2: ( rule__TupleTypeCS__NameAssignment_0 )
+            // InternalEssentialOCL.g:3672:3: rule__TupleTypeCS__NameAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleTypeCS__NameAssignment_0();
@@ -13361,14 +13469,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group__1"
-    // InternalEssentialOCL.g:3653:1: rule__TupleTypeCS__Group__1 : rule__TupleTypeCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:3680:1: rule__TupleTypeCS__Group__1 : rule__TupleTypeCS__Group__1__Impl ;
     public final void rule__TupleTypeCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3657:1: ( rule__TupleTypeCS__Group__1__Impl )
-            // InternalEssentialOCL.g:3658:2: rule__TupleTypeCS__Group__1__Impl
+            // InternalEssentialOCL.g:3684:1: ( rule__TupleTypeCS__Group__1__Impl )
+            // InternalEssentialOCL.g:3685:2: rule__TupleTypeCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleTypeCS__Group__1__Impl();
@@ -13394,31 +13502,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group__1__Impl"
-    // InternalEssentialOCL.g:3664:1: rule__TupleTypeCS__Group__1__Impl : ( ( rule__TupleTypeCS__Group_1__0 )? ) ;
+    // InternalEssentialOCL.g:3691:1: rule__TupleTypeCS__Group__1__Impl : ( ( rule__TupleTypeCS__Group_1__0 )? ) ;
     public final void rule__TupleTypeCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3668:1: ( ( ( rule__TupleTypeCS__Group_1__0 )? ) )
-            // InternalEssentialOCL.g:3669:1: ( ( rule__TupleTypeCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:3695:1: ( ( ( rule__TupleTypeCS__Group_1__0 )? ) )
+            // InternalEssentialOCL.g:3696:1: ( ( rule__TupleTypeCS__Group_1__0 )? )
             {
-            // InternalEssentialOCL.g:3669:1: ( ( rule__TupleTypeCS__Group_1__0 )? )
-            // InternalEssentialOCL.g:3670:2: ( rule__TupleTypeCS__Group_1__0 )?
+            // InternalEssentialOCL.g:3696:1: ( ( rule__TupleTypeCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:3697:2: ( rule__TupleTypeCS__Group_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getGroup_1());
             }
-            // InternalEssentialOCL.g:3671:2: ( rule__TupleTypeCS__Group_1__0 )?
-            int alt42=2;
-            int LA42_0 = input.LA(1);
+            // InternalEssentialOCL.g:3698:2: ( rule__TupleTypeCS__Group_1__0 )?
+            int alt43=2;
+            int LA43_0 = input.LA(1);
 
-            if ( (LA42_0==59) ) {
-                alt42=1;
+            if ( (LA43_0==59) ) {
+                alt43=1;
             }
-            switch (alt42) {
+            switch (alt43) {
                 case 1 :
-                    // InternalEssentialOCL.g:3671:3: rule__TupleTypeCS__Group_1__0
+                    // InternalEssentialOCL.g:3698:3: rule__TupleTypeCS__Group_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__TupleTypeCS__Group_1__0();
@@ -13456,16 +13564,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1__0"
-    // InternalEssentialOCL.g:3680:1: rule__TupleTypeCS__Group_1__0 : rule__TupleTypeCS__Group_1__0__Impl rule__TupleTypeCS__Group_1__1 ;
+    // InternalEssentialOCL.g:3707:1: rule__TupleTypeCS__Group_1__0 : rule__TupleTypeCS__Group_1__0__Impl rule__TupleTypeCS__Group_1__1 ;
     public final void rule__TupleTypeCS__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3684:1: ( rule__TupleTypeCS__Group_1__0__Impl rule__TupleTypeCS__Group_1__1 )
-            // InternalEssentialOCL.g:3685:2: rule__TupleTypeCS__Group_1__0__Impl rule__TupleTypeCS__Group_1__1
+            // InternalEssentialOCL.g:3711:1: ( rule__TupleTypeCS__Group_1__0__Impl rule__TupleTypeCS__Group_1__1 )
+            // InternalEssentialOCL.g:3712:2: rule__TupleTypeCS__Group_1__0__Impl rule__TupleTypeCS__Group_1__1
             {
-            pushFollow(FollowSets000.FOLLOW_10);
+            pushFollow(FollowSets000.FOLLOW_9);
             rule__TupleTypeCS__Group_1__0__Impl();
 
             state._fsp--;
@@ -13494,17 +13602,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1__0__Impl"
-    // InternalEssentialOCL.g:3692:1: rule__TupleTypeCS__Group_1__0__Impl : ( '(' ) ;
+    // InternalEssentialOCL.g:3719:1: rule__TupleTypeCS__Group_1__0__Impl : ( '(' ) ;
     public final void rule__TupleTypeCS__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3696:1: ( ( '(' ) )
-            // InternalEssentialOCL.g:3697:1: ( '(' )
+            // InternalEssentialOCL.g:3723:1: ( ( '(' ) )
+            // InternalEssentialOCL.g:3724:1: ( '(' )
             {
-            // InternalEssentialOCL.g:3697:1: ( '(' )
-            // InternalEssentialOCL.g:3698:2: '('
+            // InternalEssentialOCL.g:3724:1: ( '(' )
+            // InternalEssentialOCL.g:3725:2: '('
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getLeftParenthesisKeyword_1_0());
@@ -13535,16 +13643,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1__1"
-    // InternalEssentialOCL.g:3707:1: rule__TupleTypeCS__Group_1__1 : rule__TupleTypeCS__Group_1__1__Impl rule__TupleTypeCS__Group_1__2 ;
+    // InternalEssentialOCL.g:3734:1: rule__TupleTypeCS__Group_1__1 : rule__TupleTypeCS__Group_1__1__Impl rule__TupleTypeCS__Group_1__2 ;
     public final void rule__TupleTypeCS__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3711:1: ( rule__TupleTypeCS__Group_1__1__Impl rule__TupleTypeCS__Group_1__2 )
-            // InternalEssentialOCL.g:3712:2: rule__TupleTypeCS__Group_1__1__Impl rule__TupleTypeCS__Group_1__2
+            // InternalEssentialOCL.g:3738:1: ( rule__TupleTypeCS__Group_1__1__Impl rule__TupleTypeCS__Group_1__2 )
+            // InternalEssentialOCL.g:3739:2: rule__TupleTypeCS__Group_1__1__Impl rule__TupleTypeCS__Group_1__2
             {
-            pushFollow(FollowSets000.FOLLOW_10);
+            pushFollow(FollowSets000.FOLLOW_9);
             rule__TupleTypeCS__Group_1__1__Impl();
 
             state._fsp--;
@@ -13573,31 +13681,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1__1__Impl"
-    // InternalEssentialOCL.g:3719:1: rule__TupleTypeCS__Group_1__1__Impl : ( ( rule__TupleTypeCS__Group_1_1__0 )? ) ;
+    // InternalEssentialOCL.g:3746:1: rule__TupleTypeCS__Group_1__1__Impl : ( ( rule__TupleTypeCS__Group_1_1__0 )? ) ;
     public final void rule__TupleTypeCS__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3723:1: ( ( ( rule__TupleTypeCS__Group_1_1__0 )? ) )
-            // InternalEssentialOCL.g:3724:1: ( ( rule__TupleTypeCS__Group_1_1__0 )? )
+            // InternalEssentialOCL.g:3750:1: ( ( ( rule__TupleTypeCS__Group_1_1__0 )? ) )
+            // InternalEssentialOCL.g:3751:1: ( ( rule__TupleTypeCS__Group_1_1__0 )? )
             {
-            // InternalEssentialOCL.g:3724:1: ( ( rule__TupleTypeCS__Group_1_1__0 )? )
-            // InternalEssentialOCL.g:3725:2: ( rule__TupleTypeCS__Group_1_1__0 )?
+            // InternalEssentialOCL.g:3751:1: ( ( rule__TupleTypeCS__Group_1_1__0 )? )
+            // InternalEssentialOCL.g:3752:2: ( rule__TupleTypeCS__Group_1_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getGroup_1_1());
             }
-            // InternalEssentialOCL.g:3726:2: ( rule__TupleTypeCS__Group_1_1__0 )?
-            int alt43=2;
-            int LA43_0 = input.LA(1);
+            // InternalEssentialOCL.g:3753:2: ( rule__TupleTypeCS__Group_1_1__0 )?
+            int alt44=2;
+            int LA44_0 = input.LA(1);
 
-            if ( ((LA43_0>=RULE_SIMPLE_ID && LA43_0<=RULE_ESCAPED_ID)) ) {
-                alt43=1;
+            if ( ((LA44_0>=RULE_SIMPLE_ID && LA44_0<=RULE_ESCAPED_ID)) ) {
+                alt44=1;
             }
-            switch (alt43) {
+            switch (alt44) {
                 case 1 :
-                    // InternalEssentialOCL.g:3726:3: rule__TupleTypeCS__Group_1_1__0
+                    // InternalEssentialOCL.g:3753:3: rule__TupleTypeCS__Group_1_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__TupleTypeCS__Group_1_1__0();
@@ -13635,14 +13743,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1__2"
-    // InternalEssentialOCL.g:3734:1: rule__TupleTypeCS__Group_1__2 : rule__TupleTypeCS__Group_1__2__Impl ;
+    // InternalEssentialOCL.g:3761:1: rule__TupleTypeCS__Group_1__2 : rule__TupleTypeCS__Group_1__2__Impl ;
     public final void rule__TupleTypeCS__Group_1__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3738:1: ( rule__TupleTypeCS__Group_1__2__Impl )
-            // InternalEssentialOCL.g:3739:2: rule__TupleTypeCS__Group_1__2__Impl
+            // InternalEssentialOCL.g:3765:1: ( rule__TupleTypeCS__Group_1__2__Impl )
+            // InternalEssentialOCL.g:3766:2: rule__TupleTypeCS__Group_1__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleTypeCS__Group_1__2__Impl();
@@ -13668,17 +13776,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1__2__Impl"
-    // InternalEssentialOCL.g:3745:1: rule__TupleTypeCS__Group_1__2__Impl : ( ')' ) ;
+    // InternalEssentialOCL.g:3772:1: rule__TupleTypeCS__Group_1__2__Impl : ( ')' ) ;
     public final void rule__TupleTypeCS__Group_1__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3749:1: ( ( ')' ) )
-            // InternalEssentialOCL.g:3750:1: ( ')' )
+            // InternalEssentialOCL.g:3776:1: ( ( ')' ) )
+            // InternalEssentialOCL.g:3777:1: ( ')' )
             {
-            // InternalEssentialOCL.g:3750:1: ( ')' )
-            // InternalEssentialOCL.g:3751:2: ')'
+            // InternalEssentialOCL.g:3777:1: ( ')' )
+            // InternalEssentialOCL.g:3778:2: ')'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getRightParenthesisKeyword_1_2());
@@ -13709,16 +13817,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1_1__0"
-    // InternalEssentialOCL.g:3761:1: rule__TupleTypeCS__Group_1_1__0 : rule__TupleTypeCS__Group_1_1__0__Impl rule__TupleTypeCS__Group_1_1__1 ;
+    // InternalEssentialOCL.g:3788:1: rule__TupleTypeCS__Group_1_1__0 : rule__TupleTypeCS__Group_1_1__0__Impl rule__TupleTypeCS__Group_1_1__1 ;
     public final void rule__TupleTypeCS__Group_1_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3765:1: ( rule__TupleTypeCS__Group_1_1__0__Impl rule__TupleTypeCS__Group_1_1__1 )
-            // InternalEssentialOCL.g:3766:2: rule__TupleTypeCS__Group_1_1__0__Impl rule__TupleTypeCS__Group_1_1__1
+            // InternalEssentialOCL.g:3792:1: ( rule__TupleTypeCS__Group_1_1__0__Impl rule__TupleTypeCS__Group_1_1__1 )
+            // InternalEssentialOCL.g:3793:2: rule__TupleTypeCS__Group_1_1__0__Impl rule__TupleTypeCS__Group_1_1__1
             {
-            pushFollow(FollowSets000.FOLLOW_8);
+            pushFollow(FollowSets000.FOLLOW_10);
             rule__TupleTypeCS__Group_1_1__0__Impl();
 
             state._fsp--;
@@ -13747,23 +13855,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1_1__0__Impl"
-    // InternalEssentialOCL.g:3773:1: rule__TupleTypeCS__Group_1_1__0__Impl : ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 ) ) ;
+    // InternalEssentialOCL.g:3800:1: rule__TupleTypeCS__Group_1_1__0__Impl : ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 ) ) ;
     public final void rule__TupleTypeCS__Group_1_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3777:1: ( ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 ) ) )
-            // InternalEssentialOCL.g:3778:1: ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 ) )
+            // InternalEssentialOCL.g:3804:1: ( ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 ) ) )
+            // InternalEssentialOCL.g:3805:1: ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 ) )
             {
-            // InternalEssentialOCL.g:3778:1: ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 ) )
-            // InternalEssentialOCL.g:3779:2: ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 )
+            // InternalEssentialOCL.g:3805:1: ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 ) )
+            // InternalEssentialOCL.g:3806:2: ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getOwnedPartsAssignment_1_1_0());
             }
-            // InternalEssentialOCL.g:3780:2: ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 )
-            // InternalEssentialOCL.g:3780:3: rule__TupleTypeCS__OwnedPartsAssignment_1_1_0
+            // InternalEssentialOCL.g:3807:2: ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 )
+            // InternalEssentialOCL.g:3807:3: rule__TupleTypeCS__OwnedPartsAssignment_1_1_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleTypeCS__OwnedPartsAssignment_1_1_0();
@@ -13798,14 +13906,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1_1__1"
-    // InternalEssentialOCL.g:3788:1: rule__TupleTypeCS__Group_1_1__1 : rule__TupleTypeCS__Group_1_1__1__Impl ;
+    // InternalEssentialOCL.g:3815:1: rule__TupleTypeCS__Group_1_1__1 : rule__TupleTypeCS__Group_1_1__1__Impl ;
     public final void rule__TupleTypeCS__Group_1_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3792:1: ( rule__TupleTypeCS__Group_1_1__1__Impl )
-            // InternalEssentialOCL.g:3793:2: rule__TupleTypeCS__Group_1_1__1__Impl
+            // InternalEssentialOCL.g:3819:1: ( rule__TupleTypeCS__Group_1_1__1__Impl )
+            // InternalEssentialOCL.g:3820:2: rule__TupleTypeCS__Group_1_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleTypeCS__Group_1_1__1__Impl();
@@ -13831,35 +13939,35 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1_1__1__Impl"
-    // InternalEssentialOCL.g:3799:1: rule__TupleTypeCS__Group_1_1__1__Impl : ( ( rule__TupleTypeCS__Group_1_1_1__0 )* ) ;
+    // InternalEssentialOCL.g:3826:1: rule__TupleTypeCS__Group_1_1__1__Impl : ( ( rule__TupleTypeCS__Group_1_1_1__0 )* ) ;
     public final void rule__TupleTypeCS__Group_1_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3803:1: ( ( ( rule__TupleTypeCS__Group_1_1_1__0 )* ) )
-            // InternalEssentialOCL.g:3804:1: ( ( rule__TupleTypeCS__Group_1_1_1__0 )* )
+            // InternalEssentialOCL.g:3830:1: ( ( ( rule__TupleTypeCS__Group_1_1_1__0 )* ) )
+            // InternalEssentialOCL.g:3831:1: ( ( rule__TupleTypeCS__Group_1_1_1__0 )* )
             {
-            // InternalEssentialOCL.g:3804:1: ( ( rule__TupleTypeCS__Group_1_1_1__0 )* )
-            // InternalEssentialOCL.g:3805:2: ( rule__TupleTypeCS__Group_1_1_1__0 )*
+            // InternalEssentialOCL.g:3831:1: ( ( rule__TupleTypeCS__Group_1_1_1__0 )* )
+            // InternalEssentialOCL.g:3832:2: ( rule__TupleTypeCS__Group_1_1_1__0 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getGroup_1_1_1());
             }
-            // InternalEssentialOCL.g:3806:2: ( rule__TupleTypeCS__Group_1_1_1__0 )*
-            loop44:
+            // InternalEssentialOCL.g:3833:2: ( rule__TupleTypeCS__Group_1_1_1__0 )*
+            loop45:
             do {
-                int alt44=2;
-                int LA44_0 = input.LA(1);
+                int alt45=2;
+                int LA45_0 = input.LA(1);
 
-                if ( (LA44_0==61) ) {
-                    alt44=1;
+                if ( (LA45_0==61) ) {
+                    alt45=1;
                 }
 
 
-                switch (alt44) {
+                switch (alt45) {
             	case 1 :
-            	    // InternalEssentialOCL.g:3806:3: rule__TupleTypeCS__Group_1_1_1__0
+            	    // InternalEssentialOCL.g:3833:3: rule__TupleTypeCS__Group_1_1_1__0
             	    {
             	    pushFollow(FollowSets000.FOLLOW_11);
             	    rule__TupleTypeCS__Group_1_1_1__0();
@@ -13871,7 +13979,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop44;
+            	    break loop45;
                 }
             } while (true);
 
@@ -13900,14 +14008,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1_1_1__0"
-    // InternalEssentialOCL.g:3815:1: rule__TupleTypeCS__Group_1_1_1__0 : rule__TupleTypeCS__Group_1_1_1__0__Impl rule__TupleTypeCS__Group_1_1_1__1 ;
+    // InternalEssentialOCL.g:3842:1: rule__TupleTypeCS__Group_1_1_1__0 : rule__TupleTypeCS__Group_1_1_1__0__Impl rule__TupleTypeCS__Group_1_1_1__1 ;
     public final void rule__TupleTypeCS__Group_1_1_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3819:1: ( rule__TupleTypeCS__Group_1_1_1__0__Impl rule__TupleTypeCS__Group_1_1_1__1 )
-            // InternalEssentialOCL.g:3820:2: rule__TupleTypeCS__Group_1_1_1__0__Impl rule__TupleTypeCS__Group_1_1_1__1
+            // InternalEssentialOCL.g:3846:1: ( rule__TupleTypeCS__Group_1_1_1__0__Impl rule__TupleTypeCS__Group_1_1_1__1 )
+            // InternalEssentialOCL.g:3847:2: rule__TupleTypeCS__Group_1_1_1__0__Impl rule__TupleTypeCS__Group_1_1_1__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__TupleTypeCS__Group_1_1_1__0__Impl();
@@ -13938,17 +14046,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1_1_1__0__Impl"
-    // InternalEssentialOCL.g:3827:1: rule__TupleTypeCS__Group_1_1_1__0__Impl : ( ',' ) ;
+    // InternalEssentialOCL.g:3854:1: rule__TupleTypeCS__Group_1_1_1__0__Impl : ( ',' ) ;
     public final void rule__TupleTypeCS__Group_1_1_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3831:1: ( ( ',' ) )
-            // InternalEssentialOCL.g:3832:1: ( ',' )
+            // InternalEssentialOCL.g:3858:1: ( ( ',' ) )
+            // InternalEssentialOCL.g:3859:1: ( ',' )
             {
-            // InternalEssentialOCL.g:3832:1: ( ',' )
-            // InternalEssentialOCL.g:3833:2: ','
+            // InternalEssentialOCL.g:3859:1: ( ',' )
+            // InternalEssentialOCL.g:3860:2: ','
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getCommaKeyword_1_1_1_0());
@@ -13979,14 +14087,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1_1_1__1"
-    // InternalEssentialOCL.g:3842:1: rule__TupleTypeCS__Group_1_1_1__1 : rule__TupleTypeCS__Group_1_1_1__1__Impl ;
+    // InternalEssentialOCL.g:3869:1: rule__TupleTypeCS__Group_1_1_1__1 : rule__TupleTypeCS__Group_1_1_1__1__Impl ;
     public final void rule__TupleTypeCS__Group_1_1_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3846:1: ( rule__TupleTypeCS__Group_1_1_1__1__Impl )
-            // InternalEssentialOCL.g:3847:2: rule__TupleTypeCS__Group_1_1_1__1__Impl
+            // InternalEssentialOCL.g:3873:1: ( rule__TupleTypeCS__Group_1_1_1__1__Impl )
+            // InternalEssentialOCL.g:3874:2: rule__TupleTypeCS__Group_1_1_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleTypeCS__Group_1_1_1__1__Impl();
@@ -14012,23 +14120,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__Group_1_1_1__1__Impl"
-    // InternalEssentialOCL.g:3853:1: rule__TupleTypeCS__Group_1_1_1__1__Impl : ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 ) ) ;
+    // InternalEssentialOCL.g:3880:1: rule__TupleTypeCS__Group_1_1_1__1__Impl : ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 ) ) ;
     public final void rule__TupleTypeCS__Group_1_1_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3857:1: ( ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 ) ) )
-            // InternalEssentialOCL.g:3858:1: ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 ) )
+            // InternalEssentialOCL.g:3884:1: ( ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 ) ) )
+            // InternalEssentialOCL.g:3885:1: ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 ) )
             {
-            // InternalEssentialOCL.g:3858:1: ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 ) )
-            // InternalEssentialOCL.g:3859:2: ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 )
+            // InternalEssentialOCL.g:3885:1: ( ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 ) )
+            // InternalEssentialOCL.g:3886:2: ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getOwnedPartsAssignment_1_1_1_1());
             }
-            // InternalEssentialOCL.g:3860:2: ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 )
-            // InternalEssentialOCL.g:3860:3: rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1
+            // InternalEssentialOCL.g:3887:2: ( rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 )
+            // InternalEssentialOCL.g:3887:3: rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1();
@@ -14063,14 +14171,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TuplePartCS__Group__0"
-    // InternalEssentialOCL.g:3869:1: rule__TuplePartCS__Group__0 : rule__TuplePartCS__Group__0__Impl rule__TuplePartCS__Group__1 ;
+    // InternalEssentialOCL.g:3896:1: rule__TuplePartCS__Group__0 : rule__TuplePartCS__Group__0__Impl rule__TuplePartCS__Group__1 ;
     public final void rule__TuplePartCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3873:1: ( rule__TuplePartCS__Group__0__Impl rule__TuplePartCS__Group__1 )
-            // InternalEssentialOCL.g:3874:2: rule__TuplePartCS__Group__0__Impl rule__TuplePartCS__Group__1
+            // InternalEssentialOCL.g:3900:1: ( rule__TuplePartCS__Group__0__Impl rule__TuplePartCS__Group__1 )
+            // InternalEssentialOCL.g:3901:2: rule__TuplePartCS__Group__0__Impl rule__TuplePartCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_13);
             rule__TuplePartCS__Group__0__Impl();
@@ -14101,23 +14209,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TuplePartCS__Group__0__Impl"
-    // InternalEssentialOCL.g:3881:1: rule__TuplePartCS__Group__0__Impl : ( ( rule__TuplePartCS__NameAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:3908:1: rule__TuplePartCS__Group__0__Impl : ( ( rule__TuplePartCS__NameAssignment_0 ) ) ;
     public final void rule__TuplePartCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3885:1: ( ( ( rule__TuplePartCS__NameAssignment_0 ) ) )
-            // InternalEssentialOCL.g:3886:1: ( ( rule__TuplePartCS__NameAssignment_0 ) )
+            // InternalEssentialOCL.g:3912:1: ( ( ( rule__TuplePartCS__NameAssignment_0 ) ) )
+            // InternalEssentialOCL.g:3913:1: ( ( rule__TuplePartCS__NameAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:3886:1: ( ( rule__TuplePartCS__NameAssignment_0 ) )
-            // InternalEssentialOCL.g:3887:2: ( rule__TuplePartCS__NameAssignment_0 )
+            // InternalEssentialOCL.g:3913:1: ( ( rule__TuplePartCS__NameAssignment_0 ) )
+            // InternalEssentialOCL.g:3914:2: ( rule__TuplePartCS__NameAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTuplePartCSAccess().getNameAssignment_0());
             }
-            // InternalEssentialOCL.g:3888:2: ( rule__TuplePartCS__NameAssignment_0 )
-            // InternalEssentialOCL.g:3888:3: rule__TuplePartCS__NameAssignment_0
+            // InternalEssentialOCL.g:3915:2: ( rule__TuplePartCS__NameAssignment_0 )
+            // InternalEssentialOCL.g:3915:3: rule__TuplePartCS__NameAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TuplePartCS__NameAssignment_0();
@@ -14152,14 +14260,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TuplePartCS__Group__1"
-    // InternalEssentialOCL.g:3896:1: rule__TuplePartCS__Group__1 : rule__TuplePartCS__Group__1__Impl rule__TuplePartCS__Group__2 ;
+    // InternalEssentialOCL.g:3923:1: rule__TuplePartCS__Group__1 : rule__TuplePartCS__Group__1__Impl rule__TuplePartCS__Group__2 ;
     public final void rule__TuplePartCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3900:1: ( rule__TuplePartCS__Group__1__Impl rule__TuplePartCS__Group__2 )
-            // InternalEssentialOCL.g:3901:2: rule__TuplePartCS__Group__1__Impl rule__TuplePartCS__Group__2
+            // InternalEssentialOCL.g:3927:1: ( rule__TuplePartCS__Group__1__Impl rule__TuplePartCS__Group__2 )
+            // InternalEssentialOCL.g:3928:2: rule__TuplePartCS__Group__1__Impl rule__TuplePartCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__TuplePartCS__Group__1__Impl();
@@ -14190,17 +14298,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TuplePartCS__Group__1__Impl"
-    // InternalEssentialOCL.g:3908:1: rule__TuplePartCS__Group__1__Impl : ( ':' ) ;
+    // InternalEssentialOCL.g:3935:1: rule__TuplePartCS__Group__1__Impl : ( ':' ) ;
     public final void rule__TuplePartCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3912:1: ( ( ':' ) )
-            // InternalEssentialOCL.g:3913:1: ( ':' )
+            // InternalEssentialOCL.g:3939:1: ( ( ':' ) )
+            // InternalEssentialOCL.g:3940:1: ( ':' )
             {
-            // InternalEssentialOCL.g:3913:1: ( ':' )
-            // InternalEssentialOCL.g:3914:2: ':'
+            // InternalEssentialOCL.g:3940:1: ( ':' )
+            // InternalEssentialOCL.g:3941:2: ':'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTuplePartCSAccess().getColonKeyword_1());
@@ -14231,14 +14339,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TuplePartCS__Group__2"
-    // InternalEssentialOCL.g:3923:1: rule__TuplePartCS__Group__2 : rule__TuplePartCS__Group__2__Impl ;
+    // InternalEssentialOCL.g:3950:1: rule__TuplePartCS__Group__2 : rule__TuplePartCS__Group__2__Impl ;
     public final void rule__TuplePartCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3927:1: ( rule__TuplePartCS__Group__2__Impl )
-            // InternalEssentialOCL.g:3928:2: rule__TuplePartCS__Group__2__Impl
+            // InternalEssentialOCL.g:3954:1: ( rule__TuplePartCS__Group__2__Impl )
+            // InternalEssentialOCL.g:3955:2: rule__TuplePartCS__Group__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TuplePartCS__Group__2__Impl();
@@ -14264,23 +14372,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TuplePartCS__Group__2__Impl"
-    // InternalEssentialOCL.g:3934:1: rule__TuplePartCS__Group__2__Impl : ( ( rule__TuplePartCS__OwnedTypeAssignment_2 ) ) ;
+    // InternalEssentialOCL.g:3961:1: rule__TuplePartCS__Group__2__Impl : ( ( rule__TuplePartCS__OwnedTypeAssignment_2 ) ) ;
     public final void rule__TuplePartCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3938:1: ( ( ( rule__TuplePartCS__OwnedTypeAssignment_2 ) ) )
-            // InternalEssentialOCL.g:3939:1: ( ( rule__TuplePartCS__OwnedTypeAssignment_2 ) )
+            // InternalEssentialOCL.g:3965:1: ( ( ( rule__TuplePartCS__OwnedTypeAssignment_2 ) ) )
+            // InternalEssentialOCL.g:3966:1: ( ( rule__TuplePartCS__OwnedTypeAssignment_2 ) )
             {
-            // InternalEssentialOCL.g:3939:1: ( ( rule__TuplePartCS__OwnedTypeAssignment_2 ) )
-            // InternalEssentialOCL.g:3940:2: ( rule__TuplePartCS__OwnedTypeAssignment_2 )
+            // InternalEssentialOCL.g:3966:1: ( ( rule__TuplePartCS__OwnedTypeAssignment_2 ) )
+            // InternalEssentialOCL.g:3967:2: ( rule__TuplePartCS__OwnedTypeAssignment_2 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTuplePartCSAccess().getOwnedTypeAssignment_2());
             }
-            // InternalEssentialOCL.g:3941:2: ( rule__TuplePartCS__OwnedTypeAssignment_2 )
-            // InternalEssentialOCL.g:3941:3: rule__TuplePartCS__OwnedTypeAssignment_2
+            // InternalEssentialOCL.g:3968:2: ( rule__TuplePartCS__OwnedTypeAssignment_2 )
+            // InternalEssentialOCL.g:3968:3: rule__TuplePartCS__OwnedTypeAssignment_2
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TuplePartCS__OwnedTypeAssignment_2();
@@ -14315,14 +14423,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group__0"
-    // InternalEssentialOCL.g:3950:1: rule__CollectionLiteralExpCS__Group__0 : rule__CollectionLiteralExpCS__Group__0__Impl rule__CollectionLiteralExpCS__Group__1 ;
+    // InternalEssentialOCL.g:3977:1: rule__CollectionLiteralExpCS__Group__0 : rule__CollectionLiteralExpCS__Group__0__Impl rule__CollectionLiteralExpCS__Group__1 ;
     public final void rule__CollectionLiteralExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3954:1: ( rule__CollectionLiteralExpCS__Group__0__Impl rule__CollectionLiteralExpCS__Group__1 )
-            // InternalEssentialOCL.g:3955:2: rule__CollectionLiteralExpCS__Group__0__Impl rule__CollectionLiteralExpCS__Group__1
+            // InternalEssentialOCL.g:3981:1: ( rule__CollectionLiteralExpCS__Group__0__Impl rule__CollectionLiteralExpCS__Group__1 )
+            // InternalEssentialOCL.g:3982:2: rule__CollectionLiteralExpCS__Group__0__Impl rule__CollectionLiteralExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_14);
             rule__CollectionLiteralExpCS__Group__0__Impl();
@@ -14353,23 +14461,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:3962:1: rule__CollectionLiteralExpCS__Group__0__Impl : ( ( rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:3989:1: rule__CollectionLiteralExpCS__Group__0__Impl : ( ( rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 ) ) ;
     public final void rule__CollectionLiteralExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3966:1: ( ( ( rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 ) ) )
-            // InternalEssentialOCL.g:3967:1: ( ( rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 ) )
+            // InternalEssentialOCL.g:3993:1: ( ( ( rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 ) ) )
+            // InternalEssentialOCL.g:3994:1: ( ( rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:3967:1: ( ( rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 ) )
-            // InternalEssentialOCL.g:3968:2: ( rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 )
+            // InternalEssentialOCL.g:3994:1: ( ( rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 ) )
+            // InternalEssentialOCL.g:3995:2: ( rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralExpCSAccess().getOwnedTypeAssignment_0());
             }
-            // InternalEssentialOCL.g:3969:2: ( rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 )
-            // InternalEssentialOCL.g:3969:3: rule__CollectionLiteralExpCS__OwnedTypeAssignment_0
+            // InternalEssentialOCL.g:3996:2: ( rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 )
+            // InternalEssentialOCL.g:3996:3: rule__CollectionLiteralExpCS__OwnedTypeAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionLiteralExpCS__OwnedTypeAssignment_0();
@@ -14404,14 +14512,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group__1"
-    // InternalEssentialOCL.g:3977:1: rule__CollectionLiteralExpCS__Group__1 : rule__CollectionLiteralExpCS__Group__1__Impl rule__CollectionLiteralExpCS__Group__2 ;
+    // InternalEssentialOCL.g:4004:1: rule__CollectionLiteralExpCS__Group__1 : rule__CollectionLiteralExpCS__Group__1__Impl rule__CollectionLiteralExpCS__Group__2 ;
     public final void rule__CollectionLiteralExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3981:1: ( rule__CollectionLiteralExpCS__Group__1__Impl rule__CollectionLiteralExpCS__Group__2 )
-            // InternalEssentialOCL.g:3982:2: rule__CollectionLiteralExpCS__Group__1__Impl rule__CollectionLiteralExpCS__Group__2
+            // InternalEssentialOCL.g:4008:1: ( rule__CollectionLiteralExpCS__Group__1__Impl rule__CollectionLiteralExpCS__Group__2 )
+            // InternalEssentialOCL.g:4009:2: rule__CollectionLiteralExpCS__Group__1__Impl rule__CollectionLiteralExpCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_15);
             rule__CollectionLiteralExpCS__Group__1__Impl();
@@ -14442,17 +14550,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:3989:1: rule__CollectionLiteralExpCS__Group__1__Impl : ( '{' ) ;
+    // InternalEssentialOCL.g:4016:1: rule__CollectionLiteralExpCS__Group__1__Impl : ( '{' ) ;
     public final void rule__CollectionLiteralExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:3993:1: ( ( '{' ) )
-            // InternalEssentialOCL.g:3994:1: ( '{' )
+            // InternalEssentialOCL.g:4020:1: ( ( '{' ) )
+            // InternalEssentialOCL.g:4021:1: ( '{' )
             {
-            // InternalEssentialOCL.g:3994:1: ( '{' )
-            // InternalEssentialOCL.g:3995:2: '{'
+            // InternalEssentialOCL.g:4021:1: ( '{' )
+            // InternalEssentialOCL.g:4022:2: '{'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralExpCSAccess().getLeftCurlyBracketKeyword_1());
@@ -14483,14 +14591,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group__2"
-    // InternalEssentialOCL.g:4004:1: rule__CollectionLiteralExpCS__Group__2 : rule__CollectionLiteralExpCS__Group__2__Impl rule__CollectionLiteralExpCS__Group__3 ;
+    // InternalEssentialOCL.g:4031:1: rule__CollectionLiteralExpCS__Group__2 : rule__CollectionLiteralExpCS__Group__2__Impl rule__CollectionLiteralExpCS__Group__3 ;
     public final void rule__CollectionLiteralExpCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4008:1: ( rule__CollectionLiteralExpCS__Group__2__Impl rule__CollectionLiteralExpCS__Group__3 )
-            // InternalEssentialOCL.g:4009:2: rule__CollectionLiteralExpCS__Group__2__Impl rule__CollectionLiteralExpCS__Group__3
+            // InternalEssentialOCL.g:4035:1: ( rule__CollectionLiteralExpCS__Group__2__Impl rule__CollectionLiteralExpCS__Group__3 )
+            // InternalEssentialOCL.g:4036:2: rule__CollectionLiteralExpCS__Group__2__Impl rule__CollectionLiteralExpCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_15);
             rule__CollectionLiteralExpCS__Group__2__Impl();
@@ -14521,31 +14629,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group__2__Impl"
-    // InternalEssentialOCL.g:4016:1: rule__CollectionLiteralExpCS__Group__2__Impl : ( ( rule__CollectionLiteralExpCS__Group_2__0 )? ) ;
+    // InternalEssentialOCL.g:4043:1: rule__CollectionLiteralExpCS__Group__2__Impl : ( ( rule__CollectionLiteralExpCS__Group_2__0 )? ) ;
     public final void rule__CollectionLiteralExpCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4020:1: ( ( ( rule__CollectionLiteralExpCS__Group_2__0 )? ) )
-            // InternalEssentialOCL.g:4021:1: ( ( rule__CollectionLiteralExpCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:4047:1: ( ( ( rule__CollectionLiteralExpCS__Group_2__0 )? ) )
+            // InternalEssentialOCL.g:4048:1: ( ( rule__CollectionLiteralExpCS__Group_2__0 )? )
             {
-            // InternalEssentialOCL.g:4021:1: ( ( rule__CollectionLiteralExpCS__Group_2__0 )? )
-            // InternalEssentialOCL.g:4022:2: ( rule__CollectionLiteralExpCS__Group_2__0 )?
+            // InternalEssentialOCL.g:4048:1: ( ( rule__CollectionLiteralExpCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:4049:2: ( rule__CollectionLiteralExpCS__Group_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralExpCSAccess().getGroup_2());
             }
-            // InternalEssentialOCL.g:4023:2: ( rule__CollectionLiteralExpCS__Group_2__0 )?
-            int alt45=2;
-            int LA45_0 = input.LA(1);
+            // InternalEssentialOCL.g:4050:2: ( rule__CollectionLiteralExpCS__Group_2__0 )?
+            int alt46=2;
+            int LA46_0 = input.LA(1);
 
-            if ( ((LA45_0>=RULE_INT && LA45_0<=RULE_ESCAPED_ID)||(LA45_0>=16 && LA45_0<=19)||(LA45_0>=40 && LA45_0<=54)||LA45_0==59||LA45_0==62||(LA45_0>=67 && LA45_0<=69)||LA45_0==74||(LA45_0>=79 && LA45_0<=80)||(LA45_0>=84 && LA45_0<=85)) ) {
-                alt45=1;
+            if ( ((LA46_0>=RULE_INT && LA46_0<=RULE_ESCAPED_ID)||(LA46_0>=16 && LA46_0<=19)||(LA46_0>=40 && LA46_0<=54)||LA46_0==59||LA46_0==62||(LA46_0>=67 && LA46_0<=69)||LA46_0==74||(LA46_0>=79 && LA46_0<=80)||(LA46_0>=84 && LA46_0<=85)) ) {
+                alt46=1;
             }
-            switch (alt45) {
+            switch (alt46) {
                 case 1 :
-                    // InternalEssentialOCL.g:4023:3: rule__CollectionLiteralExpCS__Group_2__0
+                    // InternalEssentialOCL.g:4050:3: rule__CollectionLiteralExpCS__Group_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__CollectionLiteralExpCS__Group_2__0();
@@ -14583,14 +14691,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group__3"
-    // InternalEssentialOCL.g:4031:1: rule__CollectionLiteralExpCS__Group__3 : rule__CollectionLiteralExpCS__Group__3__Impl ;
+    // InternalEssentialOCL.g:4058:1: rule__CollectionLiteralExpCS__Group__3 : rule__CollectionLiteralExpCS__Group__3__Impl ;
     public final void rule__CollectionLiteralExpCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4035:1: ( rule__CollectionLiteralExpCS__Group__3__Impl )
-            // InternalEssentialOCL.g:4036:2: rule__CollectionLiteralExpCS__Group__3__Impl
+            // InternalEssentialOCL.g:4062:1: ( rule__CollectionLiteralExpCS__Group__3__Impl )
+            // InternalEssentialOCL.g:4063:2: rule__CollectionLiteralExpCS__Group__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionLiteralExpCS__Group__3__Impl();
@@ -14616,17 +14724,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group__3__Impl"
-    // InternalEssentialOCL.g:4042:1: rule__CollectionLiteralExpCS__Group__3__Impl : ( '}' ) ;
+    // InternalEssentialOCL.g:4069:1: rule__CollectionLiteralExpCS__Group__3__Impl : ( '}' ) ;
     public final void rule__CollectionLiteralExpCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4046:1: ( ( '}' ) )
-            // InternalEssentialOCL.g:4047:1: ( '}' )
+            // InternalEssentialOCL.g:4073:1: ( ( '}' ) )
+            // InternalEssentialOCL.g:4074:1: ( '}' )
             {
-            // InternalEssentialOCL.g:4047:1: ( '}' )
-            // InternalEssentialOCL.g:4048:2: '}'
+            // InternalEssentialOCL.g:4074:1: ( '}' )
+            // InternalEssentialOCL.g:4075:2: '}'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralExpCSAccess().getRightCurlyBracketKeyword_3());
@@ -14657,16 +14765,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group_2__0"
-    // InternalEssentialOCL.g:4058:1: rule__CollectionLiteralExpCS__Group_2__0 : rule__CollectionLiteralExpCS__Group_2__0__Impl rule__CollectionLiteralExpCS__Group_2__1 ;
+    // InternalEssentialOCL.g:4085:1: rule__CollectionLiteralExpCS__Group_2__0 : rule__CollectionLiteralExpCS__Group_2__0__Impl rule__CollectionLiteralExpCS__Group_2__1 ;
     public final void rule__CollectionLiteralExpCS__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4062:1: ( rule__CollectionLiteralExpCS__Group_2__0__Impl rule__CollectionLiteralExpCS__Group_2__1 )
-            // InternalEssentialOCL.g:4063:2: rule__CollectionLiteralExpCS__Group_2__0__Impl rule__CollectionLiteralExpCS__Group_2__1
+            // InternalEssentialOCL.g:4089:1: ( rule__CollectionLiteralExpCS__Group_2__0__Impl rule__CollectionLiteralExpCS__Group_2__1 )
+            // InternalEssentialOCL.g:4090:2: rule__CollectionLiteralExpCS__Group_2__0__Impl rule__CollectionLiteralExpCS__Group_2__1
             {
-            pushFollow(FollowSets000.FOLLOW_8);
+            pushFollow(FollowSets000.FOLLOW_10);
             rule__CollectionLiteralExpCS__Group_2__0__Impl();
 
             state._fsp--;
@@ -14695,23 +14803,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group_2__0__Impl"
-    // InternalEssentialOCL.g:4070:1: rule__CollectionLiteralExpCS__Group_2__0__Impl : ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 ) ) ;
+    // InternalEssentialOCL.g:4097:1: rule__CollectionLiteralExpCS__Group_2__0__Impl : ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 ) ) ;
     public final void rule__CollectionLiteralExpCS__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4074:1: ( ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 ) ) )
-            // InternalEssentialOCL.g:4075:1: ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 ) )
+            // InternalEssentialOCL.g:4101:1: ( ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 ) ) )
+            // InternalEssentialOCL.g:4102:1: ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 ) )
             {
-            // InternalEssentialOCL.g:4075:1: ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 ) )
-            // InternalEssentialOCL.g:4076:2: ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 )
+            // InternalEssentialOCL.g:4102:1: ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 ) )
+            // InternalEssentialOCL.g:4103:2: ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralExpCSAccess().getOwnedPartsAssignment_2_0());
             }
-            // InternalEssentialOCL.g:4077:2: ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 )
-            // InternalEssentialOCL.g:4077:3: rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0
+            // InternalEssentialOCL.g:4104:2: ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 )
+            // InternalEssentialOCL.g:4104:3: rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0();
@@ -14746,14 +14854,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group_2__1"
-    // InternalEssentialOCL.g:4085:1: rule__CollectionLiteralExpCS__Group_2__1 : rule__CollectionLiteralExpCS__Group_2__1__Impl ;
+    // InternalEssentialOCL.g:4112:1: rule__CollectionLiteralExpCS__Group_2__1 : rule__CollectionLiteralExpCS__Group_2__1__Impl ;
     public final void rule__CollectionLiteralExpCS__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4089:1: ( rule__CollectionLiteralExpCS__Group_2__1__Impl )
-            // InternalEssentialOCL.g:4090:2: rule__CollectionLiteralExpCS__Group_2__1__Impl
+            // InternalEssentialOCL.g:4116:1: ( rule__CollectionLiteralExpCS__Group_2__1__Impl )
+            // InternalEssentialOCL.g:4117:2: rule__CollectionLiteralExpCS__Group_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionLiteralExpCS__Group_2__1__Impl();
@@ -14779,35 +14887,35 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group_2__1__Impl"
-    // InternalEssentialOCL.g:4096:1: rule__CollectionLiteralExpCS__Group_2__1__Impl : ( ( rule__CollectionLiteralExpCS__Group_2_1__0 )* ) ;
+    // InternalEssentialOCL.g:4123:1: rule__CollectionLiteralExpCS__Group_2__1__Impl : ( ( rule__CollectionLiteralExpCS__Group_2_1__0 )* ) ;
     public final void rule__CollectionLiteralExpCS__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4100:1: ( ( ( rule__CollectionLiteralExpCS__Group_2_1__0 )* ) )
-            // InternalEssentialOCL.g:4101:1: ( ( rule__CollectionLiteralExpCS__Group_2_1__0 )* )
+            // InternalEssentialOCL.g:4127:1: ( ( ( rule__CollectionLiteralExpCS__Group_2_1__0 )* ) )
+            // InternalEssentialOCL.g:4128:1: ( ( rule__CollectionLiteralExpCS__Group_2_1__0 )* )
             {
-            // InternalEssentialOCL.g:4101:1: ( ( rule__CollectionLiteralExpCS__Group_2_1__0 )* )
-            // InternalEssentialOCL.g:4102:2: ( rule__CollectionLiteralExpCS__Group_2_1__0 )*
+            // InternalEssentialOCL.g:4128:1: ( ( rule__CollectionLiteralExpCS__Group_2_1__0 )* )
+            // InternalEssentialOCL.g:4129:2: ( rule__CollectionLiteralExpCS__Group_2_1__0 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralExpCSAccess().getGroup_2_1());
             }
-            // InternalEssentialOCL.g:4103:2: ( rule__CollectionLiteralExpCS__Group_2_1__0 )*
-            loop46:
+            // InternalEssentialOCL.g:4130:2: ( rule__CollectionLiteralExpCS__Group_2_1__0 )*
+            loop47:
             do {
-                int alt46=2;
-                int LA46_0 = input.LA(1);
+                int alt47=2;
+                int LA47_0 = input.LA(1);
 
-                if ( (LA46_0==61) ) {
-                    alt46=1;
+                if ( (LA47_0==61) ) {
+                    alt47=1;
                 }
 
 
-                switch (alt46) {
+                switch (alt47) {
             	case 1 :
-            	    // InternalEssentialOCL.g:4103:3: rule__CollectionLiteralExpCS__Group_2_1__0
+            	    // InternalEssentialOCL.g:4130:3: rule__CollectionLiteralExpCS__Group_2_1__0
             	    {
             	    pushFollow(FollowSets000.FOLLOW_11);
             	    rule__CollectionLiteralExpCS__Group_2_1__0();
@@ -14819,7 +14927,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop46;
+            	    break loop47;
                 }
             } while (true);
 
@@ -14848,14 +14956,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group_2_1__0"
-    // InternalEssentialOCL.g:4112:1: rule__CollectionLiteralExpCS__Group_2_1__0 : rule__CollectionLiteralExpCS__Group_2_1__0__Impl rule__CollectionLiteralExpCS__Group_2_1__1 ;
+    // InternalEssentialOCL.g:4139:1: rule__CollectionLiteralExpCS__Group_2_1__0 : rule__CollectionLiteralExpCS__Group_2_1__0__Impl rule__CollectionLiteralExpCS__Group_2_1__1 ;
     public final void rule__CollectionLiteralExpCS__Group_2_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4116:1: ( rule__CollectionLiteralExpCS__Group_2_1__0__Impl rule__CollectionLiteralExpCS__Group_2_1__1 )
-            // InternalEssentialOCL.g:4117:2: rule__CollectionLiteralExpCS__Group_2_1__0__Impl rule__CollectionLiteralExpCS__Group_2_1__1
+            // InternalEssentialOCL.g:4143:1: ( rule__CollectionLiteralExpCS__Group_2_1__0__Impl rule__CollectionLiteralExpCS__Group_2_1__1 )
+            // InternalEssentialOCL.g:4144:2: rule__CollectionLiteralExpCS__Group_2_1__0__Impl rule__CollectionLiteralExpCS__Group_2_1__1
             {
             pushFollow(FollowSets000.FOLLOW_16);
             rule__CollectionLiteralExpCS__Group_2_1__0__Impl();
@@ -14886,17 +14994,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group_2_1__0__Impl"
-    // InternalEssentialOCL.g:4124:1: rule__CollectionLiteralExpCS__Group_2_1__0__Impl : ( ',' ) ;
+    // InternalEssentialOCL.g:4151:1: rule__CollectionLiteralExpCS__Group_2_1__0__Impl : ( ',' ) ;
     public final void rule__CollectionLiteralExpCS__Group_2_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4128:1: ( ( ',' ) )
-            // InternalEssentialOCL.g:4129:1: ( ',' )
+            // InternalEssentialOCL.g:4155:1: ( ( ',' ) )
+            // InternalEssentialOCL.g:4156:1: ( ',' )
             {
-            // InternalEssentialOCL.g:4129:1: ( ',' )
-            // InternalEssentialOCL.g:4130:2: ','
+            // InternalEssentialOCL.g:4156:1: ( ',' )
+            // InternalEssentialOCL.g:4157:2: ','
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralExpCSAccess().getCommaKeyword_2_1_0());
@@ -14927,14 +15035,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group_2_1__1"
-    // InternalEssentialOCL.g:4139:1: rule__CollectionLiteralExpCS__Group_2_1__1 : rule__CollectionLiteralExpCS__Group_2_1__1__Impl ;
+    // InternalEssentialOCL.g:4166:1: rule__CollectionLiteralExpCS__Group_2_1__1 : rule__CollectionLiteralExpCS__Group_2_1__1__Impl ;
     public final void rule__CollectionLiteralExpCS__Group_2_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4143:1: ( rule__CollectionLiteralExpCS__Group_2_1__1__Impl )
-            // InternalEssentialOCL.g:4144:2: rule__CollectionLiteralExpCS__Group_2_1__1__Impl
+            // InternalEssentialOCL.g:4170:1: ( rule__CollectionLiteralExpCS__Group_2_1__1__Impl )
+            // InternalEssentialOCL.g:4171:2: rule__CollectionLiteralExpCS__Group_2_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionLiteralExpCS__Group_2_1__1__Impl();
@@ -14960,23 +15068,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__Group_2_1__1__Impl"
-    // InternalEssentialOCL.g:4150:1: rule__CollectionLiteralExpCS__Group_2_1__1__Impl : ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 ) ) ;
+    // InternalEssentialOCL.g:4177:1: rule__CollectionLiteralExpCS__Group_2_1__1__Impl : ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 ) ) ;
     public final void rule__CollectionLiteralExpCS__Group_2_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4154:1: ( ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 ) ) )
-            // InternalEssentialOCL.g:4155:1: ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 ) )
+            // InternalEssentialOCL.g:4181:1: ( ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 ) ) )
+            // InternalEssentialOCL.g:4182:1: ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 ) )
             {
-            // InternalEssentialOCL.g:4155:1: ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 ) )
-            // InternalEssentialOCL.g:4156:2: ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 )
+            // InternalEssentialOCL.g:4182:1: ( ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 ) )
+            // InternalEssentialOCL.g:4183:2: ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralExpCSAccess().getOwnedPartsAssignment_2_1_1());
             }
-            // InternalEssentialOCL.g:4157:2: ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 )
-            // InternalEssentialOCL.g:4157:3: rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1
+            // InternalEssentialOCL.g:4184:2: ( rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 )
+            // InternalEssentialOCL.g:4184:3: rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1();
@@ -15011,14 +15119,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralPartCS__Group_0__0"
-    // InternalEssentialOCL.g:4166:1: rule__CollectionLiteralPartCS__Group_0__0 : rule__CollectionLiteralPartCS__Group_0__0__Impl rule__CollectionLiteralPartCS__Group_0__1 ;
+    // InternalEssentialOCL.g:4193:1: rule__CollectionLiteralPartCS__Group_0__0 : rule__CollectionLiteralPartCS__Group_0__0__Impl rule__CollectionLiteralPartCS__Group_0__1 ;
     public final void rule__CollectionLiteralPartCS__Group_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4170:1: ( rule__CollectionLiteralPartCS__Group_0__0__Impl rule__CollectionLiteralPartCS__Group_0__1 )
-            // InternalEssentialOCL.g:4171:2: rule__CollectionLiteralPartCS__Group_0__0__Impl rule__CollectionLiteralPartCS__Group_0__1
+            // InternalEssentialOCL.g:4197:1: ( rule__CollectionLiteralPartCS__Group_0__0__Impl rule__CollectionLiteralPartCS__Group_0__1 )
+            // InternalEssentialOCL.g:4198:2: rule__CollectionLiteralPartCS__Group_0__0__Impl rule__CollectionLiteralPartCS__Group_0__1
             {
             pushFollow(FollowSets000.FOLLOW_17);
             rule__CollectionLiteralPartCS__Group_0__0__Impl();
@@ -15049,23 +15157,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralPartCS__Group_0__0__Impl"
-    // InternalEssentialOCL.g:4178:1: rule__CollectionLiteralPartCS__Group_0__0__Impl : ( ( rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 ) ) ;
+    // InternalEssentialOCL.g:4205:1: rule__CollectionLiteralPartCS__Group_0__0__Impl : ( ( rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 ) ) ;
     public final void rule__CollectionLiteralPartCS__Group_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4182:1: ( ( ( rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 ) ) )
-            // InternalEssentialOCL.g:4183:1: ( ( rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 ) )
+            // InternalEssentialOCL.g:4209:1: ( ( ( rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 ) ) )
+            // InternalEssentialOCL.g:4210:1: ( ( rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 ) )
             {
-            // InternalEssentialOCL.g:4183:1: ( ( rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 ) )
-            // InternalEssentialOCL.g:4184:2: ( rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 )
+            // InternalEssentialOCL.g:4210:1: ( ( rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 ) )
+            // InternalEssentialOCL.g:4211:2: ( rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralPartCSAccess().getOwnedExpressionAssignment_0_0());
             }
-            // InternalEssentialOCL.g:4185:2: ( rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 )
-            // InternalEssentialOCL.g:4185:3: rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0
+            // InternalEssentialOCL.g:4212:2: ( rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 )
+            // InternalEssentialOCL.g:4212:3: rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0();
@@ -15100,14 +15208,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralPartCS__Group_0__1"
-    // InternalEssentialOCL.g:4193:1: rule__CollectionLiteralPartCS__Group_0__1 : rule__CollectionLiteralPartCS__Group_0__1__Impl ;
+    // InternalEssentialOCL.g:4220:1: rule__CollectionLiteralPartCS__Group_0__1 : rule__CollectionLiteralPartCS__Group_0__1__Impl ;
     public final void rule__CollectionLiteralPartCS__Group_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4197:1: ( rule__CollectionLiteralPartCS__Group_0__1__Impl )
-            // InternalEssentialOCL.g:4198:2: rule__CollectionLiteralPartCS__Group_0__1__Impl
+            // InternalEssentialOCL.g:4224:1: ( rule__CollectionLiteralPartCS__Group_0__1__Impl )
+            // InternalEssentialOCL.g:4225:2: rule__CollectionLiteralPartCS__Group_0__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionLiteralPartCS__Group_0__1__Impl();
@@ -15133,31 +15241,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralPartCS__Group_0__1__Impl"
-    // InternalEssentialOCL.g:4204:1: rule__CollectionLiteralPartCS__Group_0__1__Impl : ( ( rule__CollectionLiteralPartCS__Group_0_1__0 )? ) ;
+    // InternalEssentialOCL.g:4231:1: rule__CollectionLiteralPartCS__Group_0__1__Impl : ( ( rule__CollectionLiteralPartCS__Group_0_1__0 )? ) ;
     public final void rule__CollectionLiteralPartCS__Group_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4208:1: ( ( ( rule__CollectionLiteralPartCS__Group_0_1__0 )? ) )
-            // InternalEssentialOCL.g:4209:1: ( ( rule__CollectionLiteralPartCS__Group_0_1__0 )? )
+            // InternalEssentialOCL.g:4235:1: ( ( ( rule__CollectionLiteralPartCS__Group_0_1__0 )? ) )
+            // InternalEssentialOCL.g:4236:1: ( ( rule__CollectionLiteralPartCS__Group_0_1__0 )? )
             {
-            // InternalEssentialOCL.g:4209:1: ( ( rule__CollectionLiteralPartCS__Group_0_1__0 )? )
-            // InternalEssentialOCL.g:4210:2: ( rule__CollectionLiteralPartCS__Group_0_1__0 )?
+            // InternalEssentialOCL.g:4236:1: ( ( rule__CollectionLiteralPartCS__Group_0_1__0 )? )
+            // InternalEssentialOCL.g:4237:2: ( rule__CollectionLiteralPartCS__Group_0_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralPartCSAccess().getGroup_0_1());
             }
-            // InternalEssentialOCL.g:4211:2: ( rule__CollectionLiteralPartCS__Group_0_1__0 )?
-            int alt47=2;
-            int LA47_0 = input.LA(1);
+            // InternalEssentialOCL.g:4238:2: ( rule__CollectionLiteralPartCS__Group_0_1__0 )?
+            int alt48=2;
+            int LA48_0 = input.LA(1);
 
-            if ( (LA47_0==65) ) {
-                alt47=1;
+            if ( (LA48_0==65) ) {
+                alt48=1;
             }
-            switch (alt47) {
+            switch (alt48) {
                 case 1 :
-                    // InternalEssentialOCL.g:4211:3: rule__CollectionLiteralPartCS__Group_0_1__0
+                    // InternalEssentialOCL.g:4238:3: rule__CollectionLiteralPartCS__Group_0_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__CollectionLiteralPartCS__Group_0_1__0();
@@ -15195,14 +15303,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralPartCS__Group_0_1__0"
-    // InternalEssentialOCL.g:4220:1: rule__CollectionLiteralPartCS__Group_0_1__0 : rule__CollectionLiteralPartCS__Group_0_1__0__Impl rule__CollectionLiteralPartCS__Group_0_1__1 ;
+    // InternalEssentialOCL.g:4247:1: rule__CollectionLiteralPartCS__Group_0_1__0 : rule__CollectionLiteralPartCS__Group_0_1__0__Impl rule__CollectionLiteralPartCS__Group_0_1__1 ;
     public final void rule__CollectionLiteralPartCS__Group_0_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4224:1: ( rule__CollectionLiteralPartCS__Group_0_1__0__Impl rule__CollectionLiteralPartCS__Group_0_1__1 )
-            // InternalEssentialOCL.g:4225:2: rule__CollectionLiteralPartCS__Group_0_1__0__Impl rule__CollectionLiteralPartCS__Group_0_1__1
+            // InternalEssentialOCL.g:4251:1: ( rule__CollectionLiteralPartCS__Group_0_1__0__Impl rule__CollectionLiteralPartCS__Group_0_1__1 )
+            // InternalEssentialOCL.g:4252:2: rule__CollectionLiteralPartCS__Group_0_1__0__Impl rule__CollectionLiteralPartCS__Group_0_1__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__CollectionLiteralPartCS__Group_0_1__0__Impl();
@@ -15233,17 +15341,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralPartCS__Group_0_1__0__Impl"
-    // InternalEssentialOCL.g:4232:1: rule__CollectionLiteralPartCS__Group_0_1__0__Impl : ( '..' ) ;
+    // InternalEssentialOCL.g:4259:1: rule__CollectionLiteralPartCS__Group_0_1__0__Impl : ( '..' ) ;
     public final void rule__CollectionLiteralPartCS__Group_0_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4236:1: ( ( '..' ) )
-            // InternalEssentialOCL.g:4237:1: ( '..' )
+            // InternalEssentialOCL.g:4263:1: ( ( '..' ) )
+            // InternalEssentialOCL.g:4264:1: ( '..' )
             {
-            // InternalEssentialOCL.g:4237:1: ( '..' )
-            // InternalEssentialOCL.g:4238:2: '..'
+            // InternalEssentialOCL.g:4264:1: ( '..' )
+            // InternalEssentialOCL.g:4265:2: '..'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralPartCSAccess().getFullStopFullStopKeyword_0_1_0());
@@ -15274,14 +15382,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralPartCS__Group_0_1__1"
-    // InternalEssentialOCL.g:4247:1: rule__CollectionLiteralPartCS__Group_0_1__1 : rule__CollectionLiteralPartCS__Group_0_1__1__Impl ;
+    // InternalEssentialOCL.g:4274:1: rule__CollectionLiteralPartCS__Group_0_1__1 : rule__CollectionLiteralPartCS__Group_0_1__1__Impl ;
     public final void rule__CollectionLiteralPartCS__Group_0_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4251:1: ( rule__CollectionLiteralPartCS__Group_0_1__1__Impl )
-            // InternalEssentialOCL.g:4252:2: rule__CollectionLiteralPartCS__Group_0_1__1__Impl
+            // InternalEssentialOCL.g:4278:1: ( rule__CollectionLiteralPartCS__Group_0_1__1__Impl )
+            // InternalEssentialOCL.g:4279:2: rule__CollectionLiteralPartCS__Group_0_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionLiteralPartCS__Group_0_1__1__Impl();
@@ -15307,23 +15415,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralPartCS__Group_0_1__1__Impl"
-    // InternalEssentialOCL.g:4258:1: rule__CollectionLiteralPartCS__Group_0_1__1__Impl : ( ( rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 ) ) ;
+    // InternalEssentialOCL.g:4285:1: rule__CollectionLiteralPartCS__Group_0_1__1__Impl : ( ( rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 ) ) ;
     public final void rule__CollectionLiteralPartCS__Group_0_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4262:1: ( ( ( rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 ) ) )
-            // InternalEssentialOCL.g:4263:1: ( ( rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 ) )
+            // InternalEssentialOCL.g:4289:1: ( ( ( rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 ) ) )
+            // InternalEssentialOCL.g:4290:1: ( ( rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 ) )
             {
-            // InternalEssentialOCL.g:4263:1: ( ( rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 ) )
-            // InternalEssentialOCL.g:4264:2: ( rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 )
+            // InternalEssentialOCL.g:4290:1: ( ( rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 ) )
+            // InternalEssentialOCL.g:4291:2: ( rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralPartCSAccess().getOwnedLastExpressionAssignment_0_1_1());
             }
-            // InternalEssentialOCL.g:4265:2: ( rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 )
-            // InternalEssentialOCL.g:4265:3: rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1
+            // InternalEssentialOCL.g:4292:2: ( rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 )
+            // InternalEssentialOCL.g:4292:3: rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1();
@@ -15358,14 +15466,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group__0"
-    // InternalEssentialOCL.g:4274:1: rule__CollectionPatternCS__Group__0 : rule__CollectionPatternCS__Group__0__Impl rule__CollectionPatternCS__Group__1 ;
+    // InternalEssentialOCL.g:4301:1: rule__CollectionPatternCS__Group__0 : rule__CollectionPatternCS__Group__0__Impl rule__CollectionPatternCS__Group__1 ;
     public final void rule__CollectionPatternCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4278:1: ( rule__CollectionPatternCS__Group__0__Impl rule__CollectionPatternCS__Group__1 )
-            // InternalEssentialOCL.g:4279:2: rule__CollectionPatternCS__Group__0__Impl rule__CollectionPatternCS__Group__1
+            // InternalEssentialOCL.g:4305:1: ( rule__CollectionPatternCS__Group__0__Impl rule__CollectionPatternCS__Group__1 )
+            // InternalEssentialOCL.g:4306:2: rule__CollectionPatternCS__Group__0__Impl rule__CollectionPatternCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_14);
             rule__CollectionPatternCS__Group__0__Impl();
@@ -15396,23 +15504,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group__0__Impl"
-    // InternalEssentialOCL.g:4286:1: rule__CollectionPatternCS__Group__0__Impl : ( ( rule__CollectionPatternCS__OwnedTypeAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:4313:1: rule__CollectionPatternCS__Group__0__Impl : ( ( rule__CollectionPatternCS__OwnedTypeAssignment_0 ) ) ;
     public final void rule__CollectionPatternCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4290:1: ( ( ( rule__CollectionPatternCS__OwnedTypeAssignment_0 ) ) )
-            // InternalEssentialOCL.g:4291:1: ( ( rule__CollectionPatternCS__OwnedTypeAssignment_0 ) )
+            // InternalEssentialOCL.g:4317:1: ( ( ( rule__CollectionPatternCS__OwnedTypeAssignment_0 ) ) )
+            // InternalEssentialOCL.g:4318:1: ( ( rule__CollectionPatternCS__OwnedTypeAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:4291:1: ( ( rule__CollectionPatternCS__OwnedTypeAssignment_0 ) )
-            // InternalEssentialOCL.g:4292:2: ( rule__CollectionPatternCS__OwnedTypeAssignment_0 )
+            // InternalEssentialOCL.g:4318:1: ( ( rule__CollectionPatternCS__OwnedTypeAssignment_0 ) )
+            // InternalEssentialOCL.g:4319:2: ( rule__CollectionPatternCS__OwnedTypeAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getOwnedTypeAssignment_0());
             }
-            // InternalEssentialOCL.g:4293:2: ( rule__CollectionPatternCS__OwnedTypeAssignment_0 )
-            // InternalEssentialOCL.g:4293:3: rule__CollectionPatternCS__OwnedTypeAssignment_0
+            // InternalEssentialOCL.g:4320:2: ( rule__CollectionPatternCS__OwnedTypeAssignment_0 )
+            // InternalEssentialOCL.g:4320:3: rule__CollectionPatternCS__OwnedTypeAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionPatternCS__OwnedTypeAssignment_0();
@@ -15447,14 +15555,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group__1"
-    // InternalEssentialOCL.g:4301:1: rule__CollectionPatternCS__Group__1 : rule__CollectionPatternCS__Group__1__Impl rule__CollectionPatternCS__Group__2 ;
+    // InternalEssentialOCL.g:4328:1: rule__CollectionPatternCS__Group__1 : rule__CollectionPatternCS__Group__1__Impl rule__CollectionPatternCS__Group__2 ;
     public final void rule__CollectionPatternCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4305:1: ( rule__CollectionPatternCS__Group__1__Impl rule__CollectionPatternCS__Group__2 )
-            // InternalEssentialOCL.g:4306:2: rule__CollectionPatternCS__Group__1__Impl rule__CollectionPatternCS__Group__2
+            // InternalEssentialOCL.g:4332:1: ( rule__CollectionPatternCS__Group__1__Impl rule__CollectionPatternCS__Group__2 )
+            // InternalEssentialOCL.g:4333:2: rule__CollectionPatternCS__Group__1__Impl rule__CollectionPatternCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_15);
             rule__CollectionPatternCS__Group__1__Impl();
@@ -15485,17 +15593,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group__1__Impl"
-    // InternalEssentialOCL.g:4313:1: rule__CollectionPatternCS__Group__1__Impl : ( '{' ) ;
+    // InternalEssentialOCL.g:4340:1: rule__CollectionPatternCS__Group__1__Impl : ( '{' ) ;
     public final void rule__CollectionPatternCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4317:1: ( ( '{' ) )
-            // InternalEssentialOCL.g:4318:1: ( '{' )
+            // InternalEssentialOCL.g:4344:1: ( ( '{' ) )
+            // InternalEssentialOCL.g:4345:1: ( '{' )
             {
-            // InternalEssentialOCL.g:4318:1: ( '{' )
-            // InternalEssentialOCL.g:4319:2: '{'
+            // InternalEssentialOCL.g:4345:1: ( '{' )
+            // InternalEssentialOCL.g:4346:2: '{'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getLeftCurlyBracketKeyword_1());
@@ -15526,14 +15634,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group__2"
-    // InternalEssentialOCL.g:4328:1: rule__CollectionPatternCS__Group__2 : rule__CollectionPatternCS__Group__2__Impl rule__CollectionPatternCS__Group__3 ;
+    // InternalEssentialOCL.g:4355:1: rule__CollectionPatternCS__Group__2 : rule__CollectionPatternCS__Group__2__Impl rule__CollectionPatternCS__Group__3 ;
     public final void rule__CollectionPatternCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4332:1: ( rule__CollectionPatternCS__Group__2__Impl rule__CollectionPatternCS__Group__3 )
-            // InternalEssentialOCL.g:4333:2: rule__CollectionPatternCS__Group__2__Impl rule__CollectionPatternCS__Group__3
+            // InternalEssentialOCL.g:4359:1: ( rule__CollectionPatternCS__Group__2__Impl rule__CollectionPatternCS__Group__3 )
+            // InternalEssentialOCL.g:4360:2: rule__CollectionPatternCS__Group__2__Impl rule__CollectionPatternCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_15);
             rule__CollectionPatternCS__Group__2__Impl();
@@ -15564,31 +15672,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group__2__Impl"
-    // InternalEssentialOCL.g:4340:1: rule__CollectionPatternCS__Group__2__Impl : ( ( rule__CollectionPatternCS__Group_2__0 )? ) ;
+    // InternalEssentialOCL.g:4367:1: rule__CollectionPatternCS__Group__2__Impl : ( ( rule__CollectionPatternCS__Group_2__0 )? ) ;
     public final void rule__CollectionPatternCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4344:1: ( ( ( rule__CollectionPatternCS__Group_2__0 )? ) )
-            // InternalEssentialOCL.g:4345:1: ( ( rule__CollectionPatternCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:4371:1: ( ( ( rule__CollectionPatternCS__Group_2__0 )? ) )
+            // InternalEssentialOCL.g:4372:1: ( ( rule__CollectionPatternCS__Group_2__0 )? )
             {
-            // InternalEssentialOCL.g:4345:1: ( ( rule__CollectionPatternCS__Group_2__0 )? )
-            // InternalEssentialOCL.g:4346:2: ( rule__CollectionPatternCS__Group_2__0 )?
+            // InternalEssentialOCL.g:4372:1: ( ( rule__CollectionPatternCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:4373:2: ( rule__CollectionPatternCS__Group_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getGroup_2());
             }
-            // InternalEssentialOCL.g:4347:2: ( rule__CollectionPatternCS__Group_2__0 )?
-            int alt48=2;
-            int LA48_0 = input.LA(1);
+            // InternalEssentialOCL.g:4374:2: ( rule__CollectionPatternCS__Group_2__0 )?
+            int alt49=2;
+            int LA49_0 = input.LA(1);
 
-            if ( ((LA48_0>=RULE_SIMPLE_ID && LA48_0<=RULE_ESCAPED_ID)||LA48_0==62) ) {
-                alt48=1;
+            if ( ((LA49_0>=RULE_SIMPLE_ID && LA49_0<=RULE_ESCAPED_ID)||LA49_0==62) ) {
+                alt49=1;
             }
-            switch (alt48) {
+            switch (alt49) {
                 case 1 :
-                    // InternalEssentialOCL.g:4347:3: rule__CollectionPatternCS__Group_2__0
+                    // InternalEssentialOCL.g:4374:3: rule__CollectionPatternCS__Group_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__CollectionPatternCS__Group_2__0();
@@ -15626,14 +15734,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group__3"
-    // InternalEssentialOCL.g:4355:1: rule__CollectionPatternCS__Group__3 : rule__CollectionPatternCS__Group__3__Impl ;
+    // InternalEssentialOCL.g:4382:1: rule__CollectionPatternCS__Group__3 : rule__CollectionPatternCS__Group__3__Impl ;
     public final void rule__CollectionPatternCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4359:1: ( rule__CollectionPatternCS__Group__3__Impl )
-            // InternalEssentialOCL.g:4360:2: rule__CollectionPatternCS__Group__3__Impl
+            // InternalEssentialOCL.g:4386:1: ( rule__CollectionPatternCS__Group__3__Impl )
+            // InternalEssentialOCL.g:4387:2: rule__CollectionPatternCS__Group__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionPatternCS__Group__3__Impl();
@@ -15659,17 +15767,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group__3__Impl"
-    // InternalEssentialOCL.g:4366:1: rule__CollectionPatternCS__Group__3__Impl : ( '}' ) ;
+    // InternalEssentialOCL.g:4393:1: rule__CollectionPatternCS__Group__3__Impl : ( '}' ) ;
     public final void rule__CollectionPatternCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4370:1: ( ( '}' ) )
-            // InternalEssentialOCL.g:4371:1: ( '}' )
+            // InternalEssentialOCL.g:4397:1: ( ( '}' ) )
+            // InternalEssentialOCL.g:4398:1: ( '}' )
             {
-            // InternalEssentialOCL.g:4371:1: ( '}' )
-            // InternalEssentialOCL.g:4372:2: '}'
+            // InternalEssentialOCL.g:4398:1: ( '}' )
+            // InternalEssentialOCL.g:4399:2: '}'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getRightCurlyBracketKeyword_3());
@@ -15700,14 +15808,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2__0"
-    // InternalEssentialOCL.g:4382:1: rule__CollectionPatternCS__Group_2__0 : rule__CollectionPatternCS__Group_2__0__Impl rule__CollectionPatternCS__Group_2__1 ;
+    // InternalEssentialOCL.g:4409:1: rule__CollectionPatternCS__Group_2__0 : rule__CollectionPatternCS__Group_2__0__Impl rule__CollectionPatternCS__Group_2__1 ;
     public final void rule__CollectionPatternCS__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4386:1: ( rule__CollectionPatternCS__Group_2__0__Impl rule__CollectionPatternCS__Group_2__1 )
-            // InternalEssentialOCL.g:4387:2: rule__CollectionPatternCS__Group_2__0__Impl rule__CollectionPatternCS__Group_2__1
+            // InternalEssentialOCL.g:4413:1: ( rule__CollectionPatternCS__Group_2__0__Impl rule__CollectionPatternCS__Group_2__1 )
+            // InternalEssentialOCL.g:4414:2: rule__CollectionPatternCS__Group_2__0__Impl rule__CollectionPatternCS__Group_2__1
             {
             pushFollow(FollowSets000.FOLLOW_19);
             rule__CollectionPatternCS__Group_2__0__Impl();
@@ -15738,23 +15846,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2__0__Impl"
-    // InternalEssentialOCL.g:4394:1: rule__CollectionPatternCS__Group_2__0__Impl : ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_0 ) ) ;
+    // InternalEssentialOCL.g:4421:1: rule__CollectionPatternCS__Group_2__0__Impl : ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_0 ) ) ;
     public final void rule__CollectionPatternCS__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4398:1: ( ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_0 ) ) )
-            // InternalEssentialOCL.g:4399:1: ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_0 ) )
+            // InternalEssentialOCL.g:4425:1: ( ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_0 ) ) )
+            // InternalEssentialOCL.g:4426:1: ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_0 ) )
             {
-            // InternalEssentialOCL.g:4399:1: ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_0 ) )
-            // InternalEssentialOCL.g:4400:2: ( rule__CollectionPatternCS__OwnedPartsAssignment_2_0 )
+            // InternalEssentialOCL.g:4426:1: ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_0 ) )
+            // InternalEssentialOCL.g:4427:2: ( rule__CollectionPatternCS__OwnedPartsAssignment_2_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getOwnedPartsAssignment_2_0());
             }
-            // InternalEssentialOCL.g:4401:2: ( rule__CollectionPatternCS__OwnedPartsAssignment_2_0 )
-            // InternalEssentialOCL.g:4401:3: rule__CollectionPatternCS__OwnedPartsAssignment_2_0
+            // InternalEssentialOCL.g:4428:2: ( rule__CollectionPatternCS__OwnedPartsAssignment_2_0 )
+            // InternalEssentialOCL.g:4428:3: rule__CollectionPatternCS__OwnedPartsAssignment_2_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionPatternCS__OwnedPartsAssignment_2_0();
@@ -15789,14 +15897,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2__1"
-    // InternalEssentialOCL.g:4409:1: rule__CollectionPatternCS__Group_2__1 : rule__CollectionPatternCS__Group_2__1__Impl rule__CollectionPatternCS__Group_2__2 ;
+    // InternalEssentialOCL.g:4436:1: rule__CollectionPatternCS__Group_2__1 : rule__CollectionPatternCS__Group_2__1__Impl rule__CollectionPatternCS__Group_2__2 ;
     public final void rule__CollectionPatternCS__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4413:1: ( rule__CollectionPatternCS__Group_2__1__Impl rule__CollectionPatternCS__Group_2__2 )
-            // InternalEssentialOCL.g:4414:2: rule__CollectionPatternCS__Group_2__1__Impl rule__CollectionPatternCS__Group_2__2
+            // InternalEssentialOCL.g:4440:1: ( rule__CollectionPatternCS__Group_2__1__Impl rule__CollectionPatternCS__Group_2__2 )
+            // InternalEssentialOCL.g:4441:2: rule__CollectionPatternCS__Group_2__1__Impl rule__CollectionPatternCS__Group_2__2
             {
             pushFollow(FollowSets000.FOLLOW_19);
             rule__CollectionPatternCS__Group_2__1__Impl();
@@ -15827,35 +15935,35 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2__1__Impl"
-    // InternalEssentialOCL.g:4421:1: rule__CollectionPatternCS__Group_2__1__Impl : ( ( rule__CollectionPatternCS__Group_2_1__0 )* ) ;
+    // InternalEssentialOCL.g:4448:1: rule__CollectionPatternCS__Group_2__1__Impl : ( ( rule__CollectionPatternCS__Group_2_1__0 )* ) ;
     public final void rule__CollectionPatternCS__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4425:1: ( ( ( rule__CollectionPatternCS__Group_2_1__0 )* ) )
-            // InternalEssentialOCL.g:4426:1: ( ( rule__CollectionPatternCS__Group_2_1__0 )* )
+            // InternalEssentialOCL.g:4452:1: ( ( ( rule__CollectionPatternCS__Group_2_1__0 )* ) )
+            // InternalEssentialOCL.g:4453:1: ( ( rule__CollectionPatternCS__Group_2_1__0 )* )
             {
-            // InternalEssentialOCL.g:4426:1: ( ( rule__CollectionPatternCS__Group_2_1__0 )* )
-            // InternalEssentialOCL.g:4427:2: ( rule__CollectionPatternCS__Group_2_1__0 )*
+            // InternalEssentialOCL.g:4453:1: ( ( rule__CollectionPatternCS__Group_2_1__0 )* )
+            // InternalEssentialOCL.g:4454:2: ( rule__CollectionPatternCS__Group_2_1__0 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getGroup_2_1());
             }
-            // InternalEssentialOCL.g:4428:2: ( rule__CollectionPatternCS__Group_2_1__0 )*
-            loop49:
+            // InternalEssentialOCL.g:4455:2: ( rule__CollectionPatternCS__Group_2_1__0 )*
+            loop50:
             do {
-                int alt49=2;
-                int LA49_0 = input.LA(1);
+                int alt50=2;
+                int LA50_0 = input.LA(1);
 
-                if ( (LA49_0==61) ) {
-                    alt49=1;
+                if ( (LA50_0==61) ) {
+                    alt50=1;
                 }
 
 
-                switch (alt49) {
+                switch (alt50) {
             	case 1 :
-            	    // InternalEssentialOCL.g:4428:3: rule__CollectionPatternCS__Group_2_1__0
+            	    // InternalEssentialOCL.g:4455:3: rule__CollectionPatternCS__Group_2_1__0
             	    {
             	    pushFollow(FollowSets000.FOLLOW_11);
             	    rule__CollectionPatternCS__Group_2_1__0();
@@ -15867,7 +15975,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop49;
+            	    break loop50;
                 }
             } while (true);
 
@@ -15896,14 +16004,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2__2"
-    // InternalEssentialOCL.g:4436:1: rule__CollectionPatternCS__Group_2__2 : rule__CollectionPatternCS__Group_2__2__Impl ;
+    // InternalEssentialOCL.g:4463:1: rule__CollectionPatternCS__Group_2__2 : rule__CollectionPatternCS__Group_2__2__Impl ;
     public final void rule__CollectionPatternCS__Group_2__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4440:1: ( rule__CollectionPatternCS__Group_2__2__Impl )
-            // InternalEssentialOCL.g:4441:2: rule__CollectionPatternCS__Group_2__2__Impl
+            // InternalEssentialOCL.g:4467:1: ( rule__CollectionPatternCS__Group_2__2__Impl )
+            // InternalEssentialOCL.g:4468:2: rule__CollectionPatternCS__Group_2__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionPatternCS__Group_2__2__Impl();
@@ -15929,23 +16037,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2__2__Impl"
-    // InternalEssentialOCL.g:4447:1: rule__CollectionPatternCS__Group_2__2__Impl : ( ( rule__CollectionPatternCS__Group_2_2__0 ) ) ;
+    // InternalEssentialOCL.g:4474:1: rule__CollectionPatternCS__Group_2__2__Impl : ( ( rule__CollectionPatternCS__Group_2_2__0 ) ) ;
     public final void rule__CollectionPatternCS__Group_2__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4451:1: ( ( ( rule__CollectionPatternCS__Group_2_2__0 ) ) )
-            // InternalEssentialOCL.g:4452:1: ( ( rule__CollectionPatternCS__Group_2_2__0 ) )
+            // InternalEssentialOCL.g:4478:1: ( ( ( rule__CollectionPatternCS__Group_2_2__0 ) ) )
+            // InternalEssentialOCL.g:4479:1: ( ( rule__CollectionPatternCS__Group_2_2__0 ) )
             {
-            // InternalEssentialOCL.g:4452:1: ( ( rule__CollectionPatternCS__Group_2_2__0 ) )
-            // InternalEssentialOCL.g:4453:2: ( rule__CollectionPatternCS__Group_2_2__0 )
+            // InternalEssentialOCL.g:4479:1: ( ( rule__CollectionPatternCS__Group_2_2__0 ) )
+            // InternalEssentialOCL.g:4480:2: ( rule__CollectionPatternCS__Group_2_2__0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getGroup_2_2());
             }
-            // InternalEssentialOCL.g:4454:2: ( rule__CollectionPatternCS__Group_2_2__0 )
-            // InternalEssentialOCL.g:4454:3: rule__CollectionPatternCS__Group_2_2__0
+            // InternalEssentialOCL.g:4481:2: ( rule__CollectionPatternCS__Group_2_2__0 )
+            // InternalEssentialOCL.g:4481:3: rule__CollectionPatternCS__Group_2_2__0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionPatternCS__Group_2_2__0();
@@ -15980,14 +16088,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2_1__0"
-    // InternalEssentialOCL.g:4463:1: rule__CollectionPatternCS__Group_2_1__0 : rule__CollectionPatternCS__Group_2_1__0__Impl rule__CollectionPatternCS__Group_2_1__1 ;
+    // InternalEssentialOCL.g:4490:1: rule__CollectionPatternCS__Group_2_1__0 : rule__CollectionPatternCS__Group_2_1__0__Impl rule__CollectionPatternCS__Group_2_1__1 ;
     public final void rule__CollectionPatternCS__Group_2_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4467:1: ( rule__CollectionPatternCS__Group_2_1__0__Impl rule__CollectionPatternCS__Group_2_1__1 )
-            // InternalEssentialOCL.g:4468:2: rule__CollectionPatternCS__Group_2_1__0__Impl rule__CollectionPatternCS__Group_2_1__1
+            // InternalEssentialOCL.g:4494:1: ( rule__CollectionPatternCS__Group_2_1__0__Impl rule__CollectionPatternCS__Group_2_1__1 )
+            // InternalEssentialOCL.g:4495:2: rule__CollectionPatternCS__Group_2_1__0__Impl rule__CollectionPatternCS__Group_2_1__1
             {
             pushFollow(FollowSets000.FOLLOW_16);
             rule__CollectionPatternCS__Group_2_1__0__Impl();
@@ -16018,17 +16126,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2_1__0__Impl"
-    // InternalEssentialOCL.g:4475:1: rule__CollectionPatternCS__Group_2_1__0__Impl : ( ',' ) ;
+    // InternalEssentialOCL.g:4502:1: rule__CollectionPatternCS__Group_2_1__0__Impl : ( ',' ) ;
     public final void rule__CollectionPatternCS__Group_2_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4479:1: ( ( ',' ) )
-            // InternalEssentialOCL.g:4480:1: ( ',' )
+            // InternalEssentialOCL.g:4506:1: ( ( ',' ) )
+            // InternalEssentialOCL.g:4507:1: ( ',' )
             {
-            // InternalEssentialOCL.g:4480:1: ( ',' )
-            // InternalEssentialOCL.g:4481:2: ','
+            // InternalEssentialOCL.g:4507:1: ( ',' )
+            // InternalEssentialOCL.g:4508:2: ','
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getCommaKeyword_2_1_0());
@@ -16059,14 +16167,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2_1__1"
-    // InternalEssentialOCL.g:4490:1: rule__CollectionPatternCS__Group_2_1__1 : rule__CollectionPatternCS__Group_2_1__1__Impl ;
+    // InternalEssentialOCL.g:4517:1: rule__CollectionPatternCS__Group_2_1__1 : rule__CollectionPatternCS__Group_2_1__1__Impl ;
     public final void rule__CollectionPatternCS__Group_2_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4494:1: ( rule__CollectionPatternCS__Group_2_1__1__Impl )
-            // InternalEssentialOCL.g:4495:2: rule__CollectionPatternCS__Group_2_1__1__Impl
+            // InternalEssentialOCL.g:4521:1: ( rule__CollectionPatternCS__Group_2_1__1__Impl )
+            // InternalEssentialOCL.g:4522:2: rule__CollectionPatternCS__Group_2_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionPatternCS__Group_2_1__1__Impl();
@@ -16092,23 +16200,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2_1__1__Impl"
-    // InternalEssentialOCL.g:4501:1: rule__CollectionPatternCS__Group_2_1__1__Impl : ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 ) ) ;
+    // InternalEssentialOCL.g:4528:1: rule__CollectionPatternCS__Group_2_1__1__Impl : ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 ) ) ;
     public final void rule__CollectionPatternCS__Group_2_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4505:1: ( ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 ) ) )
-            // InternalEssentialOCL.g:4506:1: ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 ) )
+            // InternalEssentialOCL.g:4532:1: ( ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 ) ) )
+            // InternalEssentialOCL.g:4533:1: ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 ) )
             {
-            // InternalEssentialOCL.g:4506:1: ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 ) )
-            // InternalEssentialOCL.g:4507:2: ( rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 )
+            // InternalEssentialOCL.g:4533:1: ( ( rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 ) )
+            // InternalEssentialOCL.g:4534:2: ( rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getOwnedPartsAssignment_2_1_1());
             }
-            // InternalEssentialOCL.g:4508:2: ( rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 )
-            // InternalEssentialOCL.g:4508:3: rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1
+            // InternalEssentialOCL.g:4535:2: ( rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 )
+            // InternalEssentialOCL.g:4535:3: rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1();
@@ -16143,14 +16251,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2_2__0"
-    // InternalEssentialOCL.g:4517:1: rule__CollectionPatternCS__Group_2_2__0 : rule__CollectionPatternCS__Group_2_2__0__Impl rule__CollectionPatternCS__Group_2_2__1 ;
+    // InternalEssentialOCL.g:4544:1: rule__CollectionPatternCS__Group_2_2__0 : rule__CollectionPatternCS__Group_2_2__0__Impl rule__CollectionPatternCS__Group_2_2__1 ;
     public final void rule__CollectionPatternCS__Group_2_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4521:1: ( rule__CollectionPatternCS__Group_2_2__0__Impl rule__CollectionPatternCS__Group_2_2__1 )
-            // InternalEssentialOCL.g:4522:2: rule__CollectionPatternCS__Group_2_2__0__Impl rule__CollectionPatternCS__Group_2_2__1
+            // InternalEssentialOCL.g:4548:1: ( rule__CollectionPatternCS__Group_2_2__0__Impl rule__CollectionPatternCS__Group_2_2__1 )
+            // InternalEssentialOCL.g:4549:2: rule__CollectionPatternCS__Group_2_2__0__Impl rule__CollectionPatternCS__Group_2_2__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__CollectionPatternCS__Group_2_2__0__Impl();
@@ -16181,17 +16289,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2_2__0__Impl"
-    // InternalEssentialOCL.g:4529:1: rule__CollectionPatternCS__Group_2_2__0__Impl : ( '++' ) ;
+    // InternalEssentialOCL.g:4556:1: rule__CollectionPatternCS__Group_2_2__0__Impl : ( '++' ) ;
     public final void rule__CollectionPatternCS__Group_2_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4533:1: ( ( '++' ) )
-            // InternalEssentialOCL.g:4534:1: ( '++' )
+            // InternalEssentialOCL.g:4560:1: ( ( '++' ) )
+            // InternalEssentialOCL.g:4561:1: ( '++' )
             {
-            // InternalEssentialOCL.g:4534:1: ( '++' )
-            // InternalEssentialOCL.g:4535:2: '++'
+            // InternalEssentialOCL.g:4561:1: ( '++' )
+            // InternalEssentialOCL.g:4562:2: '++'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getPlusSignPlusSignKeyword_2_2_0());
@@ -16222,14 +16330,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2_2__1"
-    // InternalEssentialOCL.g:4544:1: rule__CollectionPatternCS__Group_2_2__1 : rule__CollectionPatternCS__Group_2_2__1__Impl ;
+    // InternalEssentialOCL.g:4571:1: rule__CollectionPatternCS__Group_2_2__1 : rule__CollectionPatternCS__Group_2_2__1__Impl ;
     public final void rule__CollectionPatternCS__Group_2_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4548:1: ( rule__CollectionPatternCS__Group_2_2__1__Impl )
-            // InternalEssentialOCL.g:4549:2: rule__CollectionPatternCS__Group_2_2__1__Impl
+            // InternalEssentialOCL.g:4575:1: ( rule__CollectionPatternCS__Group_2_2__1__Impl )
+            // InternalEssentialOCL.g:4576:2: rule__CollectionPatternCS__Group_2_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionPatternCS__Group_2_2__1__Impl();
@@ -16255,23 +16363,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__Group_2_2__1__Impl"
-    // InternalEssentialOCL.g:4555:1: rule__CollectionPatternCS__Group_2_2__1__Impl : ( ( rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 ) ) ;
+    // InternalEssentialOCL.g:4582:1: rule__CollectionPatternCS__Group_2_2__1__Impl : ( ( rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 ) ) ;
     public final void rule__CollectionPatternCS__Group_2_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4559:1: ( ( ( rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 ) ) )
-            // InternalEssentialOCL.g:4560:1: ( ( rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 ) )
+            // InternalEssentialOCL.g:4586:1: ( ( ( rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 ) ) )
+            // InternalEssentialOCL.g:4587:1: ( ( rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 ) )
             {
-            // InternalEssentialOCL.g:4560:1: ( ( rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 ) )
-            // InternalEssentialOCL.g:4561:2: ( rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 )
+            // InternalEssentialOCL.g:4587:1: ( ( rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 ) )
+            // InternalEssentialOCL.g:4588:2: ( rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getRestVariableNameAssignment_2_2_1());
             }
-            // InternalEssentialOCL.g:4562:2: ( rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 )
-            // InternalEssentialOCL.g:4562:3: rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1
+            // InternalEssentialOCL.g:4589:2: ( rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 )
+            // InternalEssentialOCL.g:4589:3: rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1();
@@ -16306,14 +16414,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ShadowPartCS__Group_0__0"
-    // InternalEssentialOCL.g:4571:1: rule__ShadowPartCS__Group_0__0 : rule__ShadowPartCS__Group_0__0__Impl rule__ShadowPartCS__Group_0__1 ;
+    // InternalEssentialOCL.g:4598:1: rule__ShadowPartCS__Group_0__0 : rule__ShadowPartCS__Group_0__0__Impl rule__ShadowPartCS__Group_0__1 ;
     public final void rule__ShadowPartCS__Group_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4575:1: ( rule__ShadowPartCS__Group_0__0__Impl rule__ShadowPartCS__Group_0__1 )
-            // InternalEssentialOCL.g:4576:2: rule__ShadowPartCS__Group_0__0__Impl rule__ShadowPartCS__Group_0__1
+            // InternalEssentialOCL.g:4602:1: ( rule__ShadowPartCS__Group_0__0__Impl rule__ShadowPartCS__Group_0__1 )
+            // InternalEssentialOCL.g:4603:2: rule__ShadowPartCS__Group_0__0__Impl rule__ShadowPartCS__Group_0__1
             {
             pushFollow(FollowSets000.FOLLOW_20);
             rule__ShadowPartCS__Group_0__0__Impl();
@@ -16344,23 +16452,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ShadowPartCS__Group_0__0__Impl"
-    // InternalEssentialOCL.g:4583:1: rule__ShadowPartCS__Group_0__0__Impl : ( ( rule__ShadowPartCS__ReferredPropertyAssignment_0_0 ) ) ;
+    // InternalEssentialOCL.g:4610:1: rule__ShadowPartCS__Group_0__0__Impl : ( ( rule__ShadowPartCS__ReferredPropertyAssignment_0_0 ) ) ;
     public final void rule__ShadowPartCS__Group_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4587:1: ( ( ( rule__ShadowPartCS__ReferredPropertyAssignment_0_0 ) ) )
-            // InternalEssentialOCL.g:4588:1: ( ( rule__ShadowPartCS__ReferredPropertyAssignment_0_0 ) )
+            // InternalEssentialOCL.g:4614:1: ( ( ( rule__ShadowPartCS__ReferredPropertyAssignment_0_0 ) ) )
+            // InternalEssentialOCL.g:4615:1: ( ( rule__ShadowPartCS__ReferredPropertyAssignment_0_0 ) )
             {
-            // InternalEssentialOCL.g:4588:1: ( ( rule__ShadowPartCS__ReferredPropertyAssignment_0_0 ) )
-            // InternalEssentialOCL.g:4589:2: ( rule__ShadowPartCS__ReferredPropertyAssignment_0_0 )
+            // InternalEssentialOCL.g:4615:1: ( ( rule__ShadowPartCS__ReferredPropertyAssignment_0_0 ) )
+            // InternalEssentialOCL.g:4616:2: ( rule__ShadowPartCS__ReferredPropertyAssignment_0_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getShadowPartCSAccess().getReferredPropertyAssignment_0_0());
             }
-            // InternalEssentialOCL.g:4590:2: ( rule__ShadowPartCS__ReferredPropertyAssignment_0_0 )
-            // InternalEssentialOCL.g:4590:3: rule__ShadowPartCS__ReferredPropertyAssignment_0_0
+            // InternalEssentialOCL.g:4617:2: ( rule__ShadowPartCS__ReferredPropertyAssignment_0_0 )
+            // InternalEssentialOCL.g:4617:3: rule__ShadowPartCS__ReferredPropertyAssignment_0_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__ShadowPartCS__ReferredPropertyAssignment_0_0();
@@ -16395,14 +16503,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ShadowPartCS__Group_0__1"
-    // InternalEssentialOCL.g:4598:1: rule__ShadowPartCS__Group_0__1 : rule__ShadowPartCS__Group_0__1__Impl rule__ShadowPartCS__Group_0__2 ;
+    // InternalEssentialOCL.g:4625:1: rule__ShadowPartCS__Group_0__1 : rule__ShadowPartCS__Group_0__1__Impl rule__ShadowPartCS__Group_0__2 ;
     public final void rule__ShadowPartCS__Group_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4602:1: ( rule__ShadowPartCS__Group_0__1__Impl rule__ShadowPartCS__Group_0__2 )
-            // InternalEssentialOCL.g:4603:2: rule__ShadowPartCS__Group_0__1__Impl rule__ShadowPartCS__Group_0__2
+            // InternalEssentialOCL.g:4629:1: ( rule__ShadowPartCS__Group_0__1__Impl rule__ShadowPartCS__Group_0__2 )
+            // InternalEssentialOCL.g:4630:2: rule__ShadowPartCS__Group_0__1__Impl rule__ShadowPartCS__Group_0__2
             {
             pushFollow(FollowSets000.FOLLOW_16);
             rule__ShadowPartCS__Group_0__1__Impl();
@@ -16433,17 +16541,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ShadowPartCS__Group_0__1__Impl"
-    // InternalEssentialOCL.g:4610:1: rule__ShadowPartCS__Group_0__1__Impl : ( '=' ) ;
+    // InternalEssentialOCL.g:4637:1: rule__ShadowPartCS__Group_0__1__Impl : ( '=' ) ;
     public final void rule__ShadowPartCS__Group_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4614:1: ( ( '=' ) )
-            // InternalEssentialOCL.g:4615:1: ( '=' )
+            // InternalEssentialOCL.g:4641:1: ( ( '=' ) )
+            // InternalEssentialOCL.g:4642:1: ( '=' )
             {
-            // InternalEssentialOCL.g:4615:1: ( '=' )
-            // InternalEssentialOCL.g:4616:2: '='
+            // InternalEssentialOCL.g:4642:1: ( '=' )
+            // InternalEssentialOCL.g:4643:2: '='
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getShadowPartCSAccess().getEqualsSignKeyword_0_1());
@@ -16474,14 +16582,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ShadowPartCS__Group_0__2"
-    // InternalEssentialOCL.g:4625:1: rule__ShadowPartCS__Group_0__2 : rule__ShadowPartCS__Group_0__2__Impl ;
+    // InternalEssentialOCL.g:4652:1: rule__ShadowPartCS__Group_0__2 : rule__ShadowPartCS__Group_0__2__Impl ;
     public final void rule__ShadowPartCS__Group_0__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4629:1: ( rule__ShadowPartCS__Group_0__2__Impl )
-            // InternalEssentialOCL.g:4630:2: rule__ShadowPartCS__Group_0__2__Impl
+            // InternalEssentialOCL.g:4656:1: ( rule__ShadowPartCS__Group_0__2__Impl )
+            // InternalEssentialOCL.g:4657:2: rule__ShadowPartCS__Group_0__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__ShadowPartCS__Group_0__2__Impl();
@@ -16507,23 +16615,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ShadowPartCS__Group_0__2__Impl"
-    // InternalEssentialOCL.g:4636:1: rule__ShadowPartCS__Group_0__2__Impl : ( ( rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 ) ) ;
+    // InternalEssentialOCL.g:4663:1: rule__ShadowPartCS__Group_0__2__Impl : ( ( rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 ) ) ;
     public final void rule__ShadowPartCS__Group_0__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4640:1: ( ( ( rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 ) ) )
-            // InternalEssentialOCL.g:4641:1: ( ( rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 ) )
+            // InternalEssentialOCL.g:4667:1: ( ( ( rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 ) ) )
+            // InternalEssentialOCL.g:4668:1: ( ( rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 ) )
             {
-            // InternalEssentialOCL.g:4641:1: ( ( rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 ) )
-            // InternalEssentialOCL.g:4642:2: ( rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 )
+            // InternalEssentialOCL.g:4668:1: ( ( rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 ) )
+            // InternalEssentialOCL.g:4669:2: ( rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getShadowPartCSAccess().getOwnedInitExpressionAssignment_0_2());
             }
-            // InternalEssentialOCL.g:4643:2: ( rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 )
-            // InternalEssentialOCL.g:4643:3: rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2
+            // InternalEssentialOCL.g:4670:2: ( rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 )
+            // InternalEssentialOCL.g:4670:3: rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2();
@@ -16558,14 +16666,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PatternExpCS__Group__0"
-    // InternalEssentialOCL.g:4652:1: rule__PatternExpCS__Group__0 : rule__PatternExpCS__Group__0__Impl rule__PatternExpCS__Group__1 ;
+    // InternalEssentialOCL.g:4679:1: rule__PatternExpCS__Group__0 : rule__PatternExpCS__Group__0__Impl rule__PatternExpCS__Group__1 ;
     public final void rule__PatternExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4656:1: ( rule__PatternExpCS__Group__0__Impl rule__PatternExpCS__Group__1 )
-            // InternalEssentialOCL.g:4657:2: rule__PatternExpCS__Group__0__Impl rule__PatternExpCS__Group__1
+            // InternalEssentialOCL.g:4683:1: ( rule__PatternExpCS__Group__0__Impl rule__PatternExpCS__Group__1 )
+            // InternalEssentialOCL.g:4684:2: rule__PatternExpCS__Group__0__Impl rule__PatternExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_16);
             rule__PatternExpCS__Group__0__Impl();
@@ -16596,31 +16704,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PatternExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:4664:1: rule__PatternExpCS__Group__0__Impl : ( ( rule__PatternExpCS__PatternVariableNameAssignment_0 )? ) ;
+    // InternalEssentialOCL.g:4691:1: rule__PatternExpCS__Group__0__Impl : ( ( rule__PatternExpCS__PatternVariableNameAssignment_0 )? ) ;
     public final void rule__PatternExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4668:1: ( ( ( rule__PatternExpCS__PatternVariableNameAssignment_0 )? ) )
-            // InternalEssentialOCL.g:4669:1: ( ( rule__PatternExpCS__PatternVariableNameAssignment_0 )? )
+            // InternalEssentialOCL.g:4695:1: ( ( ( rule__PatternExpCS__PatternVariableNameAssignment_0 )? ) )
+            // InternalEssentialOCL.g:4696:1: ( ( rule__PatternExpCS__PatternVariableNameAssignment_0 )? )
             {
-            // InternalEssentialOCL.g:4669:1: ( ( rule__PatternExpCS__PatternVariableNameAssignment_0 )? )
-            // InternalEssentialOCL.g:4670:2: ( rule__PatternExpCS__PatternVariableNameAssignment_0 )?
+            // InternalEssentialOCL.g:4696:1: ( ( rule__PatternExpCS__PatternVariableNameAssignment_0 )? )
+            // InternalEssentialOCL.g:4697:2: ( rule__PatternExpCS__PatternVariableNameAssignment_0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPatternExpCSAccess().getPatternVariableNameAssignment_0());
             }
-            // InternalEssentialOCL.g:4671:2: ( rule__PatternExpCS__PatternVariableNameAssignment_0 )?
-            int alt50=2;
-            int LA50_0 = input.LA(1);
+            // InternalEssentialOCL.g:4698:2: ( rule__PatternExpCS__PatternVariableNameAssignment_0 )?
+            int alt51=2;
+            int LA51_0 = input.LA(1);
 
-            if ( ((LA50_0>=RULE_SIMPLE_ID && LA50_0<=RULE_ESCAPED_ID)) ) {
-                alt50=1;
+            if ( ((LA51_0>=RULE_SIMPLE_ID && LA51_0<=RULE_ESCAPED_ID)) ) {
+                alt51=1;
             }
-            switch (alt50) {
+            switch (alt51) {
                 case 1 :
-                    // InternalEssentialOCL.g:4671:3: rule__PatternExpCS__PatternVariableNameAssignment_0
+                    // InternalEssentialOCL.g:4698:3: rule__PatternExpCS__PatternVariableNameAssignment_0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__PatternExpCS__PatternVariableNameAssignment_0();
@@ -16658,14 +16766,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PatternExpCS__Group__1"
-    // InternalEssentialOCL.g:4679:1: rule__PatternExpCS__Group__1 : rule__PatternExpCS__Group__1__Impl rule__PatternExpCS__Group__2 ;
+    // InternalEssentialOCL.g:4706:1: rule__PatternExpCS__Group__1 : rule__PatternExpCS__Group__1__Impl rule__PatternExpCS__Group__2 ;
     public final void rule__PatternExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4683:1: ( rule__PatternExpCS__Group__1__Impl rule__PatternExpCS__Group__2 )
-            // InternalEssentialOCL.g:4684:2: rule__PatternExpCS__Group__1__Impl rule__PatternExpCS__Group__2
+            // InternalEssentialOCL.g:4710:1: ( rule__PatternExpCS__Group__1__Impl rule__PatternExpCS__Group__2 )
+            // InternalEssentialOCL.g:4711:2: rule__PatternExpCS__Group__1__Impl rule__PatternExpCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__PatternExpCS__Group__1__Impl();
@@ -16696,17 +16804,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PatternExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:4691:1: rule__PatternExpCS__Group__1__Impl : ( ':' ) ;
+    // InternalEssentialOCL.g:4718:1: rule__PatternExpCS__Group__1__Impl : ( ':' ) ;
     public final void rule__PatternExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4695:1: ( ( ':' ) )
-            // InternalEssentialOCL.g:4696:1: ( ':' )
+            // InternalEssentialOCL.g:4722:1: ( ( ':' ) )
+            // InternalEssentialOCL.g:4723:1: ( ':' )
             {
-            // InternalEssentialOCL.g:4696:1: ( ':' )
-            // InternalEssentialOCL.g:4697:2: ':'
+            // InternalEssentialOCL.g:4723:1: ( ':' )
+            // InternalEssentialOCL.g:4724:2: ':'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPatternExpCSAccess().getColonKeyword_1());
@@ -16737,14 +16845,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PatternExpCS__Group__2"
-    // InternalEssentialOCL.g:4706:1: rule__PatternExpCS__Group__2 : rule__PatternExpCS__Group__2__Impl ;
+    // InternalEssentialOCL.g:4733:1: rule__PatternExpCS__Group__2 : rule__PatternExpCS__Group__2__Impl ;
     public final void rule__PatternExpCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4710:1: ( rule__PatternExpCS__Group__2__Impl )
-            // InternalEssentialOCL.g:4711:2: rule__PatternExpCS__Group__2__Impl
+            // InternalEssentialOCL.g:4737:1: ( rule__PatternExpCS__Group__2__Impl )
+            // InternalEssentialOCL.g:4738:2: rule__PatternExpCS__Group__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__PatternExpCS__Group__2__Impl();
@@ -16770,23 +16878,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PatternExpCS__Group__2__Impl"
-    // InternalEssentialOCL.g:4717:1: rule__PatternExpCS__Group__2__Impl : ( ( rule__PatternExpCS__OwnedPatternTypeAssignment_2 ) ) ;
+    // InternalEssentialOCL.g:4744:1: rule__PatternExpCS__Group__2__Impl : ( ( rule__PatternExpCS__OwnedPatternTypeAssignment_2 ) ) ;
     public final void rule__PatternExpCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4721:1: ( ( ( rule__PatternExpCS__OwnedPatternTypeAssignment_2 ) ) )
-            // InternalEssentialOCL.g:4722:1: ( ( rule__PatternExpCS__OwnedPatternTypeAssignment_2 ) )
+            // InternalEssentialOCL.g:4748:1: ( ( ( rule__PatternExpCS__OwnedPatternTypeAssignment_2 ) ) )
+            // InternalEssentialOCL.g:4749:1: ( ( rule__PatternExpCS__OwnedPatternTypeAssignment_2 ) )
             {
-            // InternalEssentialOCL.g:4722:1: ( ( rule__PatternExpCS__OwnedPatternTypeAssignment_2 ) )
-            // InternalEssentialOCL.g:4723:2: ( rule__PatternExpCS__OwnedPatternTypeAssignment_2 )
+            // InternalEssentialOCL.g:4749:1: ( ( rule__PatternExpCS__OwnedPatternTypeAssignment_2 ) )
+            // InternalEssentialOCL.g:4750:2: ( rule__PatternExpCS__OwnedPatternTypeAssignment_2 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPatternExpCSAccess().getOwnedPatternTypeAssignment_2());
             }
-            // InternalEssentialOCL.g:4724:2: ( rule__PatternExpCS__OwnedPatternTypeAssignment_2 )
-            // InternalEssentialOCL.g:4724:3: rule__PatternExpCS__OwnedPatternTypeAssignment_2
+            // InternalEssentialOCL.g:4751:2: ( rule__PatternExpCS__OwnedPatternTypeAssignment_2 )
+            // InternalEssentialOCL.g:4751:3: rule__PatternExpCS__OwnedPatternTypeAssignment_2
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__PatternExpCS__OwnedPatternTypeAssignment_2();
@@ -16821,14 +16929,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LambdaLiteralExpCS__Group__0"
-    // InternalEssentialOCL.g:4733:1: rule__LambdaLiteralExpCS__Group__0 : rule__LambdaLiteralExpCS__Group__0__Impl rule__LambdaLiteralExpCS__Group__1 ;
+    // InternalEssentialOCL.g:4760:1: rule__LambdaLiteralExpCS__Group__0 : rule__LambdaLiteralExpCS__Group__0__Impl rule__LambdaLiteralExpCS__Group__1 ;
     public final void rule__LambdaLiteralExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4737:1: ( rule__LambdaLiteralExpCS__Group__0__Impl rule__LambdaLiteralExpCS__Group__1 )
-            // InternalEssentialOCL.g:4738:2: rule__LambdaLiteralExpCS__Group__0__Impl rule__LambdaLiteralExpCS__Group__1
+            // InternalEssentialOCL.g:4764:1: ( rule__LambdaLiteralExpCS__Group__0__Impl rule__LambdaLiteralExpCS__Group__1 )
+            // InternalEssentialOCL.g:4765:2: rule__LambdaLiteralExpCS__Group__0__Impl rule__LambdaLiteralExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_14);
             rule__LambdaLiteralExpCS__Group__0__Impl();
@@ -16859,17 +16967,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LambdaLiteralExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:4745:1: rule__LambdaLiteralExpCS__Group__0__Impl : ( 'Lambda' ) ;
+    // InternalEssentialOCL.g:4772:1: rule__LambdaLiteralExpCS__Group__0__Impl : ( 'Lambda' ) ;
     public final void rule__LambdaLiteralExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4749:1: ( ( 'Lambda' ) )
-            // InternalEssentialOCL.g:4750:1: ( 'Lambda' )
+            // InternalEssentialOCL.g:4776:1: ( ( 'Lambda' ) )
+            // InternalEssentialOCL.g:4777:1: ( 'Lambda' )
             {
-            // InternalEssentialOCL.g:4750:1: ( 'Lambda' )
-            // InternalEssentialOCL.g:4751:2: 'Lambda'
+            // InternalEssentialOCL.g:4777:1: ( 'Lambda' )
+            // InternalEssentialOCL.g:4778:2: 'Lambda'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLambdaLiteralExpCSAccess().getLambdaKeyword_0());
@@ -16900,14 +17008,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LambdaLiteralExpCS__Group__1"
-    // InternalEssentialOCL.g:4760:1: rule__LambdaLiteralExpCS__Group__1 : rule__LambdaLiteralExpCS__Group__1__Impl rule__LambdaLiteralExpCS__Group__2 ;
+    // InternalEssentialOCL.g:4787:1: rule__LambdaLiteralExpCS__Group__1 : rule__LambdaLiteralExpCS__Group__1__Impl rule__LambdaLiteralExpCS__Group__2 ;
     public final void rule__LambdaLiteralExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4764:1: ( rule__LambdaLiteralExpCS__Group__1__Impl rule__LambdaLiteralExpCS__Group__2 )
-            // InternalEssentialOCL.g:4765:2: rule__LambdaLiteralExpCS__Group__1__Impl rule__LambdaLiteralExpCS__Group__2
+            // InternalEssentialOCL.g:4791:1: ( rule__LambdaLiteralExpCS__Group__1__Impl rule__LambdaLiteralExpCS__Group__2 )
+            // InternalEssentialOCL.g:4792:2: rule__LambdaLiteralExpCS__Group__1__Impl rule__LambdaLiteralExpCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__LambdaLiteralExpCS__Group__1__Impl();
@@ -16938,17 +17046,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LambdaLiteralExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:4772:1: rule__LambdaLiteralExpCS__Group__1__Impl : ( '{' ) ;
+    // InternalEssentialOCL.g:4799:1: rule__LambdaLiteralExpCS__Group__1__Impl : ( '{' ) ;
     public final void rule__LambdaLiteralExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4776:1: ( ( '{' ) )
-            // InternalEssentialOCL.g:4777:1: ( '{' )
+            // InternalEssentialOCL.g:4803:1: ( ( '{' ) )
+            // InternalEssentialOCL.g:4804:1: ( '{' )
             {
-            // InternalEssentialOCL.g:4777:1: ( '{' )
-            // InternalEssentialOCL.g:4778:2: '{'
+            // InternalEssentialOCL.g:4804:1: ( '{' )
+            // InternalEssentialOCL.g:4805:2: '{'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLambdaLiteralExpCSAccess().getLeftCurlyBracketKeyword_1());
@@ -16979,14 +17087,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LambdaLiteralExpCS__Group__2"
-    // InternalEssentialOCL.g:4787:1: rule__LambdaLiteralExpCS__Group__2 : rule__LambdaLiteralExpCS__Group__2__Impl rule__LambdaLiteralExpCS__Group__3 ;
+    // InternalEssentialOCL.g:4814:1: rule__LambdaLiteralExpCS__Group__2 : rule__LambdaLiteralExpCS__Group__2__Impl rule__LambdaLiteralExpCS__Group__3 ;
     public final void rule__LambdaLiteralExpCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4791:1: ( rule__LambdaLiteralExpCS__Group__2__Impl rule__LambdaLiteralExpCS__Group__3 )
-            // InternalEssentialOCL.g:4792:2: rule__LambdaLiteralExpCS__Group__2__Impl rule__LambdaLiteralExpCS__Group__3
+            // InternalEssentialOCL.g:4818:1: ( rule__LambdaLiteralExpCS__Group__2__Impl rule__LambdaLiteralExpCS__Group__3 )
+            // InternalEssentialOCL.g:4819:2: rule__LambdaLiteralExpCS__Group__2__Impl rule__LambdaLiteralExpCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_21);
             rule__LambdaLiteralExpCS__Group__2__Impl();
@@ -17017,23 +17125,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LambdaLiteralExpCS__Group__2__Impl"
-    // InternalEssentialOCL.g:4799:1: rule__LambdaLiteralExpCS__Group__2__Impl : ( ( rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 ) ) ;
+    // InternalEssentialOCL.g:4826:1: rule__LambdaLiteralExpCS__Group__2__Impl : ( ( rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 ) ) ;
     public final void rule__LambdaLiteralExpCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4803:1: ( ( ( rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 ) ) )
-            // InternalEssentialOCL.g:4804:1: ( ( rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 ) )
+            // InternalEssentialOCL.g:4830:1: ( ( ( rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 ) ) )
+            // InternalEssentialOCL.g:4831:1: ( ( rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 ) )
             {
-            // InternalEssentialOCL.g:4804:1: ( ( rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 ) )
-            // InternalEssentialOCL.g:4805:2: ( rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 )
+            // InternalEssentialOCL.g:4831:1: ( ( rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 ) )
+            // InternalEssentialOCL.g:4832:2: ( rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLambdaLiteralExpCSAccess().getOwnedExpressionCSAssignment_2());
             }
-            // InternalEssentialOCL.g:4806:2: ( rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 )
-            // InternalEssentialOCL.g:4806:3: rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2
+            // InternalEssentialOCL.g:4833:2: ( rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 )
+            // InternalEssentialOCL.g:4833:3: rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2();
@@ -17068,14 +17176,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LambdaLiteralExpCS__Group__3"
-    // InternalEssentialOCL.g:4814:1: rule__LambdaLiteralExpCS__Group__3 : rule__LambdaLiteralExpCS__Group__3__Impl ;
+    // InternalEssentialOCL.g:4841:1: rule__LambdaLiteralExpCS__Group__3 : rule__LambdaLiteralExpCS__Group__3__Impl ;
     public final void rule__LambdaLiteralExpCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4818:1: ( rule__LambdaLiteralExpCS__Group__3__Impl )
-            // InternalEssentialOCL.g:4819:2: rule__LambdaLiteralExpCS__Group__3__Impl
+            // InternalEssentialOCL.g:4845:1: ( rule__LambdaLiteralExpCS__Group__3__Impl )
+            // InternalEssentialOCL.g:4846:2: rule__LambdaLiteralExpCS__Group__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__LambdaLiteralExpCS__Group__3__Impl();
@@ -17101,17 +17209,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LambdaLiteralExpCS__Group__3__Impl"
-    // InternalEssentialOCL.g:4825:1: rule__LambdaLiteralExpCS__Group__3__Impl : ( '}' ) ;
+    // InternalEssentialOCL.g:4852:1: rule__LambdaLiteralExpCS__Group__3__Impl : ( '}' ) ;
     public final void rule__LambdaLiteralExpCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4829:1: ( ( '}' ) )
-            // InternalEssentialOCL.g:4830:1: ( '}' )
+            // InternalEssentialOCL.g:4856:1: ( ( '}' ) )
+            // InternalEssentialOCL.g:4857:1: ( '}' )
             {
-            // InternalEssentialOCL.g:4830:1: ( '}' )
-            // InternalEssentialOCL.g:4831:2: '}'
+            // InternalEssentialOCL.g:4857:1: ( '}' )
+            // InternalEssentialOCL.g:4858:2: '}'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLambdaLiteralExpCSAccess().getRightCurlyBracketKeyword_3());
@@ -17142,14 +17250,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group__0"
-    // InternalEssentialOCL.g:4841:1: rule__MapLiteralExpCS__Group__0 : rule__MapLiteralExpCS__Group__0__Impl rule__MapLiteralExpCS__Group__1 ;
+    // InternalEssentialOCL.g:4868:1: rule__MapLiteralExpCS__Group__0 : rule__MapLiteralExpCS__Group__0__Impl rule__MapLiteralExpCS__Group__1 ;
     public final void rule__MapLiteralExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4845:1: ( rule__MapLiteralExpCS__Group__0__Impl rule__MapLiteralExpCS__Group__1 )
-            // InternalEssentialOCL.g:4846:2: rule__MapLiteralExpCS__Group__0__Impl rule__MapLiteralExpCS__Group__1
+            // InternalEssentialOCL.g:4872:1: ( rule__MapLiteralExpCS__Group__0__Impl rule__MapLiteralExpCS__Group__1 )
+            // InternalEssentialOCL.g:4873:2: rule__MapLiteralExpCS__Group__0__Impl rule__MapLiteralExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_14);
             rule__MapLiteralExpCS__Group__0__Impl();
@@ -17180,23 +17288,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:4853:1: rule__MapLiteralExpCS__Group__0__Impl : ( ( rule__MapLiteralExpCS__OwnedTypeAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:4880:1: rule__MapLiteralExpCS__Group__0__Impl : ( ( rule__MapLiteralExpCS__OwnedTypeAssignment_0 ) ) ;
     public final void rule__MapLiteralExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4857:1: ( ( ( rule__MapLiteralExpCS__OwnedTypeAssignment_0 ) ) )
-            // InternalEssentialOCL.g:4858:1: ( ( rule__MapLiteralExpCS__OwnedTypeAssignment_0 ) )
+            // InternalEssentialOCL.g:4884:1: ( ( ( rule__MapLiteralExpCS__OwnedTypeAssignment_0 ) ) )
+            // InternalEssentialOCL.g:4885:1: ( ( rule__MapLiteralExpCS__OwnedTypeAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:4858:1: ( ( rule__MapLiteralExpCS__OwnedTypeAssignment_0 ) )
-            // InternalEssentialOCL.g:4859:2: ( rule__MapLiteralExpCS__OwnedTypeAssignment_0 )
+            // InternalEssentialOCL.g:4885:1: ( ( rule__MapLiteralExpCS__OwnedTypeAssignment_0 ) )
+            // InternalEssentialOCL.g:4886:2: ( rule__MapLiteralExpCS__OwnedTypeAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralExpCSAccess().getOwnedTypeAssignment_0());
             }
-            // InternalEssentialOCL.g:4860:2: ( rule__MapLiteralExpCS__OwnedTypeAssignment_0 )
-            // InternalEssentialOCL.g:4860:3: rule__MapLiteralExpCS__OwnedTypeAssignment_0
+            // InternalEssentialOCL.g:4887:2: ( rule__MapLiteralExpCS__OwnedTypeAssignment_0 )
+            // InternalEssentialOCL.g:4887:3: rule__MapLiteralExpCS__OwnedTypeAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MapLiteralExpCS__OwnedTypeAssignment_0();
@@ -17231,14 +17339,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group__1"
-    // InternalEssentialOCL.g:4868:1: rule__MapLiteralExpCS__Group__1 : rule__MapLiteralExpCS__Group__1__Impl rule__MapLiteralExpCS__Group__2 ;
+    // InternalEssentialOCL.g:4895:1: rule__MapLiteralExpCS__Group__1 : rule__MapLiteralExpCS__Group__1__Impl rule__MapLiteralExpCS__Group__2 ;
     public final void rule__MapLiteralExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4872:1: ( rule__MapLiteralExpCS__Group__1__Impl rule__MapLiteralExpCS__Group__2 )
-            // InternalEssentialOCL.g:4873:2: rule__MapLiteralExpCS__Group__1__Impl rule__MapLiteralExpCS__Group__2
+            // InternalEssentialOCL.g:4899:1: ( rule__MapLiteralExpCS__Group__1__Impl rule__MapLiteralExpCS__Group__2 )
+            // InternalEssentialOCL.g:4900:2: rule__MapLiteralExpCS__Group__1__Impl rule__MapLiteralExpCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_22);
             rule__MapLiteralExpCS__Group__1__Impl();
@@ -17269,17 +17377,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:4880:1: rule__MapLiteralExpCS__Group__1__Impl : ( '{' ) ;
+    // InternalEssentialOCL.g:4907:1: rule__MapLiteralExpCS__Group__1__Impl : ( '{' ) ;
     public final void rule__MapLiteralExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4884:1: ( ( '{' ) )
-            // InternalEssentialOCL.g:4885:1: ( '{' )
+            // InternalEssentialOCL.g:4911:1: ( ( '{' ) )
+            // InternalEssentialOCL.g:4912:1: ( '{' )
             {
-            // InternalEssentialOCL.g:4885:1: ( '{' )
-            // InternalEssentialOCL.g:4886:2: '{'
+            // InternalEssentialOCL.g:4912:1: ( '{' )
+            // InternalEssentialOCL.g:4913:2: '{'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralExpCSAccess().getLeftCurlyBracketKeyword_1());
@@ -17310,14 +17418,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group__2"
-    // InternalEssentialOCL.g:4895:1: rule__MapLiteralExpCS__Group__2 : rule__MapLiteralExpCS__Group__2__Impl rule__MapLiteralExpCS__Group__3 ;
+    // InternalEssentialOCL.g:4922:1: rule__MapLiteralExpCS__Group__2 : rule__MapLiteralExpCS__Group__2__Impl rule__MapLiteralExpCS__Group__3 ;
     public final void rule__MapLiteralExpCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4899:1: ( rule__MapLiteralExpCS__Group__2__Impl rule__MapLiteralExpCS__Group__3 )
-            // InternalEssentialOCL.g:4900:2: rule__MapLiteralExpCS__Group__2__Impl rule__MapLiteralExpCS__Group__3
+            // InternalEssentialOCL.g:4926:1: ( rule__MapLiteralExpCS__Group__2__Impl rule__MapLiteralExpCS__Group__3 )
+            // InternalEssentialOCL.g:4927:2: rule__MapLiteralExpCS__Group__2__Impl rule__MapLiteralExpCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_22);
             rule__MapLiteralExpCS__Group__2__Impl();
@@ -17348,31 +17456,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group__2__Impl"
-    // InternalEssentialOCL.g:4907:1: rule__MapLiteralExpCS__Group__2__Impl : ( ( rule__MapLiteralExpCS__Group_2__0 )? ) ;
+    // InternalEssentialOCL.g:4934:1: rule__MapLiteralExpCS__Group__2__Impl : ( ( rule__MapLiteralExpCS__Group_2__0 )? ) ;
     public final void rule__MapLiteralExpCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4911:1: ( ( ( rule__MapLiteralExpCS__Group_2__0 )? ) )
-            // InternalEssentialOCL.g:4912:1: ( ( rule__MapLiteralExpCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:4938:1: ( ( ( rule__MapLiteralExpCS__Group_2__0 )? ) )
+            // InternalEssentialOCL.g:4939:1: ( ( rule__MapLiteralExpCS__Group_2__0 )? )
             {
-            // InternalEssentialOCL.g:4912:1: ( ( rule__MapLiteralExpCS__Group_2__0 )? )
-            // InternalEssentialOCL.g:4913:2: ( rule__MapLiteralExpCS__Group_2__0 )?
+            // InternalEssentialOCL.g:4939:1: ( ( rule__MapLiteralExpCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:4940:2: ( rule__MapLiteralExpCS__Group_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralExpCSAccess().getGroup_2());
             }
-            // InternalEssentialOCL.g:4914:2: ( rule__MapLiteralExpCS__Group_2__0 )?
-            int alt51=2;
-            int LA51_0 = input.LA(1);
+            // InternalEssentialOCL.g:4941:2: ( rule__MapLiteralExpCS__Group_2__0 )?
+            int alt52=2;
+            int LA52_0 = input.LA(1);
 
-            if ( ((LA51_0>=RULE_INT && LA51_0<=RULE_ESCAPED_ID)||(LA51_0>=16 && LA51_0<=19)||(LA51_0>=40 && LA51_0<=54)||LA51_0==59||(LA51_0>=67 && LA51_0<=69)||LA51_0==74||(LA51_0>=79 && LA51_0<=80)||(LA51_0>=84 && LA51_0<=85)) ) {
-                alt51=1;
+            if ( ((LA52_0>=RULE_INT && LA52_0<=RULE_ESCAPED_ID)||(LA52_0>=16 && LA52_0<=19)||(LA52_0>=40 && LA52_0<=54)||LA52_0==59||(LA52_0>=67 && LA52_0<=69)||LA52_0==74||(LA52_0>=79 && LA52_0<=80)||(LA52_0>=84 && LA52_0<=85)) ) {
+                alt52=1;
             }
-            switch (alt51) {
+            switch (alt52) {
                 case 1 :
-                    // InternalEssentialOCL.g:4914:3: rule__MapLiteralExpCS__Group_2__0
+                    // InternalEssentialOCL.g:4941:3: rule__MapLiteralExpCS__Group_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__MapLiteralExpCS__Group_2__0();
@@ -17410,14 +17518,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group__3"
-    // InternalEssentialOCL.g:4922:1: rule__MapLiteralExpCS__Group__3 : rule__MapLiteralExpCS__Group__3__Impl ;
+    // InternalEssentialOCL.g:4949:1: rule__MapLiteralExpCS__Group__3 : rule__MapLiteralExpCS__Group__3__Impl ;
     public final void rule__MapLiteralExpCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4926:1: ( rule__MapLiteralExpCS__Group__3__Impl )
-            // InternalEssentialOCL.g:4927:2: rule__MapLiteralExpCS__Group__3__Impl
+            // InternalEssentialOCL.g:4953:1: ( rule__MapLiteralExpCS__Group__3__Impl )
+            // InternalEssentialOCL.g:4954:2: rule__MapLiteralExpCS__Group__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MapLiteralExpCS__Group__3__Impl();
@@ -17443,17 +17551,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group__3__Impl"
-    // InternalEssentialOCL.g:4933:1: rule__MapLiteralExpCS__Group__3__Impl : ( '}' ) ;
+    // InternalEssentialOCL.g:4960:1: rule__MapLiteralExpCS__Group__3__Impl : ( '}' ) ;
     public final void rule__MapLiteralExpCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4937:1: ( ( '}' ) )
-            // InternalEssentialOCL.g:4938:1: ( '}' )
+            // InternalEssentialOCL.g:4964:1: ( ( '}' ) )
+            // InternalEssentialOCL.g:4965:1: ( '}' )
             {
-            // InternalEssentialOCL.g:4938:1: ( '}' )
-            // InternalEssentialOCL.g:4939:2: '}'
+            // InternalEssentialOCL.g:4965:1: ( '}' )
+            // InternalEssentialOCL.g:4966:2: '}'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralExpCSAccess().getRightCurlyBracketKeyword_3());
@@ -17484,16 +17592,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group_2__0"
-    // InternalEssentialOCL.g:4949:1: rule__MapLiteralExpCS__Group_2__0 : rule__MapLiteralExpCS__Group_2__0__Impl rule__MapLiteralExpCS__Group_2__1 ;
+    // InternalEssentialOCL.g:4976:1: rule__MapLiteralExpCS__Group_2__0 : rule__MapLiteralExpCS__Group_2__0__Impl rule__MapLiteralExpCS__Group_2__1 ;
     public final void rule__MapLiteralExpCS__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4953:1: ( rule__MapLiteralExpCS__Group_2__0__Impl rule__MapLiteralExpCS__Group_2__1 )
-            // InternalEssentialOCL.g:4954:2: rule__MapLiteralExpCS__Group_2__0__Impl rule__MapLiteralExpCS__Group_2__1
+            // InternalEssentialOCL.g:4980:1: ( rule__MapLiteralExpCS__Group_2__0__Impl rule__MapLiteralExpCS__Group_2__1 )
+            // InternalEssentialOCL.g:4981:2: rule__MapLiteralExpCS__Group_2__0__Impl rule__MapLiteralExpCS__Group_2__1
             {
-            pushFollow(FollowSets000.FOLLOW_8);
+            pushFollow(FollowSets000.FOLLOW_10);
             rule__MapLiteralExpCS__Group_2__0__Impl();
 
             state._fsp--;
@@ -17522,23 +17630,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group_2__0__Impl"
-    // InternalEssentialOCL.g:4961:1: rule__MapLiteralExpCS__Group_2__0__Impl : ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 ) ) ;
+    // InternalEssentialOCL.g:4988:1: rule__MapLiteralExpCS__Group_2__0__Impl : ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 ) ) ;
     public final void rule__MapLiteralExpCS__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4965:1: ( ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 ) ) )
-            // InternalEssentialOCL.g:4966:1: ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 ) )
+            // InternalEssentialOCL.g:4992:1: ( ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 ) ) )
+            // InternalEssentialOCL.g:4993:1: ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 ) )
             {
-            // InternalEssentialOCL.g:4966:1: ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 ) )
-            // InternalEssentialOCL.g:4967:2: ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 )
+            // InternalEssentialOCL.g:4993:1: ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 ) )
+            // InternalEssentialOCL.g:4994:2: ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralExpCSAccess().getOwnedPartsAssignment_2_0());
             }
-            // InternalEssentialOCL.g:4968:2: ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 )
-            // InternalEssentialOCL.g:4968:3: rule__MapLiteralExpCS__OwnedPartsAssignment_2_0
+            // InternalEssentialOCL.g:4995:2: ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 )
+            // InternalEssentialOCL.g:4995:3: rule__MapLiteralExpCS__OwnedPartsAssignment_2_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MapLiteralExpCS__OwnedPartsAssignment_2_0();
@@ -17573,14 +17681,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group_2__1"
-    // InternalEssentialOCL.g:4976:1: rule__MapLiteralExpCS__Group_2__1 : rule__MapLiteralExpCS__Group_2__1__Impl ;
+    // InternalEssentialOCL.g:5003:1: rule__MapLiteralExpCS__Group_2__1 : rule__MapLiteralExpCS__Group_2__1__Impl ;
     public final void rule__MapLiteralExpCS__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4980:1: ( rule__MapLiteralExpCS__Group_2__1__Impl )
-            // InternalEssentialOCL.g:4981:2: rule__MapLiteralExpCS__Group_2__1__Impl
+            // InternalEssentialOCL.g:5007:1: ( rule__MapLiteralExpCS__Group_2__1__Impl )
+            // InternalEssentialOCL.g:5008:2: rule__MapLiteralExpCS__Group_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MapLiteralExpCS__Group_2__1__Impl();
@@ -17606,35 +17714,35 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group_2__1__Impl"
-    // InternalEssentialOCL.g:4987:1: rule__MapLiteralExpCS__Group_2__1__Impl : ( ( rule__MapLiteralExpCS__Group_2_1__0 )* ) ;
+    // InternalEssentialOCL.g:5014:1: rule__MapLiteralExpCS__Group_2__1__Impl : ( ( rule__MapLiteralExpCS__Group_2_1__0 )* ) ;
     public final void rule__MapLiteralExpCS__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:4991:1: ( ( ( rule__MapLiteralExpCS__Group_2_1__0 )* ) )
-            // InternalEssentialOCL.g:4992:1: ( ( rule__MapLiteralExpCS__Group_2_1__0 )* )
+            // InternalEssentialOCL.g:5018:1: ( ( ( rule__MapLiteralExpCS__Group_2_1__0 )* ) )
+            // InternalEssentialOCL.g:5019:1: ( ( rule__MapLiteralExpCS__Group_2_1__0 )* )
             {
-            // InternalEssentialOCL.g:4992:1: ( ( rule__MapLiteralExpCS__Group_2_1__0 )* )
-            // InternalEssentialOCL.g:4993:2: ( rule__MapLiteralExpCS__Group_2_1__0 )*
+            // InternalEssentialOCL.g:5019:1: ( ( rule__MapLiteralExpCS__Group_2_1__0 )* )
+            // InternalEssentialOCL.g:5020:2: ( rule__MapLiteralExpCS__Group_2_1__0 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralExpCSAccess().getGroup_2_1());
             }
-            // InternalEssentialOCL.g:4994:2: ( rule__MapLiteralExpCS__Group_2_1__0 )*
-            loop52:
+            // InternalEssentialOCL.g:5021:2: ( rule__MapLiteralExpCS__Group_2_1__0 )*
+            loop53:
             do {
-                int alt52=2;
-                int LA52_0 = input.LA(1);
+                int alt53=2;
+                int LA53_0 = input.LA(1);
 
-                if ( (LA52_0==61) ) {
-                    alt52=1;
+                if ( (LA53_0==61) ) {
+                    alt53=1;
                 }
 
 
-                switch (alt52) {
+                switch (alt53) {
             	case 1 :
-            	    // InternalEssentialOCL.g:4994:3: rule__MapLiteralExpCS__Group_2_1__0
+            	    // InternalEssentialOCL.g:5021:3: rule__MapLiteralExpCS__Group_2_1__0
             	    {
             	    pushFollow(FollowSets000.FOLLOW_11);
             	    rule__MapLiteralExpCS__Group_2_1__0();
@@ -17646,7 +17754,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop52;
+            	    break loop53;
                 }
             } while (true);
 
@@ -17675,14 +17783,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group_2_1__0"
-    // InternalEssentialOCL.g:5003:1: rule__MapLiteralExpCS__Group_2_1__0 : rule__MapLiteralExpCS__Group_2_1__0__Impl rule__MapLiteralExpCS__Group_2_1__1 ;
+    // InternalEssentialOCL.g:5030:1: rule__MapLiteralExpCS__Group_2_1__0 : rule__MapLiteralExpCS__Group_2_1__0__Impl rule__MapLiteralExpCS__Group_2_1__1 ;
     public final void rule__MapLiteralExpCS__Group_2_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5007:1: ( rule__MapLiteralExpCS__Group_2_1__0__Impl rule__MapLiteralExpCS__Group_2_1__1 )
-            // InternalEssentialOCL.g:5008:2: rule__MapLiteralExpCS__Group_2_1__0__Impl rule__MapLiteralExpCS__Group_2_1__1
+            // InternalEssentialOCL.g:5034:1: ( rule__MapLiteralExpCS__Group_2_1__0__Impl rule__MapLiteralExpCS__Group_2_1__1 )
+            // InternalEssentialOCL.g:5035:2: rule__MapLiteralExpCS__Group_2_1__0__Impl rule__MapLiteralExpCS__Group_2_1__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__MapLiteralExpCS__Group_2_1__0__Impl();
@@ -17713,17 +17821,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group_2_1__0__Impl"
-    // InternalEssentialOCL.g:5015:1: rule__MapLiteralExpCS__Group_2_1__0__Impl : ( ',' ) ;
+    // InternalEssentialOCL.g:5042:1: rule__MapLiteralExpCS__Group_2_1__0__Impl : ( ',' ) ;
     public final void rule__MapLiteralExpCS__Group_2_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5019:1: ( ( ',' ) )
-            // InternalEssentialOCL.g:5020:1: ( ',' )
+            // InternalEssentialOCL.g:5046:1: ( ( ',' ) )
+            // InternalEssentialOCL.g:5047:1: ( ',' )
             {
-            // InternalEssentialOCL.g:5020:1: ( ',' )
-            // InternalEssentialOCL.g:5021:2: ','
+            // InternalEssentialOCL.g:5047:1: ( ',' )
+            // InternalEssentialOCL.g:5048:2: ','
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralExpCSAccess().getCommaKeyword_2_1_0());
@@ -17754,14 +17862,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group_2_1__1"
-    // InternalEssentialOCL.g:5030:1: rule__MapLiteralExpCS__Group_2_1__1 : rule__MapLiteralExpCS__Group_2_1__1__Impl ;
+    // InternalEssentialOCL.g:5057:1: rule__MapLiteralExpCS__Group_2_1__1 : rule__MapLiteralExpCS__Group_2_1__1__Impl ;
     public final void rule__MapLiteralExpCS__Group_2_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5034:1: ( rule__MapLiteralExpCS__Group_2_1__1__Impl )
-            // InternalEssentialOCL.g:5035:2: rule__MapLiteralExpCS__Group_2_1__1__Impl
+            // InternalEssentialOCL.g:5061:1: ( rule__MapLiteralExpCS__Group_2_1__1__Impl )
+            // InternalEssentialOCL.g:5062:2: rule__MapLiteralExpCS__Group_2_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MapLiteralExpCS__Group_2_1__1__Impl();
@@ -17787,23 +17895,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__Group_2_1__1__Impl"
-    // InternalEssentialOCL.g:5041:1: rule__MapLiteralExpCS__Group_2_1__1__Impl : ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 ) ) ;
+    // InternalEssentialOCL.g:5068:1: rule__MapLiteralExpCS__Group_2_1__1__Impl : ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 ) ) ;
     public final void rule__MapLiteralExpCS__Group_2_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5045:1: ( ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 ) ) )
-            // InternalEssentialOCL.g:5046:1: ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 ) )
+            // InternalEssentialOCL.g:5072:1: ( ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 ) ) )
+            // InternalEssentialOCL.g:5073:1: ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 ) )
             {
-            // InternalEssentialOCL.g:5046:1: ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 ) )
-            // InternalEssentialOCL.g:5047:2: ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 )
+            // InternalEssentialOCL.g:5073:1: ( ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 ) )
+            // InternalEssentialOCL.g:5074:2: ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralExpCSAccess().getOwnedPartsAssignment_2_1_1());
             }
-            // InternalEssentialOCL.g:5048:2: ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 )
-            // InternalEssentialOCL.g:5048:3: rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1
+            // InternalEssentialOCL.g:5075:2: ( rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 )
+            // InternalEssentialOCL.g:5075:3: rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1();
@@ -17838,14 +17946,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralPartCS__Group__0"
-    // InternalEssentialOCL.g:5057:1: rule__MapLiteralPartCS__Group__0 : rule__MapLiteralPartCS__Group__0__Impl rule__MapLiteralPartCS__Group__1 ;
+    // InternalEssentialOCL.g:5084:1: rule__MapLiteralPartCS__Group__0 : rule__MapLiteralPartCS__Group__0__Impl rule__MapLiteralPartCS__Group__1 ;
     public final void rule__MapLiteralPartCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5061:1: ( rule__MapLiteralPartCS__Group__0__Impl rule__MapLiteralPartCS__Group__1 )
-            // InternalEssentialOCL.g:5062:2: rule__MapLiteralPartCS__Group__0__Impl rule__MapLiteralPartCS__Group__1
+            // InternalEssentialOCL.g:5088:1: ( rule__MapLiteralPartCS__Group__0__Impl rule__MapLiteralPartCS__Group__1 )
+            // InternalEssentialOCL.g:5089:2: rule__MapLiteralPartCS__Group__0__Impl rule__MapLiteralPartCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_23);
             rule__MapLiteralPartCS__Group__0__Impl();
@@ -17876,23 +17984,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralPartCS__Group__0__Impl"
-    // InternalEssentialOCL.g:5069:1: rule__MapLiteralPartCS__Group__0__Impl : ( ( rule__MapLiteralPartCS__OwnedKeyAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:5096:1: rule__MapLiteralPartCS__Group__0__Impl : ( ( rule__MapLiteralPartCS__OwnedKeyAssignment_0 ) ) ;
     public final void rule__MapLiteralPartCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5073:1: ( ( ( rule__MapLiteralPartCS__OwnedKeyAssignment_0 ) ) )
-            // InternalEssentialOCL.g:5074:1: ( ( rule__MapLiteralPartCS__OwnedKeyAssignment_0 ) )
+            // InternalEssentialOCL.g:5100:1: ( ( ( rule__MapLiteralPartCS__OwnedKeyAssignment_0 ) ) )
+            // InternalEssentialOCL.g:5101:1: ( ( rule__MapLiteralPartCS__OwnedKeyAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:5074:1: ( ( rule__MapLiteralPartCS__OwnedKeyAssignment_0 ) )
-            // InternalEssentialOCL.g:5075:2: ( rule__MapLiteralPartCS__OwnedKeyAssignment_0 )
+            // InternalEssentialOCL.g:5101:1: ( ( rule__MapLiteralPartCS__OwnedKeyAssignment_0 ) )
+            // InternalEssentialOCL.g:5102:2: ( rule__MapLiteralPartCS__OwnedKeyAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralPartCSAccess().getOwnedKeyAssignment_0());
             }
-            // InternalEssentialOCL.g:5076:2: ( rule__MapLiteralPartCS__OwnedKeyAssignment_0 )
-            // InternalEssentialOCL.g:5076:3: rule__MapLiteralPartCS__OwnedKeyAssignment_0
+            // InternalEssentialOCL.g:5103:2: ( rule__MapLiteralPartCS__OwnedKeyAssignment_0 )
+            // InternalEssentialOCL.g:5103:3: rule__MapLiteralPartCS__OwnedKeyAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MapLiteralPartCS__OwnedKeyAssignment_0();
@@ -17927,14 +18035,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralPartCS__Group__1"
-    // InternalEssentialOCL.g:5084:1: rule__MapLiteralPartCS__Group__1 : rule__MapLiteralPartCS__Group__1__Impl rule__MapLiteralPartCS__Group__2 ;
+    // InternalEssentialOCL.g:5111:1: rule__MapLiteralPartCS__Group__1 : rule__MapLiteralPartCS__Group__1__Impl rule__MapLiteralPartCS__Group__2 ;
     public final void rule__MapLiteralPartCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5088:1: ( rule__MapLiteralPartCS__Group__1__Impl rule__MapLiteralPartCS__Group__2 )
-            // InternalEssentialOCL.g:5089:2: rule__MapLiteralPartCS__Group__1__Impl rule__MapLiteralPartCS__Group__2
+            // InternalEssentialOCL.g:5115:1: ( rule__MapLiteralPartCS__Group__1__Impl rule__MapLiteralPartCS__Group__2 )
+            // InternalEssentialOCL.g:5116:2: rule__MapLiteralPartCS__Group__1__Impl rule__MapLiteralPartCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__MapLiteralPartCS__Group__1__Impl();
@@ -17965,23 +18073,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralPartCS__Group__1__Impl"
-    // InternalEssentialOCL.g:5096:1: rule__MapLiteralPartCS__Group__1__Impl : ( ( rule__MapLiteralPartCS__Alternatives_1 ) ) ;
+    // InternalEssentialOCL.g:5123:1: rule__MapLiteralPartCS__Group__1__Impl : ( ( rule__MapLiteralPartCS__Alternatives_1 ) ) ;
     public final void rule__MapLiteralPartCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5100:1: ( ( ( rule__MapLiteralPartCS__Alternatives_1 ) ) )
-            // InternalEssentialOCL.g:5101:1: ( ( rule__MapLiteralPartCS__Alternatives_1 ) )
+            // InternalEssentialOCL.g:5127:1: ( ( ( rule__MapLiteralPartCS__Alternatives_1 ) ) )
+            // InternalEssentialOCL.g:5128:1: ( ( rule__MapLiteralPartCS__Alternatives_1 ) )
             {
-            // InternalEssentialOCL.g:5101:1: ( ( rule__MapLiteralPartCS__Alternatives_1 ) )
-            // InternalEssentialOCL.g:5102:2: ( rule__MapLiteralPartCS__Alternatives_1 )
+            // InternalEssentialOCL.g:5128:1: ( ( rule__MapLiteralPartCS__Alternatives_1 ) )
+            // InternalEssentialOCL.g:5129:2: ( rule__MapLiteralPartCS__Alternatives_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralPartCSAccess().getAlternatives_1());
             }
-            // InternalEssentialOCL.g:5103:2: ( rule__MapLiteralPartCS__Alternatives_1 )
-            // InternalEssentialOCL.g:5103:3: rule__MapLiteralPartCS__Alternatives_1
+            // InternalEssentialOCL.g:5130:2: ( rule__MapLiteralPartCS__Alternatives_1 )
+            // InternalEssentialOCL.g:5130:3: rule__MapLiteralPartCS__Alternatives_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MapLiteralPartCS__Alternatives_1();
@@ -18016,14 +18124,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralPartCS__Group__2"
-    // InternalEssentialOCL.g:5111:1: rule__MapLiteralPartCS__Group__2 : rule__MapLiteralPartCS__Group__2__Impl ;
+    // InternalEssentialOCL.g:5138:1: rule__MapLiteralPartCS__Group__2 : rule__MapLiteralPartCS__Group__2__Impl ;
     public final void rule__MapLiteralPartCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5115:1: ( rule__MapLiteralPartCS__Group__2__Impl )
-            // InternalEssentialOCL.g:5116:2: rule__MapLiteralPartCS__Group__2__Impl
+            // InternalEssentialOCL.g:5142:1: ( rule__MapLiteralPartCS__Group__2__Impl )
+            // InternalEssentialOCL.g:5143:2: rule__MapLiteralPartCS__Group__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MapLiteralPartCS__Group__2__Impl();
@@ -18049,23 +18157,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralPartCS__Group__2__Impl"
-    // InternalEssentialOCL.g:5122:1: rule__MapLiteralPartCS__Group__2__Impl : ( ( rule__MapLiteralPartCS__OwnedValueAssignment_2 ) ) ;
+    // InternalEssentialOCL.g:5149:1: rule__MapLiteralPartCS__Group__2__Impl : ( ( rule__MapLiteralPartCS__OwnedValueAssignment_2 ) ) ;
     public final void rule__MapLiteralPartCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5126:1: ( ( ( rule__MapLiteralPartCS__OwnedValueAssignment_2 ) ) )
-            // InternalEssentialOCL.g:5127:1: ( ( rule__MapLiteralPartCS__OwnedValueAssignment_2 ) )
+            // InternalEssentialOCL.g:5153:1: ( ( ( rule__MapLiteralPartCS__OwnedValueAssignment_2 ) ) )
+            // InternalEssentialOCL.g:5154:1: ( ( rule__MapLiteralPartCS__OwnedValueAssignment_2 ) )
             {
-            // InternalEssentialOCL.g:5127:1: ( ( rule__MapLiteralPartCS__OwnedValueAssignment_2 ) )
-            // InternalEssentialOCL.g:5128:2: ( rule__MapLiteralPartCS__OwnedValueAssignment_2 )
+            // InternalEssentialOCL.g:5154:1: ( ( rule__MapLiteralPartCS__OwnedValueAssignment_2 ) )
+            // InternalEssentialOCL.g:5155:2: ( rule__MapLiteralPartCS__OwnedValueAssignment_2 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralPartCSAccess().getOwnedValueAssignment_2());
             }
-            // InternalEssentialOCL.g:5129:2: ( rule__MapLiteralPartCS__OwnedValueAssignment_2 )
-            // InternalEssentialOCL.g:5129:3: rule__MapLiteralPartCS__OwnedValueAssignment_2
+            // InternalEssentialOCL.g:5156:2: ( rule__MapLiteralPartCS__OwnedValueAssignment_2 )
+            // InternalEssentialOCL.g:5156:3: rule__MapLiteralPartCS__OwnedValueAssignment_2
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MapLiteralPartCS__OwnedValueAssignment_2();
@@ -18100,14 +18208,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group__0"
-    // InternalEssentialOCL.g:5138:1: rule__TupleLiteralExpCS__Group__0 : rule__TupleLiteralExpCS__Group__0__Impl rule__TupleLiteralExpCS__Group__1 ;
+    // InternalEssentialOCL.g:5165:1: rule__TupleLiteralExpCS__Group__0 : rule__TupleLiteralExpCS__Group__0__Impl rule__TupleLiteralExpCS__Group__1 ;
     public final void rule__TupleLiteralExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5142:1: ( rule__TupleLiteralExpCS__Group__0__Impl rule__TupleLiteralExpCS__Group__1 )
-            // InternalEssentialOCL.g:5143:2: rule__TupleLiteralExpCS__Group__0__Impl rule__TupleLiteralExpCS__Group__1
+            // InternalEssentialOCL.g:5169:1: ( rule__TupleLiteralExpCS__Group__0__Impl rule__TupleLiteralExpCS__Group__1 )
+            // InternalEssentialOCL.g:5170:2: rule__TupleLiteralExpCS__Group__0__Impl rule__TupleLiteralExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_14);
             rule__TupleLiteralExpCS__Group__0__Impl();
@@ -18138,17 +18246,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:5150:1: rule__TupleLiteralExpCS__Group__0__Impl : ( 'Tuple' ) ;
+    // InternalEssentialOCL.g:5177:1: rule__TupleLiteralExpCS__Group__0__Impl : ( 'Tuple' ) ;
     public final void rule__TupleLiteralExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5154:1: ( ( 'Tuple' ) )
-            // InternalEssentialOCL.g:5155:1: ( 'Tuple' )
+            // InternalEssentialOCL.g:5181:1: ( ( 'Tuple' ) )
+            // InternalEssentialOCL.g:5182:1: ( 'Tuple' )
             {
-            // InternalEssentialOCL.g:5155:1: ( 'Tuple' )
-            // InternalEssentialOCL.g:5156:2: 'Tuple'
+            // InternalEssentialOCL.g:5182:1: ( 'Tuple' )
+            // InternalEssentialOCL.g:5183:2: 'Tuple'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralExpCSAccess().getTupleKeyword_0());
@@ -18179,14 +18287,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group__1"
-    // InternalEssentialOCL.g:5165:1: rule__TupleLiteralExpCS__Group__1 : rule__TupleLiteralExpCS__Group__1__Impl rule__TupleLiteralExpCS__Group__2 ;
+    // InternalEssentialOCL.g:5192:1: rule__TupleLiteralExpCS__Group__1 : rule__TupleLiteralExpCS__Group__1__Impl rule__TupleLiteralExpCS__Group__2 ;
     public final void rule__TupleLiteralExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5169:1: ( rule__TupleLiteralExpCS__Group__1__Impl rule__TupleLiteralExpCS__Group__2 )
-            // InternalEssentialOCL.g:5170:2: rule__TupleLiteralExpCS__Group__1__Impl rule__TupleLiteralExpCS__Group__2
+            // InternalEssentialOCL.g:5196:1: ( rule__TupleLiteralExpCS__Group__1__Impl rule__TupleLiteralExpCS__Group__2 )
+            // InternalEssentialOCL.g:5197:2: rule__TupleLiteralExpCS__Group__1__Impl rule__TupleLiteralExpCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__TupleLiteralExpCS__Group__1__Impl();
@@ -18217,17 +18325,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:5177:1: rule__TupleLiteralExpCS__Group__1__Impl : ( '{' ) ;
+    // InternalEssentialOCL.g:5204:1: rule__TupleLiteralExpCS__Group__1__Impl : ( '{' ) ;
     public final void rule__TupleLiteralExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5181:1: ( ( '{' ) )
-            // InternalEssentialOCL.g:5182:1: ( '{' )
+            // InternalEssentialOCL.g:5208:1: ( ( '{' ) )
+            // InternalEssentialOCL.g:5209:1: ( '{' )
             {
-            // InternalEssentialOCL.g:5182:1: ( '{' )
-            // InternalEssentialOCL.g:5183:2: '{'
+            // InternalEssentialOCL.g:5209:1: ( '{' )
+            // InternalEssentialOCL.g:5210:2: '{'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralExpCSAccess().getLeftCurlyBracketKeyword_1());
@@ -18258,14 +18366,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group__2"
-    // InternalEssentialOCL.g:5192:1: rule__TupleLiteralExpCS__Group__2 : rule__TupleLiteralExpCS__Group__2__Impl rule__TupleLiteralExpCS__Group__3 ;
+    // InternalEssentialOCL.g:5219:1: rule__TupleLiteralExpCS__Group__2 : rule__TupleLiteralExpCS__Group__2__Impl rule__TupleLiteralExpCS__Group__3 ;
     public final void rule__TupleLiteralExpCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5196:1: ( rule__TupleLiteralExpCS__Group__2__Impl rule__TupleLiteralExpCS__Group__3 )
-            // InternalEssentialOCL.g:5197:2: rule__TupleLiteralExpCS__Group__2__Impl rule__TupleLiteralExpCS__Group__3
+            // InternalEssentialOCL.g:5223:1: ( rule__TupleLiteralExpCS__Group__2__Impl rule__TupleLiteralExpCS__Group__3 )
+            // InternalEssentialOCL.g:5224:2: rule__TupleLiteralExpCS__Group__2__Impl rule__TupleLiteralExpCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_24);
             rule__TupleLiteralExpCS__Group__2__Impl();
@@ -18296,23 +18404,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group__2__Impl"
-    // InternalEssentialOCL.g:5204:1: rule__TupleLiteralExpCS__Group__2__Impl : ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_2 ) ) ;
+    // InternalEssentialOCL.g:5231:1: rule__TupleLiteralExpCS__Group__2__Impl : ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_2 ) ) ;
     public final void rule__TupleLiteralExpCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5208:1: ( ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_2 ) ) )
-            // InternalEssentialOCL.g:5209:1: ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_2 ) )
+            // InternalEssentialOCL.g:5235:1: ( ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_2 ) ) )
+            // InternalEssentialOCL.g:5236:1: ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_2 ) )
             {
-            // InternalEssentialOCL.g:5209:1: ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_2 ) )
-            // InternalEssentialOCL.g:5210:2: ( rule__TupleLiteralExpCS__OwnedPartsAssignment_2 )
+            // InternalEssentialOCL.g:5236:1: ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_2 ) )
+            // InternalEssentialOCL.g:5237:2: ( rule__TupleLiteralExpCS__OwnedPartsAssignment_2 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralExpCSAccess().getOwnedPartsAssignment_2());
             }
-            // InternalEssentialOCL.g:5211:2: ( rule__TupleLiteralExpCS__OwnedPartsAssignment_2 )
-            // InternalEssentialOCL.g:5211:3: rule__TupleLiteralExpCS__OwnedPartsAssignment_2
+            // InternalEssentialOCL.g:5238:2: ( rule__TupleLiteralExpCS__OwnedPartsAssignment_2 )
+            // InternalEssentialOCL.g:5238:3: rule__TupleLiteralExpCS__OwnedPartsAssignment_2
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleLiteralExpCS__OwnedPartsAssignment_2();
@@ -18347,14 +18455,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group__3"
-    // InternalEssentialOCL.g:5219:1: rule__TupleLiteralExpCS__Group__3 : rule__TupleLiteralExpCS__Group__3__Impl rule__TupleLiteralExpCS__Group__4 ;
+    // InternalEssentialOCL.g:5246:1: rule__TupleLiteralExpCS__Group__3 : rule__TupleLiteralExpCS__Group__3__Impl rule__TupleLiteralExpCS__Group__4 ;
     public final void rule__TupleLiteralExpCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5223:1: ( rule__TupleLiteralExpCS__Group__3__Impl rule__TupleLiteralExpCS__Group__4 )
-            // InternalEssentialOCL.g:5224:2: rule__TupleLiteralExpCS__Group__3__Impl rule__TupleLiteralExpCS__Group__4
+            // InternalEssentialOCL.g:5250:1: ( rule__TupleLiteralExpCS__Group__3__Impl rule__TupleLiteralExpCS__Group__4 )
+            // InternalEssentialOCL.g:5251:2: rule__TupleLiteralExpCS__Group__3__Impl rule__TupleLiteralExpCS__Group__4
             {
             pushFollow(FollowSets000.FOLLOW_24);
             rule__TupleLiteralExpCS__Group__3__Impl();
@@ -18385,35 +18493,35 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group__3__Impl"
-    // InternalEssentialOCL.g:5231:1: rule__TupleLiteralExpCS__Group__3__Impl : ( ( rule__TupleLiteralExpCS__Group_3__0 )* ) ;
+    // InternalEssentialOCL.g:5258:1: rule__TupleLiteralExpCS__Group__3__Impl : ( ( rule__TupleLiteralExpCS__Group_3__0 )* ) ;
     public final void rule__TupleLiteralExpCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5235:1: ( ( ( rule__TupleLiteralExpCS__Group_3__0 )* ) )
-            // InternalEssentialOCL.g:5236:1: ( ( rule__TupleLiteralExpCS__Group_3__0 )* )
+            // InternalEssentialOCL.g:5262:1: ( ( ( rule__TupleLiteralExpCS__Group_3__0 )* ) )
+            // InternalEssentialOCL.g:5263:1: ( ( rule__TupleLiteralExpCS__Group_3__0 )* )
             {
-            // InternalEssentialOCL.g:5236:1: ( ( rule__TupleLiteralExpCS__Group_3__0 )* )
-            // InternalEssentialOCL.g:5237:2: ( rule__TupleLiteralExpCS__Group_3__0 )*
+            // InternalEssentialOCL.g:5263:1: ( ( rule__TupleLiteralExpCS__Group_3__0 )* )
+            // InternalEssentialOCL.g:5264:2: ( rule__TupleLiteralExpCS__Group_3__0 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralExpCSAccess().getGroup_3());
             }
-            // InternalEssentialOCL.g:5238:2: ( rule__TupleLiteralExpCS__Group_3__0 )*
-            loop53:
+            // InternalEssentialOCL.g:5265:2: ( rule__TupleLiteralExpCS__Group_3__0 )*
+            loop54:
             do {
-                int alt53=2;
-                int LA53_0 = input.LA(1);
+                int alt54=2;
+                int LA54_0 = input.LA(1);
 
-                if ( (LA53_0==61) ) {
-                    alt53=1;
+                if ( (LA54_0==61) ) {
+                    alt54=1;
                 }
 
 
-                switch (alt53) {
+                switch (alt54) {
             	case 1 :
-            	    // InternalEssentialOCL.g:5238:3: rule__TupleLiteralExpCS__Group_3__0
+            	    // InternalEssentialOCL.g:5265:3: rule__TupleLiteralExpCS__Group_3__0
             	    {
             	    pushFollow(FollowSets000.FOLLOW_11);
             	    rule__TupleLiteralExpCS__Group_3__0();
@@ -18425,7 +18533,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop53;
+            	    break loop54;
                 }
             } while (true);
 
@@ -18454,14 +18562,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group__4"
-    // InternalEssentialOCL.g:5246:1: rule__TupleLiteralExpCS__Group__4 : rule__TupleLiteralExpCS__Group__4__Impl ;
+    // InternalEssentialOCL.g:5273:1: rule__TupleLiteralExpCS__Group__4 : rule__TupleLiteralExpCS__Group__4__Impl ;
     public final void rule__TupleLiteralExpCS__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5250:1: ( rule__TupleLiteralExpCS__Group__4__Impl )
-            // InternalEssentialOCL.g:5251:2: rule__TupleLiteralExpCS__Group__4__Impl
+            // InternalEssentialOCL.g:5277:1: ( rule__TupleLiteralExpCS__Group__4__Impl )
+            // InternalEssentialOCL.g:5278:2: rule__TupleLiteralExpCS__Group__4__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleLiteralExpCS__Group__4__Impl();
@@ -18487,17 +18595,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group__4__Impl"
-    // InternalEssentialOCL.g:5257:1: rule__TupleLiteralExpCS__Group__4__Impl : ( '}' ) ;
+    // InternalEssentialOCL.g:5284:1: rule__TupleLiteralExpCS__Group__4__Impl : ( '}' ) ;
     public final void rule__TupleLiteralExpCS__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5261:1: ( ( '}' ) )
-            // InternalEssentialOCL.g:5262:1: ( '}' )
+            // InternalEssentialOCL.g:5288:1: ( ( '}' ) )
+            // InternalEssentialOCL.g:5289:1: ( '}' )
             {
-            // InternalEssentialOCL.g:5262:1: ( '}' )
-            // InternalEssentialOCL.g:5263:2: '}'
+            // InternalEssentialOCL.g:5289:1: ( '}' )
+            // InternalEssentialOCL.g:5290:2: '}'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralExpCSAccess().getRightCurlyBracketKeyword_4());
@@ -18528,14 +18636,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group_3__0"
-    // InternalEssentialOCL.g:5273:1: rule__TupleLiteralExpCS__Group_3__0 : rule__TupleLiteralExpCS__Group_3__0__Impl rule__TupleLiteralExpCS__Group_3__1 ;
+    // InternalEssentialOCL.g:5300:1: rule__TupleLiteralExpCS__Group_3__0 : rule__TupleLiteralExpCS__Group_3__0__Impl rule__TupleLiteralExpCS__Group_3__1 ;
     public final void rule__TupleLiteralExpCS__Group_3__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5277:1: ( rule__TupleLiteralExpCS__Group_3__0__Impl rule__TupleLiteralExpCS__Group_3__1 )
-            // InternalEssentialOCL.g:5278:2: rule__TupleLiteralExpCS__Group_3__0__Impl rule__TupleLiteralExpCS__Group_3__1
+            // InternalEssentialOCL.g:5304:1: ( rule__TupleLiteralExpCS__Group_3__0__Impl rule__TupleLiteralExpCS__Group_3__1 )
+            // InternalEssentialOCL.g:5305:2: rule__TupleLiteralExpCS__Group_3__0__Impl rule__TupleLiteralExpCS__Group_3__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__TupleLiteralExpCS__Group_3__0__Impl();
@@ -18566,17 +18674,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group_3__0__Impl"
-    // InternalEssentialOCL.g:5285:1: rule__TupleLiteralExpCS__Group_3__0__Impl : ( ',' ) ;
+    // InternalEssentialOCL.g:5312:1: rule__TupleLiteralExpCS__Group_3__0__Impl : ( ',' ) ;
     public final void rule__TupleLiteralExpCS__Group_3__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5289:1: ( ( ',' ) )
-            // InternalEssentialOCL.g:5290:1: ( ',' )
+            // InternalEssentialOCL.g:5316:1: ( ( ',' ) )
+            // InternalEssentialOCL.g:5317:1: ( ',' )
             {
-            // InternalEssentialOCL.g:5290:1: ( ',' )
-            // InternalEssentialOCL.g:5291:2: ','
+            // InternalEssentialOCL.g:5317:1: ( ',' )
+            // InternalEssentialOCL.g:5318:2: ','
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralExpCSAccess().getCommaKeyword_3_0());
@@ -18607,14 +18715,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group_3__1"
-    // InternalEssentialOCL.g:5300:1: rule__TupleLiteralExpCS__Group_3__1 : rule__TupleLiteralExpCS__Group_3__1__Impl ;
+    // InternalEssentialOCL.g:5327:1: rule__TupleLiteralExpCS__Group_3__1 : rule__TupleLiteralExpCS__Group_3__1__Impl ;
     public final void rule__TupleLiteralExpCS__Group_3__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5304:1: ( rule__TupleLiteralExpCS__Group_3__1__Impl )
-            // InternalEssentialOCL.g:5305:2: rule__TupleLiteralExpCS__Group_3__1__Impl
+            // InternalEssentialOCL.g:5331:1: ( rule__TupleLiteralExpCS__Group_3__1__Impl )
+            // InternalEssentialOCL.g:5332:2: rule__TupleLiteralExpCS__Group_3__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleLiteralExpCS__Group_3__1__Impl();
@@ -18640,23 +18748,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__Group_3__1__Impl"
-    // InternalEssentialOCL.g:5311:1: rule__TupleLiteralExpCS__Group_3__1__Impl : ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 ) ) ;
+    // InternalEssentialOCL.g:5338:1: rule__TupleLiteralExpCS__Group_3__1__Impl : ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 ) ) ;
     public final void rule__TupleLiteralExpCS__Group_3__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5315:1: ( ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 ) ) )
-            // InternalEssentialOCL.g:5316:1: ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 ) )
+            // InternalEssentialOCL.g:5342:1: ( ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 ) ) )
+            // InternalEssentialOCL.g:5343:1: ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 ) )
             {
-            // InternalEssentialOCL.g:5316:1: ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 ) )
-            // InternalEssentialOCL.g:5317:2: ( rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 )
+            // InternalEssentialOCL.g:5343:1: ( ( rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 ) )
+            // InternalEssentialOCL.g:5344:2: ( rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralExpCSAccess().getOwnedPartsAssignment_3_1());
             }
-            // InternalEssentialOCL.g:5318:2: ( rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 )
-            // InternalEssentialOCL.g:5318:3: rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1
+            // InternalEssentialOCL.g:5345:2: ( rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 )
+            // InternalEssentialOCL.g:5345:3: rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1();
@@ -18691,14 +18799,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__Group__0"
-    // InternalEssentialOCL.g:5327:1: rule__TupleLiteralPartCS__Group__0 : rule__TupleLiteralPartCS__Group__0__Impl rule__TupleLiteralPartCS__Group__1 ;
+    // InternalEssentialOCL.g:5354:1: rule__TupleLiteralPartCS__Group__0 : rule__TupleLiteralPartCS__Group__0__Impl rule__TupleLiteralPartCS__Group__1 ;
     public final void rule__TupleLiteralPartCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5331:1: ( rule__TupleLiteralPartCS__Group__0__Impl rule__TupleLiteralPartCS__Group__1 )
-            // InternalEssentialOCL.g:5332:2: rule__TupleLiteralPartCS__Group__0__Impl rule__TupleLiteralPartCS__Group__1
+            // InternalEssentialOCL.g:5358:1: ( rule__TupleLiteralPartCS__Group__0__Impl rule__TupleLiteralPartCS__Group__1 )
+            // InternalEssentialOCL.g:5359:2: rule__TupleLiteralPartCS__Group__0__Impl rule__TupleLiteralPartCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_25);
             rule__TupleLiteralPartCS__Group__0__Impl();
@@ -18729,23 +18837,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__Group__0__Impl"
-    // InternalEssentialOCL.g:5339:1: rule__TupleLiteralPartCS__Group__0__Impl : ( ( rule__TupleLiteralPartCS__NameAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:5366:1: rule__TupleLiteralPartCS__Group__0__Impl : ( ( rule__TupleLiteralPartCS__NameAssignment_0 ) ) ;
     public final void rule__TupleLiteralPartCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5343:1: ( ( ( rule__TupleLiteralPartCS__NameAssignment_0 ) ) )
-            // InternalEssentialOCL.g:5344:1: ( ( rule__TupleLiteralPartCS__NameAssignment_0 ) )
+            // InternalEssentialOCL.g:5370:1: ( ( ( rule__TupleLiteralPartCS__NameAssignment_0 ) ) )
+            // InternalEssentialOCL.g:5371:1: ( ( rule__TupleLiteralPartCS__NameAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:5344:1: ( ( rule__TupleLiteralPartCS__NameAssignment_0 ) )
-            // InternalEssentialOCL.g:5345:2: ( rule__TupleLiteralPartCS__NameAssignment_0 )
+            // InternalEssentialOCL.g:5371:1: ( ( rule__TupleLiteralPartCS__NameAssignment_0 ) )
+            // InternalEssentialOCL.g:5372:2: ( rule__TupleLiteralPartCS__NameAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralPartCSAccess().getNameAssignment_0());
             }
-            // InternalEssentialOCL.g:5346:2: ( rule__TupleLiteralPartCS__NameAssignment_0 )
-            // InternalEssentialOCL.g:5346:3: rule__TupleLiteralPartCS__NameAssignment_0
+            // InternalEssentialOCL.g:5373:2: ( rule__TupleLiteralPartCS__NameAssignment_0 )
+            // InternalEssentialOCL.g:5373:3: rule__TupleLiteralPartCS__NameAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleLiteralPartCS__NameAssignment_0();
@@ -18780,14 +18888,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__Group__1"
-    // InternalEssentialOCL.g:5354:1: rule__TupleLiteralPartCS__Group__1 : rule__TupleLiteralPartCS__Group__1__Impl rule__TupleLiteralPartCS__Group__2 ;
+    // InternalEssentialOCL.g:5381:1: rule__TupleLiteralPartCS__Group__1 : rule__TupleLiteralPartCS__Group__1__Impl rule__TupleLiteralPartCS__Group__2 ;
     public final void rule__TupleLiteralPartCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5358:1: ( rule__TupleLiteralPartCS__Group__1__Impl rule__TupleLiteralPartCS__Group__2 )
-            // InternalEssentialOCL.g:5359:2: rule__TupleLiteralPartCS__Group__1__Impl rule__TupleLiteralPartCS__Group__2
+            // InternalEssentialOCL.g:5385:1: ( rule__TupleLiteralPartCS__Group__1__Impl rule__TupleLiteralPartCS__Group__2 )
+            // InternalEssentialOCL.g:5386:2: rule__TupleLiteralPartCS__Group__1__Impl rule__TupleLiteralPartCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_25);
             rule__TupleLiteralPartCS__Group__1__Impl();
@@ -18818,31 +18926,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__Group__1__Impl"
-    // InternalEssentialOCL.g:5366:1: rule__TupleLiteralPartCS__Group__1__Impl : ( ( rule__TupleLiteralPartCS__Group_1__0 )? ) ;
+    // InternalEssentialOCL.g:5393:1: rule__TupleLiteralPartCS__Group__1__Impl : ( ( rule__TupleLiteralPartCS__Group_1__0 )? ) ;
     public final void rule__TupleLiteralPartCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5370:1: ( ( ( rule__TupleLiteralPartCS__Group_1__0 )? ) )
-            // InternalEssentialOCL.g:5371:1: ( ( rule__TupleLiteralPartCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:5397:1: ( ( ( rule__TupleLiteralPartCS__Group_1__0 )? ) )
+            // InternalEssentialOCL.g:5398:1: ( ( rule__TupleLiteralPartCS__Group_1__0 )? )
             {
-            // InternalEssentialOCL.g:5371:1: ( ( rule__TupleLiteralPartCS__Group_1__0 )? )
-            // InternalEssentialOCL.g:5372:2: ( rule__TupleLiteralPartCS__Group_1__0 )?
+            // InternalEssentialOCL.g:5398:1: ( ( rule__TupleLiteralPartCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:5399:2: ( rule__TupleLiteralPartCS__Group_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralPartCSAccess().getGroup_1());
             }
-            // InternalEssentialOCL.g:5373:2: ( rule__TupleLiteralPartCS__Group_1__0 )?
-            int alt54=2;
-            int LA54_0 = input.LA(1);
+            // InternalEssentialOCL.g:5400:2: ( rule__TupleLiteralPartCS__Group_1__0 )?
+            int alt55=2;
+            int LA55_0 = input.LA(1);
 
-            if ( (LA54_0==62) ) {
-                alt54=1;
+            if ( (LA55_0==62) ) {
+                alt55=1;
             }
-            switch (alt54) {
+            switch (alt55) {
                 case 1 :
-                    // InternalEssentialOCL.g:5373:3: rule__TupleLiteralPartCS__Group_1__0
+                    // InternalEssentialOCL.g:5400:3: rule__TupleLiteralPartCS__Group_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__TupleLiteralPartCS__Group_1__0();
@@ -18880,14 +18988,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__Group__2"
-    // InternalEssentialOCL.g:5381:1: rule__TupleLiteralPartCS__Group__2 : rule__TupleLiteralPartCS__Group__2__Impl rule__TupleLiteralPartCS__Group__3 ;
+    // InternalEssentialOCL.g:5408:1: rule__TupleLiteralPartCS__Group__2 : rule__TupleLiteralPartCS__Group__2__Impl rule__TupleLiteralPartCS__Group__3 ;
     public final void rule__TupleLiteralPartCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5385:1: ( rule__TupleLiteralPartCS__Group__2__Impl rule__TupleLiteralPartCS__Group__3 )
-            // InternalEssentialOCL.g:5386:2: rule__TupleLiteralPartCS__Group__2__Impl rule__TupleLiteralPartCS__Group__3
+            // InternalEssentialOCL.g:5412:1: ( rule__TupleLiteralPartCS__Group__2__Impl rule__TupleLiteralPartCS__Group__3 )
+            // InternalEssentialOCL.g:5413:2: rule__TupleLiteralPartCS__Group__2__Impl rule__TupleLiteralPartCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__TupleLiteralPartCS__Group__2__Impl();
@@ -18918,17 +19026,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__Group__2__Impl"
-    // InternalEssentialOCL.g:5393:1: rule__TupleLiteralPartCS__Group__2__Impl : ( '=' ) ;
+    // InternalEssentialOCL.g:5420:1: rule__TupleLiteralPartCS__Group__2__Impl : ( '=' ) ;
     public final void rule__TupleLiteralPartCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5397:1: ( ( '=' ) )
-            // InternalEssentialOCL.g:5398:1: ( '=' )
+            // InternalEssentialOCL.g:5424:1: ( ( '=' ) )
+            // InternalEssentialOCL.g:5425:1: ( '=' )
             {
-            // InternalEssentialOCL.g:5398:1: ( '=' )
-            // InternalEssentialOCL.g:5399:2: '='
+            // InternalEssentialOCL.g:5425:1: ( '=' )
+            // InternalEssentialOCL.g:5426:2: '='
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralPartCSAccess().getEqualsSignKeyword_2());
@@ -18959,14 +19067,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__Group__3"
-    // InternalEssentialOCL.g:5408:1: rule__TupleLiteralPartCS__Group__3 : rule__TupleLiteralPartCS__Group__3__Impl ;
+    // InternalEssentialOCL.g:5435:1: rule__TupleLiteralPartCS__Group__3 : rule__TupleLiteralPartCS__Group__3__Impl ;
     public final void rule__TupleLiteralPartCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5412:1: ( rule__TupleLiteralPartCS__Group__3__Impl )
-            // InternalEssentialOCL.g:5413:2: rule__TupleLiteralPartCS__Group__3__Impl
+            // InternalEssentialOCL.g:5439:1: ( rule__TupleLiteralPartCS__Group__3__Impl )
+            // InternalEssentialOCL.g:5440:2: rule__TupleLiteralPartCS__Group__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleLiteralPartCS__Group__3__Impl();
@@ -18992,23 +19100,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__Group__3__Impl"
-    // InternalEssentialOCL.g:5419:1: rule__TupleLiteralPartCS__Group__3__Impl : ( ( rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 ) ) ;
+    // InternalEssentialOCL.g:5446:1: rule__TupleLiteralPartCS__Group__3__Impl : ( ( rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 ) ) ;
     public final void rule__TupleLiteralPartCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5423:1: ( ( ( rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 ) ) )
-            // InternalEssentialOCL.g:5424:1: ( ( rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 ) )
+            // InternalEssentialOCL.g:5450:1: ( ( ( rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 ) ) )
+            // InternalEssentialOCL.g:5451:1: ( ( rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 ) )
             {
-            // InternalEssentialOCL.g:5424:1: ( ( rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 ) )
-            // InternalEssentialOCL.g:5425:2: ( rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 )
+            // InternalEssentialOCL.g:5451:1: ( ( rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 ) )
+            // InternalEssentialOCL.g:5452:2: ( rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralPartCSAccess().getOwnedInitExpressionAssignment_3());
             }
-            // InternalEssentialOCL.g:5426:2: ( rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 )
-            // InternalEssentialOCL.g:5426:3: rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3
+            // InternalEssentialOCL.g:5453:2: ( rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 )
+            // InternalEssentialOCL.g:5453:3: rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3();
@@ -19043,14 +19151,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__Group_1__0"
-    // InternalEssentialOCL.g:5435:1: rule__TupleLiteralPartCS__Group_1__0 : rule__TupleLiteralPartCS__Group_1__0__Impl rule__TupleLiteralPartCS__Group_1__1 ;
+    // InternalEssentialOCL.g:5462:1: rule__TupleLiteralPartCS__Group_1__0 : rule__TupleLiteralPartCS__Group_1__0__Impl rule__TupleLiteralPartCS__Group_1__1 ;
     public final void rule__TupleLiteralPartCS__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5439:1: ( rule__TupleLiteralPartCS__Group_1__0__Impl rule__TupleLiteralPartCS__Group_1__1 )
-            // InternalEssentialOCL.g:5440:2: rule__TupleLiteralPartCS__Group_1__0__Impl rule__TupleLiteralPartCS__Group_1__1
+            // InternalEssentialOCL.g:5466:1: ( rule__TupleLiteralPartCS__Group_1__0__Impl rule__TupleLiteralPartCS__Group_1__1 )
+            // InternalEssentialOCL.g:5467:2: rule__TupleLiteralPartCS__Group_1__0__Impl rule__TupleLiteralPartCS__Group_1__1
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__TupleLiteralPartCS__Group_1__0__Impl();
@@ -19081,17 +19189,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__Group_1__0__Impl"
-    // InternalEssentialOCL.g:5447:1: rule__TupleLiteralPartCS__Group_1__0__Impl : ( ':' ) ;
+    // InternalEssentialOCL.g:5474:1: rule__TupleLiteralPartCS__Group_1__0__Impl : ( ':' ) ;
     public final void rule__TupleLiteralPartCS__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5451:1: ( ( ':' ) )
-            // InternalEssentialOCL.g:5452:1: ( ':' )
+            // InternalEssentialOCL.g:5478:1: ( ( ':' ) )
+            // InternalEssentialOCL.g:5479:1: ( ':' )
             {
-            // InternalEssentialOCL.g:5452:1: ( ':' )
-            // InternalEssentialOCL.g:5453:2: ':'
+            // InternalEssentialOCL.g:5479:1: ( ':' )
+            // InternalEssentialOCL.g:5480:2: ':'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralPartCSAccess().getColonKeyword_1_0());
@@ -19122,14 +19230,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__Group_1__1"
-    // InternalEssentialOCL.g:5462:1: rule__TupleLiteralPartCS__Group_1__1 : rule__TupleLiteralPartCS__Group_1__1__Impl ;
+    // InternalEssentialOCL.g:5489:1: rule__TupleLiteralPartCS__Group_1__1 : rule__TupleLiteralPartCS__Group_1__1__Impl ;
     public final void rule__TupleLiteralPartCS__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5466:1: ( rule__TupleLiteralPartCS__Group_1__1__Impl )
-            // InternalEssentialOCL.g:5467:2: rule__TupleLiteralPartCS__Group_1__1__Impl
+            // InternalEssentialOCL.g:5493:1: ( rule__TupleLiteralPartCS__Group_1__1__Impl )
+            // InternalEssentialOCL.g:5494:2: rule__TupleLiteralPartCS__Group_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleLiteralPartCS__Group_1__1__Impl();
@@ -19155,23 +19263,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__Group_1__1__Impl"
-    // InternalEssentialOCL.g:5473:1: rule__TupleLiteralPartCS__Group_1__1__Impl : ( ( rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 ) ) ;
+    // InternalEssentialOCL.g:5500:1: rule__TupleLiteralPartCS__Group_1__1__Impl : ( ( rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 ) ) ;
     public final void rule__TupleLiteralPartCS__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5477:1: ( ( ( rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 ) ) )
-            // InternalEssentialOCL.g:5478:1: ( ( rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 ) )
+            // InternalEssentialOCL.g:5504:1: ( ( ( rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 ) ) )
+            // InternalEssentialOCL.g:5505:1: ( ( rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 ) )
             {
-            // InternalEssentialOCL.g:5478:1: ( ( rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 ) )
-            // InternalEssentialOCL.g:5479:2: ( rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 )
+            // InternalEssentialOCL.g:5505:1: ( ( rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 ) )
+            // InternalEssentialOCL.g:5506:2: ( rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralPartCSAccess().getOwnedTypeAssignment_1_1());
             }
-            // InternalEssentialOCL.g:5480:2: ( rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 )
-            // InternalEssentialOCL.g:5480:3: rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1
+            // InternalEssentialOCL.g:5507:2: ( rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 )
+            // InternalEssentialOCL.g:5507:3: rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1();
@@ -19206,14 +19314,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__UnlimitedNaturalLiteralExpCS__Group__0"
-    // InternalEssentialOCL.g:5489:1: rule__UnlimitedNaturalLiteralExpCS__Group__0 : rule__UnlimitedNaturalLiteralExpCS__Group__0__Impl rule__UnlimitedNaturalLiteralExpCS__Group__1 ;
+    // InternalEssentialOCL.g:5516:1: rule__UnlimitedNaturalLiteralExpCS__Group__0 : rule__UnlimitedNaturalLiteralExpCS__Group__0__Impl rule__UnlimitedNaturalLiteralExpCS__Group__1 ;
     public final void rule__UnlimitedNaturalLiteralExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5493:1: ( rule__UnlimitedNaturalLiteralExpCS__Group__0__Impl rule__UnlimitedNaturalLiteralExpCS__Group__1 )
-            // InternalEssentialOCL.g:5494:2: rule__UnlimitedNaturalLiteralExpCS__Group__0__Impl rule__UnlimitedNaturalLiteralExpCS__Group__1
+            // InternalEssentialOCL.g:5520:1: ( rule__UnlimitedNaturalLiteralExpCS__Group__0__Impl rule__UnlimitedNaturalLiteralExpCS__Group__1 )
+            // InternalEssentialOCL.g:5521:2: rule__UnlimitedNaturalLiteralExpCS__Group__0__Impl rule__UnlimitedNaturalLiteralExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_26);
             rule__UnlimitedNaturalLiteralExpCS__Group__0__Impl();
@@ -19244,23 +19352,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__UnlimitedNaturalLiteralExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:5501:1: rule__UnlimitedNaturalLiteralExpCS__Group__0__Impl : ( () ) ;
+    // InternalEssentialOCL.g:5528:1: rule__UnlimitedNaturalLiteralExpCS__Group__0__Impl : ( () ) ;
     public final void rule__UnlimitedNaturalLiteralExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5505:1: ( ( () ) )
-            // InternalEssentialOCL.g:5506:1: ( () )
+            // InternalEssentialOCL.g:5532:1: ( ( () ) )
+            // InternalEssentialOCL.g:5533:1: ( () )
             {
-            // InternalEssentialOCL.g:5506:1: ( () )
-            // InternalEssentialOCL.g:5507:2: ()
+            // InternalEssentialOCL.g:5533:1: ( () )
+            // InternalEssentialOCL.g:5534:2: ()
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getUnlimitedNaturalLiteralExpCSAccess().getUnlimitedNaturalLiteralExpCSAction_0());
             }
-            // InternalEssentialOCL.g:5508:2: ()
-            // InternalEssentialOCL.g:5508:3:
+            // InternalEssentialOCL.g:5535:2: ()
+            // InternalEssentialOCL.g:5535:3:
             {
             }
 
@@ -19285,14 +19393,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__UnlimitedNaturalLiteralExpCS__Group__1"
-    // InternalEssentialOCL.g:5516:1: rule__UnlimitedNaturalLiteralExpCS__Group__1 : rule__UnlimitedNaturalLiteralExpCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:5543:1: rule__UnlimitedNaturalLiteralExpCS__Group__1 : rule__UnlimitedNaturalLiteralExpCS__Group__1__Impl ;
     public final void rule__UnlimitedNaturalLiteralExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5520:1: ( rule__UnlimitedNaturalLiteralExpCS__Group__1__Impl )
-            // InternalEssentialOCL.g:5521:2: rule__UnlimitedNaturalLiteralExpCS__Group__1__Impl
+            // InternalEssentialOCL.g:5547:1: ( rule__UnlimitedNaturalLiteralExpCS__Group__1__Impl )
+            // InternalEssentialOCL.g:5548:2: rule__UnlimitedNaturalLiteralExpCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__UnlimitedNaturalLiteralExpCS__Group__1__Impl();
@@ -19318,17 +19426,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__UnlimitedNaturalLiteralExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:5527:1: rule__UnlimitedNaturalLiteralExpCS__Group__1__Impl : ( '*' ) ;
+    // InternalEssentialOCL.g:5554:1: rule__UnlimitedNaturalLiteralExpCS__Group__1__Impl : ( '*' ) ;
     public final void rule__UnlimitedNaturalLiteralExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5531:1: ( ( '*' ) )
-            // InternalEssentialOCL.g:5532:1: ( '*' )
+            // InternalEssentialOCL.g:5558:1: ( ( '*' ) )
+            // InternalEssentialOCL.g:5559:1: ( '*' )
             {
-            // InternalEssentialOCL.g:5532:1: ( '*' )
-            // InternalEssentialOCL.g:5533:2: '*'
+            // InternalEssentialOCL.g:5559:1: ( '*' )
+            // InternalEssentialOCL.g:5560:2: '*'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getUnlimitedNaturalLiteralExpCSAccess().getAsteriskKeyword_1());
@@ -19359,14 +19467,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__InvalidLiteralExpCS__Group__0"
-    // InternalEssentialOCL.g:5543:1: rule__InvalidLiteralExpCS__Group__0 : rule__InvalidLiteralExpCS__Group__0__Impl rule__InvalidLiteralExpCS__Group__1 ;
+    // InternalEssentialOCL.g:5570:1: rule__InvalidLiteralExpCS__Group__0 : rule__InvalidLiteralExpCS__Group__0__Impl rule__InvalidLiteralExpCS__Group__1 ;
     public final void rule__InvalidLiteralExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5547:1: ( rule__InvalidLiteralExpCS__Group__0__Impl rule__InvalidLiteralExpCS__Group__1 )
-            // InternalEssentialOCL.g:5548:2: rule__InvalidLiteralExpCS__Group__0__Impl rule__InvalidLiteralExpCS__Group__1
+            // InternalEssentialOCL.g:5574:1: ( rule__InvalidLiteralExpCS__Group__0__Impl rule__InvalidLiteralExpCS__Group__1 )
+            // InternalEssentialOCL.g:5575:2: rule__InvalidLiteralExpCS__Group__0__Impl rule__InvalidLiteralExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_27);
             rule__InvalidLiteralExpCS__Group__0__Impl();
@@ -19397,23 +19505,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__InvalidLiteralExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:5555:1: rule__InvalidLiteralExpCS__Group__0__Impl : ( () ) ;
+    // InternalEssentialOCL.g:5582:1: rule__InvalidLiteralExpCS__Group__0__Impl : ( () ) ;
     public final void rule__InvalidLiteralExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5559:1: ( ( () ) )
-            // InternalEssentialOCL.g:5560:1: ( () )
+            // InternalEssentialOCL.g:5586:1: ( ( () ) )
+            // InternalEssentialOCL.g:5587:1: ( () )
             {
-            // InternalEssentialOCL.g:5560:1: ( () )
-            // InternalEssentialOCL.g:5561:2: ()
+            // InternalEssentialOCL.g:5587:1: ( () )
+            // InternalEssentialOCL.g:5588:2: ()
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getInvalidLiteralExpCSAccess().getInvalidLiteralExpCSAction_0());
             }
-            // InternalEssentialOCL.g:5562:2: ()
-            // InternalEssentialOCL.g:5562:3:
+            // InternalEssentialOCL.g:5589:2: ()
+            // InternalEssentialOCL.g:5589:3:
             {
             }
 
@@ -19438,14 +19546,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__InvalidLiteralExpCS__Group__1"
-    // InternalEssentialOCL.g:5570:1: rule__InvalidLiteralExpCS__Group__1 : rule__InvalidLiteralExpCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:5597:1: rule__InvalidLiteralExpCS__Group__1 : rule__InvalidLiteralExpCS__Group__1__Impl ;
     public final void rule__InvalidLiteralExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5574:1: ( rule__InvalidLiteralExpCS__Group__1__Impl )
-            // InternalEssentialOCL.g:5575:2: rule__InvalidLiteralExpCS__Group__1__Impl
+            // InternalEssentialOCL.g:5601:1: ( rule__InvalidLiteralExpCS__Group__1__Impl )
+            // InternalEssentialOCL.g:5602:2: rule__InvalidLiteralExpCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__InvalidLiteralExpCS__Group__1__Impl();
@@ -19471,17 +19579,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__InvalidLiteralExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:5581:1: rule__InvalidLiteralExpCS__Group__1__Impl : ( 'invalid' ) ;
+    // InternalEssentialOCL.g:5608:1: rule__InvalidLiteralExpCS__Group__1__Impl : ( 'invalid' ) ;
     public final void rule__InvalidLiteralExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5585:1: ( ( 'invalid' ) )
-            // InternalEssentialOCL.g:5586:1: ( 'invalid' )
+            // InternalEssentialOCL.g:5612:1: ( ( 'invalid' ) )
+            // InternalEssentialOCL.g:5613:1: ( 'invalid' )
             {
-            // InternalEssentialOCL.g:5586:1: ( 'invalid' )
-            // InternalEssentialOCL.g:5587:2: 'invalid'
+            // InternalEssentialOCL.g:5613:1: ( 'invalid' )
+            // InternalEssentialOCL.g:5614:2: 'invalid'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getInvalidLiteralExpCSAccess().getInvalidKeyword_1());
@@ -19512,14 +19620,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NullLiteralExpCS__Group__0"
-    // InternalEssentialOCL.g:5597:1: rule__NullLiteralExpCS__Group__0 : rule__NullLiteralExpCS__Group__0__Impl rule__NullLiteralExpCS__Group__1 ;
+    // InternalEssentialOCL.g:5624:1: rule__NullLiteralExpCS__Group__0 : rule__NullLiteralExpCS__Group__0__Impl rule__NullLiteralExpCS__Group__1 ;
     public final void rule__NullLiteralExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5601:1: ( rule__NullLiteralExpCS__Group__0__Impl rule__NullLiteralExpCS__Group__1 )
-            // InternalEssentialOCL.g:5602:2: rule__NullLiteralExpCS__Group__0__Impl rule__NullLiteralExpCS__Group__1
+            // InternalEssentialOCL.g:5628:1: ( rule__NullLiteralExpCS__Group__0__Impl rule__NullLiteralExpCS__Group__1 )
+            // InternalEssentialOCL.g:5629:2: rule__NullLiteralExpCS__Group__0__Impl rule__NullLiteralExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_28);
             rule__NullLiteralExpCS__Group__0__Impl();
@@ -19550,23 +19658,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NullLiteralExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:5609:1: rule__NullLiteralExpCS__Group__0__Impl : ( () ) ;
+    // InternalEssentialOCL.g:5636:1: rule__NullLiteralExpCS__Group__0__Impl : ( () ) ;
     public final void rule__NullLiteralExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5613:1: ( ( () ) )
-            // InternalEssentialOCL.g:5614:1: ( () )
+            // InternalEssentialOCL.g:5640:1: ( ( () ) )
+            // InternalEssentialOCL.g:5641:1: ( () )
             {
-            // InternalEssentialOCL.g:5614:1: ( () )
-            // InternalEssentialOCL.g:5615:2: ()
+            // InternalEssentialOCL.g:5641:1: ( () )
+            // InternalEssentialOCL.g:5642:2: ()
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNullLiteralExpCSAccess().getNullLiteralExpCSAction_0());
             }
-            // InternalEssentialOCL.g:5616:2: ()
-            // InternalEssentialOCL.g:5616:3:
+            // InternalEssentialOCL.g:5643:2: ()
+            // InternalEssentialOCL.g:5643:3:
             {
             }
 
@@ -19591,14 +19699,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NullLiteralExpCS__Group__1"
-    // InternalEssentialOCL.g:5624:1: rule__NullLiteralExpCS__Group__1 : rule__NullLiteralExpCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:5651:1: rule__NullLiteralExpCS__Group__1 : rule__NullLiteralExpCS__Group__1__Impl ;
     public final void rule__NullLiteralExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5628:1: ( rule__NullLiteralExpCS__Group__1__Impl )
-            // InternalEssentialOCL.g:5629:2: rule__NullLiteralExpCS__Group__1__Impl
+            // InternalEssentialOCL.g:5655:1: ( rule__NullLiteralExpCS__Group__1__Impl )
+            // InternalEssentialOCL.g:5656:2: rule__NullLiteralExpCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NullLiteralExpCS__Group__1__Impl();
@@ -19624,17 +19732,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NullLiteralExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:5635:1: rule__NullLiteralExpCS__Group__1__Impl : ( 'null' ) ;
+    // InternalEssentialOCL.g:5662:1: rule__NullLiteralExpCS__Group__1__Impl : ( 'null' ) ;
     public final void rule__NullLiteralExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5639:1: ( ( 'null' ) )
-            // InternalEssentialOCL.g:5640:1: ( 'null' )
+            // InternalEssentialOCL.g:5666:1: ( ( 'null' ) )
+            // InternalEssentialOCL.g:5667:1: ( 'null' )
             {
-            // InternalEssentialOCL.g:5640:1: ( 'null' )
-            // InternalEssentialOCL.g:5641:2: 'null'
+            // InternalEssentialOCL.g:5667:1: ( 'null' )
+            // InternalEssentialOCL.g:5668:2: 'null'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNullLiteralExpCSAccess().getNullKeyword_1());
@@ -19665,14 +19773,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeLiteralWithMultiplicityCS__Group__0"
-    // InternalEssentialOCL.g:5651:1: rule__TypeLiteralWithMultiplicityCS__Group__0 : rule__TypeLiteralWithMultiplicityCS__Group__0__Impl rule__TypeLiteralWithMultiplicityCS__Group__1 ;
+    // InternalEssentialOCL.g:5678:1: rule__TypeLiteralWithMultiplicityCS__Group__0 : rule__TypeLiteralWithMultiplicityCS__Group__0__Impl rule__TypeLiteralWithMultiplicityCS__Group__1 ;
     public final void rule__TypeLiteralWithMultiplicityCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5655:1: ( rule__TypeLiteralWithMultiplicityCS__Group__0__Impl rule__TypeLiteralWithMultiplicityCS__Group__1 )
-            // InternalEssentialOCL.g:5656:2: rule__TypeLiteralWithMultiplicityCS__Group__0__Impl rule__TypeLiteralWithMultiplicityCS__Group__1
+            // InternalEssentialOCL.g:5682:1: ( rule__TypeLiteralWithMultiplicityCS__Group__0__Impl rule__TypeLiteralWithMultiplicityCS__Group__1 )
+            // InternalEssentialOCL.g:5683:2: rule__TypeLiteralWithMultiplicityCS__Group__0__Impl rule__TypeLiteralWithMultiplicityCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_29);
             rule__TypeLiteralWithMultiplicityCS__Group__0__Impl();
@@ -19703,17 +19811,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeLiteralWithMultiplicityCS__Group__0__Impl"
-    // InternalEssentialOCL.g:5663:1: rule__TypeLiteralWithMultiplicityCS__Group__0__Impl : ( ruleTypeLiteralCS ) ;
+    // InternalEssentialOCL.g:5690:1: rule__TypeLiteralWithMultiplicityCS__Group__0__Impl : ( ruleTypeLiteralCS ) ;
     public final void rule__TypeLiteralWithMultiplicityCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5667:1: ( ( ruleTypeLiteralCS ) )
-            // InternalEssentialOCL.g:5668:1: ( ruleTypeLiteralCS )
+            // InternalEssentialOCL.g:5694:1: ( ( ruleTypeLiteralCS ) )
+            // InternalEssentialOCL.g:5695:1: ( ruleTypeLiteralCS )
             {
-            // InternalEssentialOCL.g:5668:1: ( ruleTypeLiteralCS )
-            // InternalEssentialOCL.g:5669:2: ruleTypeLiteralCS
+            // InternalEssentialOCL.g:5695:1: ( ruleTypeLiteralCS )
+            // InternalEssentialOCL.g:5696:2: ruleTypeLiteralCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeLiteralWithMultiplicityCSAccess().getTypeLiteralCSParserRuleCall_0());
@@ -19748,14 +19856,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeLiteralWithMultiplicityCS__Group__1"
-    // InternalEssentialOCL.g:5678:1: rule__TypeLiteralWithMultiplicityCS__Group__1 : rule__TypeLiteralWithMultiplicityCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:5705:1: rule__TypeLiteralWithMultiplicityCS__Group__1 : rule__TypeLiteralWithMultiplicityCS__Group__1__Impl ;
     public final void rule__TypeLiteralWithMultiplicityCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5682:1: ( rule__TypeLiteralWithMultiplicityCS__Group__1__Impl )
-            // InternalEssentialOCL.g:5683:2: rule__TypeLiteralWithMultiplicityCS__Group__1__Impl
+            // InternalEssentialOCL.g:5709:1: ( rule__TypeLiteralWithMultiplicityCS__Group__1__Impl )
+            // InternalEssentialOCL.g:5710:2: rule__TypeLiteralWithMultiplicityCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeLiteralWithMultiplicityCS__Group__1__Impl();
@@ -19781,31 +19889,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeLiteralWithMultiplicityCS__Group__1__Impl"
-    // InternalEssentialOCL.g:5689:1: rule__TypeLiteralWithMultiplicityCS__Group__1__Impl : ( ( rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 )? ) ;
+    // InternalEssentialOCL.g:5716:1: rule__TypeLiteralWithMultiplicityCS__Group__1__Impl : ( ( rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 )? ) ;
     public final void rule__TypeLiteralWithMultiplicityCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5693:1: ( ( ( rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 )? ) )
-            // InternalEssentialOCL.g:5694:1: ( ( rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 )? )
+            // InternalEssentialOCL.g:5720:1: ( ( ( rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 )? ) )
+            // InternalEssentialOCL.g:5721:1: ( ( rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 )? )
             {
-            // InternalEssentialOCL.g:5694:1: ( ( rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 )? )
-            // InternalEssentialOCL.g:5695:2: ( rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 )?
+            // InternalEssentialOCL.g:5721:1: ( ( rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 )? )
+            // InternalEssentialOCL.g:5722:2: ( rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeLiteralWithMultiplicityCSAccess().getOwnedMultiplicityAssignment_1());
             }
-            // InternalEssentialOCL.g:5696:2: ( rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 )?
-            int alt55=2;
-            int LA55_0 = input.LA(1);
+            // InternalEssentialOCL.g:5723:2: ( rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 )?
+            int alt56=2;
+            int LA56_0 = input.LA(1);
 
-            if ( (LA55_0==71) ) {
-                alt55=1;
+            if ( (LA56_0==71) ) {
+                alt56=1;
             }
-            switch (alt55) {
+            switch (alt56) {
                 case 1 :
-                    // InternalEssentialOCL.g:5696:3: rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1
+                    // InternalEssentialOCL.g:5723:3: rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1();
@@ -19843,14 +19951,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group__0"
-    // InternalEssentialOCL.g:5705:1: rule__TypeNameExpCS__Group__0 : rule__TypeNameExpCS__Group__0__Impl rule__TypeNameExpCS__Group__1 ;
+    // InternalEssentialOCL.g:5732:1: rule__TypeNameExpCS__Group__0 : rule__TypeNameExpCS__Group__0__Impl rule__TypeNameExpCS__Group__1 ;
     public final void rule__TypeNameExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5709:1: ( rule__TypeNameExpCS__Group__0__Impl rule__TypeNameExpCS__Group__1 )
-            // InternalEssentialOCL.g:5710:2: rule__TypeNameExpCS__Group__0__Impl rule__TypeNameExpCS__Group__1
+            // InternalEssentialOCL.g:5736:1: ( rule__TypeNameExpCS__Group__0__Impl rule__TypeNameExpCS__Group__1 )
+            // InternalEssentialOCL.g:5737:2: rule__TypeNameExpCS__Group__0__Impl rule__TypeNameExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_14);
             rule__TypeNameExpCS__Group__0__Impl();
@@ -19881,23 +19989,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:5717:1: rule__TypeNameExpCS__Group__0__Impl : ( ( rule__TypeNameExpCS__OwnedPathNameAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:5744:1: rule__TypeNameExpCS__Group__0__Impl : ( ( rule__TypeNameExpCS__OwnedPathNameAssignment_0 ) ) ;
     public final void rule__TypeNameExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5721:1: ( ( ( rule__TypeNameExpCS__OwnedPathNameAssignment_0 ) ) )
-            // InternalEssentialOCL.g:5722:1: ( ( rule__TypeNameExpCS__OwnedPathNameAssignment_0 ) )
+            // InternalEssentialOCL.g:5748:1: ( ( ( rule__TypeNameExpCS__OwnedPathNameAssignment_0 ) ) )
+            // InternalEssentialOCL.g:5749:1: ( ( rule__TypeNameExpCS__OwnedPathNameAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:5722:1: ( ( rule__TypeNameExpCS__OwnedPathNameAssignment_0 ) )
-            // InternalEssentialOCL.g:5723:2: ( rule__TypeNameExpCS__OwnedPathNameAssignment_0 )
+            // InternalEssentialOCL.g:5749:1: ( ( rule__TypeNameExpCS__OwnedPathNameAssignment_0 ) )
+            // InternalEssentialOCL.g:5750:2: ( rule__TypeNameExpCS__OwnedPathNameAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeNameExpCSAccess().getOwnedPathNameAssignment_0());
             }
-            // InternalEssentialOCL.g:5724:2: ( rule__TypeNameExpCS__OwnedPathNameAssignment_0 )
-            // InternalEssentialOCL.g:5724:3: rule__TypeNameExpCS__OwnedPathNameAssignment_0
+            // InternalEssentialOCL.g:5751:2: ( rule__TypeNameExpCS__OwnedPathNameAssignment_0 )
+            // InternalEssentialOCL.g:5751:3: rule__TypeNameExpCS__OwnedPathNameAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeNameExpCS__OwnedPathNameAssignment_0();
@@ -19932,14 +20040,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group__1"
-    // InternalEssentialOCL.g:5732:1: rule__TypeNameExpCS__Group__1 : rule__TypeNameExpCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:5759:1: rule__TypeNameExpCS__Group__1 : rule__TypeNameExpCS__Group__1__Impl ;
     public final void rule__TypeNameExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5736:1: ( rule__TypeNameExpCS__Group__1__Impl )
-            // InternalEssentialOCL.g:5737:2: rule__TypeNameExpCS__Group__1__Impl
+            // InternalEssentialOCL.g:5763:1: ( rule__TypeNameExpCS__Group__1__Impl )
+            // InternalEssentialOCL.g:5764:2: rule__TypeNameExpCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeNameExpCS__Group__1__Impl();
@@ -19965,31 +20073,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:5743:1: rule__TypeNameExpCS__Group__1__Impl : ( ( rule__TypeNameExpCS__Group_1__0 )? ) ;
+    // InternalEssentialOCL.g:5770:1: rule__TypeNameExpCS__Group__1__Impl : ( ( rule__TypeNameExpCS__Group_1__0 )? ) ;
     public final void rule__TypeNameExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5747:1: ( ( ( rule__TypeNameExpCS__Group_1__0 )? ) )
-            // InternalEssentialOCL.g:5748:1: ( ( rule__TypeNameExpCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:5774:1: ( ( ( rule__TypeNameExpCS__Group_1__0 )? ) )
+            // InternalEssentialOCL.g:5775:1: ( ( rule__TypeNameExpCS__Group_1__0 )? )
             {
-            // InternalEssentialOCL.g:5748:1: ( ( rule__TypeNameExpCS__Group_1__0 )? )
-            // InternalEssentialOCL.g:5749:2: ( rule__TypeNameExpCS__Group_1__0 )?
+            // InternalEssentialOCL.g:5775:1: ( ( rule__TypeNameExpCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:5776:2: ( rule__TypeNameExpCS__Group_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeNameExpCSAccess().getGroup_1());
             }
-            // InternalEssentialOCL.g:5750:2: ( rule__TypeNameExpCS__Group_1__0 )?
-            int alt56=2;
-            int LA56_0 = input.LA(1);
+            // InternalEssentialOCL.g:5777:2: ( rule__TypeNameExpCS__Group_1__0 )?
+            int alt57=2;
+            int LA57_0 = input.LA(1);
 
-            if ( (LA56_0==63) ) {
-                alt56=1;
+            if ( (LA57_0==63) ) {
+                alt57=1;
             }
-            switch (alt56) {
+            switch (alt57) {
                 case 1 :
-                    // InternalEssentialOCL.g:5750:3: rule__TypeNameExpCS__Group_1__0
+                    // InternalEssentialOCL.g:5777:3: rule__TypeNameExpCS__Group_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__TypeNameExpCS__Group_1__0();
@@ -20027,14 +20135,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group_1__0"
-    // InternalEssentialOCL.g:5759:1: rule__TypeNameExpCS__Group_1__0 : rule__TypeNameExpCS__Group_1__0__Impl rule__TypeNameExpCS__Group_1__1 ;
+    // InternalEssentialOCL.g:5786:1: rule__TypeNameExpCS__Group_1__0 : rule__TypeNameExpCS__Group_1__0__Impl rule__TypeNameExpCS__Group_1__1 ;
     public final void rule__TypeNameExpCS__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5763:1: ( rule__TypeNameExpCS__Group_1__0__Impl rule__TypeNameExpCS__Group_1__1 )
-            // InternalEssentialOCL.g:5764:2: rule__TypeNameExpCS__Group_1__0__Impl rule__TypeNameExpCS__Group_1__1
+            // InternalEssentialOCL.g:5790:1: ( rule__TypeNameExpCS__Group_1__0__Impl rule__TypeNameExpCS__Group_1__1 )
+            // InternalEssentialOCL.g:5791:2: rule__TypeNameExpCS__Group_1__0__Impl rule__TypeNameExpCS__Group_1__1
             {
             pushFollow(FollowSets000.FOLLOW_14);
             rule__TypeNameExpCS__Group_1__0__Impl();
@@ -20065,23 +20173,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group_1__0__Impl"
-    // InternalEssentialOCL.g:5771:1: rule__TypeNameExpCS__Group_1__0__Impl : ( ( rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 ) ) ;
+    // InternalEssentialOCL.g:5798:1: rule__TypeNameExpCS__Group_1__0__Impl : ( ( rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 ) ) ;
     public final void rule__TypeNameExpCS__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5775:1: ( ( ( rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 ) ) )
-            // InternalEssentialOCL.g:5776:1: ( ( rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 ) )
+            // InternalEssentialOCL.g:5802:1: ( ( ( rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 ) ) )
+            // InternalEssentialOCL.g:5803:1: ( ( rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 ) )
             {
-            // InternalEssentialOCL.g:5776:1: ( ( rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 ) )
-            // InternalEssentialOCL.g:5777:2: ( rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 )
+            // InternalEssentialOCL.g:5803:1: ( ( rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 ) )
+            // InternalEssentialOCL.g:5804:2: ( rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeNameExpCSAccess().getOwnedCurlyBracketedClauseAssignment_1_0());
             }
-            // InternalEssentialOCL.g:5778:2: ( rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 )
-            // InternalEssentialOCL.g:5778:3: rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0
+            // InternalEssentialOCL.g:5805:2: ( rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 )
+            // InternalEssentialOCL.g:5805:3: rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0();
@@ -20116,14 +20224,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group_1__1"
-    // InternalEssentialOCL.g:5786:1: rule__TypeNameExpCS__Group_1__1 : rule__TypeNameExpCS__Group_1__1__Impl ;
+    // InternalEssentialOCL.g:5813:1: rule__TypeNameExpCS__Group_1__1 : rule__TypeNameExpCS__Group_1__1__Impl ;
     public final void rule__TypeNameExpCS__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5790:1: ( rule__TypeNameExpCS__Group_1__1__Impl )
-            // InternalEssentialOCL.g:5791:2: rule__TypeNameExpCS__Group_1__1__Impl
+            // InternalEssentialOCL.g:5817:1: ( rule__TypeNameExpCS__Group_1__1__Impl )
+            // InternalEssentialOCL.g:5818:2: rule__TypeNameExpCS__Group_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeNameExpCS__Group_1__1__Impl();
@@ -20149,31 +20257,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group_1__1__Impl"
-    // InternalEssentialOCL.g:5797:1: rule__TypeNameExpCS__Group_1__1__Impl : ( ( rule__TypeNameExpCS__Group_1_1__0 )? ) ;
+    // InternalEssentialOCL.g:5824:1: rule__TypeNameExpCS__Group_1__1__Impl : ( ( rule__TypeNameExpCS__Group_1_1__0 )? ) ;
     public final void rule__TypeNameExpCS__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5801:1: ( ( ( rule__TypeNameExpCS__Group_1_1__0 )? ) )
-            // InternalEssentialOCL.g:5802:1: ( ( rule__TypeNameExpCS__Group_1_1__0 )? )
+            // InternalEssentialOCL.g:5828:1: ( ( ( rule__TypeNameExpCS__Group_1_1__0 )? ) )
+            // InternalEssentialOCL.g:5829:1: ( ( rule__TypeNameExpCS__Group_1_1__0 )? )
             {
-            // InternalEssentialOCL.g:5802:1: ( ( rule__TypeNameExpCS__Group_1_1__0 )? )
-            // InternalEssentialOCL.g:5803:2: ( rule__TypeNameExpCS__Group_1_1__0 )?
+            // InternalEssentialOCL.g:5829:1: ( ( rule__TypeNameExpCS__Group_1_1__0 )? )
+            // InternalEssentialOCL.g:5830:2: ( rule__TypeNameExpCS__Group_1_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeNameExpCSAccess().getGroup_1_1());
             }
-            // InternalEssentialOCL.g:5804:2: ( rule__TypeNameExpCS__Group_1_1__0 )?
-            int alt57=2;
-            int LA57_0 = input.LA(1);
+            // InternalEssentialOCL.g:5831:2: ( rule__TypeNameExpCS__Group_1_1__0 )?
+            int alt58=2;
+            int LA58_0 = input.LA(1);
 
-            if ( (LA57_0==63) ) {
-                alt57=1;
+            if ( (LA58_0==63) ) {
+                alt58=1;
             }
-            switch (alt57) {
+            switch (alt58) {
                 case 1 :
-                    // InternalEssentialOCL.g:5804:3: rule__TypeNameExpCS__Group_1_1__0
+                    // InternalEssentialOCL.g:5831:3: rule__TypeNameExpCS__Group_1_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__TypeNameExpCS__Group_1_1__0();
@@ -20211,14 +20319,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group_1_1__0"
-    // InternalEssentialOCL.g:5813:1: rule__TypeNameExpCS__Group_1_1__0 : rule__TypeNameExpCS__Group_1_1__0__Impl rule__TypeNameExpCS__Group_1_1__1 ;
+    // InternalEssentialOCL.g:5840:1: rule__TypeNameExpCS__Group_1_1__0 : rule__TypeNameExpCS__Group_1_1__0__Impl rule__TypeNameExpCS__Group_1_1__1 ;
     public final void rule__TypeNameExpCS__Group_1_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5817:1: ( rule__TypeNameExpCS__Group_1_1__0__Impl rule__TypeNameExpCS__Group_1_1__1 )
-            // InternalEssentialOCL.g:5818:2: rule__TypeNameExpCS__Group_1_1__0__Impl rule__TypeNameExpCS__Group_1_1__1
+            // InternalEssentialOCL.g:5844:1: ( rule__TypeNameExpCS__Group_1_1__0__Impl rule__TypeNameExpCS__Group_1_1__1 )
+            // InternalEssentialOCL.g:5845:2: rule__TypeNameExpCS__Group_1_1__0__Impl rule__TypeNameExpCS__Group_1_1__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__TypeNameExpCS__Group_1_1__0__Impl();
@@ -20249,17 +20357,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group_1_1__0__Impl"
-    // InternalEssentialOCL.g:5825:1: rule__TypeNameExpCS__Group_1_1__0__Impl : ( '{' ) ;
+    // InternalEssentialOCL.g:5852:1: rule__TypeNameExpCS__Group_1_1__0__Impl : ( '{' ) ;
     public final void rule__TypeNameExpCS__Group_1_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5829:1: ( ( '{' ) )
-            // InternalEssentialOCL.g:5830:1: ( '{' )
+            // InternalEssentialOCL.g:5856:1: ( ( '{' ) )
+            // InternalEssentialOCL.g:5857:1: ( '{' )
             {
-            // InternalEssentialOCL.g:5830:1: ( '{' )
-            // InternalEssentialOCL.g:5831:2: '{'
+            // InternalEssentialOCL.g:5857:1: ( '{' )
+            // InternalEssentialOCL.g:5858:2: '{'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeNameExpCSAccess().getLeftCurlyBracketKeyword_1_1_0());
@@ -20290,14 +20398,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group_1_1__1"
-    // InternalEssentialOCL.g:5840:1: rule__TypeNameExpCS__Group_1_1__1 : rule__TypeNameExpCS__Group_1_1__1__Impl rule__TypeNameExpCS__Group_1_1__2 ;
+    // InternalEssentialOCL.g:5867:1: rule__TypeNameExpCS__Group_1_1__1 : rule__TypeNameExpCS__Group_1_1__1__Impl rule__TypeNameExpCS__Group_1_1__2 ;
     public final void rule__TypeNameExpCS__Group_1_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5844:1: ( rule__TypeNameExpCS__Group_1_1__1__Impl rule__TypeNameExpCS__Group_1_1__2 )
-            // InternalEssentialOCL.g:5845:2: rule__TypeNameExpCS__Group_1_1__1__Impl rule__TypeNameExpCS__Group_1_1__2
+            // InternalEssentialOCL.g:5871:1: ( rule__TypeNameExpCS__Group_1_1__1__Impl rule__TypeNameExpCS__Group_1_1__2 )
+            // InternalEssentialOCL.g:5872:2: rule__TypeNameExpCS__Group_1_1__1__Impl rule__TypeNameExpCS__Group_1_1__2
             {
             pushFollow(FollowSets000.FOLLOW_21);
             rule__TypeNameExpCS__Group_1_1__1__Impl();
@@ -20328,23 +20436,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group_1_1__1__Impl"
-    // InternalEssentialOCL.g:5852:1: rule__TypeNameExpCS__Group_1_1__1__Impl : ( ( rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 ) ) ;
+    // InternalEssentialOCL.g:5879:1: rule__TypeNameExpCS__Group_1_1__1__Impl : ( ( rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 ) ) ;
     public final void rule__TypeNameExpCS__Group_1_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5856:1: ( ( ( rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 ) ) )
-            // InternalEssentialOCL.g:5857:1: ( ( rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 ) )
+            // InternalEssentialOCL.g:5883:1: ( ( ( rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 ) ) )
+            // InternalEssentialOCL.g:5884:1: ( ( rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 ) )
             {
-            // InternalEssentialOCL.g:5857:1: ( ( rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 ) )
-            // InternalEssentialOCL.g:5858:2: ( rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 )
+            // InternalEssentialOCL.g:5884:1: ( ( rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 ) )
+            // InternalEssentialOCL.g:5885:2: ( rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeNameExpCSAccess().getOwnedPatternGuardAssignment_1_1_1());
             }
-            // InternalEssentialOCL.g:5859:2: ( rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 )
-            // InternalEssentialOCL.g:5859:3: rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1
+            // InternalEssentialOCL.g:5886:2: ( rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 )
+            // InternalEssentialOCL.g:5886:3: rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1();
@@ -20379,14 +20487,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group_1_1__2"
-    // InternalEssentialOCL.g:5867:1: rule__TypeNameExpCS__Group_1_1__2 : rule__TypeNameExpCS__Group_1_1__2__Impl ;
+    // InternalEssentialOCL.g:5894:1: rule__TypeNameExpCS__Group_1_1__2 : rule__TypeNameExpCS__Group_1_1__2__Impl ;
     public final void rule__TypeNameExpCS__Group_1_1__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5871:1: ( rule__TypeNameExpCS__Group_1_1__2__Impl )
-            // InternalEssentialOCL.g:5872:2: rule__TypeNameExpCS__Group_1_1__2__Impl
+            // InternalEssentialOCL.g:5898:1: ( rule__TypeNameExpCS__Group_1_1__2__Impl )
+            // InternalEssentialOCL.g:5899:2: rule__TypeNameExpCS__Group_1_1__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeNameExpCS__Group_1_1__2__Impl();
@@ -20412,17 +20520,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__Group_1_1__2__Impl"
-    // InternalEssentialOCL.g:5878:1: rule__TypeNameExpCS__Group_1_1__2__Impl : ( '}' ) ;
+    // InternalEssentialOCL.g:5905:1: rule__TypeNameExpCS__Group_1_1__2__Impl : ( '}' ) ;
     public final void rule__TypeNameExpCS__Group_1_1__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5882:1: ( ( '}' ) )
-            // InternalEssentialOCL.g:5883:1: ( '}' )
+            // InternalEssentialOCL.g:5909:1: ( ( '}' ) )
+            // InternalEssentialOCL.g:5910:1: ( '}' )
             {
-            // InternalEssentialOCL.g:5883:1: ( '}' )
-            // InternalEssentialOCL.g:5884:2: '}'
+            // InternalEssentialOCL.g:5910:1: ( '}' )
+            // InternalEssentialOCL.g:5911:2: '}'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeNameExpCSAccess().getRightCurlyBracketKeyword_1_1_2());
@@ -20453,14 +20561,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeExpCS__Group__0"
-    // InternalEssentialOCL.g:5894:1: rule__TypeExpCS__Group__0 : rule__TypeExpCS__Group__0__Impl rule__TypeExpCS__Group__1 ;
+    // InternalEssentialOCL.g:5921:1: rule__TypeExpCS__Group__0 : rule__TypeExpCS__Group__0__Impl rule__TypeExpCS__Group__1 ;
     public final void rule__TypeExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5898:1: ( rule__TypeExpCS__Group__0__Impl rule__TypeExpCS__Group__1 )
-            // InternalEssentialOCL.g:5899:2: rule__TypeExpCS__Group__0__Impl rule__TypeExpCS__Group__1
+            // InternalEssentialOCL.g:5925:1: ( rule__TypeExpCS__Group__0__Impl rule__TypeExpCS__Group__1 )
+            // InternalEssentialOCL.g:5926:2: rule__TypeExpCS__Group__0__Impl rule__TypeExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_29);
             rule__TypeExpCS__Group__0__Impl();
@@ -20491,17 +20599,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:5906:1: rule__TypeExpCS__Group__0__Impl : ( ruleTypeExpWithoutMultiplicityCS ) ;
+    // InternalEssentialOCL.g:5933:1: rule__TypeExpCS__Group__0__Impl : ( ruleTypeExpWithoutMultiplicityCS ) ;
     public final void rule__TypeExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5910:1: ( ( ruleTypeExpWithoutMultiplicityCS ) )
-            // InternalEssentialOCL.g:5911:1: ( ruleTypeExpWithoutMultiplicityCS )
+            // InternalEssentialOCL.g:5937:1: ( ( ruleTypeExpWithoutMultiplicityCS ) )
+            // InternalEssentialOCL.g:5938:1: ( ruleTypeExpWithoutMultiplicityCS )
             {
-            // InternalEssentialOCL.g:5911:1: ( ruleTypeExpWithoutMultiplicityCS )
-            // InternalEssentialOCL.g:5912:2: ruleTypeExpWithoutMultiplicityCS
+            // InternalEssentialOCL.g:5938:1: ( ruleTypeExpWithoutMultiplicityCS )
+            // InternalEssentialOCL.g:5939:2: ruleTypeExpWithoutMultiplicityCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeExpCSAccess().getTypeExpWithoutMultiplicityCSParserRuleCall_0());
@@ -20536,14 +20644,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeExpCS__Group__1"
-    // InternalEssentialOCL.g:5921:1: rule__TypeExpCS__Group__1 : rule__TypeExpCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:5948:1: rule__TypeExpCS__Group__1 : rule__TypeExpCS__Group__1__Impl ;
     public final void rule__TypeExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5925:1: ( rule__TypeExpCS__Group__1__Impl )
-            // InternalEssentialOCL.g:5926:2: rule__TypeExpCS__Group__1__Impl
+            // InternalEssentialOCL.g:5952:1: ( rule__TypeExpCS__Group__1__Impl )
+            // InternalEssentialOCL.g:5953:2: rule__TypeExpCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeExpCS__Group__1__Impl();
@@ -20569,31 +20677,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:5932:1: rule__TypeExpCS__Group__1__Impl : ( ( rule__TypeExpCS__OwnedMultiplicityAssignment_1 )? ) ;
+    // InternalEssentialOCL.g:5959:1: rule__TypeExpCS__Group__1__Impl : ( ( rule__TypeExpCS__OwnedMultiplicityAssignment_1 )? ) ;
     public final void rule__TypeExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5936:1: ( ( ( rule__TypeExpCS__OwnedMultiplicityAssignment_1 )? ) )
-            // InternalEssentialOCL.g:5937:1: ( ( rule__TypeExpCS__OwnedMultiplicityAssignment_1 )? )
+            // InternalEssentialOCL.g:5963:1: ( ( ( rule__TypeExpCS__OwnedMultiplicityAssignment_1 )? ) )
+            // InternalEssentialOCL.g:5964:1: ( ( rule__TypeExpCS__OwnedMultiplicityAssignment_1 )? )
             {
-            // InternalEssentialOCL.g:5937:1: ( ( rule__TypeExpCS__OwnedMultiplicityAssignment_1 )? )
-            // InternalEssentialOCL.g:5938:2: ( rule__TypeExpCS__OwnedMultiplicityAssignment_1 )?
+            // InternalEssentialOCL.g:5964:1: ( ( rule__TypeExpCS__OwnedMultiplicityAssignment_1 )? )
+            // InternalEssentialOCL.g:5965:2: ( rule__TypeExpCS__OwnedMultiplicityAssignment_1 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeExpCSAccess().getOwnedMultiplicityAssignment_1());
             }
-            // InternalEssentialOCL.g:5939:2: ( rule__TypeExpCS__OwnedMultiplicityAssignment_1 )?
-            int alt58=2;
-            int LA58_0 = input.LA(1);
+            // InternalEssentialOCL.g:5966:2: ( rule__TypeExpCS__OwnedMultiplicityAssignment_1 )?
+            int alt59=2;
+            int LA59_0 = input.LA(1);
 
-            if ( (LA58_0==71) ) {
-                alt58=1;
+            if ( (LA59_0==71) ) {
+                alt59=1;
             }
-            switch (alt58) {
+            switch (alt59) {
                 case 1 :
-                    // InternalEssentialOCL.g:5939:3: rule__TypeExpCS__OwnedMultiplicityAssignment_1
+                    // InternalEssentialOCL.g:5966:3: rule__TypeExpCS__OwnedMultiplicityAssignment_1
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__TypeExpCS__OwnedMultiplicityAssignment_1();
@@ -20631,14 +20739,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ExpCS__Group_0__0"
-    // InternalEssentialOCL.g:5948:1: rule__ExpCS__Group_0__0 : rule__ExpCS__Group_0__0__Impl rule__ExpCS__Group_0__1 ;
+    // InternalEssentialOCL.g:5975:1: rule__ExpCS__Group_0__0 : rule__ExpCS__Group_0__0__Impl rule__ExpCS__Group_0__1 ;
     public final void rule__ExpCS__Group_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5952:1: ( rule__ExpCS__Group_0__0__Impl rule__ExpCS__Group_0__1 )
-            // InternalEssentialOCL.g:5953:2: rule__ExpCS__Group_0__0__Impl rule__ExpCS__Group_0__1
+            // InternalEssentialOCL.g:5979:1: ( rule__ExpCS__Group_0__0__Impl rule__ExpCS__Group_0__1 )
+            // InternalEssentialOCL.g:5980:2: rule__ExpCS__Group_0__0__Impl rule__ExpCS__Group_0__1
             {
             pushFollow(FollowSets000.FOLLOW_30);
             rule__ExpCS__Group_0__0__Impl();
@@ -20669,17 +20777,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ExpCS__Group_0__0__Impl"
-    // InternalEssentialOCL.g:5960:1: rule__ExpCS__Group_0__0__Impl : ( rulePrefixedPrimaryExpCS ) ;
+    // InternalEssentialOCL.g:5987:1: rule__ExpCS__Group_0__0__Impl : ( rulePrefixedPrimaryExpCS ) ;
     public final void rule__ExpCS__Group_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5964:1: ( ( rulePrefixedPrimaryExpCS ) )
-            // InternalEssentialOCL.g:5965:1: ( rulePrefixedPrimaryExpCS )
+            // InternalEssentialOCL.g:5991:1: ( ( rulePrefixedPrimaryExpCS ) )
+            // InternalEssentialOCL.g:5992:1: ( rulePrefixedPrimaryExpCS )
             {
-            // InternalEssentialOCL.g:5965:1: ( rulePrefixedPrimaryExpCS )
-            // InternalEssentialOCL.g:5966:2: rulePrefixedPrimaryExpCS
+            // InternalEssentialOCL.g:5992:1: ( rulePrefixedPrimaryExpCS )
+            // InternalEssentialOCL.g:5993:2: rulePrefixedPrimaryExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getExpCSAccess().getPrefixedPrimaryExpCSParserRuleCall_0_0());
@@ -20714,14 +20822,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ExpCS__Group_0__1"
-    // InternalEssentialOCL.g:5975:1: rule__ExpCS__Group_0__1 : rule__ExpCS__Group_0__1__Impl ;
+    // InternalEssentialOCL.g:6002:1: rule__ExpCS__Group_0__1 : rule__ExpCS__Group_0__1__Impl ;
     public final void rule__ExpCS__Group_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5979:1: ( rule__ExpCS__Group_0__1__Impl )
-            // InternalEssentialOCL.g:5980:2: rule__ExpCS__Group_0__1__Impl
+            // InternalEssentialOCL.g:6006:1: ( rule__ExpCS__Group_0__1__Impl )
+            // InternalEssentialOCL.g:6007:2: rule__ExpCS__Group_0__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__ExpCS__Group_0__1__Impl();
@@ -20747,31 +20855,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ExpCS__Group_0__1__Impl"
-    // InternalEssentialOCL.g:5986:1: rule__ExpCS__Group_0__1__Impl : ( ( rule__ExpCS__Group_0_1__0 )? ) ;
+    // InternalEssentialOCL.g:6013:1: rule__ExpCS__Group_0__1__Impl : ( ( rule__ExpCS__Group_0_1__0 )? ) ;
     public final void rule__ExpCS__Group_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:5990:1: ( ( ( rule__ExpCS__Group_0_1__0 )? ) )
-            // InternalEssentialOCL.g:5991:1: ( ( rule__ExpCS__Group_0_1__0 )? )
+            // InternalEssentialOCL.g:6017:1: ( ( ( rule__ExpCS__Group_0_1__0 )? ) )
+            // InternalEssentialOCL.g:6018:1: ( ( rule__ExpCS__Group_0_1__0 )? )
             {
-            // InternalEssentialOCL.g:5991:1: ( ( rule__ExpCS__Group_0_1__0 )? )
-            // InternalEssentialOCL.g:5992:2: ( rule__ExpCS__Group_0_1__0 )?
+            // InternalEssentialOCL.g:6018:1: ( ( rule__ExpCS__Group_0_1__0 )? )
+            // InternalEssentialOCL.g:6019:2: ( rule__ExpCS__Group_0_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getExpCSAccess().getGroup_0_1());
             }
-            // InternalEssentialOCL.g:5993:2: ( rule__ExpCS__Group_0_1__0 )?
-            int alt59=2;
-            int LA59_0 = input.LA(1);
+            // InternalEssentialOCL.g:6020:2: ( rule__ExpCS__Group_0_1__0 )?
+            int alt60=2;
+            int LA60_0 = input.LA(1);
 
-            if ( (LA59_0==16||(LA59_0>=19 && LA59_0<=39)) ) {
-                alt59=1;
+            if ( (LA60_0==16||(LA60_0>=19 && LA60_0<=39)) ) {
+                alt60=1;
             }
-            switch (alt59) {
+            switch (alt60) {
                 case 1 :
-                    // InternalEssentialOCL.g:5993:3: rule__ExpCS__Group_0_1__0
+                    // InternalEssentialOCL.g:6020:3: rule__ExpCS__Group_0_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__ExpCS__Group_0_1__0();
@@ -20809,14 +20917,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ExpCS__Group_0_1__0"
-    // InternalEssentialOCL.g:6002:1: rule__ExpCS__Group_0_1__0 : rule__ExpCS__Group_0_1__0__Impl rule__ExpCS__Group_0_1__1 ;
+    // InternalEssentialOCL.g:6029:1: rule__ExpCS__Group_0_1__0 : rule__ExpCS__Group_0_1__0__Impl rule__ExpCS__Group_0_1__1 ;
     public final void rule__ExpCS__Group_0_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6006:1: ( rule__ExpCS__Group_0_1__0__Impl rule__ExpCS__Group_0_1__1 )
-            // InternalEssentialOCL.g:6007:2: rule__ExpCS__Group_0_1__0__Impl rule__ExpCS__Group_0_1__1
+            // InternalEssentialOCL.g:6033:1: ( rule__ExpCS__Group_0_1__0__Impl rule__ExpCS__Group_0_1__1 )
+            // InternalEssentialOCL.g:6034:2: rule__ExpCS__Group_0_1__0__Impl rule__ExpCS__Group_0_1__1
             {
             pushFollow(FollowSets000.FOLLOW_30);
             rule__ExpCS__Group_0_1__0__Impl();
@@ -20847,23 +20955,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ExpCS__Group_0_1__0__Impl"
-    // InternalEssentialOCL.g:6014:1: rule__ExpCS__Group_0_1__0__Impl : ( () ) ;
+    // InternalEssentialOCL.g:6041:1: rule__ExpCS__Group_0_1__0__Impl : ( () ) ;
     public final void rule__ExpCS__Group_0_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6018:1: ( ( () ) )
-            // InternalEssentialOCL.g:6019:1: ( () )
+            // InternalEssentialOCL.g:6045:1: ( ( () ) )
+            // InternalEssentialOCL.g:6046:1: ( () )
             {
-            // InternalEssentialOCL.g:6019:1: ( () )
-            // InternalEssentialOCL.g:6020:2: ()
+            // InternalEssentialOCL.g:6046:1: ( () )
+            // InternalEssentialOCL.g:6047:2: ()
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getExpCSAccess().getInfixExpCSOwnedLeftAction_0_1_0());
             }
-            // InternalEssentialOCL.g:6021:2: ()
-            // InternalEssentialOCL.g:6021:3:
+            // InternalEssentialOCL.g:6048:2: ()
+            // InternalEssentialOCL.g:6048:3:
             {
             }
 
@@ -20888,14 +20996,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ExpCS__Group_0_1__1"
-    // InternalEssentialOCL.g:6029:1: rule__ExpCS__Group_0_1__1 : rule__ExpCS__Group_0_1__1__Impl rule__ExpCS__Group_0_1__2 ;
+    // InternalEssentialOCL.g:6056:1: rule__ExpCS__Group_0_1__1 : rule__ExpCS__Group_0_1__1__Impl rule__ExpCS__Group_0_1__2 ;
     public final void rule__ExpCS__Group_0_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6033:1: ( rule__ExpCS__Group_0_1__1__Impl rule__ExpCS__Group_0_1__2 )
-            // InternalEssentialOCL.g:6034:2: rule__ExpCS__Group_0_1__1__Impl rule__ExpCS__Group_0_1__2
+            // InternalEssentialOCL.g:6060:1: ( rule__ExpCS__Group_0_1__1__Impl rule__ExpCS__Group_0_1__2 )
+            // InternalEssentialOCL.g:6061:2: rule__ExpCS__Group_0_1__1__Impl rule__ExpCS__Group_0_1__2
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__ExpCS__Group_0_1__1__Impl();
@@ -20926,23 +21034,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ExpCS__Group_0_1__1__Impl"
-    // InternalEssentialOCL.g:6041:1: rule__ExpCS__Group_0_1__1__Impl : ( ( rule__ExpCS__NameAssignment_0_1_1 ) ) ;
+    // InternalEssentialOCL.g:6068:1: rule__ExpCS__Group_0_1__1__Impl : ( ( rule__ExpCS__NameAssignment_0_1_1 ) ) ;
     public final void rule__ExpCS__Group_0_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6045:1: ( ( ( rule__ExpCS__NameAssignment_0_1_1 ) ) )
-            // InternalEssentialOCL.g:6046:1: ( ( rule__ExpCS__NameAssignment_0_1_1 ) )
+            // InternalEssentialOCL.g:6072:1: ( ( ( rule__ExpCS__NameAssignment_0_1_1 ) ) )
+            // InternalEssentialOCL.g:6073:1: ( ( rule__ExpCS__NameAssignment_0_1_1 ) )
             {
-            // InternalEssentialOCL.g:6046:1: ( ( rule__ExpCS__NameAssignment_0_1_1 ) )
-            // InternalEssentialOCL.g:6047:2: ( rule__ExpCS__NameAssignment_0_1_1 )
+            // InternalEssentialOCL.g:6073:1: ( ( rule__ExpCS__NameAssignment_0_1_1 ) )
+            // InternalEssentialOCL.g:6074:2: ( rule__ExpCS__NameAssignment_0_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getExpCSAccess().getNameAssignment_0_1_1());
             }
-            // InternalEssentialOCL.g:6048:2: ( rule__ExpCS__NameAssignment_0_1_1 )
-            // InternalEssentialOCL.g:6048:3: rule__ExpCS__NameAssignment_0_1_1
+            // InternalEssentialOCL.g:6075:2: ( rule__ExpCS__NameAssignment_0_1_1 )
+            // InternalEssentialOCL.g:6075:3: rule__ExpCS__NameAssignment_0_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__ExpCS__NameAssignment_0_1_1();
@@ -20977,14 +21085,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ExpCS__Group_0_1__2"
-    // InternalEssentialOCL.g:6056:1: rule__ExpCS__Group_0_1__2 : rule__ExpCS__Group_0_1__2__Impl ;
+    // InternalEssentialOCL.g:6083:1: rule__ExpCS__Group_0_1__2 : rule__ExpCS__Group_0_1__2__Impl ;
     public final void rule__ExpCS__Group_0_1__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6060:1: ( rule__ExpCS__Group_0_1__2__Impl )
-            // InternalEssentialOCL.g:6061:2: rule__ExpCS__Group_0_1__2__Impl
+            // InternalEssentialOCL.g:6087:1: ( rule__ExpCS__Group_0_1__2__Impl )
+            // InternalEssentialOCL.g:6088:2: rule__ExpCS__Group_0_1__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__ExpCS__Group_0_1__2__Impl();
@@ -21010,23 +21118,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ExpCS__Group_0_1__2__Impl"
-    // InternalEssentialOCL.g:6067:1: rule__ExpCS__Group_0_1__2__Impl : ( ( rule__ExpCS__OwnedRightAssignment_0_1_2 ) ) ;
+    // InternalEssentialOCL.g:6094:1: rule__ExpCS__Group_0_1__2__Impl : ( ( rule__ExpCS__OwnedRightAssignment_0_1_2 ) ) ;
     public final void rule__ExpCS__Group_0_1__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6071:1: ( ( ( rule__ExpCS__OwnedRightAssignment_0_1_2 ) ) )
-            // InternalEssentialOCL.g:6072:1: ( ( rule__ExpCS__OwnedRightAssignment_0_1_2 ) )
+            // InternalEssentialOCL.g:6098:1: ( ( ( rule__ExpCS__OwnedRightAssignment_0_1_2 ) ) )
+            // InternalEssentialOCL.g:6099:1: ( ( rule__ExpCS__OwnedRightAssignment_0_1_2 ) )
             {
-            // InternalEssentialOCL.g:6072:1: ( ( rule__ExpCS__OwnedRightAssignment_0_1_2 ) )
-            // InternalEssentialOCL.g:6073:2: ( rule__ExpCS__OwnedRightAssignment_0_1_2 )
+            // InternalEssentialOCL.g:6099:1: ( ( rule__ExpCS__OwnedRightAssignment_0_1_2 ) )
+            // InternalEssentialOCL.g:6100:2: ( rule__ExpCS__OwnedRightAssignment_0_1_2 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getExpCSAccess().getOwnedRightAssignment_0_1_2());
             }
-            // InternalEssentialOCL.g:6074:2: ( rule__ExpCS__OwnedRightAssignment_0_1_2 )
-            // InternalEssentialOCL.g:6074:3: rule__ExpCS__OwnedRightAssignment_0_1_2
+            // InternalEssentialOCL.g:6101:2: ( rule__ExpCS__OwnedRightAssignment_0_1_2 )
+            // InternalEssentialOCL.g:6101:3: rule__ExpCS__OwnedRightAssignment_0_1_2
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__ExpCS__OwnedRightAssignment_0_1_2();
@@ -21061,14 +21169,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedLetExpCS__Group_0__0"
-    // InternalEssentialOCL.g:6083:1: rule__PrefixedLetExpCS__Group_0__0 : rule__PrefixedLetExpCS__Group_0__0__Impl rule__PrefixedLetExpCS__Group_0__1 ;
+    // InternalEssentialOCL.g:6110:1: rule__PrefixedLetExpCS__Group_0__0 : rule__PrefixedLetExpCS__Group_0__0__Impl rule__PrefixedLetExpCS__Group_0__1 ;
     public final void rule__PrefixedLetExpCS__Group_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6087:1: ( rule__PrefixedLetExpCS__Group_0__0__Impl rule__PrefixedLetExpCS__Group_0__1 )
-            // InternalEssentialOCL.g:6088:2: rule__PrefixedLetExpCS__Group_0__0__Impl rule__PrefixedLetExpCS__Group_0__1
+            // InternalEssentialOCL.g:6114:1: ( rule__PrefixedLetExpCS__Group_0__0__Impl rule__PrefixedLetExpCS__Group_0__1 )
+            // InternalEssentialOCL.g:6115:2: rule__PrefixedLetExpCS__Group_0__0__Impl rule__PrefixedLetExpCS__Group_0__1
             {
             pushFollow(FollowSets000.FOLLOW_31);
             rule__PrefixedLetExpCS__Group_0__0__Impl();
@@ -21099,23 +21207,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedLetExpCS__Group_0__0__Impl"
-    // InternalEssentialOCL.g:6095:1: rule__PrefixedLetExpCS__Group_0__0__Impl : ( () ) ;
+    // InternalEssentialOCL.g:6122:1: rule__PrefixedLetExpCS__Group_0__0__Impl : ( () ) ;
     public final void rule__PrefixedLetExpCS__Group_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6099:1: ( ( () ) )
-            // InternalEssentialOCL.g:6100:1: ( () )
+            // InternalEssentialOCL.g:6126:1: ( ( () ) )
+            // InternalEssentialOCL.g:6127:1: ( () )
             {
-            // InternalEssentialOCL.g:6100:1: ( () )
-            // InternalEssentialOCL.g:6101:2: ()
+            // InternalEssentialOCL.g:6127:1: ( () )
+            // InternalEssentialOCL.g:6128:2: ()
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPrefixedLetExpCSAccess().getPrefixExpCSAction_0_0());
             }
-            // InternalEssentialOCL.g:6102:2: ()
-            // InternalEssentialOCL.g:6102:3:
+            // InternalEssentialOCL.g:6129:2: ()
+            // InternalEssentialOCL.g:6129:3:
             {
             }
 
@@ -21140,14 +21248,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedLetExpCS__Group_0__1"
-    // InternalEssentialOCL.g:6110:1: rule__PrefixedLetExpCS__Group_0__1 : rule__PrefixedLetExpCS__Group_0__1__Impl rule__PrefixedLetExpCS__Group_0__2 ;
+    // InternalEssentialOCL.g:6137:1: rule__PrefixedLetExpCS__Group_0__1 : rule__PrefixedLetExpCS__Group_0__1__Impl rule__PrefixedLetExpCS__Group_0__2 ;
     public final void rule__PrefixedLetExpCS__Group_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6114:1: ( rule__PrefixedLetExpCS__Group_0__1__Impl rule__PrefixedLetExpCS__Group_0__2 )
-            // InternalEssentialOCL.g:6115:2: rule__PrefixedLetExpCS__Group_0__1__Impl rule__PrefixedLetExpCS__Group_0__2
+            // InternalEssentialOCL.g:6141:1: ( rule__PrefixedLetExpCS__Group_0__1__Impl rule__PrefixedLetExpCS__Group_0__2 )
+            // InternalEssentialOCL.g:6142:2: rule__PrefixedLetExpCS__Group_0__1__Impl rule__PrefixedLetExpCS__Group_0__2
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__PrefixedLetExpCS__Group_0__1__Impl();
@@ -21178,23 +21286,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedLetExpCS__Group_0__1__Impl"
-    // InternalEssentialOCL.g:6122:1: rule__PrefixedLetExpCS__Group_0__1__Impl : ( ( rule__PrefixedLetExpCS__NameAssignment_0_1 ) ) ;
+    // InternalEssentialOCL.g:6149:1: rule__PrefixedLetExpCS__Group_0__1__Impl : ( ( rule__PrefixedLetExpCS__NameAssignment_0_1 ) ) ;
     public final void rule__PrefixedLetExpCS__Group_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6126:1: ( ( ( rule__PrefixedLetExpCS__NameAssignment_0_1 ) ) )
-            // InternalEssentialOCL.g:6127:1: ( ( rule__PrefixedLetExpCS__NameAssignment_0_1 ) )
+            // InternalEssentialOCL.g:6153:1: ( ( ( rule__PrefixedLetExpCS__NameAssignment_0_1 ) ) )
+            // InternalEssentialOCL.g:6154:1: ( ( rule__PrefixedLetExpCS__NameAssignment_0_1 ) )
             {
-            // InternalEssentialOCL.g:6127:1: ( ( rule__PrefixedLetExpCS__NameAssignment_0_1 ) )
-            // InternalEssentialOCL.g:6128:2: ( rule__PrefixedLetExpCS__NameAssignment_0_1 )
+            // InternalEssentialOCL.g:6154:1: ( ( rule__PrefixedLetExpCS__NameAssignment_0_1 ) )
+            // InternalEssentialOCL.g:6155:2: ( rule__PrefixedLetExpCS__NameAssignment_0_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPrefixedLetExpCSAccess().getNameAssignment_0_1());
             }
-            // InternalEssentialOCL.g:6129:2: ( rule__PrefixedLetExpCS__NameAssignment_0_1 )
-            // InternalEssentialOCL.g:6129:3: rule__PrefixedLetExpCS__NameAssignment_0_1
+            // InternalEssentialOCL.g:6156:2: ( rule__PrefixedLetExpCS__NameAssignment_0_1 )
+            // InternalEssentialOCL.g:6156:3: rule__PrefixedLetExpCS__NameAssignment_0_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__PrefixedLetExpCS__NameAssignment_0_1();
@@ -21229,14 +21337,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedLetExpCS__Group_0__2"
-    // InternalEssentialOCL.g:6137:1: rule__PrefixedLetExpCS__Group_0__2 : rule__PrefixedLetExpCS__Group_0__2__Impl ;
+    // InternalEssentialOCL.g:6164:1: rule__PrefixedLetExpCS__Group_0__2 : rule__PrefixedLetExpCS__Group_0__2__Impl ;
     public final void rule__PrefixedLetExpCS__Group_0__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6141:1: ( rule__PrefixedLetExpCS__Group_0__2__Impl )
-            // InternalEssentialOCL.g:6142:2: rule__PrefixedLetExpCS__Group_0__2__Impl
+            // InternalEssentialOCL.g:6168:1: ( rule__PrefixedLetExpCS__Group_0__2__Impl )
+            // InternalEssentialOCL.g:6169:2: rule__PrefixedLetExpCS__Group_0__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__PrefixedLetExpCS__Group_0__2__Impl();
@@ -21262,23 +21370,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedLetExpCS__Group_0__2__Impl"
-    // InternalEssentialOCL.g:6148:1: rule__PrefixedLetExpCS__Group_0__2__Impl : ( ( rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 ) ) ;
+    // InternalEssentialOCL.g:6175:1: rule__PrefixedLetExpCS__Group_0__2__Impl : ( ( rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 ) ) ;
     public final void rule__PrefixedLetExpCS__Group_0__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6152:1: ( ( ( rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 ) ) )
-            // InternalEssentialOCL.g:6153:1: ( ( rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 ) )
+            // InternalEssentialOCL.g:6179:1: ( ( ( rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 ) ) )
+            // InternalEssentialOCL.g:6180:1: ( ( rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 ) )
             {
-            // InternalEssentialOCL.g:6153:1: ( ( rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 ) )
-            // InternalEssentialOCL.g:6154:2: ( rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 )
+            // InternalEssentialOCL.g:6180:1: ( ( rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 ) )
+            // InternalEssentialOCL.g:6181:2: ( rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPrefixedLetExpCSAccess().getOwnedRightAssignment_0_2());
             }
-            // InternalEssentialOCL.g:6155:2: ( rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 )
-            // InternalEssentialOCL.g:6155:3: rule__PrefixedLetExpCS__OwnedRightAssignment_0_2
+            // InternalEssentialOCL.g:6182:2: ( rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 )
+            // InternalEssentialOCL.g:6182:3: rule__PrefixedLetExpCS__OwnedRightAssignment_0_2
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__PrefixedLetExpCS__OwnedRightAssignment_0_2();
@@ -21313,14 +21421,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedPrimaryExpCS__Group_0__0"
-    // InternalEssentialOCL.g:6164:1: rule__PrefixedPrimaryExpCS__Group_0__0 : rule__PrefixedPrimaryExpCS__Group_0__0__Impl rule__PrefixedPrimaryExpCS__Group_0__1 ;
+    // InternalEssentialOCL.g:6191:1: rule__PrefixedPrimaryExpCS__Group_0__0 : rule__PrefixedPrimaryExpCS__Group_0__0__Impl rule__PrefixedPrimaryExpCS__Group_0__1 ;
     public final void rule__PrefixedPrimaryExpCS__Group_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6168:1: ( rule__PrefixedPrimaryExpCS__Group_0__0__Impl rule__PrefixedPrimaryExpCS__Group_0__1 )
-            // InternalEssentialOCL.g:6169:2: rule__PrefixedPrimaryExpCS__Group_0__0__Impl rule__PrefixedPrimaryExpCS__Group_0__1
+            // InternalEssentialOCL.g:6195:1: ( rule__PrefixedPrimaryExpCS__Group_0__0__Impl rule__PrefixedPrimaryExpCS__Group_0__1 )
+            // InternalEssentialOCL.g:6196:2: rule__PrefixedPrimaryExpCS__Group_0__0__Impl rule__PrefixedPrimaryExpCS__Group_0__1
             {
             pushFollow(FollowSets000.FOLLOW_31);
             rule__PrefixedPrimaryExpCS__Group_0__0__Impl();
@@ -21351,23 +21459,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedPrimaryExpCS__Group_0__0__Impl"
-    // InternalEssentialOCL.g:6176:1: rule__PrefixedPrimaryExpCS__Group_0__0__Impl : ( () ) ;
+    // InternalEssentialOCL.g:6203:1: rule__PrefixedPrimaryExpCS__Group_0__0__Impl : ( () ) ;
     public final void rule__PrefixedPrimaryExpCS__Group_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6180:1: ( ( () ) )
-            // InternalEssentialOCL.g:6181:1: ( () )
+            // InternalEssentialOCL.g:6207:1: ( ( () ) )
+            // InternalEssentialOCL.g:6208:1: ( () )
             {
-            // InternalEssentialOCL.g:6181:1: ( () )
-            // InternalEssentialOCL.g:6182:2: ()
+            // InternalEssentialOCL.g:6208:1: ( () )
+            // InternalEssentialOCL.g:6209:2: ()
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPrefixedPrimaryExpCSAccess().getPrefixExpCSAction_0_0());
             }
-            // InternalEssentialOCL.g:6183:2: ()
-            // InternalEssentialOCL.g:6183:3:
+            // InternalEssentialOCL.g:6210:2: ()
+            // InternalEssentialOCL.g:6210:3:
             {
             }
 
@@ -21392,14 +21500,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedPrimaryExpCS__Group_0__1"
-    // InternalEssentialOCL.g:6191:1: rule__PrefixedPrimaryExpCS__Group_0__1 : rule__PrefixedPrimaryExpCS__Group_0__1__Impl rule__PrefixedPrimaryExpCS__Group_0__2 ;
+    // InternalEssentialOCL.g:6218:1: rule__PrefixedPrimaryExpCS__Group_0__1 : rule__PrefixedPrimaryExpCS__Group_0__1__Impl rule__PrefixedPrimaryExpCS__Group_0__2 ;
     public final void rule__PrefixedPrimaryExpCS__Group_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6195:1: ( rule__PrefixedPrimaryExpCS__Group_0__1__Impl rule__PrefixedPrimaryExpCS__Group_0__2 )
-            // InternalEssentialOCL.g:6196:2: rule__PrefixedPrimaryExpCS__Group_0__1__Impl rule__PrefixedPrimaryExpCS__Group_0__2
+            // InternalEssentialOCL.g:6222:1: ( rule__PrefixedPrimaryExpCS__Group_0__1__Impl rule__PrefixedPrimaryExpCS__Group_0__2 )
+            // InternalEssentialOCL.g:6223:2: rule__PrefixedPrimaryExpCS__Group_0__1__Impl rule__PrefixedPrimaryExpCS__Group_0__2
             {
             pushFollow(FollowSets000.FOLLOW_32);
             rule__PrefixedPrimaryExpCS__Group_0__1__Impl();
@@ -21430,23 +21538,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedPrimaryExpCS__Group_0__1__Impl"
-    // InternalEssentialOCL.g:6203:1: rule__PrefixedPrimaryExpCS__Group_0__1__Impl : ( ( rule__PrefixedPrimaryExpCS__NameAssignment_0_1 ) ) ;
+    // InternalEssentialOCL.g:6230:1: rule__PrefixedPrimaryExpCS__Group_0__1__Impl : ( ( rule__PrefixedPrimaryExpCS__NameAssignment_0_1 ) ) ;
     public final void rule__PrefixedPrimaryExpCS__Group_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6207:1: ( ( ( rule__PrefixedPrimaryExpCS__NameAssignment_0_1 ) ) )
-            // InternalEssentialOCL.g:6208:1: ( ( rule__PrefixedPrimaryExpCS__NameAssignment_0_1 ) )
+            // InternalEssentialOCL.g:6234:1: ( ( ( rule__PrefixedPrimaryExpCS__NameAssignment_0_1 ) ) )
+            // InternalEssentialOCL.g:6235:1: ( ( rule__PrefixedPrimaryExpCS__NameAssignment_0_1 ) )
             {
-            // InternalEssentialOCL.g:6208:1: ( ( rule__PrefixedPrimaryExpCS__NameAssignment_0_1 ) )
-            // InternalEssentialOCL.g:6209:2: ( rule__PrefixedPrimaryExpCS__NameAssignment_0_1 )
+            // InternalEssentialOCL.g:6235:1: ( ( rule__PrefixedPrimaryExpCS__NameAssignment_0_1 ) )
+            // InternalEssentialOCL.g:6236:2: ( rule__PrefixedPrimaryExpCS__NameAssignment_0_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPrefixedPrimaryExpCSAccess().getNameAssignment_0_1());
             }
-            // InternalEssentialOCL.g:6210:2: ( rule__PrefixedPrimaryExpCS__NameAssignment_0_1 )
-            // InternalEssentialOCL.g:6210:3: rule__PrefixedPrimaryExpCS__NameAssignment_0_1
+            // InternalEssentialOCL.g:6237:2: ( rule__PrefixedPrimaryExpCS__NameAssignment_0_1 )
+            // InternalEssentialOCL.g:6237:3: rule__PrefixedPrimaryExpCS__NameAssignment_0_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__PrefixedPrimaryExpCS__NameAssignment_0_1();
@@ -21481,14 +21589,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedPrimaryExpCS__Group_0__2"
-    // InternalEssentialOCL.g:6218:1: rule__PrefixedPrimaryExpCS__Group_0__2 : rule__PrefixedPrimaryExpCS__Group_0__2__Impl ;
+    // InternalEssentialOCL.g:6245:1: rule__PrefixedPrimaryExpCS__Group_0__2 : rule__PrefixedPrimaryExpCS__Group_0__2__Impl ;
     public final void rule__PrefixedPrimaryExpCS__Group_0__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6222:1: ( rule__PrefixedPrimaryExpCS__Group_0__2__Impl )
-            // InternalEssentialOCL.g:6223:2: rule__PrefixedPrimaryExpCS__Group_0__2__Impl
+            // InternalEssentialOCL.g:6249:1: ( rule__PrefixedPrimaryExpCS__Group_0__2__Impl )
+            // InternalEssentialOCL.g:6250:2: rule__PrefixedPrimaryExpCS__Group_0__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__PrefixedPrimaryExpCS__Group_0__2__Impl();
@@ -21514,23 +21622,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedPrimaryExpCS__Group_0__2__Impl"
-    // InternalEssentialOCL.g:6229:1: rule__PrefixedPrimaryExpCS__Group_0__2__Impl : ( ( rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 ) ) ;
+    // InternalEssentialOCL.g:6256:1: rule__PrefixedPrimaryExpCS__Group_0__2__Impl : ( ( rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 ) ) ;
     public final void rule__PrefixedPrimaryExpCS__Group_0__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6233:1: ( ( ( rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 ) ) )
-            // InternalEssentialOCL.g:6234:1: ( ( rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 ) )
+            // InternalEssentialOCL.g:6260:1: ( ( ( rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 ) ) )
+            // InternalEssentialOCL.g:6261:1: ( ( rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 ) )
             {
-            // InternalEssentialOCL.g:6234:1: ( ( rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 ) )
-            // InternalEssentialOCL.g:6235:2: ( rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 )
+            // InternalEssentialOCL.g:6261:1: ( ( rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 ) )
+            // InternalEssentialOCL.g:6262:2: ( rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPrefixedPrimaryExpCSAccess().getOwnedRightAssignment_0_2());
             }
-            // InternalEssentialOCL.g:6236:2: ( rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 )
-            // InternalEssentialOCL.g:6236:3: rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2
+            // InternalEssentialOCL.g:6263:2: ( rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 )
+            // InternalEssentialOCL.g:6263:3: rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2();
@@ -21565,14 +21673,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group__0"
-    // InternalEssentialOCL.g:6245:1: rule__NameExpCS__Group__0 : rule__NameExpCS__Group__0__Impl rule__NameExpCS__Group__1 ;
+    // InternalEssentialOCL.g:6272:1: rule__NameExpCS__Group__0 : rule__NameExpCS__Group__0__Impl rule__NameExpCS__Group__1 ;
     public final void rule__NameExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6249:1: ( rule__NameExpCS__Group__0__Impl rule__NameExpCS__Group__1 )
-            // InternalEssentialOCL.g:6250:2: rule__NameExpCS__Group__0__Impl rule__NameExpCS__Group__1
+            // InternalEssentialOCL.g:6276:1: ( rule__NameExpCS__Group__0__Impl rule__NameExpCS__Group__1 )
+            // InternalEssentialOCL.g:6277:2: rule__NameExpCS__Group__0__Impl rule__NameExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_33);
             rule__NameExpCS__Group__0__Impl();
@@ -21603,23 +21711,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:6257:1: rule__NameExpCS__Group__0__Impl : ( ( rule__NameExpCS__OwnedPathNameAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:6284:1: rule__NameExpCS__Group__0__Impl : ( ( rule__NameExpCS__OwnedPathNameAssignment_0 ) ) ;
     public final void rule__NameExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6261:1: ( ( ( rule__NameExpCS__OwnedPathNameAssignment_0 ) ) )
-            // InternalEssentialOCL.g:6262:1: ( ( rule__NameExpCS__OwnedPathNameAssignment_0 ) )
+            // InternalEssentialOCL.g:6288:1: ( ( ( rule__NameExpCS__OwnedPathNameAssignment_0 ) ) )
+            // InternalEssentialOCL.g:6289:1: ( ( rule__NameExpCS__OwnedPathNameAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:6262:1: ( ( rule__NameExpCS__OwnedPathNameAssignment_0 ) )
-            // InternalEssentialOCL.g:6263:2: ( rule__NameExpCS__OwnedPathNameAssignment_0 )
+            // InternalEssentialOCL.g:6289:1: ( ( rule__NameExpCS__OwnedPathNameAssignment_0 ) )
+            // InternalEssentialOCL.g:6290:2: ( rule__NameExpCS__OwnedPathNameAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getOwnedPathNameAssignment_0());
             }
-            // InternalEssentialOCL.g:6264:2: ( rule__NameExpCS__OwnedPathNameAssignment_0 )
-            // InternalEssentialOCL.g:6264:3: rule__NameExpCS__OwnedPathNameAssignment_0
+            // InternalEssentialOCL.g:6291:2: ( rule__NameExpCS__OwnedPathNameAssignment_0 )
+            // InternalEssentialOCL.g:6291:3: rule__NameExpCS__OwnedPathNameAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NameExpCS__OwnedPathNameAssignment_0();
@@ -21654,14 +21762,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group__1"
-    // InternalEssentialOCL.g:6272:1: rule__NameExpCS__Group__1 : rule__NameExpCS__Group__1__Impl rule__NameExpCS__Group__2 ;
+    // InternalEssentialOCL.g:6299:1: rule__NameExpCS__Group__1 : rule__NameExpCS__Group__1__Impl rule__NameExpCS__Group__2 ;
     public final void rule__NameExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6276:1: ( rule__NameExpCS__Group__1__Impl rule__NameExpCS__Group__2 )
-            // InternalEssentialOCL.g:6277:2: rule__NameExpCS__Group__1__Impl rule__NameExpCS__Group__2
+            // InternalEssentialOCL.g:6303:1: ( rule__NameExpCS__Group__1__Impl rule__NameExpCS__Group__2 )
+            // InternalEssentialOCL.g:6304:2: rule__NameExpCS__Group__1__Impl rule__NameExpCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_33);
             rule__NameExpCS__Group__1__Impl();
@@ -21692,35 +21800,35 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:6284:1: rule__NameExpCS__Group__1__Impl : ( ( rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 )* ) ;
+    // InternalEssentialOCL.g:6311:1: rule__NameExpCS__Group__1__Impl : ( ( rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 )* ) ;
     public final void rule__NameExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6288:1: ( ( ( rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 )* ) )
-            // InternalEssentialOCL.g:6289:1: ( ( rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 )* )
+            // InternalEssentialOCL.g:6315:1: ( ( ( rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 )* ) )
+            // InternalEssentialOCL.g:6316:1: ( ( rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 )* )
             {
-            // InternalEssentialOCL.g:6289:1: ( ( rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 )* )
-            // InternalEssentialOCL.g:6290:2: ( rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 )*
+            // InternalEssentialOCL.g:6316:1: ( ( rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 )* )
+            // InternalEssentialOCL.g:6317:2: ( rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getOwnedSquareBracketedClausesAssignment_1());
             }
-            // InternalEssentialOCL.g:6291:2: ( rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 )*
-            loop60:
+            // InternalEssentialOCL.g:6318:2: ( rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 )*
+            loop61:
             do {
-                int alt60=2;
-                int LA60_0 = input.LA(1);
+                int alt61=2;
+                int LA61_0 = input.LA(1);
 
-                if ( (LA60_0==71) ) {
-                    alt60=1;
+                if ( (LA61_0==71) ) {
+                    alt61=1;
                 }
 
 
-                switch (alt60) {
+                switch (alt61) {
             	case 1 :
-            	    // InternalEssentialOCL.g:6291:3: rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1
+            	    // InternalEssentialOCL.g:6318:3: rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1
             	    {
             	    pushFollow(FollowSets000.FOLLOW_34);
             	    rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1();
@@ -21732,7 +21840,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop60;
+            	    break loop61;
                 }
             } while (true);
 
@@ -21761,14 +21869,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group__2"
-    // InternalEssentialOCL.g:6299:1: rule__NameExpCS__Group__2 : rule__NameExpCS__Group__2__Impl rule__NameExpCS__Group__3 ;
+    // InternalEssentialOCL.g:6326:1: rule__NameExpCS__Group__2 : rule__NameExpCS__Group__2__Impl rule__NameExpCS__Group__3 ;
     public final void rule__NameExpCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6303:1: ( rule__NameExpCS__Group__2__Impl rule__NameExpCS__Group__3 )
-            // InternalEssentialOCL.g:6304:2: rule__NameExpCS__Group__2__Impl rule__NameExpCS__Group__3
+            // InternalEssentialOCL.g:6330:1: ( rule__NameExpCS__Group__2__Impl rule__NameExpCS__Group__3 )
+            // InternalEssentialOCL.g:6331:2: rule__NameExpCS__Group__2__Impl rule__NameExpCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_33);
             rule__NameExpCS__Group__2__Impl();
@@ -21799,31 +21907,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group__2__Impl"
-    // InternalEssentialOCL.g:6311:1: rule__NameExpCS__Group__2__Impl : ( ( rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 )? ) ;
+    // InternalEssentialOCL.g:6338:1: rule__NameExpCS__Group__2__Impl : ( ( rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 )? ) ;
     public final void rule__NameExpCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6315:1: ( ( ( rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 )? ) )
-            // InternalEssentialOCL.g:6316:1: ( ( rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 )? )
+            // InternalEssentialOCL.g:6342:1: ( ( ( rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 )? ) )
+            // InternalEssentialOCL.g:6343:1: ( ( rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 )? )
             {
-            // InternalEssentialOCL.g:6316:1: ( ( rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 )? )
-            // InternalEssentialOCL.g:6317:2: ( rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 )?
+            // InternalEssentialOCL.g:6343:1: ( ( rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 )? )
+            // InternalEssentialOCL.g:6344:2: ( rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getOwnedRoundBracketedClauseAssignment_2());
             }
-            // InternalEssentialOCL.g:6318:2: ( rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 )?
-            int alt61=2;
-            int LA61_0 = input.LA(1);
+            // InternalEssentialOCL.g:6345:2: ( rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 )?
+            int alt62=2;
+            int LA62_0 = input.LA(1);
 
-            if ( (LA61_0==59) ) {
-                alt61=1;
+            if ( (LA62_0==59) ) {
+                alt62=1;
             }
-            switch (alt61) {
+            switch (alt62) {
                 case 1 :
-                    // InternalEssentialOCL.g:6318:3: rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2
+                    // InternalEssentialOCL.g:6345:3: rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2();
@@ -21861,14 +21969,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group__3"
-    // InternalEssentialOCL.g:6326:1: rule__NameExpCS__Group__3 : rule__NameExpCS__Group__3__Impl rule__NameExpCS__Group__4 ;
+    // InternalEssentialOCL.g:6353:1: rule__NameExpCS__Group__3 : rule__NameExpCS__Group__3__Impl rule__NameExpCS__Group__4 ;
     public final void rule__NameExpCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6330:1: ( rule__NameExpCS__Group__3__Impl rule__NameExpCS__Group__4 )
-            // InternalEssentialOCL.g:6331:2: rule__NameExpCS__Group__3__Impl rule__NameExpCS__Group__4
+            // InternalEssentialOCL.g:6357:1: ( rule__NameExpCS__Group__3__Impl rule__NameExpCS__Group__4 )
+            // InternalEssentialOCL.g:6358:2: rule__NameExpCS__Group__3__Impl rule__NameExpCS__Group__4
             {
             pushFollow(FollowSets000.FOLLOW_33);
             rule__NameExpCS__Group__3__Impl();
@@ -21899,31 +22007,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group__3__Impl"
-    // InternalEssentialOCL.g:6338:1: rule__NameExpCS__Group__3__Impl : ( ( rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 )? ) ;
+    // InternalEssentialOCL.g:6365:1: rule__NameExpCS__Group__3__Impl : ( ( rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 )? ) ;
     public final void rule__NameExpCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6342:1: ( ( ( rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 )? ) )
-            // InternalEssentialOCL.g:6343:1: ( ( rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 )? )
+            // InternalEssentialOCL.g:6369:1: ( ( ( rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 )? ) )
+            // InternalEssentialOCL.g:6370:1: ( ( rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 )? )
             {
-            // InternalEssentialOCL.g:6343:1: ( ( rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 )? )
-            // InternalEssentialOCL.g:6344:2: ( rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 )?
+            // InternalEssentialOCL.g:6370:1: ( ( rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 )? )
+            // InternalEssentialOCL.g:6371:2: ( rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getOwnedCurlyBracketedClauseAssignment_3());
             }
-            // InternalEssentialOCL.g:6345:2: ( rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 )?
-            int alt62=2;
-            int LA62_0 = input.LA(1);
+            // InternalEssentialOCL.g:6372:2: ( rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 )?
+            int alt63=2;
+            int LA63_0 = input.LA(1);
 
-            if ( (LA62_0==63) ) {
-                alt62=1;
+            if ( (LA63_0==63) ) {
+                alt63=1;
             }
-            switch (alt62) {
+            switch (alt63) {
                 case 1 :
-                    // InternalEssentialOCL.g:6345:3: rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3
+                    // InternalEssentialOCL.g:6372:3: rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3();
@@ -21961,14 +22069,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group__4"
-    // InternalEssentialOCL.g:6353:1: rule__NameExpCS__Group__4 : rule__NameExpCS__Group__4__Impl ;
+    // InternalEssentialOCL.g:6380:1: rule__NameExpCS__Group__4 : rule__NameExpCS__Group__4__Impl ;
     public final void rule__NameExpCS__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6357:1: ( rule__NameExpCS__Group__4__Impl )
-            // InternalEssentialOCL.g:6358:2: rule__NameExpCS__Group__4__Impl
+            // InternalEssentialOCL.g:6384:1: ( rule__NameExpCS__Group__4__Impl )
+            // InternalEssentialOCL.g:6385:2: rule__NameExpCS__Group__4__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NameExpCS__Group__4__Impl();
@@ -21994,31 +22102,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group__4__Impl"
-    // InternalEssentialOCL.g:6364:1: rule__NameExpCS__Group__4__Impl : ( ( rule__NameExpCS__Group_4__0 )? ) ;
+    // InternalEssentialOCL.g:6391:1: rule__NameExpCS__Group__4__Impl : ( ( rule__NameExpCS__Group_4__0 )? ) ;
     public final void rule__NameExpCS__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6368:1: ( ( ( rule__NameExpCS__Group_4__0 )? ) )
-            // InternalEssentialOCL.g:6369:1: ( ( rule__NameExpCS__Group_4__0 )? )
+            // InternalEssentialOCL.g:6395:1: ( ( ( rule__NameExpCS__Group_4__0 )? ) )
+            // InternalEssentialOCL.g:6396:1: ( ( rule__NameExpCS__Group_4__0 )? )
             {
-            // InternalEssentialOCL.g:6369:1: ( ( rule__NameExpCS__Group_4__0 )? )
-            // InternalEssentialOCL.g:6370:2: ( rule__NameExpCS__Group_4__0 )?
+            // InternalEssentialOCL.g:6396:1: ( ( rule__NameExpCS__Group_4__0 )? )
+            // InternalEssentialOCL.g:6397:2: ( rule__NameExpCS__Group_4__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getGroup_4());
             }
-            // InternalEssentialOCL.g:6371:2: ( rule__NameExpCS__Group_4__0 )?
-            int alt63=2;
-            int LA63_0 = input.LA(1);
+            // InternalEssentialOCL.g:6398:2: ( rule__NameExpCS__Group_4__0 )?
+            int alt64=2;
+            int LA64_0 = input.LA(1);
 
-            if ( (LA63_0==86) ) {
-                alt63=1;
+            if ( (LA64_0==86) ) {
+                alt64=1;
             }
-            switch (alt63) {
+            switch (alt64) {
                 case 1 :
-                    // InternalEssentialOCL.g:6371:3: rule__NameExpCS__Group_4__0
+                    // InternalEssentialOCL.g:6398:3: rule__NameExpCS__Group_4__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NameExpCS__Group_4__0();
@@ -22056,14 +22164,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group_4__0"
-    // InternalEssentialOCL.g:6380:1: rule__NameExpCS__Group_4__0 : rule__NameExpCS__Group_4__0__Impl rule__NameExpCS__Group_4__1 ;
+    // InternalEssentialOCL.g:6407:1: rule__NameExpCS__Group_4__0 : rule__NameExpCS__Group_4__0__Impl rule__NameExpCS__Group_4__1 ;
     public final void rule__NameExpCS__Group_4__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6384:1: ( rule__NameExpCS__Group_4__0__Impl rule__NameExpCS__Group_4__1 )
-            // InternalEssentialOCL.g:6385:2: rule__NameExpCS__Group_4__0__Impl rule__NameExpCS__Group_4__1
+            // InternalEssentialOCL.g:6411:1: ( rule__NameExpCS__Group_4__0__Impl rule__NameExpCS__Group_4__1 )
+            // InternalEssentialOCL.g:6412:2: rule__NameExpCS__Group_4__0__Impl rule__NameExpCS__Group_4__1
             {
             pushFollow(FollowSets000.FOLLOW_35);
             rule__NameExpCS__Group_4__0__Impl();
@@ -22094,23 +22202,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group_4__0__Impl"
-    // InternalEssentialOCL.g:6392:1: rule__NameExpCS__Group_4__0__Impl : ( ( rule__NameExpCS__IsPreAssignment_4_0 ) ) ;
+    // InternalEssentialOCL.g:6419:1: rule__NameExpCS__Group_4__0__Impl : ( ( rule__NameExpCS__IsPreAssignment_4_0 ) ) ;
     public final void rule__NameExpCS__Group_4__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6396:1: ( ( ( rule__NameExpCS__IsPreAssignment_4_0 ) ) )
-            // InternalEssentialOCL.g:6397:1: ( ( rule__NameExpCS__IsPreAssignment_4_0 ) )
+            // InternalEssentialOCL.g:6423:1: ( ( ( rule__NameExpCS__IsPreAssignment_4_0 ) ) )
+            // InternalEssentialOCL.g:6424:1: ( ( rule__NameExpCS__IsPreAssignment_4_0 ) )
             {
-            // InternalEssentialOCL.g:6397:1: ( ( rule__NameExpCS__IsPreAssignment_4_0 ) )
-            // InternalEssentialOCL.g:6398:2: ( rule__NameExpCS__IsPreAssignment_4_0 )
+            // InternalEssentialOCL.g:6424:1: ( ( rule__NameExpCS__IsPreAssignment_4_0 ) )
+            // InternalEssentialOCL.g:6425:2: ( rule__NameExpCS__IsPreAssignment_4_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getIsPreAssignment_4_0());
             }
-            // InternalEssentialOCL.g:6399:2: ( rule__NameExpCS__IsPreAssignment_4_0 )
-            // InternalEssentialOCL.g:6399:3: rule__NameExpCS__IsPreAssignment_4_0
+            // InternalEssentialOCL.g:6426:2: ( rule__NameExpCS__IsPreAssignment_4_0 )
+            // InternalEssentialOCL.g:6426:3: rule__NameExpCS__IsPreAssignment_4_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NameExpCS__IsPreAssignment_4_0();
@@ -22145,14 +22253,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group_4__1"
-    // InternalEssentialOCL.g:6407:1: rule__NameExpCS__Group_4__1 : rule__NameExpCS__Group_4__1__Impl ;
+    // InternalEssentialOCL.g:6434:1: rule__NameExpCS__Group_4__1 : rule__NameExpCS__Group_4__1__Impl ;
     public final void rule__NameExpCS__Group_4__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6411:1: ( rule__NameExpCS__Group_4__1__Impl )
-            // InternalEssentialOCL.g:6412:2: rule__NameExpCS__Group_4__1__Impl
+            // InternalEssentialOCL.g:6438:1: ( rule__NameExpCS__Group_4__1__Impl )
+            // InternalEssentialOCL.g:6439:2: rule__NameExpCS__Group_4__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NameExpCS__Group_4__1__Impl();
@@ -22178,17 +22286,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__Group_4__1__Impl"
-    // InternalEssentialOCL.g:6418:1: rule__NameExpCS__Group_4__1__Impl : ( 'pre' ) ;
+    // InternalEssentialOCL.g:6445:1: rule__NameExpCS__Group_4__1__Impl : ( 'pre' ) ;
     public final void rule__NameExpCS__Group_4__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6422:1: ( ( 'pre' ) )
-            // InternalEssentialOCL.g:6423:1: ( 'pre' )
+            // InternalEssentialOCL.g:6449:1: ( ( 'pre' ) )
+            // InternalEssentialOCL.g:6450:1: ( 'pre' )
             {
-            // InternalEssentialOCL.g:6423:1: ( 'pre' )
-            // InternalEssentialOCL.g:6424:2: 'pre'
+            // InternalEssentialOCL.g:6450:1: ( 'pre' )
+            // InternalEssentialOCL.g:6451:2: 'pre'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getPreKeyword_4_1());
@@ -22219,14 +22327,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group__0"
-    // InternalEssentialOCL.g:6434:1: rule__CurlyBracketedClauseCS__Group__0 : rule__CurlyBracketedClauseCS__Group__0__Impl rule__CurlyBracketedClauseCS__Group__1 ;
+    // InternalEssentialOCL.g:6461:1: rule__CurlyBracketedClauseCS__Group__0 : rule__CurlyBracketedClauseCS__Group__0__Impl rule__CurlyBracketedClauseCS__Group__1 ;
     public final void rule__CurlyBracketedClauseCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6438:1: ( rule__CurlyBracketedClauseCS__Group__0__Impl rule__CurlyBracketedClauseCS__Group__1 )
-            // InternalEssentialOCL.g:6439:2: rule__CurlyBracketedClauseCS__Group__0__Impl rule__CurlyBracketedClauseCS__Group__1
+            // InternalEssentialOCL.g:6465:1: ( rule__CurlyBracketedClauseCS__Group__0__Impl rule__CurlyBracketedClauseCS__Group__1 )
+            // InternalEssentialOCL.g:6466:2: rule__CurlyBracketedClauseCS__Group__0__Impl rule__CurlyBracketedClauseCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_14);
             rule__CurlyBracketedClauseCS__Group__0__Impl();
@@ -22257,23 +22365,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group__0__Impl"
-    // InternalEssentialOCL.g:6446:1: rule__CurlyBracketedClauseCS__Group__0__Impl : ( () ) ;
+    // InternalEssentialOCL.g:6473:1: rule__CurlyBracketedClauseCS__Group__0__Impl : ( () ) ;
     public final void rule__CurlyBracketedClauseCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6450:1: ( ( () ) )
-            // InternalEssentialOCL.g:6451:1: ( () )
+            // InternalEssentialOCL.g:6477:1: ( ( () ) )
+            // InternalEssentialOCL.g:6478:1: ( () )
             {
-            // InternalEssentialOCL.g:6451:1: ( () )
-            // InternalEssentialOCL.g:6452:2: ()
+            // InternalEssentialOCL.g:6478:1: ( () )
+            // InternalEssentialOCL.g:6479:2: ()
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCurlyBracketedClauseCSAccess().getCurlyBracketedClauseCSAction_0());
             }
-            // InternalEssentialOCL.g:6453:2: ()
-            // InternalEssentialOCL.g:6453:3:
+            // InternalEssentialOCL.g:6480:2: ()
+            // InternalEssentialOCL.g:6480:3:
             {
             }
 
@@ -22298,14 +22406,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group__1"
-    // InternalEssentialOCL.g:6461:1: rule__CurlyBracketedClauseCS__Group__1 : rule__CurlyBracketedClauseCS__Group__1__Impl rule__CurlyBracketedClauseCS__Group__2 ;
+    // InternalEssentialOCL.g:6488:1: rule__CurlyBracketedClauseCS__Group__1 : rule__CurlyBracketedClauseCS__Group__1__Impl rule__CurlyBracketedClauseCS__Group__2 ;
     public final void rule__CurlyBracketedClauseCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6465:1: ( rule__CurlyBracketedClauseCS__Group__1__Impl rule__CurlyBracketedClauseCS__Group__2 )
-            // InternalEssentialOCL.g:6466:2: rule__CurlyBracketedClauseCS__Group__1__Impl rule__CurlyBracketedClauseCS__Group__2
+            // InternalEssentialOCL.g:6492:1: ( rule__CurlyBracketedClauseCS__Group__1__Impl rule__CurlyBracketedClauseCS__Group__2 )
+            // InternalEssentialOCL.g:6493:2: rule__CurlyBracketedClauseCS__Group__1__Impl rule__CurlyBracketedClauseCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_36);
             rule__CurlyBracketedClauseCS__Group__1__Impl();
@@ -22336,17 +22444,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group__1__Impl"
-    // InternalEssentialOCL.g:6473:1: rule__CurlyBracketedClauseCS__Group__1__Impl : ( '{' ) ;
+    // InternalEssentialOCL.g:6500:1: rule__CurlyBracketedClauseCS__Group__1__Impl : ( '{' ) ;
     public final void rule__CurlyBracketedClauseCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6477:1: ( ( '{' ) )
-            // InternalEssentialOCL.g:6478:1: ( '{' )
+            // InternalEssentialOCL.g:6504:1: ( ( '{' ) )
+            // InternalEssentialOCL.g:6505:1: ( '{' )
             {
-            // InternalEssentialOCL.g:6478:1: ( '{' )
-            // InternalEssentialOCL.g:6479:2: '{'
+            // InternalEssentialOCL.g:6505:1: ( '{' )
+            // InternalEssentialOCL.g:6506:2: '{'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCurlyBracketedClauseCSAccess().getLeftCurlyBracketKeyword_1());
@@ -22377,14 +22485,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group__2"
-    // InternalEssentialOCL.g:6488:1: rule__CurlyBracketedClauseCS__Group__2 : rule__CurlyBracketedClauseCS__Group__2__Impl rule__CurlyBracketedClauseCS__Group__3 ;
+    // InternalEssentialOCL.g:6515:1: rule__CurlyBracketedClauseCS__Group__2 : rule__CurlyBracketedClauseCS__Group__2__Impl rule__CurlyBracketedClauseCS__Group__3 ;
     public final void rule__CurlyBracketedClauseCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6492:1: ( rule__CurlyBracketedClauseCS__Group__2__Impl rule__CurlyBracketedClauseCS__Group__3 )
-            // InternalEssentialOCL.g:6493:2: rule__CurlyBracketedClauseCS__Group__2__Impl rule__CurlyBracketedClauseCS__Group__3
+            // InternalEssentialOCL.g:6519:1: ( rule__CurlyBracketedClauseCS__Group__2__Impl rule__CurlyBracketedClauseCS__Group__3 )
+            // InternalEssentialOCL.g:6520:2: rule__CurlyBracketedClauseCS__Group__2__Impl rule__CurlyBracketedClauseCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_36);
             rule__CurlyBracketedClauseCS__Group__2__Impl();
@@ -22415,31 +22523,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group__2__Impl"
-    // InternalEssentialOCL.g:6500:1: rule__CurlyBracketedClauseCS__Group__2__Impl : ( ( rule__CurlyBracketedClauseCS__Group_2__0 )? ) ;
+    // InternalEssentialOCL.g:6527:1: rule__CurlyBracketedClauseCS__Group__2__Impl : ( ( rule__CurlyBracketedClauseCS__Group_2__0 )? ) ;
     public final void rule__CurlyBracketedClauseCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6504:1: ( ( ( rule__CurlyBracketedClauseCS__Group_2__0 )? ) )
-            // InternalEssentialOCL.g:6505:1: ( ( rule__CurlyBracketedClauseCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:6531:1: ( ( ( rule__CurlyBracketedClauseCS__Group_2__0 )? ) )
+            // InternalEssentialOCL.g:6532:1: ( ( rule__CurlyBracketedClauseCS__Group_2__0 )? )
             {
-            // InternalEssentialOCL.g:6505:1: ( ( rule__CurlyBracketedClauseCS__Group_2__0 )? )
-            // InternalEssentialOCL.g:6506:2: ( rule__CurlyBracketedClauseCS__Group_2__0 )?
+            // InternalEssentialOCL.g:6532:1: ( ( rule__CurlyBracketedClauseCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:6533:2: ( rule__CurlyBracketedClauseCS__Group_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCurlyBracketedClauseCSAccess().getGroup_2());
             }
-            // InternalEssentialOCL.g:6507:2: ( rule__CurlyBracketedClauseCS__Group_2__0 )?
-            int alt64=2;
-            int LA64_0 = input.LA(1);
+            // InternalEssentialOCL.g:6534:2: ( rule__CurlyBracketedClauseCS__Group_2__0 )?
+            int alt65=2;
+            int LA65_0 = input.LA(1);
 
-            if ( ((LA64_0>=RULE_SINGLE_QUOTED_STRING && LA64_0<=RULE_ESCAPED_ID)) ) {
-                alt64=1;
+            if ( ((LA65_0>=RULE_SINGLE_QUOTED_STRING && LA65_0<=RULE_ESCAPED_ID)) ) {
+                alt65=1;
             }
-            switch (alt64) {
+            switch (alt65) {
                 case 1 :
-                    // InternalEssentialOCL.g:6507:3: rule__CurlyBracketedClauseCS__Group_2__0
+                    // InternalEssentialOCL.g:6534:3: rule__CurlyBracketedClauseCS__Group_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__CurlyBracketedClauseCS__Group_2__0();
@@ -22477,14 +22585,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group__3"
-    // InternalEssentialOCL.g:6515:1: rule__CurlyBracketedClauseCS__Group__3 : rule__CurlyBracketedClauseCS__Group__3__Impl ;
+    // InternalEssentialOCL.g:6542:1: rule__CurlyBracketedClauseCS__Group__3 : rule__CurlyBracketedClauseCS__Group__3__Impl ;
     public final void rule__CurlyBracketedClauseCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6519:1: ( rule__CurlyBracketedClauseCS__Group__3__Impl )
-            // InternalEssentialOCL.g:6520:2: rule__CurlyBracketedClauseCS__Group__3__Impl
+            // InternalEssentialOCL.g:6546:1: ( rule__CurlyBracketedClauseCS__Group__3__Impl )
+            // InternalEssentialOCL.g:6547:2: rule__CurlyBracketedClauseCS__Group__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CurlyBracketedClauseCS__Group__3__Impl();
@@ -22510,17 +22618,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group__3__Impl"
-    // InternalEssentialOCL.g:6526:1: rule__CurlyBracketedClauseCS__Group__3__Impl : ( '}' ) ;
+    // InternalEssentialOCL.g:6553:1: rule__CurlyBracketedClauseCS__Group__3__Impl : ( '}' ) ;
     public final void rule__CurlyBracketedClauseCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6530:1: ( ( '}' ) )
-            // InternalEssentialOCL.g:6531:1: ( '}' )
+            // InternalEssentialOCL.g:6557:1: ( ( '}' ) )
+            // InternalEssentialOCL.g:6558:1: ( '}' )
             {
-            // InternalEssentialOCL.g:6531:1: ( '}' )
-            // InternalEssentialOCL.g:6532:2: '}'
+            // InternalEssentialOCL.g:6558:1: ( '}' )
+            // InternalEssentialOCL.g:6559:2: '}'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCurlyBracketedClauseCSAccess().getRightCurlyBracketKeyword_3());
@@ -22551,16 +22659,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group_2__0"
-    // InternalEssentialOCL.g:6542:1: rule__CurlyBracketedClauseCS__Group_2__0 : rule__CurlyBracketedClauseCS__Group_2__0__Impl rule__CurlyBracketedClauseCS__Group_2__1 ;
+    // InternalEssentialOCL.g:6569:1: rule__CurlyBracketedClauseCS__Group_2__0 : rule__CurlyBracketedClauseCS__Group_2__0__Impl rule__CurlyBracketedClauseCS__Group_2__1 ;
     public final void rule__CurlyBracketedClauseCS__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6546:1: ( rule__CurlyBracketedClauseCS__Group_2__0__Impl rule__CurlyBracketedClauseCS__Group_2__1 )
-            // InternalEssentialOCL.g:6547:2: rule__CurlyBracketedClauseCS__Group_2__0__Impl rule__CurlyBracketedClauseCS__Group_2__1
+            // InternalEssentialOCL.g:6573:1: ( rule__CurlyBracketedClauseCS__Group_2__0__Impl rule__CurlyBracketedClauseCS__Group_2__1 )
+            // InternalEssentialOCL.g:6574:2: rule__CurlyBracketedClauseCS__Group_2__0__Impl rule__CurlyBracketedClauseCS__Group_2__1
             {
-            pushFollow(FollowSets000.FOLLOW_8);
+            pushFollow(FollowSets000.FOLLOW_10);
             rule__CurlyBracketedClauseCS__Group_2__0__Impl();
 
             state._fsp--;
@@ -22589,23 +22697,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group_2__0__Impl"
-    // InternalEssentialOCL.g:6554:1: rule__CurlyBracketedClauseCS__Group_2__0__Impl : ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 ) ) ;
+    // InternalEssentialOCL.g:6581:1: rule__CurlyBracketedClauseCS__Group_2__0__Impl : ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 ) ) ;
     public final void rule__CurlyBracketedClauseCS__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6558:1: ( ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 ) ) )
-            // InternalEssentialOCL.g:6559:1: ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 ) )
+            // InternalEssentialOCL.g:6585:1: ( ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 ) ) )
+            // InternalEssentialOCL.g:6586:1: ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 ) )
             {
-            // InternalEssentialOCL.g:6559:1: ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 ) )
-            // InternalEssentialOCL.g:6560:2: ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 )
+            // InternalEssentialOCL.g:6586:1: ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 ) )
+            // InternalEssentialOCL.g:6587:2: ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCurlyBracketedClauseCSAccess().getOwnedPartsAssignment_2_0());
             }
-            // InternalEssentialOCL.g:6561:2: ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 )
-            // InternalEssentialOCL.g:6561:3: rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0
+            // InternalEssentialOCL.g:6588:2: ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 )
+            // InternalEssentialOCL.g:6588:3: rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0();
@@ -22640,14 +22748,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group_2__1"
-    // InternalEssentialOCL.g:6569:1: rule__CurlyBracketedClauseCS__Group_2__1 : rule__CurlyBracketedClauseCS__Group_2__1__Impl ;
+    // InternalEssentialOCL.g:6596:1: rule__CurlyBracketedClauseCS__Group_2__1 : rule__CurlyBracketedClauseCS__Group_2__1__Impl ;
     public final void rule__CurlyBracketedClauseCS__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6573:1: ( rule__CurlyBracketedClauseCS__Group_2__1__Impl )
-            // InternalEssentialOCL.g:6574:2: rule__CurlyBracketedClauseCS__Group_2__1__Impl
+            // InternalEssentialOCL.g:6600:1: ( rule__CurlyBracketedClauseCS__Group_2__1__Impl )
+            // InternalEssentialOCL.g:6601:2: rule__CurlyBracketedClauseCS__Group_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CurlyBracketedClauseCS__Group_2__1__Impl();
@@ -22673,35 +22781,35 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group_2__1__Impl"
-    // InternalEssentialOCL.g:6580:1: rule__CurlyBracketedClauseCS__Group_2__1__Impl : ( ( rule__CurlyBracketedClauseCS__Group_2_1__0 )* ) ;
+    // InternalEssentialOCL.g:6607:1: rule__CurlyBracketedClauseCS__Group_2__1__Impl : ( ( rule__CurlyBracketedClauseCS__Group_2_1__0 )* ) ;
     public final void rule__CurlyBracketedClauseCS__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6584:1: ( ( ( rule__CurlyBracketedClauseCS__Group_2_1__0 )* ) )
-            // InternalEssentialOCL.g:6585:1: ( ( rule__CurlyBracketedClauseCS__Group_2_1__0 )* )
+            // InternalEssentialOCL.g:6611:1: ( ( ( rule__CurlyBracketedClauseCS__Group_2_1__0 )* ) )
+            // InternalEssentialOCL.g:6612:1: ( ( rule__CurlyBracketedClauseCS__Group_2_1__0 )* )
             {
-            // InternalEssentialOCL.g:6585:1: ( ( rule__CurlyBracketedClauseCS__Group_2_1__0 )* )
-            // InternalEssentialOCL.g:6586:2: ( rule__CurlyBracketedClauseCS__Group_2_1__0 )*
+            // InternalEssentialOCL.g:6612:1: ( ( rule__CurlyBracketedClauseCS__Group_2_1__0 )* )
+            // InternalEssentialOCL.g:6613:2: ( rule__CurlyBracketedClauseCS__Group_2_1__0 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCurlyBracketedClauseCSAccess().getGroup_2_1());
             }
-            // InternalEssentialOCL.g:6587:2: ( rule__CurlyBracketedClauseCS__Group_2_1__0 )*
-            loop65:
+            // InternalEssentialOCL.g:6614:2: ( rule__CurlyBracketedClauseCS__Group_2_1__0 )*
+            loop66:
             do {
-                int alt65=2;
-                int LA65_0 = input.LA(1);
+                int alt66=2;
+                int LA66_0 = input.LA(1);
 
-                if ( (LA65_0==61) ) {
-                    alt65=1;
+                if ( (LA66_0==61) ) {
+                    alt66=1;
                 }
 
 
-                switch (alt65) {
+                switch (alt66) {
             	case 1 :
-            	    // InternalEssentialOCL.g:6587:3: rule__CurlyBracketedClauseCS__Group_2_1__0
+            	    // InternalEssentialOCL.g:6614:3: rule__CurlyBracketedClauseCS__Group_2_1__0
             	    {
             	    pushFollow(FollowSets000.FOLLOW_11);
             	    rule__CurlyBracketedClauseCS__Group_2_1__0();
@@ -22713,7 +22821,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop65;
+            	    break loop66;
                 }
             } while (true);
 
@@ -22742,14 +22850,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group_2_1__0"
-    // InternalEssentialOCL.g:6596:1: rule__CurlyBracketedClauseCS__Group_2_1__0 : rule__CurlyBracketedClauseCS__Group_2_1__0__Impl rule__CurlyBracketedClauseCS__Group_2_1__1 ;
+    // InternalEssentialOCL.g:6623:1: rule__CurlyBracketedClauseCS__Group_2_1__0 : rule__CurlyBracketedClauseCS__Group_2_1__0__Impl rule__CurlyBracketedClauseCS__Group_2_1__1 ;
     public final void rule__CurlyBracketedClauseCS__Group_2_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6600:1: ( rule__CurlyBracketedClauseCS__Group_2_1__0__Impl rule__CurlyBracketedClauseCS__Group_2_1__1 )
-            // InternalEssentialOCL.g:6601:2: rule__CurlyBracketedClauseCS__Group_2_1__0__Impl rule__CurlyBracketedClauseCS__Group_2_1__1
+            // InternalEssentialOCL.g:6627:1: ( rule__CurlyBracketedClauseCS__Group_2_1__0__Impl rule__CurlyBracketedClauseCS__Group_2_1__1 )
+            // InternalEssentialOCL.g:6628:2: rule__CurlyBracketedClauseCS__Group_2_1__0__Impl rule__CurlyBracketedClauseCS__Group_2_1__1
             {
             pushFollow(FollowSets000.FOLLOW_37);
             rule__CurlyBracketedClauseCS__Group_2_1__0__Impl();
@@ -22780,17 +22888,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group_2_1__0__Impl"
-    // InternalEssentialOCL.g:6608:1: rule__CurlyBracketedClauseCS__Group_2_1__0__Impl : ( ',' ) ;
+    // InternalEssentialOCL.g:6635:1: rule__CurlyBracketedClauseCS__Group_2_1__0__Impl : ( ',' ) ;
     public final void rule__CurlyBracketedClauseCS__Group_2_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6612:1: ( ( ',' ) )
-            // InternalEssentialOCL.g:6613:1: ( ',' )
+            // InternalEssentialOCL.g:6639:1: ( ( ',' ) )
+            // InternalEssentialOCL.g:6640:1: ( ',' )
             {
-            // InternalEssentialOCL.g:6613:1: ( ',' )
-            // InternalEssentialOCL.g:6614:2: ','
+            // InternalEssentialOCL.g:6640:1: ( ',' )
+            // InternalEssentialOCL.g:6641:2: ','
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCurlyBracketedClauseCSAccess().getCommaKeyword_2_1_0());
@@ -22821,14 +22929,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group_2_1__1"
-    // InternalEssentialOCL.g:6623:1: rule__CurlyBracketedClauseCS__Group_2_1__1 : rule__CurlyBracketedClauseCS__Group_2_1__1__Impl ;
+    // InternalEssentialOCL.g:6650:1: rule__CurlyBracketedClauseCS__Group_2_1__1 : rule__CurlyBracketedClauseCS__Group_2_1__1__Impl ;
     public final void rule__CurlyBracketedClauseCS__Group_2_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6627:1: ( rule__CurlyBracketedClauseCS__Group_2_1__1__Impl )
-            // InternalEssentialOCL.g:6628:2: rule__CurlyBracketedClauseCS__Group_2_1__1__Impl
+            // InternalEssentialOCL.g:6654:1: ( rule__CurlyBracketedClauseCS__Group_2_1__1__Impl )
+            // InternalEssentialOCL.g:6655:2: rule__CurlyBracketedClauseCS__Group_2_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CurlyBracketedClauseCS__Group_2_1__1__Impl();
@@ -22854,23 +22962,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__Group_2_1__1__Impl"
-    // InternalEssentialOCL.g:6634:1: rule__CurlyBracketedClauseCS__Group_2_1__1__Impl : ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 ) ) ;
+    // InternalEssentialOCL.g:6661:1: rule__CurlyBracketedClauseCS__Group_2_1__1__Impl : ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 ) ) ;
     public final void rule__CurlyBracketedClauseCS__Group_2_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6638:1: ( ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 ) ) )
-            // InternalEssentialOCL.g:6639:1: ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 ) )
+            // InternalEssentialOCL.g:6665:1: ( ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 ) ) )
+            // InternalEssentialOCL.g:6666:1: ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 ) )
             {
-            // InternalEssentialOCL.g:6639:1: ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 ) )
-            // InternalEssentialOCL.g:6640:2: ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 )
+            // InternalEssentialOCL.g:6666:1: ( ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 ) )
+            // InternalEssentialOCL.g:6667:2: ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCurlyBracketedClauseCSAccess().getOwnedPartsAssignment_2_1_1());
             }
-            // InternalEssentialOCL.g:6641:2: ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 )
-            // InternalEssentialOCL.g:6641:3: rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1
+            // InternalEssentialOCL.g:6668:2: ( rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 )
+            // InternalEssentialOCL.g:6668:3: rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1();
@@ -22905,14 +23013,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__Group__0"
-    // InternalEssentialOCL.g:6650:1: rule__RoundBracketedClauseCS__Group__0 : rule__RoundBracketedClauseCS__Group__0__Impl rule__RoundBracketedClauseCS__Group__1 ;
+    // InternalEssentialOCL.g:6677:1: rule__RoundBracketedClauseCS__Group__0 : rule__RoundBracketedClauseCS__Group__0__Impl rule__RoundBracketedClauseCS__Group__1 ;
     public final void rule__RoundBracketedClauseCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6654:1: ( rule__RoundBracketedClauseCS__Group__0__Impl rule__RoundBracketedClauseCS__Group__1 )
-            // InternalEssentialOCL.g:6655:2: rule__RoundBracketedClauseCS__Group__0__Impl rule__RoundBracketedClauseCS__Group__1
+            // InternalEssentialOCL.g:6681:1: ( rule__RoundBracketedClauseCS__Group__0__Impl rule__RoundBracketedClauseCS__Group__1 )
+            // InternalEssentialOCL.g:6682:2: rule__RoundBracketedClauseCS__Group__0__Impl rule__RoundBracketedClauseCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_5);
             rule__RoundBracketedClauseCS__Group__0__Impl();
@@ -22943,23 +23051,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__Group__0__Impl"
-    // InternalEssentialOCL.g:6662:1: rule__RoundBracketedClauseCS__Group__0__Impl : ( () ) ;
+    // InternalEssentialOCL.g:6689:1: rule__RoundBracketedClauseCS__Group__0__Impl : ( () ) ;
     public final void rule__RoundBracketedClauseCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6666:1: ( ( () ) )
-            // InternalEssentialOCL.g:6667:1: ( () )
+            // InternalEssentialOCL.g:6693:1: ( ( () ) )
+            // InternalEssentialOCL.g:6694:1: ( () )
             {
-            // InternalEssentialOCL.g:6667:1: ( () )
-            // InternalEssentialOCL.g:6668:2: ()
+            // InternalEssentialOCL.g:6694:1: ( () )
+            // InternalEssentialOCL.g:6695:2: ()
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getRoundBracketedClauseCSAccess().getRoundBracketedClauseCSAction_0());
             }
-            // InternalEssentialOCL.g:6669:2: ()
-            // InternalEssentialOCL.g:6669:3:
+            // InternalEssentialOCL.g:6696:2: ()
+            // InternalEssentialOCL.g:6696:3:
             {
             }
 
@@ -22984,14 +23092,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__Group__1"
-    // InternalEssentialOCL.g:6677:1: rule__RoundBracketedClauseCS__Group__1 : rule__RoundBracketedClauseCS__Group__1__Impl rule__RoundBracketedClauseCS__Group__2 ;
+    // InternalEssentialOCL.g:6704:1: rule__RoundBracketedClauseCS__Group__1 : rule__RoundBracketedClauseCS__Group__1__Impl rule__RoundBracketedClauseCS__Group__2 ;
     public final void rule__RoundBracketedClauseCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6681:1: ( rule__RoundBracketedClauseCS__Group__1__Impl rule__RoundBracketedClauseCS__Group__2 )
-            // InternalEssentialOCL.g:6682:2: rule__RoundBracketedClauseCS__Group__1__Impl rule__RoundBracketedClauseCS__Group__2
+            // InternalEssentialOCL.g:6708:1: ( rule__RoundBracketedClauseCS__Group__1__Impl rule__RoundBracketedClauseCS__Group__2 )
+            // InternalEssentialOCL.g:6709:2: rule__RoundBracketedClauseCS__Group__1__Impl rule__RoundBracketedClauseCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_38);
             rule__RoundBracketedClauseCS__Group__1__Impl();
@@ -23022,17 +23130,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__Group__1__Impl"
-    // InternalEssentialOCL.g:6689:1: rule__RoundBracketedClauseCS__Group__1__Impl : ( '(' ) ;
+    // InternalEssentialOCL.g:6716:1: rule__RoundBracketedClauseCS__Group__1__Impl : ( '(' ) ;
     public final void rule__RoundBracketedClauseCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6693:1: ( ( '(' ) )
-            // InternalEssentialOCL.g:6694:1: ( '(' )
+            // InternalEssentialOCL.g:6720:1: ( ( '(' ) )
+            // InternalEssentialOCL.g:6721:1: ( '(' )
             {
-            // InternalEssentialOCL.g:6694:1: ( '(' )
-            // InternalEssentialOCL.g:6695:2: '('
+            // InternalEssentialOCL.g:6721:1: ( '(' )
+            // InternalEssentialOCL.g:6722:2: '('
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getRoundBracketedClauseCSAccess().getLeftParenthesisKeyword_1());
@@ -23063,14 +23171,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__Group__2"
-    // InternalEssentialOCL.g:6704:1: rule__RoundBracketedClauseCS__Group__2 : rule__RoundBracketedClauseCS__Group__2__Impl rule__RoundBracketedClauseCS__Group__3 ;
+    // InternalEssentialOCL.g:6731:1: rule__RoundBracketedClauseCS__Group__2 : rule__RoundBracketedClauseCS__Group__2__Impl rule__RoundBracketedClauseCS__Group__3 ;
     public final void rule__RoundBracketedClauseCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6708:1: ( rule__RoundBracketedClauseCS__Group__2__Impl rule__RoundBracketedClauseCS__Group__3 )
-            // InternalEssentialOCL.g:6709:2: rule__RoundBracketedClauseCS__Group__2__Impl rule__RoundBracketedClauseCS__Group__3
+            // InternalEssentialOCL.g:6735:1: ( rule__RoundBracketedClauseCS__Group__2__Impl rule__RoundBracketedClauseCS__Group__3 )
+            // InternalEssentialOCL.g:6736:2: rule__RoundBracketedClauseCS__Group__2__Impl rule__RoundBracketedClauseCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_38);
             rule__RoundBracketedClauseCS__Group__2__Impl();
@@ -23101,31 +23209,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__Group__2__Impl"
-    // InternalEssentialOCL.g:6716:1: rule__RoundBracketedClauseCS__Group__2__Impl : ( ( rule__RoundBracketedClauseCS__Group_2__0 )? ) ;
+    // InternalEssentialOCL.g:6743:1: rule__RoundBracketedClauseCS__Group__2__Impl : ( ( rule__RoundBracketedClauseCS__Group_2__0 )? ) ;
     public final void rule__RoundBracketedClauseCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6720:1: ( ( ( rule__RoundBracketedClauseCS__Group_2__0 )? ) )
-            // InternalEssentialOCL.g:6721:1: ( ( rule__RoundBracketedClauseCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:6747:1: ( ( ( rule__RoundBracketedClauseCS__Group_2__0 )? ) )
+            // InternalEssentialOCL.g:6748:1: ( ( rule__RoundBracketedClauseCS__Group_2__0 )? )
             {
-            // InternalEssentialOCL.g:6721:1: ( ( rule__RoundBracketedClauseCS__Group_2__0 )? )
-            // InternalEssentialOCL.g:6722:2: ( rule__RoundBracketedClauseCS__Group_2__0 )?
+            // InternalEssentialOCL.g:6748:1: ( ( rule__RoundBracketedClauseCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:6749:2: ( rule__RoundBracketedClauseCS__Group_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getRoundBracketedClauseCSAccess().getGroup_2());
             }
-            // InternalEssentialOCL.g:6723:2: ( rule__RoundBracketedClauseCS__Group_2__0 )?
-            int alt66=2;
-            int LA66_0 = input.LA(1);
+            // InternalEssentialOCL.g:6750:2: ( rule__RoundBracketedClauseCS__Group_2__0 )?
+            int alt67=2;
+            int LA67_0 = input.LA(1);
 
-            if ( ((LA66_0>=RULE_INT && LA66_0<=RULE_ESCAPED_ID)||(LA66_0>=16 && LA66_0<=19)||(LA66_0>=40 && LA66_0<=54)||LA66_0==59||LA66_0==62||(LA66_0>=67 && LA66_0<=69)||LA66_0==74||(LA66_0>=79 && LA66_0<=80)||(LA66_0>=84 && LA66_0<=85)) ) {
-                alt66=1;
+            if ( ((LA67_0>=RULE_INT && LA67_0<=RULE_ESCAPED_ID)||(LA67_0>=16 && LA67_0<=19)||(LA67_0>=40 && LA67_0<=54)||LA67_0==59||LA67_0==62||(LA67_0>=67 && LA67_0<=69)||LA67_0==74||(LA67_0>=79 && LA67_0<=80)||(LA67_0>=84 && LA67_0<=85)) ) {
+                alt67=1;
             }
-            switch (alt66) {
+            switch (alt67) {
                 case 1 :
-                    // InternalEssentialOCL.g:6723:3: rule__RoundBracketedClauseCS__Group_2__0
+                    // InternalEssentialOCL.g:6750:3: rule__RoundBracketedClauseCS__Group_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__RoundBracketedClauseCS__Group_2__0();
@@ -23163,14 +23271,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__Group__3"
-    // InternalEssentialOCL.g:6731:1: rule__RoundBracketedClauseCS__Group__3 : rule__RoundBracketedClauseCS__Group__3__Impl ;
+    // InternalEssentialOCL.g:6758:1: rule__RoundBracketedClauseCS__Group__3 : rule__RoundBracketedClauseCS__Group__3__Impl ;
     public final void rule__RoundBracketedClauseCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6735:1: ( rule__RoundBracketedClauseCS__Group__3__Impl )
-            // InternalEssentialOCL.g:6736:2: rule__RoundBracketedClauseCS__Group__3__Impl
+            // InternalEssentialOCL.g:6762:1: ( rule__RoundBracketedClauseCS__Group__3__Impl )
+            // InternalEssentialOCL.g:6763:2: rule__RoundBracketedClauseCS__Group__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__RoundBracketedClauseCS__Group__3__Impl();
@@ -23196,17 +23304,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__Group__3__Impl"
-    // InternalEssentialOCL.g:6742:1: rule__RoundBracketedClauseCS__Group__3__Impl : ( ')' ) ;
+    // InternalEssentialOCL.g:6769:1: rule__RoundBracketedClauseCS__Group__3__Impl : ( ')' ) ;
     public final void rule__RoundBracketedClauseCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6746:1: ( ( ')' ) )
-            // InternalEssentialOCL.g:6747:1: ( ')' )
+            // InternalEssentialOCL.g:6773:1: ( ( ')' ) )
+            // InternalEssentialOCL.g:6774:1: ( ')' )
             {
-            // InternalEssentialOCL.g:6747:1: ( ')' )
-            // InternalEssentialOCL.g:6748:2: ')'
+            // InternalEssentialOCL.g:6774:1: ( ')' )
+            // InternalEssentialOCL.g:6775:2: ')'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getRoundBracketedClauseCSAccess().getRightParenthesisKeyword_3());
@@ -23237,14 +23345,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__Group_2__0"
-    // InternalEssentialOCL.g:6758:1: rule__RoundBracketedClauseCS__Group_2__0 : rule__RoundBracketedClauseCS__Group_2__0__Impl rule__RoundBracketedClauseCS__Group_2__1 ;
+    // InternalEssentialOCL.g:6785:1: rule__RoundBracketedClauseCS__Group_2__0 : rule__RoundBracketedClauseCS__Group_2__0__Impl rule__RoundBracketedClauseCS__Group_2__1 ;
     public final void rule__RoundBracketedClauseCS__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6762:1: ( rule__RoundBracketedClauseCS__Group_2__0__Impl rule__RoundBracketedClauseCS__Group_2__1 )
-            // InternalEssentialOCL.g:6763:2: rule__RoundBracketedClauseCS__Group_2__0__Impl rule__RoundBracketedClauseCS__Group_2__1
+            // InternalEssentialOCL.g:6789:1: ( rule__RoundBracketedClauseCS__Group_2__0__Impl rule__RoundBracketedClauseCS__Group_2__1 )
+            // InternalEssentialOCL.g:6790:2: rule__RoundBracketedClauseCS__Group_2__0__Impl rule__RoundBracketedClauseCS__Group_2__1
             {
             pushFollow(FollowSets000.FOLLOW_39);
             rule__RoundBracketedClauseCS__Group_2__0__Impl();
@@ -23275,23 +23383,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__Group_2__0__Impl"
-    // InternalEssentialOCL.g:6770:1: rule__RoundBracketedClauseCS__Group_2__0__Impl : ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 ) ) ;
+    // InternalEssentialOCL.g:6797:1: rule__RoundBracketedClauseCS__Group_2__0__Impl : ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 ) ) ;
     public final void rule__RoundBracketedClauseCS__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6774:1: ( ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 ) ) )
-            // InternalEssentialOCL.g:6775:1: ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 ) )
+            // InternalEssentialOCL.g:6801:1: ( ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 ) ) )
+            // InternalEssentialOCL.g:6802:1: ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 ) )
             {
-            // InternalEssentialOCL.g:6775:1: ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 ) )
-            // InternalEssentialOCL.g:6776:2: ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 )
+            // InternalEssentialOCL.g:6802:1: ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 ) )
+            // InternalEssentialOCL.g:6803:2: ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getRoundBracketedClauseCSAccess().getOwnedArgumentsAssignment_2_0());
             }
-            // InternalEssentialOCL.g:6777:2: ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 )
-            // InternalEssentialOCL.g:6777:3: rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0
+            // InternalEssentialOCL.g:6804:2: ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 )
+            // InternalEssentialOCL.g:6804:3: rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0();
@@ -23326,14 +23434,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__Group_2__1"
-    // InternalEssentialOCL.g:6785:1: rule__RoundBracketedClauseCS__Group_2__1 : rule__RoundBracketedClauseCS__Group_2__1__Impl ;
+    // InternalEssentialOCL.g:6812:1: rule__RoundBracketedClauseCS__Group_2__1 : rule__RoundBracketedClauseCS__Group_2__1__Impl ;
     public final void rule__RoundBracketedClauseCS__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6789:1: ( rule__RoundBracketedClauseCS__Group_2__1__Impl )
-            // InternalEssentialOCL.g:6790:2: rule__RoundBracketedClauseCS__Group_2__1__Impl
+            // InternalEssentialOCL.g:6816:1: ( rule__RoundBracketedClauseCS__Group_2__1__Impl )
+            // InternalEssentialOCL.g:6817:2: rule__RoundBracketedClauseCS__Group_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__RoundBracketedClauseCS__Group_2__1__Impl();
@@ -23359,35 +23467,35 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__Group_2__1__Impl"
-    // InternalEssentialOCL.g:6796:1: rule__RoundBracketedClauseCS__Group_2__1__Impl : ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 )* ) ;
+    // InternalEssentialOCL.g:6823:1: rule__RoundBracketedClauseCS__Group_2__1__Impl : ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 )* ) ;
     public final void rule__RoundBracketedClauseCS__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6800:1: ( ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 )* ) )
-            // InternalEssentialOCL.g:6801:1: ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 )* )
+            // InternalEssentialOCL.g:6827:1: ( ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 )* ) )
+            // InternalEssentialOCL.g:6828:1: ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 )* )
             {
-            // InternalEssentialOCL.g:6801:1: ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 )* )
-            // InternalEssentialOCL.g:6802:2: ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 )*
+            // InternalEssentialOCL.g:6828:1: ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 )* )
+            // InternalEssentialOCL.g:6829:2: ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getRoundBracketedClauseCSAccess().getOwnedArgumentsAssignment_2_1());
             }
-            // InternalEssentialOCL.g:6803:2: ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 )*
-            loop67:
+            // InternalEssentialOCL.g:6830:2: ( rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 )*
+            loop68:
             do {
-                int alt67=2;
-                int LA67_0 = input.LA(1);
+                int alt68=2;
+                int LA68_0 = input.LA(1);
 
-                if ( (LA67_0==61||(LA67_0>=87 && LA67_0<=88)) ) {
-                    alt67=1;
+                if ( (LA68_0==61||(LA68_0>=87 && LA68_0<=88)) ) {
+                    alt68=1;
                 }
 
 
-                switch (alt67) {
+                switch (alt68) {
             	case 1 :
-            	    // InternalEssentialOCL.g:6803:3: rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1
+            	    // InternalEssentialOCL.g:6830:3: rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1
             	    {
             	    pushFollow(FollowSets000.FOLLOW_40);
             	    rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1();
@@ -23399,7 +23507,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop67;
+            	    break loop68;
                 }
             } while (true);
 
@@ -23428,14 +23536,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__Group__0"
-    // InternalEssentialOCL.g:6812:1: rule__SquareBracketedClauseCS__Group__0 : rule__SquareBracketedClauseCS__Group__0__Impl rule__SquareBracketedClauseCS__Group__1 ;
+    // InternalEssentialOCL.g:6839:1: rule__SquareBracketedClauseCS__Group__0 : rule__SquareBracketedClauseCS__Group__0__Impl rule__SquareBracketedClauseCS__Group__1 ;
     public final void rule__SquareBracketedClauseCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6816:1: ( rule__SquareBracketedClauseCS__Group__0__Impl rule__SquareBracketedClauseCS__Group__1 )
-            // InternalEssentialOCL.g:6817:2: rule__SquareBracketedClauseCS__Group__0__Impl rule__SquareBracketedClauseCS__Group__1
+            // InternalEssentialOCL.g:6843:1: ( rule__SquareBracketedClauseCS__Group__0__Impl rule__SquareBracketedClauseCS__Group__1 )
+            // InternalEssentialOCL.g:6844:2: rule__SquareBracketedClauseCS__Group__0__Impl rule__SquareBracketedClauseCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__SquareBracketedClauseCS__Group__0__Impl();
@@ -23466,17 +23574,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__Group__0__Impl"
-    // InternalEssentialOCL.g:6824:1: rule__SquareBracketedClauseCS__Group__0__Impl : ( '[' ) ;
+    // InternalEssentialOCL.g:6851:1: rule__SquareBracketedClauseCS__Group__0__Impl : ( '[' ) ;
     public final void rule__SquareBracketedClauseCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6828:1: ( ( '[' ) )
-            // InternalEssentialOCL.g:6829:1: ( '[' )
+            // InternalEssentialOCL.g:6855:1: ( ( '[' ) )
+            // InternalEssentialOCL.g:6856:1: ( '[' )
             {
-            // InternalEssentialOCL.g:6829:1: ( '[' )
-            // InternalEssentialOCL.g:6830:2: '['
+            // InternalEssentialOCL.g:6856:1: ( '[' )
+            // InternalEssentialOCL.g:6857:2: '['
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getSquareBracketedClauseCSAccess().getLeftSquareBracketKeyword_0());
@@ -23507,14 +23615,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__Group__1"
-    // InternalEssentialOCL.g:6839:1: rule__SquareBracketedClauseCS__Group__1 : rule__SquareBracketedClauseCS__Group__1__Impl rule__SquareBracketedClauseCS__Group__2 ;
+    // InternalEssentialOCL.g:6866:1: rule__SquareBracketedClauseCS__Group__1 : rule__SquareBracketedClauseCS__Group__1__Impl rule__SquareBracketedClauseCS__Group__2 ;
     public final void rule__SquareBracketedClauseCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6843:1: ( rule__SquareBracketedClauseCS__Group__1__Impl rule__SquareBracketedClauseCS__Group__2 )
-            // InternalEssentialOCL.g:6844:2: rule__SquareBracketedClauseCS__Group__1__Impl rule__SquareBracketedClauseCS__Group__2
+            // InternalEssentialOCL.g:6870:1: ( rule__SquareBracketedClauseCS__Group__1__Impl rule__SquareBracketedClauseCS__Group__2 )
+            // InternalEssentialOCL.g:6871:2: rule__SquareBracketedClauseCS__Group__1__Impl rule__SquareBracketedClauseCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_41);
             rule__SquareBracketedClauseCS__Group__1__Impl();
@@ -23545,23 +23653,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__Group__1__Impl"
-    // InternalEssentialOCL.g:6851:1: rule__SquareBracketedClauseCS__Group__1__Impl : ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 ) ) ;
+    // InternalEssentialOCL.g:6878:1: rule__SquareBracketedClauseCS__Group__1__Impl : ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 ) ) ;
     public final void rule__SquareBracketedClauseCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6855:1: ( ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 ) ) )
-            // InternalEssentialOCL.g:6856:1: ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 ) )
+            // InternalEssentialOCL.g:6882:1: ( ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 ) ) )
+            // InternalEssentialOCL.g:6883:1: ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 ) )
             {
-            // InternalEssentialOCL.g:6856:1: ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 ) )
-            // InternalEssentialOCL.g:6857:2: ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 )
+            // InternalEssentialOCL.g:6883:1: ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 ) )
+            // InternalEssentialOCL.g:6884:2: ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getSquareBracketedClauseCSAccess().getOwnedTermsAssignment_1());
             }
-            // InternalEssentialOCL.g:6858:2: ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 )
-            // InternalEssentialOCL.g:6858:3: rule__SquareBracketedClauseCS__OwnedTermsAssignment_1
+            // InternalEssentialOCL.g:6885:2: ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 )
+            // InternalEssentialOCL.g:6885:3: rule__SquareBracketedClauseCS__OwnedTermsAssignment_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__SquareBracketedClauseCS__OwnedTermsAssignment_1();
@@ -23596,14 +23704,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__Group__2"
-    // InternalEssentialOCL.g:6866:1: rule__SquareBracketedClauseCS__Group__2 : rule__SquareBracketedClauseCS__Group__2__Impl rule__SquareBracketedClauseCS__Group__3 ;
+    // InternalEssentialOCL.g:6893:1: rule__SquareBracketedClauseCS__Group__2 : rule__SquareBracketedClauseCS__Group__2__Impl rule__SquareBracketedClauseCS__Group__3 ;
     public final void rule__SquareBracketedClauseCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6870:1: ( rule__SquareBracketedClauseCS__Group__2__Impl rule__SquareBracketedClauseCS__Group__3 )
-            // InternalEssentialOCL.g:6871:2: rule__SquareBracketedClauseCS__Group__2__Impl rule__SquareBracketedClauseCS__Group__3
+            // InternalEssentialOCL.g:6897:1: ( rule__SquareBracketedClauseCS__Group__2__Impl rule__SquareBracketedClauseCS__Group__3 )
+            // InternalEssentialOCL.g:6898:2: rule__SquareBracketedClauseCS__Group__2__Impl rule__SquareBracketedClauseCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_41);
             rule__SquareBracketedClauseCS__Group__2__Impl();
@@ -23634,35 +23742,35 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__Group__2__Impl"
-    // InternalEssentialOCL.g:6878:1: rule__SquareBracketedClauseCS__Group__2__Impl : ( ( rule__SquareBracketedClauseCS__Group_2__0 )* ) ;
+    // InternalEssentialOCL.g:6905:1: rule__SquareBracketedClauseCS__Group__2__Impl : ( ( rule__SquareBracketedClauseCS__Group_2__0 )* ) ;
     public final void rule__SquareBracketedClauseCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6882:1: ( ( ( rule__SquareBracketedClauseCS__Group_2__0 )* ) )
-            // InternalEssentialOCL.g:6883:1: ( ( rule__SquareBracketedClauseCS__Group_2__0 )* )
+            // InternalEssentialOCL.g:6909:1: ( ( ( rule__SquareBracketedClauseCS__Group_2__0 )* ) )
+            // InternalEssentialOCL.g:6910:1: ( ( rule__SquareBracketedClauseCS__Group_2__0 )* )
             {
-            // InternalEssentialOCL.g:6883:1: ( ( rule__SquareBracketedClauseCS__Group_2__0 )* )
-            // InternalEssentialOCL.g:6884:2: ( rule__SquareBracketedClauseCS__Group_2__0 )*
+            // InternalEssentialOCL.g:6910:1: ( ( rule__SquareBracketedClauseCS__Group_2__0 )* )
+            // InternalEssentialOCL.g:6911:2: ( rule__SquareBracketedClauseCS__Group_2__0 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getSquareBracketedClauseCSAccess().getGroup_2());
             }
-            // InternalEssentialOCL.g:6885:2: ( rule__SquareBracketedClauseCS__Group_2__0 )*
-            loop68:
+            // InternalEssentialOCL.g:6912:2: ( rule__SquareBracketedClauseCS__Group_2__0 )*
+            loop69:
             do {
-                int alt68=2;
-                int LA68_0 = input.LA(1);
+                int alt69=2;
+                int LA69_0 = input.LA(1);
 
-                if ( (LA68_0==61) ) {
-                    alt68=1;
+                if ( (LA69_0==61) ) {
+                    alt69=1;
                 }
 
 
-                switch (alt68) {
+                switch (alt69) {
             	case 1 :
-            	    // InternalEssentialOCL.g:6885:3: rule__SquareBracketedClauseCS__Group_2__0
+            	    // InternalEssentialOCL.g:6912:3: rule__SquareBracketedClauseCS__Group_2__0
             	    {
             	    pushFollow(FollowSets000.FOLLOW_11);
             	    rule__SquareBracketedClauseCS__Group_2__0();
@@ -23674,7 +23782,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop68;
+            	    break loop69;
                 }
             } while (true);
 
@@ -23703,14 +23811,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__Group__3"
-    // InternalEssentialOCL.g:6893:1: rule__SquareBracketedClauseCS__Group__3 : rule__SquareBracketedClauseCS__Group__3__Impl ;
+    // InternalEssentialOCL.g:6920:1: rule__SquareBracketedClauseCS__Group__3 : rule__SquareBracketedClauseCS__Group__3__Impl ;
     public final void rule__SquareBracketedClauseCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6897:1: ( rule__SquareBracketedClauseCS__Group__3__Impl )
-            // InternalEssentialOCL.g:6898:2: rule__SquareBracketedClauseCS__Group__3__Impl
+            // InternalEssentialOCL.g:6924:1: ( rule__SquareBracketedClauseCS__Group__3__Impl )
+            // InternalEssentialOCL.g:6925:2: rule__SquareBracketedClauseCS__Group__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__SquareBracketedClauseCS__Group__3__Impl();
@@ -23736,17 +23844,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__Group__3__Impl"
-    // InternalEssentialOCL.g:6904:1: rule__SquareBracketedClauseCS__Group__3__Impl : ( ']' ) ;
+    // InternalEssentialOCL.g:6931:1: rule__SquareBracketedClauseCS__Group__3__Impl : ( ']' ) ;
     public final void rule__SquareBracketedClauseCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6908:1: ( ( ']' ) )
-            // InternalEssentialOCL.g:6909:1: ( ']' )
+            // InternalEssentialOCL.g:6935:1: ( ( ']' ) )
+            // InternalEssentialOCL.g:6936:1: ( ']' )
             {
-            // InternalEssentialOCL.g:6909:1: ( ']' )
-            // InternalEssentialOCL.g:6910:2: ']'
+            // InternalEssentialOCL.g:6936:1: ( ']' )
+            // InternalEssentialOCL.g:6937:2: ']'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getSquareBracketedClauseCSAccess().getRightSquareBracketKeyword_3());
@@ -23777,14 +23885,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__Group_2__0"
-    // InternalEssentialOCL.g:6920:1: rule__SquareBracketedClauseCS__Group_2__0 : rule__SquareBracketedClauseCS__Group_2__0__Impl rule__SquareBracketedClauseCS__Group_2__1 ;
+    // InternalEssentialOCL.g:6947:1: rule__SquareBracketedClauseCS__Group_2__0 : rule__SquareBracketedClauseCS__Group_2__0__Impl rule__SquareBracketedClauseCS__Group_2__1 ;
     public final void rule__SquareBracketedClauseCS__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6924:1: ( rule__SquareBracketedClauseCS__Group_2__0__Impl rule__SquareBracketedClauseCS__Group_2__1 )
-            // InternalEssentialOCL.g:6925:2: rule__SquareBracketedClauseCS__Group_2__0__Impl rule__SquareBracketedClauseCS__Group_2__1
+            // InternalEssentialOCL.g:6951:1: ( rule__SquareBracketedClauseCS__Group_2__0__Impl rule__SquareBracketedClauseCS__Group_2__1 )
+            // InternalEssentialOCL.g:6952:2: rule__SquareBracketedClauseCS__Group_2__0__Impl rule__SquareBracketedClauseCS__Group_2__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__SquareBracketedClauseCS__Group_2__0__Impl();
@@ -23815,17 +23923,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__Group_2__0__Impl"
-    // InternalEssentialOCL.g:6932:1: rule__SquareBracketedClauseCS__Group_2__0__Impl : ( ',' ) ;
+    // InternalEssentialOCL.g:6959:1: rule__SquareBracketedClauseCS__Group_2__0__Impl : ( ',' ) ;
     public final void rule__SquareBracketedClauseCS__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6936:1: ( ( ',' ) )
-            // InternalEssentialOCL.g:6937:1: ( ',' )
+            // InternalEssentialOCL.g:6963:1: ( ( ',' ) )
+            // InternalEssentialOCL.g:6964:1: ( ',' )
             {
-            // InternalEssentialOCL.g:6937:1: ( ',' )
-            // InternalEssentialOCL.g:6938:2: ','
+            // InternalEssentialOCL.g:6964:1: ( ',' )
+            // InternalEssentialOCL.g:6965:2: ','
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getSquareBracketedClauseCSAccess().getCommaKeyword_2_0());
@@ -23856,14 +23964,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__Group_2__1"
-    // InternalEssentialOCL.g:6947:1: rule__SquareBracketedClauseCS__Group_2__1 : rule__SquareBracketedClauseCS__Group_2__1__Impl ;
+    // InternalEssentialOCL.g:6974:1: rule__SquareBracketedClauseCS__Group_2__1 : rule__SquareBracketedClauseCS__Group_2__1__Impl ;
     public final void rule__SquareBracketedClauseCS__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6951:1: ( rule__SquareBracketedClauseCS__Group_2__1__Impl )
-            // InternalEssentialOCL.g:6952:2: rule__SquareBracketedClauseCS__Group_2__1__Impl
+            // InternalEssentialOCL.g:6978:1: ( rule__SquareBracketedClauseCS__Group_2__1__Impl )
+            // InternalEssentialOCL.g:6979:2: rule__SquareBracketedClauseCS__Group_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__SquareBracketedClauseCS__Group_2__1__Impl();
@@ -23889,23 +23997,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__Group_2__1__Impl"
-    // InternalEssentialOCL.g:6958:1: rule__SquareBracketedClauseCS__Group_2__1__Impl : ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 ) ) ;
+    // InternalEssentialOCL.g:6985:1: rule__SquareBracketedClauseCS__Group_2__1__Impl : ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 ) ) ;
     public final void rule__SquareBracketedClauseCS__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6962:1: ( ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 ) ) )
-            // InternalEssentialOCL.g:6963:1: ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 ) )
+            // InternalEssentialOCL.g:6989:1: ( ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 ) ) )
+            // InternalEssentialOCL.g:6990:1: ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 ) )
             {
-            // InternalEssentialOCL.g:6963:1: ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 ) )
-            // InternalEssentialOCL.g:6964:2: ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 )
+            // InternalEssentialOCL.g:6990:1: ( ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 ) )
+            // InternalEssentialOCL.g:6991:2: ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getSquareBracketedClauseCSAccess().getOwnedTermsAssignment_2_1());
             }
-            // InternalEssentialOCL.g:6965:2: ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 )
-            // InternalEssentialOCL.g:6965:3: rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1
+            // InternalEssentialOCL.g:6992:2: ( rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 )
+            // InternalEssentialOCL.g:6992:3: rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1();
@@ -23940,14 +24048,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0__0"
-    // InternalEssentialOCL.g:6974:1: rule__NavigatingArgCS__Group_0__0 : rule__NavigatingArgCS__Group_0__0__Impl rule__NavigatingArgCS__Group_0__1 ;
+    // InternalEssentialOCL.g:7001:1: rule__NavigatingArgCS__Group_0__0 : rule__NavigatingArgCS__Group_0__0__Impl rule__NavigatingArgCS__Group_0__1 ;
     public final void rule__NavigatingArgCS__Group_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6978:1: ( rule__NavigatingArgCS__Group_0__0__Impl rule__NavigatingArgCS__Group_0__1 )
-            // InternalEssentialOCL.g:6979:2: rule__NavigatingArgCS__Group_0__0__Impl rule__NavigatingArgCS__Group_0__1
+            // InternalEssentialOCL.g:7005:1: ( rule__NavigatingArgCS__Group_0__0__Impl rule__NavigatingArgCS__Group_0__1 )
+            // InternalEssentialOCL.g:7006:2: rule__NavigatingArgCS__Group_0__0__Impl rule__NavigatingArgCS__Group_0__1
             {
             pushFollow(FollowSets000.FOLLOW_42);
             rule__NavigatingArgCS__Group_0__0__Impl();
@@ -23978,23 +24086,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0__0__Impl"
-    // InternalEssentialOCL.g:6986:1: rule__NavigatingArgCS__Group_0__0__Impl : ( ( rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 ) ) ;
+    // InternalEssentialOCL.g:7013:1: rule__NavigatingArgCS__Group_0__0__Impl : ( ( rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 ) ) ;
     public final void rule__NavigatingArgCS__Group_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:6990:1: ( ( ( rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 ) ) )
-            // InternalEssentialOCL.g:6991:1: ( ( rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 ) )
+            // InternalEssentialOCL.g:7017:1: ( ( ( rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 ) ) )
+            // InternalEssentialOCL.g:7018:1: ( ( rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 ) )
             {
-            // InternalEssentialOCL.g:6991:1: ( ( rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 ) )
-            // InternalEssentialOCL.g:6992:2: ( rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 )
+            // InternalEssentialOCL.g:7018:1: ( ( rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 ) )
+            // InternalEssentialOCL.g:7019:2: ( rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedNameExpressionAssignment_0_0());
             }
-            // InternalEssentialOCL.g:6993:2: ( rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 )
-            // InternalEssentialOCL.g:6993:3: rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0
+            // InternalEssentialOCL.g:7020:2: ( rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 )
+            // InternalEssentialOCL.g:7020:3: rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0();
@@ -24029,14 +24137,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0__1"
-    // InternalEssentialOCL.g:7001:1: rule__NavigatingArgCS__Group_0__1 : rule__NavigatingArgCS__Group_0__1__Impl ;
+    // InternalEssentialOCL.g:7028:1: rule__NavigatingArgCS__Group_0__1 : rule__NavigatingArgCS__Group_0__1__Impl ;
     public final void rule__NavigatingArgCS__Group_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7005:1: ( rule__NavigatingArgCS__Group_0__1__Impl )
-            // InternalEssentialOCL.g:7006:2: rule__NavigatingArgCS__Group_0__1__Impl
+            // InternalEssentialOCL.g:7032:1: ( rule__NavigatingArgCS__Group_0__1__Impl )
+            // InternalEssentialOCL.g:7033:2: rule__NavigatingArgCS__Group_0__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Group_0__1__Impl();
@@ -24062,31 +24170,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0__1__Impl"
-    // InternalEssentialOCL.g:7012:1: rule__NavigatingArgCS__Group_0__1__Impl : ( ( rule__NavigatingArgCS__Alternatives_0_1 )? ) ;
+    // InternalEssentialOCL.g:7039:1: rule__NavigatingArgCS__Group_0__1__Impl : ( ( rule__NavigatingArgCS__Alternatives_0_1 )? ) ;
     public final void rule__NavigatingArgCS__Group_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7016:1: ( ( ( rule__NavigatingArgCS__Alternatives_0_1 )? ) )
-            // InternalEssentialOCL.g:7017:1: ( ( rule__NavigatingArgCS__Alternatives_0_1 )? )
+            // InternalEssentialOCL.g:7043:1: ( ( ( rule__NavigatingArgCS__Alternatives_0_1 )? ) )
+            // InternalEssentialOCL.g:7044:1: ( ( rule__NavigatingArgCS__Alternatives_0_1 )? )
             {
-            // InternalEssentialOCL.g:7017:1: ( ( rule__NavigatingArgCS__Alternatives_0_1 )? )
-            // InternalEssentialOCL.g:7018:2: ( rule__NavigatingArgCS__Alternatives_0_1 )?
+            // InternalEssentialOCL.g:7044:1: ( ( rule__NavigatingArgCS__Alternatives_0_1 )? )
+            // InternalEssentialOCL.g:7045:2: ( rule__NavigatingArgCS__Alternatives_0_1 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getAlternatives_0_1());
             }
-            // InternalEssentialOCL.g:7019:2: ( rule__NavigatingArgCS__Alternatives_0_1 )?
-            int alt69=2;
-            int LA69_0 = input.LA(1);
+            // InternalEssentialOCL.g:7046:2: ( rule__NavigatingArgCS__Alternatives_0_1 )?
+            int alt70=2;
+            int LA70_0 = input.LA(1);
 
-            if ( ((LA69_0>=55 && LA69_0<=56)||LA69_0==62||LA69_0==73) ) {
-                alt69=1;
+            if ( ((LA70_0>=55 && LA70_0<=56)||LA70_0==62||LA70_0==73) ) {
+                alt70=1;
             }
-            switch (alt69) {
+            switch (alt70) {
                 case 1 :
-                    // InternalEssentialOCL.g:7019:3: rule__NavigatingArgCS__Alternatives_0_1
+                    // InternalEssentialOCL.g:7046:3: rule__NavigatingArgCS__Alternatives_0_1
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingArgCS__Alternatives_0_1();
@@ -24124,14 +24232,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_0__0"
-    // InternalEssentialOCL.g:7028:1: rule__NavigatingArgCS__Group_0_1_0__0 : rule__NavigatingArgCS__Group_0_1_0__0__Impl rule__NavigatingArgCS__Group_0_1_0__1 ;
+    // InternalEssentialOCL.g:7055:1: rule__NavigatingArgCS__Group_0_1_0__0 : rule__NavigatingArgCS__Group_0_1_0__0__Impl rule__NavigatingArgCS__Group_0_1_0__1 ;
     public final void rule__NavigatingArgCS__Group_0_1_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7032:1: ( rule__NavigatingArgCS__Group_0_1_0__0__Impl rule__NavigatingArgCS__Group_0_1_0__1 )
-            // InternalEssentialOCL.g:7033:2: rule__NavigatingArgCS__Group_0_1_0__0__Impl rule__NavigatingArgCS__Group_0_1_0__1
+            // InternalEssentialOCL.g:7059:1: ( rule__NavigatingArgCS__Group_0_1_0__0__Impl rule__NavigatingArgCS__Group_0_1_0__1 )
+            // InternalEssentialOCL.g:7060:2: rule__NavigatingArgCS__Group_0_1_0__0__Impl rule__NavigatingArgCS__Group_0_1_0__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__NavigatingArgCS__Group_0_1_0__0__Impl();
@@ -24162,23 +24270,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_0__0__Impl"
-    // InternalEssentialOCL.g:7040:1: rule__NavigatingArgCS__Group_0_1_0__0__Impl : ( ( rule__NavigatingArgCS__Alternatives_0_1_0_0 ) ) ;
+    // InternalEssentialOCL.g:7067:1: rule__NavigatingArgCS__Group_0_1_0__0__Impl : ( ( rule__NavigatingArgCS__Alternatives_0_1_0_0 ) ) ;
     public final void rule__NavigatingArgCS__Group_0_1_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7044:1: ( ( ( rule__NavigatingArgCS__Alternatives_0_1_0_0 ) ) )
-            // InternalEssentialOCL.g:7045:1: ( ( rule__NavigatingArgCS__Alternatives_0_1_0_0 ) )
+            // InternalEssentialOCL.g:7071:1: ( ( ( rule__NavigatingArgCS__Alternatives_0_1_0_0 ) ) )
+            // InternalEssentialOCL.g:7072:1: ( ( rule__NavigatingArgCS__Alternatives_0_1_0_0 ) )
             {
-            // InternalEssentialOCL.g:7045:1: ( ( rule__NavigatingArgCS__Alternatives_0_1_0_0 ) )
-            // InternalEssentialOCL.g:7046:2: ( rule__NavigatingArgCS__Alternatives_0_1_0_0 )
+            // InternalEssentialOCL.g:7072:1: ( ( rule__NavigatingArgCS__Alternatives_0_1_0_0 ) )
+            // InternalEssentialOCL.g:7073:2: ( rule__NavigatingArgCS__Alternatives_0_1_0_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getAlternatives_0_1_0_0());
             }
-            // InternalEssentialOCL.g:7047:2: ( rule__NavigatingArgCS__Alternatives_0_1_0_0 )
-            // InternalEssentialOCL.g:7047:3: rule__NavigatingArgCS__Alternatives_0_1_0_0
+            // InternalEssentialOCL.g:7074:2: ( rule__NavigatingArgCS__Alternatives_0_1_0_0 )
+            // InternalEssentialOCL.g:7074:3: rule__NavigatingArgCS__Alternatives_0_1_0_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Alternatives_0_1_0_0();
@@ -24213,14 +24321,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_0__1"
-    // InternalEssentialOCL.g:7055:1: rule__NavigatingArgCS__Group_0_1_0__1 : rule__NavigatingArgCS__Group_0_1_0__1__Impl rule__NavigatingArgCS__Group_0_1_0__2 ;
+    // InternalEssentialOCL.g:7082:1: rule__NavigatingArgCS__Group_0_1_0__1 : rule__NavigatingArgCS__Group_0_1_0__1__Impl rule__NavigatingArgCS__Group_0_1_0__2 ;
     public final void rule__NavigatingArgCS__Group_0_1_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7059:1: ( rule__NavigatingArgCS__Group_0_1_0__1__Impl rule__NavigatingArgCS__Group_0_1_0__2 )
-            // InternalEssentialOCL.g:7060:2: rule__NavigatingArgCS__Group_0_1_0__1__Impl rule__NavigatingArgCS__Group_0_1_0__2
+            // InternalEssentialOCL.g:7086:1: ( rule__NavigatingArgCS__Group_0_1_0__1__Impl rule__NavigatingArgCS__Group_0_1_0__2 )
+            // InternalEssentialOCL.g:7087:2: rule__NavigatingArgCS__Group_0_1_0__1__Impl rule__NavigatingArgCS__Group_0_1_0__2
             {
             pushFollow(FollowSets000.FOLLOW_20);
             rule__NavigatingArgCS__Group_0_1_0__1__Impl();
@@ -24251,23 +24359,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_0__1__Impl"
-    // InternalEssentialOCL.g:7067:1: rule__NavigatingArgCS__Group_0_1_0__1__Impl : ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 ) ) ;
+    // InternalEssentialOCL.g:7094:1: rule__NavigatingArgCS__Group_0_1_0__1__Impl : ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 ) ) ;
     public final void rule__NavigatingArgCS__Group_0_1_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7071:1: ( ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 ) ) )
-            // InternalEssentialOCL.g:7072:1: ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 ) )
+            // InternalEssentialOCL.g:7098:1: ( ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 ) ) )
+            // InternalEssentialOCL.g:7099:1: ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 ) )
             {
-            // InternalEssentialOCL.g:7072:1: ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 ) )
-            // InternalEssentialOCL.g:7073:2: ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 )
+            // InternalEssentialOCL.g:7099:1: ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 ) )
+            // InternalEssentialOCL.g:7100:2: ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedCoIteratorAssignment_0_1_0_1());
             }
-            // InternalEssentialOCL.g:7074:2: ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 )
-            // InternalEssentialOCL.g:7074:3: rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1
+            // InternalEssentialOCL.g:7101:2: ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 )
+            // InternalEssentialOCL.g:7101:3: rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1();
@@ -24302,14 +24410,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_0__2"
-    // InternalEssentialOCL.g:7082:1: rule__NavigatingArgCS__Group_0_1_0__2 : rule__NavigatingArgCS__Group_0_1_0__2__Impl ;
+    // InternalEssentialOCL.g:7109:1: rule__NavigatingArgCS__Group_0_1_0__2 : rule__NavigatingArgCS__Group_0_1_0__2__Impl ;
     public final void rule__NavigatingArgCS__Group_0_1_0__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7086:1: ( rule__NavigatingArgCS__Group_0_1_0__2__Impl )
-            // InternalEssentialOCL.g:7087:2: rule__NavigatingArgCS__Group_0_1_0__2__Impl
+            // InternalEssentialOCL.g:7113:1: ( rule__NavigatingArgCS__Group_0_1_0__2__Impl )
+            // InternalEssentialOCL.g:7114:2: rule__NavigatingArgCS__Group_0_1_0__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Group_0_1_0__2__Impl();
@@ -24335,31 +24443,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_0__2__Impl"
-    // InternalEssentialOCL.g:7093:1: rule__NavigatingArgCS__Group_0_1_0__2__Impl : ( ( rule__NavigatingArgCS__Group_0_1_0_2__0 )? ) ;
+    // InternalEssentialOCL.g:7120:1: rule__NavigatingArgCS__Group_0_1_0__2__Impl : ( ( rule__NavigatingArgCS__Group_0_1_0_2__0 )? ) ;
     public final void rule__NavigatingArgCS__Group_0_1_0__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7097:1: ( ( ( rule__NavigatingArgCS__Group_0_1_0_2__0 )? ) )
-            // InternalEssentialOCL.g:7098:1: ( ( rule__NavigatingArgCS__Group_0_1_0_2__0 )? )
+            // InternalEssentialOCL.g:7124:1: ( ( ( rule__NavigatingArgCS__Group_0_1_0_2__0 )? ) )
+            // InternalEssentialOCL.g:7125:1: ( ( rule__NavigatingArgCS__Group_0_1_0_2__0 )? )
             {
-            // InternalEssentialOCL.g:7098:1: ( ( rule__NavigatingArgCS__Group_0_1_0_2__0 )? )
-            // InternalEssentialOCL.g:7099:2: ( rule__NavigatingArgCS__Group_0_1_0_2__0 )?
+            // InternalEssentialOCL.g:7125:1: ( ( rule__NavigatingArgCS__Group_0_1_0_2__0 )? )
+            // InternalEssentialOCL.g:7126:2: ( rule__NavigatingArgCS__Group_0_1_0_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getGroup_0_1_0_2());
             }
-            // InternalEssentialOCL.g:7100:2: ( rule__NavigatingArgCS__Group_0_1_0_2__0 )?
-            int alt70=2;
-            int LA70_0 = input.LA(1);
+            // InternalEssentialOCL.g:7127:2: ( rule__NavigatingArgCS__Group_0_1_0_2__0 )?
+            int alt71=2;
+            int LA71_0 = input.LA(1);
 
-            if ( (LA70_0==26) ) {
-                alt70=1;
+            if ( (LA71_0==26) ) {
+                alt71=1;
             }
-            switch (alt70) {
+            switch (alt71) {
                 case 1 :
-                    // InternalEssentialOCL.g:7100:3: rule__NavigatingArgCS__Group_0_1_0_2__0
+                    // InternalEssentialOCL.g:7127:3: rule__NavigatingArgCS__Group_0_1_0_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingArgCS__Group_0_1_0_2__0();
@@ -24397,14 +24505,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_0_2__0"
-    // InternalEssentialOCL.g:7109:1: rule__NavigatingArgCS__Group_0_1_0_2__0 : rule__NavigatingArgCS__Group_0_1_0_2__0__Impl rule__NavigatingArgCS__Group_0_1_0_2__1 ;
+    // InternalEssentialOCL.g:7136:1: rule__NavigatingArgCS__Group_0_1_0_2__0 : rule__NavigatingArgCS__Group_0_1_0_2__0__Impl rule__NavigatingArgCS__Group_0_1_0_2__1 ;
     public final void rule__NavigatingArgCS__Group_0_1_0_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7113:1: ( rule__NavigatingArgCS__Group_0_1_0_2__0__Impl rule__NavigatingArgCS__Group_0_1_0_2__1 )
-            // InternalEssentialOCL.g:7114:2: rule__NavigatingArgCS__Group_0_1_0_2__0__Impl rule__NavigatingArgCS__Group_0_1_0_2__1
+            // InternalEssentialOCL.g:7140:1: ( rule__NavigatingArgCS__Group_0_1_0_2__0__Impl rule__NavigatingArgCS__Group_0_1_0_2__1 )
+            // InternalEssentialOCL.g:7141:2: rule__NavigatingArgCS__Group_0_1_0_2__0__Impl rule__NavigatingArgCS__Group_0_1_0_2__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__NavigatingArgCS__Group_0_1_0_2__0__Impl();
@@ -24435,17 +24543,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_0_2__0__Impl"
-    // InternalEssentialOCL.g:7121:1: rule__NavigatingArgCS__Group_0_1_0_2__0__Impl : ( '=' ) ;
+    // InternalEssentialOCL.g:7148:1: rule__NavigatingArgCS__Group_0_1_0_2__0__Impl : ( '=' ) ;
     public final void rule__NavigatingArgCS__Group_0_1_0_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7125:1: ( ( '=' ) )
-            // InternalEssentialOCL.g:7126:1: ( '=' )
+            // InternalEssentialOCL.g:7152:1: ( ( '=' ) )
+            // InternalEssentialOCL.g:7153:1: ( '=' )
             {
-            // InternalEssentialOCL.g:7126:1: ( '=' )
-            // InternalEssentialOCL.g:7127:2: '='
+            // InternalEssentialOCL.g:7153:1: ( '=' )
+            // InternalEssentialOCL.g:7154:2: '='
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getEqualsSignKeyword_0_1_0_2_0());
@@ -24476,14 +24584,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_0_2__1"
-    // InternalEssentialOCL.g:7136:1: rule__NavigatingArgCS__Group_0_1_0_2__1 : rule__NavigatingArgCS__Group_0_1_0_2__1__Impl ;
+    // InternalEssentialOCL.g:7163:1: rule__NavigatingArgCS__Group_0_1_0_2__1 : rule__NavigatingArgCS__Group_0_1_0_2__1__Impl ;
     public final void rule__NavigatingArgCS__Group_0_1_0_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7140:1: ( rule__NavigatingArgCS__Group_0_1_0_2__1__Impl )
-            // InternalEssentialOCL.g:7141:2: rule__NavigatingArgCS__Group_0_1_0_2__1__Impl
+            // InternalEssentialOCL.g:7167:1: ( rule__NavigatingArgCS__Group_0_1_0_2__1__Impl )
+            // InternalEssentialOCL.g:7168:2: rule__NavigatingArgCS__Group_0_1_0_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Group_0_1_0_2__1__Impl();
@@ -24509,23 +24617,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_0_2__1__Impl"
-    // InternalEssentialOCL.g:7147:1: rule__NavigatingArgCS__Group_0_1_0_2__1__Impl : ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 ) ) ;
+    // InternalEssentialOCL.g:7174:1: rule__NavigatingArgCS__Group_0_1_0_2__1__Impl : ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 ) ) ;
     public final void rule__NavigatingArgCS__Group_0_1_0_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7151:1: ( ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 ) ) )
-            // InternalEssentialOCL.g:7152:1: ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 ) )
+            // InternalEssentialOCL.g:7178:1: ( ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 ) ) )
+            // InternalEssentialOCL.g:7179:1: ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 ) )
             {
-            // InternalEssentialOCL.g:7152:1: ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 ) )
-            // InternalEssentialOCL.g:7153:2: ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 )
+            // InternalEssentialOCL.g:7179:1: ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 ) )
+            // InternalEssentialOCL.g:7180:2: ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedInitExpressionAssignment_0_1_0_2_1());
             }
-            // InternalEssentialOCL.g:7154:2: ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 )
-            // InternalEssentialOCL.g:7154:3: rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1
+            // InternalEssentialOCL.g:7181:2: ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 )
+            // InternalEssentialOCL.g:7181:3: rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1();
@@ -24560,14 +24668,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1__0"
-    // InternalEssentialOCL.g:7163:1: rule__NavigatingArgCS__Group_0_1_1__0 : rule__NavigatingArgCS__Group_0_1_1__0__Impl rule__NavigatingArgCS__Group_0_1_1__1 ;
+    // InternalEssentialOCL.g:7190:1: rule__NavigatingArgCS__Group_0_1_1__0 : rule__NavigatingArgCS__Group_0_1_1__0__Impl rule__NavigatingArgCS__Group_0_1_1__1 ;
     public final void rule__NavigatingArgCS__Group_0_1_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7167:1: ( rule__NavigatingArgCS__Group_0_1_1__0__Impl rule__NavigatingArgCS__Group_0_1_1__1 )
-            // InternalEssentialOCL.g:7168:2: rule__NavigatingArgCS__Group_0_1_1__0__Impl rule__NavigatingArgCS__Group_0_1_1__1
+            // InternalEssentialOCL.g:7194:1: ( rule__NavigatingArgCS__Group_0_1_1__0__Impl rule__NavigatingArgCS__Group_0_1_1__1 )
+            // InternalEssentialOCL.g:7195:2: rule__NavigatingArgCS__Group_0_1_1__0__Impl rule__NavigatingArgCS__Group_0_1_1__1
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__NavigatingArgCS__Group_0_1_1__0__Impl();
@@ -24598,17 +24706,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1__0__Impl"
-    // InternalEssentialOCL.g:7175:1: rule__NavigatingArgCS__Group_0_1_1__0__Impl : ( ':' ) ;
+    // InternalEssentialOCL.g:7202:1: rule__NavigatingArgCS__Group_0_1_1__0__Impl : ( ':' ) ;
     public final void rule__NavigatingArgCS__Group_0_1_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7179:1: ( ( ':' ) )
-            // InternalEssentialOCL.g:7180:1: ( ':' )
+            // InternalEssentialOCL.g:7206:1: ( ( ':' ) )
+            // InternalEssentialOCL.g:7207:1: ( ':' )
             {
-            // InternalEssentialOCL.g:7180:1: ( ':' )
-            // InternalEssentialOCL.g:7181:2: ':'
+            // InternalEssentialOCL.g:7207:1: ( ':' )
+            // InternalEssentialOCL.g:7208:2: ':'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getColonKeyword_0_1_1_0());
@@ -24639,14 +24747,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1__1"
-    // InternalEssentialOCL.g:7190:1: rule__NavigatingArgCS__Group_0_1_1__1 : rule__NavigatingArgCS__Group_0_1_1__1__Impl rule__NavigatingArgCS__Group_0_1_1__2 ;
+    // InternalEssentialOCL.g:7217:1: rule__NavigatingArgCS__Group_0_1_1__1 : rule__NavigatingArgCS__Group_0_1_1__1__Impl rule__NavigatingArgCS__Group_0_1_1__2 ;
     public final void rule__NavigatingArgCS__Group_0_1_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7194:1: ( rule__NavigatingArgCS__Group_0_1_1__1__Impl rule__NavigatingArgCS__Group_0_1_1__2 )
-            // InternalEssentialOCL.g:7195:2: rule__NavigatingArgCS__Group_0_1_1__1__Impl rule__NavigatingArgCS__Group_0_1_1__2
+            // InternalEssentialOCL.g:7221:1: ( rule__NavigatingArgCS__Group_0_1_1__1__Impl rule__NavigatingArgCS__Group_0_1_1__2 )
+            // InternalEssentialOCL.g:7222:2: rule__NavigatingArgCS__Group_0_1_1__1__Impl rule__NavigatingArgCS__Group_0_1_1__2
             {
             pushFollow(FollowSets000.FOLLOW_43);
             rule__NavigatingArgCS__Group_0_1_1__1__Impl();
@@ -24677,23 +24785,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1__1__Impl"
-    // InternalEssentialOCL.g:7202:1: rule__NavigatingArgCS__Group_0_1_1__1__Impl : ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 ) ) ;
+    // InternalEssentialOCL.g:7229:1: rule__NavigatingArgCS__Group_0_1_1__1__Impl : ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 ) ) ;
     public final void rule__NavigatingArgCS__Group_0_1_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7206:1: ( ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 ) ) )
-            // InternalEssentialOCL.g:7207:1: ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 ) )
+            // InternalEssentialOCL.g:7233:1: ( ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 ) ) )
+            // InternalEssentialOCL.g:7234:1: ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 ) )
             {
-            // InternalEssentialOCL.g:7207:1: ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 ) )
-            // InternalEssentialOCL.g:7208:2: ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 )
+            // InternalEssentialOCL.g:7234:1: ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 ) )
+            // InternalEssentialOCL.g:7235:2: ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedTypeAssignment_0_1_1_1());
             }
-            // InternalEssentialOCL.g:7209:2: ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 )
-            // InternalEssentialOCL.g:7209:3: rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1
+            // InternalEssentialOCL.g:7236:2: ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 )
+            // InternalEssentialOCL.g:7236:3: rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1();
@@ -24728,14 +24836,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1__2"
-    // InternalEssentialOCL.g:7217:1: rule__NavigatingArgCS__Group_0_1_1__2 : rule__NavigatingArgCS__Group_0_1_1__2__Impl rule__NavigatingArgCS__Group_0_1_1__3 ;
+    // InternalEssentialOCL.g:7244:1: rule__NavigatingArgCS__Group_0_1_1__2 : rule__NavigatingArgCS__Group_0_1_1__2__Impl rule__NavigatingArgCS__Group_0_1_1__3 ;
     public final void rule__NavigatingArgCS__Group_0_1_1__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7221:1: ( rule__NavigatingArgCS__Group_0_1_1__2__Impl rule__NavigatingArgCS__Group_0_1_1__3 )
-            // InternalEssentialOCL.g:7222:2: rule__NavigatingArgCS__Group_0_1_1__2__Impl rule__NavigatingArgCS__Group_0_1_1__3
+            // InternalEssentialOCL.g:7248:1: ( rule__NavigatingArgCS__Group_0_1_1__2__Impl rule__NavigatingArgCS__Group_0_1_1__3 )
+            // InternalEssentialOCL.g:7249:2: rule__NavigatingArgCS__Group_0_1_1__2__Impl rule__NavigatingArgCS__Group_0_1_1__3
             {
             pushFollow(FollowSets000.FOLLOW_43);
             rule__NavigatingArgCS__Group_0_1_1__2__Impl();
@@ -24766,31 +24874,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1__2__Impl"
-    // InternalEssentialOCL.g:7229:1: rule__NavigatingArgCS__Group_0_1_1__2__Impl : ( ( rule__NavigatingArgCS__Group_0_1_1_2__0 )? ) ;
+    // InternalEssentialOCL.g:7256:1: rule__NavigatingArgCS__Group_0_1_1__2__Impl : ( ( rule__NavigatingArgCS__Group_0_1_1_2__0 )? ) ;
     public final void rule__NavigatingArgCS__Group_0_1_1__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7233:1: ( ( ( rule__NavigatingArgCS__Group_0_1_1_2__0 )? ) )
-            // InternalEssentialOCL.g:7234:1: ( ( rule__NavigatingArgCS__Group_0_1_1_2__0 )? )
+            // InternalEssentialOCL.g:7260:1: ( ( ( rule__NavigatingArgCS__Group_0_1_1_2__0 )? ) )
+            // InternalEssentialOCL.g:7261:1: ( ( rule__NavigatingArgCS__Group_0_1_1_2__0 )? )
             {
-            // InternalEssentialOCL.g:7234:1: ( ( rule__NavigatingArgCS__Group_0_1_1_2__0 )? )
-            // InternalEssentialOCL.g:7235:2: ( rule__NavigatingArgCS__Group_0_1_1_2__0 )?
+            // InternalEssentialOCL.g:7261:1: ( ( rule__NavigatingArgCS__Group_0_1_1_2__0 )? )
+            // InternalEssentialOCL.g:7262:2: ( rule__NavigatingArgCS__Group_0_1_1_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getGroup_0_1_1_2());
             }
-            // InternalEssentialOCL.g:7236:2: ( rule__NavigatingArgCS__Group_0_1_1_2__0 )?
-            int alt71=2;
-            int LA71_0 = input.LA(1);
+            // InternalEssentialOCL.g:7263:2: ( rule__NavigatingArgCS__Group_0_1_1_2__0 )?
+            int alt72=2;
+            int LA72_0 = input.LA(1);
 
-            if ( ((LA71_0>=55 && LA71_0<=56)) ) {
-                alt71=1;
+            if ( ((LA72_0>=55 && LA72_0<=56)) ) {
+                alt72=1;
             }
-            switch (alt71) {
+            switch (alt72) {
                 case 1 :
-                    // InternalEssentialOCL.g:7236:3: rule__NavigatingArgCS__Group_0_1_1_2__0
+                    // InternalEssentialOCL.g:7263:3: rule__NavigatingArgCS__Group_0_1_1_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingArgCS__Group_0_1_1_2__0();
@@ -24828,14 +24936,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1__3"
-    // InternalEssentialOCL.g:7244:1: rule__NavigatingArgCS__Group_0_1_1__3 : rule__NavigatingArgCS__Group_0_1_1__3__Impl ;
+    // InternalEssentialOCL.g:7271:1: rule__NavigatingArgCS__Group_0_1_1__3 : rule__NavigatingArgCS__Group_0_1_1__3__Impl ;
     public final void rule__NavigatingArgCS__Group_0_1_1__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7248:1: ( rule__NavigatingArgCS__Group_0_1_1__3__Impl )
-            // InternalEssentialOCL.g:7249:2: rule__NavigatingArgCS__Group_0_1_1__3__Impl
+            // InternalEssentialOCL.g:7275:1: ( rule__NavigatingArgCS__Group_0_1_1__3__Impl )
+            // InternalEssentialOCL.g:7276:2: rule__NavigatingArgCS__Group_0_1_1__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Group_0_1_1__3__Impl();
@@ -24861,31 +24969,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1__3__Impl"
-    // InternalEssentialOCL.g:7255:1: rule__NavigatingArgCS__Group_0_1_1__3__Impl : ( ( rule__NavigatingArgCS__Group_0_1_1_3__0 )? ) ;
+    // InternalEssentialOCL.g:7282:1: rule__NavigatingArgCS__Group_0_1_1__3__Impl : ( ( rule__NavigatingArgCS__Group_0_1_1_3__0 )? ) ;
     public final void rule__NavigatingArgCS__Group_0_1_1__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7259:1: ( ( ( rule__NavigatingArgCS__Group_0_1_1_3__0 )? ) )
-            // InternalEssentialOCL.g:7260:1: ( ( rule__NavigatingArgCS__Group_0_1_1_3__0 )? )
+            // InternalEssentialOCL.g:7286:1: ( ( ( rule__NavigatingArgCS__Group_0_1_1_3__0 )? ) )
+            // InternalEssentialOCL.g:7287:1: ( ( rule__NavigatingArgCS__Group_0_1_1_3__0 )? )
             {
-            // InternalEssentialOCL.g:7260:1: ( ( rule__NavigatingArgCS__Group_0_1_1_3__0 )? )
-            // InternalEssentialOCL.g:7261:2: ( rule__NavigatingArgCS__Group_0_1_1_3__0 )?
+            // InternalEssentialOCL.g:7287:1: ( ( rule__NavigatingArgCS__Group_0_1_1_3__0 )? )
+            // InternalEssentialOCL.g:7288:2: ( rule__NavigatingArgCS__Group_0_1_1_3__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getGroup_0_1_1_3());
             }
-            // InternalEssentialOCL.g:7262:2: ( rule__NavigatingArgCS__Group_0_1_1_3__0 )?
-            int alt72=2;
-            int LA72_0 = input.LA(1);
+            // InternalEssentialOCL.g:7289:2: ( rule__NavigatingArgCS__Group_0_1_1_3__0 )?
+            int alt73=2;
+            int LA73_0 = input.LA(1);
 
-            if ( (LA72_0==26) ) {
-                alt72=1;
+            if ( (LA73_0==26) ) {
+                alt73=1;
             }
-            switch (alt72) {
+            switch (alt73) {
                 case 1 :
-                    // InternalEssentialOCL.g:7262:3: rule__NavigatingArgCS__Group_0_1_1_3__0
+                    // InternalEssentialOCL.g:7289:3: rule__NavigatingArgCS__Group_0_1_1_3__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingArgCS__Group_0_1_1_3__0();
@@ -24923,14 +25031,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1_2__0"
-    // InternalEssentialOCL.g:7271:1: rule__NavigatingArgCS__Group_0_1_1_2__0 : rule__NavigatingArgCS__Group_0_1_1_2__0__Impl rule__NavigatingArgCS__Group_0_1_1_2__1 ;
+    // InternalEssentialOCL.g:7298:1: rule__NavigatingArgCS__Group_0_1_1_2__0 : rule__NavigatingArgCS__Group_0_1_1_2__0__Impl rule__NavigatingArgCS__Group_0_1_1_2__1 ;
     public final void rule__NavigatingArgCS__Group_0_1_1_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7275:1: ( rule__NavigatingArgCS__Group_0_1_1_2__0__Impl rule__NavigatingArgCS__Group_0_1_1_2__1 )
-            // InternalEssentialOCL.g:7276:2: rule__NavigatingArgCS__Group_0_1_1_2__0__Impl rule__NavigatingArgCS__Group_0_1_1_2__1
+            // InternalEssentialOCL.g:7302:1: ( rule__NavigatingArgCS__Group_0_1_1_2__0__Impl rule__NavigatingArgCS__Group_0_1_1_2__1 )
+            // InternalEssentialOCL.g:7303:2: rule__NavigatingArgCS__Group_0_1_1_2__0__Impl rule__NavigatingArgCS__Group_0_1_1_2__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__NavigatingArgCS__Group_0_1_1_2__0__Impl();
@@ -24961,23 +25069,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1_2__0__Impl"
-    // InternalEssentialOCL.g:7283:1: rule__NavigatingArgCS__Group_0_1_1_2__0__Impl : ( ( rule__NavigatingArgCS__Alternatives_0_1_1_2_0 ) ) ;
+    // InternalEssentialOCL.g:7310:1: rule__NavigatingArgCS__Group_0_1_1_2__0__Impl : ( ( rule__NavigatingArgCS__Alternatives_0_1_1_2_0 ) ) ;
     public final void rule__NavigatingArgCS__Group_0_1_1_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7287:1: ( ( ( rule__NavigatingArgCS__Alternatives_0_1_1_2_0 ) ) )
-            // InternalEssentialOCL.g:7288:1: ( ( rule__NavigatingArgCS__Alternatives_0_1_1_2_0 ) )
+            // InternalEssentialOCL.g:7314:1: ( ( ( rule__NavigatingArgCS__Alternatives_0_1_1_2_0 ) ) )
+            // InternalEssentialOCL.g:7315:1: ( ( rule__NavigatingArgCS__Alternatives_0_1_1_2_0 ) )
             {
-            // InternalEssentialOCL.g:7288:1: ( ( rule__NavigatingArgCS__Alternatives_0_1_1_2_0 ) )
-            // InternalEssentialOCL.g:7289:2: ( rule__NavigatingArgCS__Alternatives_0_1_1_2_0 )
+            // InternalEssentialOCL.g:7315:1: ( ( rule__NavigatingArgCS__Alternatives_0_1_1_2_0 ) )
+            // InternalEssentialOCL.g:7316:2: ( rule__NavigatingArgCS__Alternatives_0_1_1_2_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getAlternatives_0_1_1_2_0());
             }
-            // InternalEssentialOCL.g:7290:2: ( rule__NavigatingArgCS__Alternatives_0_1_1_2_0 )
-            // InternalEssentialOCL.g:7290:3: rule__NavigatingArgCS__Alternatives_0_1_1_2_0
+            // InternalEssentialOCL.g:7317:2: ( rule__NavigatingArgCS__Alternatives_0_1_1_2_0 )
+            // InternalEssentialOCL.g:7317:3: rule__NavigatingArgCS__Alternatives_0_1_1_2_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Alternatives_0_1_1_2_0();
@@ -25012,14 +25120,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1_2__1"
-    // InternalEssentialOCL.g:7298:1: rule__NavigatingArgCS__Group_0_1_1_2__1 : rule__NavigatingArgCS__Group_0_1_1_2__1__Impl ;
+    // InternalEssentialOCL.g:7325:1: rule__NavigatingArgCS__Group_0_1_1_2__1 : rule__NavigatingArgCS__Group_0_1_1_2__1__Impl ;
     public final void rule__NavigatingArgCS__Group_0_1_1_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7302:1: ( rule__NavigatingArgCS__Group_0_1_1_2__1__Impl )
-            // InternalEssentialOCL.g:7303:2: rule__NavigatingArgCS__Group_0_1_1_2__1__Impl
+            // InternalEssentialOCL.g:7329:1: ( rule__NavigatingArgCS__Group_0_1_1_2__1__Impl )
+            // InternalEssentialOCL.g:7330:2: rule__NavigatingArgCS__Group_0_1_1_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Group_0_1_1_2__1__Impl();
@@ -25045,23 +25153,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1_2__1__Impl"
-    // InternalEssentialOCL.g:7309:1: rule__NavigatingArgCS__Group_0_1_1_2__1__Impl : ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 ) ) ;
+    // InternalEssentialOCL.g:7336:1: rule__NavigatingArgCS__Group_0_1_1_2__1__Impl : ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 ) ) ;
     public final void rule__NavigatingArgCS__Group_0_1_1_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7313:1: ( ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 ) ) )
-            // InternalEssentialOCL.g:7314:1: ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 ) )
+            // InternalEssentialOCL.g:7340:1: ( ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 ) ) )
+            // InternalEssentialOCL.g:7341:1: ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 ) )
             {
-            // InternalEssentialOCL.g:7314:1: ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 ) )
-            // InternalEssentialOCL.g:7315:2: ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 )
+            // InternalEssentialOCL.g:7341:1: ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 ) )
+            // InternalEssentialOCL.g:7342:2: ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedCoIteratorAssignment_0_1_1_2_1());
             }
-            // InternalEssentialOCL.g:7316:2: ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 )
-            // InternalEssentialOCL.g:7316:3: rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1
+            // InternalEssentialOCL.g:7343:2: ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 )
+            // InternalEssentialOCL.g:7343:3: rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1();
@@ -25096,14 +25204,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1_3__0"
-    // InternalEssentialOCL.g:7325:1: rule__NavigatingArgCS__Group_0_1_1_3__0 : rule__NavigatingArgCS__Group_0_1_1_3__0__Impl rule__NavigatingArgCS__Group_0_1_1_3__1 ;
+    // InternalEssentialOCL.g:7352:1: rule__NavigatingArgCS__Group_0_1_1_3__0 : rule__NavigatingArgCS__Group_0_1_1_3__0__Impl rule__NavigatingArgCS__Group_0_1_1_3__1 ;
     public final void rule__NavigatingArgCS__Group_0_1_1_3__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7329:1: ( rule__NavigatingArgCS__Group_0_1_1_3__0__Impl rule__NavigatingArgCS__Group_0_1_1_3__1 )
-            // InternalEssentialOCL.g:7330:2: rule__NavigatingArgCS__Group_0_1_1_3__0__Impl rule__NavigatingArgCS__Group_0_1_1_3__1
+            // InternalEssentialOCL.g:7356:1: ( rule__NavigatingArgCS__Group_0_1_1_3__0__Impl rule__NavigatingArgCS__Group_0_1_1_3__1 )
+            // InternalEssentialOCL.g:7357:2: rule__NavigatingArgCS__Group_0_1_1_3__0__Impl rule__NavigatingArgCS__Group_0_1_1_3__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__NavigatingArgCS__Group_0_1_1_3__0__Impl();
@@ -25134,17 +25242,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1_3__0__Impl"
-    // InternalEssentialOCL.g:7337:1: rule__NavigatingArgCS__Group_0_1_1_3__0__Impl : ( '=' ) ;
+    // InternalEssentialOCL.g:7364:1: rule__NavigatingArgCS__Group_0_1_1_3__0__Impl : ( '=' ) ;
     public final void rule__NavigatingArgCS__Group_0_1_1_3__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7341:1: ( ( '=' ) )
-            // InternalEssentialOCL.g:7342:1: ( '=' )
+            // InternalEssentialOCL.g:7368:1: ( ( '=' ) )
+            // InternalEssentialOCL.g:7369:1: ( '=' )
             {
-            // InternalEssentialOCL.g:7342:1: ( '=' )
-            // InternalEssentialOCL.g:7343:2: '='
+            // InternalEssentialOCL.g:7369:1: ( '=' )
+            // InternalEssentialOCL.g:7370:2: '='
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getEqualsSignKeyword_0_1_1_3_0());
@@ -25175,14 +25283,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1_3__1"
-    // InternalEssentialOCL.g:7352:1: rule__NavigatingArgCS__Group_0_1_1_3__1 : rule__NavigatingArgCS__Group_0_1_1_3__1__Impl ;
+    // InternalEssentialOCL.g:7379:1: rule__NavigatingArgCS__Group_0_1_1_3__1 : rule__NavigatingArgCS__Group_0_1_1_3__1__Impl ;
     public final void rule__NavigatingArgCS__Group_0_1_1_3__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7356:1: ( rule__NavigatingArgCS__Group_0_1_1_3__1__Impl )
-            // InternalEssentialOCL.g:7357:2: rule__NavigatingArgCS__Group_0_1_1_3__1__Impl
+            // InternalEssentialOCL.g:7383:1: ( rule__NavigatingArgCS__Group_0_1_1_3__1__Impl )
+            // InternalEssentialOCL.g:7384:2: rule__NavigatingArgCS__Group_0_1_1_3__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Group_0_1_1_3__1__Impl();
@@ -25208,23 +25316,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_1_3__1__Impl"
-    // InternalEssentialOCL.g:7363:1: rule__NavigatingArgCS__Group_0_1_1_3__1__Impl : ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 ) ) ;
+    // InternalEssentialOCL.g:7390:1: rule__NavigatingArgCS__Group_0_1_1_3__1__Impl : ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 ) ) ;
     public final void rule__NavigatingArgCS__Group_0_1_1_3__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7367:1: ( ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 ) ) )
-            // InternalEssentialOCL.g:7368:1: ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 ) )
+            // InternalEssentialOCL.g:7394:1: ( ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 ) ) )
+            // InternalEssentialOCL.g:7395:1: ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 ) )
             {
-            // InternalEssentialOCL.g:7368:1: ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 ) )
-            // InternalEssentialOCL.g:7369:2: ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 )
+            // InternalEssentialOCL.g:7395:1: ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 ) )
+            // InternalEssentialOCL.g:7396:2: ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedInitExpressionAssignment_0_1_1_3_1());
             }
-            // InternalEssentialOCL.g:7370:2: ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 )
-            // InternalEssentialOCL.g:7370:3: rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1
+            // InternalEssentialOCL.g:7397:2: ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 )
+            // InternalEssentialOCL.g:7397:3: rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1();
@@ -25259,14 +25367,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2__0"
-    // InternalEssentialOCL.g:7379:1: rule__NavigatingArgCS__Group_0_1_2__0 : rule__NavigatingArgCS__Group_0_1_2__0__Impl rule__NavigatingArgCS__Group_0_1_2__1 ;
+    // InternalEssentialOCL.g:7406:1: rule__NavigatingArgCS__Group_0_1_2__0 : rule__NavigatingArgCS__Group_0_1_2__0__Impl rule__NavigatingArgCS__Group_0_1_2__1 ;
     public final void rule__NavigatingArgCS__Group_0_1_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7383:1: ( rule__NavigatingArgCS__Group_0_1_2__0__Impl rule__NavigatingArgCS__Group_0_1_2__1 )
-            // InternalEssentialOCL.g:7384:2: rule__NavigatingArgCS__Group_0_1_2__0__Impl rule__NavigatingArgCS__Group_0_1_2__1
+            // InternalEssentialOCL.g:7410:1: ( rule__NavigatingArgCS__Group_0_1_2__0__Impl rule__NavigatingArgCS__Group_0_1_2__1 )
+            // InternalEssentialOCL.g:7411:2: rule__NavigatingArgCS__Group_0_1_2__0__Impl rule__NavigatingArgCS__Group_0_1_2__1
             {
             pushFollow(FollowSets000.FOLLOW_42);
             rule__NavigatingArgCS__Group_0_1_2__0__Impl();
@@ -25297,31 +25405,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2__0__Impl"
-    // InternalEssentialOCL.g:7391:1: rule__NavigatingArgCS__Group_0_1_2__0__Impl : ( ( rule__NavigatingArgCS__Group_0_1_2_0__0 )? ) ;
+    // InternalEssentialOCL.g:7418:1: rule__NavigatingArgCS__Group_0_1_2__0__Impl : ( ( rule__NavigatingArgCS__Group_0_1_2_0__0 )? ) ;
     public final void rule__NavigatingArgCS__Group_0_1_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7395:1: ( ( ( rule__NavigatingArgCS__Group_0_1_2_0__0 )? ) )
-            // InternalEssentialOCL.g:7396:1: ( ( rule__NavigatingArgCS__Group_0_1_2_0__0 )? )
+            // InternalEssentialOCL.g:7422:1: ( ( ( rule__NavigatingArgCS__Group_0_1_2_0__0 )? ) )
+            // InternalEssentialOCL.g:7423:1: ( ( rule__NavigatingArgCS__Group_0_1_2_0__0 )? )
             {
-            // InternalEssentialOCL.g:7396:1: ( ( rule__NavigatingArgCS__Group_0_1_2_0__0 )? )
-            // InternalEssentialOCL.g:7397:2: ( rule__NavigatingArgCS__Group_0_1_2_0__0 )?
+            // InternalEssentialOCL.g:7423:1: ( ( rule__NavigatingArgCS__Group_0_1_2_0__0 )? )
+            // InternalEssentialOCL.g:7424:2: ( rule__NavigatingArgCS__Group_0_1_2_0__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getGroup_0_1_2_0());
             }
-            // InternalEssentialOCL.g:7398:2: ( rule__NavigatingArgCS__Group_0_1_2_0__0 )?
-            int alt73=2;
-            int LA73_0 = input.LA(1);
+            // InternalEssentialOCL.g:7425:2: ( rule__NavigatingArgCS__Group_0_1_2_0__0 )?
+            int alt74=2;
+            int LA74_0 = input.LA(1);
 
-            if ( (LA73_0==62) ) {
-                alt73=1;
+            if ( (LA74_0==62) ) {
+                alt74=1;
             }
-            switch (alt73) {
+            switch (alt74) {
                 case 1 :
-                    // InternalEssentialOCL.g:7398:3: rule__NavigatingArgCS__Group_0_1_2_0__0
+                    // InternalEssentialOCL.g:7425:3: rule__NavigatingArgCS__Group_0_1_2_0__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingArgCS__Group_0_1_2_0__0();
@@ -25359,14 +25467,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2__1"
-    // InternalEssentialOCL.g:7406:1: rule__NavigatingArgCS__Group_0_1_2__1 : rule__NavigatingArgCS__Group_0_1_2__1__Impl rule__NavigatingArgCS__Group_0_1_2__2 ;
+    // InternalEssentialOCL.g:7433:1: rule__NavigatingArgCS__Group_0_1_2__1 : rule__NavigatingArgCS__Group_0_1_2__1__Impl rule__NavigatingArgCS__Group_0_1_2__2 ;
     public final void rule__NavigatingArgCS__Group_0_1_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7410:1: ( rule__NavigatingArgCS__Group_0_1_2__1__Impl rule__NavigatingArgCS__Group_0_1_2__2 )
-            // InternalEssentialOCL.g:7411:2: rule__NavigatingArgCS__Group_0_1_2__1__Impl rule__NavigatingArgCS__Group_0_1_2__2
+            // InternalEssentialOCL.g:7437:1: ( rule__NavigatingArgCS__Group_0_1_2__1__Impl rule__NavigatingArgCS__Group_0_1_2__2 )
+            // InternalEssentialOCL.g:7438:2: rule__NavigatingArgCS__Group_0_1_2__1__Impl rule__NavigatingArgCS__Group_0_1_2__2
             {
             pushFollow(FollowSets000.FOLLOW_42);
             rule__NavigatingArgCS__Group_0_1_2__1__Impl();
@@ -25397,31 +25505,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2__1__Impl"
-    // InternalEssentialOCL.g:7418:1: rule__NavigatingArgCS__Group_0_1_2__1__Impl : ( ( rule__NavigatingArgCS__Group_0_1_2_1__0 )? ) ;
+    // InternalEssentialOCL.g:7445:1: rule__NavigatingArgCS__Group_0_1_2__1__Impl : ( ( rule__NavigatingArgCS__Group_0_1_2_1__0 )? ) ;
     public final void rule__NavigatingArgCS__Group_0_1_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7422:1: ( ( ( rule__NavigatingArgCS__Group_0_1_2_1__0 )? ) )
-            // InternalEssentialOCL.g:7423:1: ( ( rule__NavigatingArgCS__Group_0_1_2_1__0 )? )
+            // InternalEssentialOCL.g:7449:1: ( ( ( rule__NavigatingArgCS__Group_0_1_2_1__0 )? ) )
+            // InternalEssentialOCL.g:7450:1: ( ( rule__NavigatingArgCS__Group_0_1_2_1__0 )? )
             {
-            // InternalEssentialOCL.g:7423:1: ( ( rule__NavigatingArgCS__Group_0_1_2_1__0 )? )
-            // InternalEssentialOCL.g:7424:2: ( rule__NavigatingArgCS__Group_0_1_2_1__0 )?
+            // InternalEssentialOCL.g:7450:1: ( ( rule__NavigatingArgCS__Group_0_1_2_1__0 )? )
+            // InternalEssentialOCL.g:7451:2: ( rule__NavigatingArgCS__Group_0_1_2_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getGroup_0_1_2_1());
             }
-            // InternalEssentialOCL.g:7425:2: ( rule__NavigatingArgCS__Group_0_1_2_1__0 )?
-            int alt74=2;
-            int LA74_0 = input.LA(1);
+            // InternalEssentialOCL.g:7452:2: ( rule__NavigatingArgCS__Group_0_1_2_1__0 )?
+            int alt75=2;
+            int LA75_0 = input.LA(1);
 
-            if ( ((LA74_0>=55 && LA74_0<=56)) ) {
-                alt74=1;
+            if ( ((LA75_0>=55 && LA75_0<=56)) ) {
+                alt75=1;
             }
-            switch (alt74) {
+            switch (alt75) {
                 case 1 :
-                    // InternalEssentialOCL.g:7425:3: rule__NavigatingArgCS__Group_0_1_2_1__0
+                    // InternalEssentialOCL.g:7452:3: rule__NavigatingArgCS__Group_0_1_2_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingArgCS__Group_0_1_2_1__0();
@@ -25459,14 +25567,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2__2"
-    // InternalEssentialOCL.g:7433:1: rule__NavigatingArgCS__Group_0_1_2__2 : rule__NavigatingArgCS__Group_0_1_2__2__Impl rule__NavigatingArgCS__Group_0_1_2__3 ;
+    // InternalEssentialOCL.g:7460:1: rule__NavigatingArgCS__Group_0_1_2__2 : rule__NavigatingArgCS__Group_0_1_2__2__Impl rule__NavigatingArgCS__Group_0_1_2__3 ;
     public final void rule__NavigatingArgCS__Group_0_1_2__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7437:1: ( rule__NavigatingArgCS__Group_0_1_2__2__Impl rule__NavigatingArgCS__Group_0_1_2__3 )
-            // InternalEssentialOCL.g:7438:2: rule__NavigatingArgCS__Group_0_1_2__2__Impl rule__NavigatingArgCS__Group_0_1_2__3
+            // InternalEssentialOCL.g:7464:1: ( rule__NavigatingArgCS__Group_0_1_2__2__Impl rule__NavigatingArgCS__Group_0_1_2__3 )
+            // InternalEssentialOCL.g:7465:2: rule__NavigatingArgCS__Group_0_1_2__2__Impl rule__NavigatingArgCS__Group_0_1_2__3
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__NavigatingArgCS__Group_0_1_2__2__Impl();
@@ -25497,17 +25605,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2__2__Impl"
-    // InternalEssentialOCL.g:7445:1: rule__NavigatingArgCS__Group_0_1_2__2__Impl : ( 'in' ) ;
+    // InternalEssentialOCL.g:7472:1: rule__NavigatingArgCS__Group_0_1_2__2__Impl : ( 'in' ) ;
     public final void rule__NavigatingArgCS__Group_0_1_2__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7449:1: ( ( 'in' ) )
-            // InternalEssentialOCL.g:7450:1: ( 'in' )
+            // InternalEssentialOCL.g:7476:1: ( ( 'in' ) )
+            // InternalEssentialOCL.g:7477:1: ( 'in' )
             {
-            // InternalEssentialOCL.g:7450:1: ( 'in' )
-            // InternalEssentialOCL.g:7451:2: 'in'
+            // InternalEssentialOCL.g:7477:1: ( 'in' )
+            // InternalEssentialOCL.g:7478:2: 'in'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getInKeyword_0_1_2_2());
@@ -25538,14 +25646,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2__3"
-    // InternalEssentialOCL.g:7460:1: rule__NavigatingArgCS__Group_0_1_2__3 : rule__NavigatingArgCS__Group_0_1_2__3__Impl ;
+    // InternalEssentialOCL.g:7487:1: rule__NavigatingArgCS__Group_0_1_2__3 : rule__NavigatingArgCS__Group_0_1_2__3__Impl ;
     public final void rule__NavigatingArgCS__Group_0_1_2__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7464:1: ( rule__NavigatingArgCS__Group_0_1_2__3__Impl )
-            // InternalEssentialOCL.g:7465:2: rule__NavigatingArgCS__Group_0_1_2__3__Impl
+            // InternalEssentialOCL.g:7491:1: ( rule__NavigatingArgCS__Group_0_1_2__3__Impl )
+            // InternalEssentialOCL.g:7492:2: rule__NavigatingArgCS__Group_0_1_2__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Group_0_1_2__3__Impl();
@@ -25571,23 +25679,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2__3__Impl"
-    // InternalEssentialOCL.g:7471:1: rule__NavigatingArgCS__Group_0_1_2__3__Impl : ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 ) ) ;
+    // InternalEssentialOCL.g:7498:1: rule__NavigatingArgCS__Group_0_1_2__3__Impl : ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 ) ) ;
     public final void rule__NavigatingArgCS__Group_0_1_2__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7475:1: ( ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 ) ) )
-            // InternalEssentialOCL.g:7476:1: ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 ) )
+            // InternalEssentialOCL.g:7502:1: ( ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 ) ) )
+            // InternalEssentialOCL.g:7503:1: ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 ) )
             {
-            // InternalEssentialOCL.g:7476:1: ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 ) )
-            // InternalEssentialOCL.g:7477:2: ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 )
+            // InternalEssentialOCL.g:7503:1: ( ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 ) )
+            // InternalEssentialOCL.g:7504:2: ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedInitExpressionAssignment_0_1_2_3());
             }
-            // InternalEssentialOCL.g:7478:2: ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 )
-            // InternalEssentialOCL.g:7478:3: rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3
+            // InternalEssentialOCL.g:7505:2: ( rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 )
+            // InternalEssentialOCL.g:7505:3: rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3();
@@ -25622,14 +25730,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2_0__0"
-    // InternalEssentialOCL.g:7487:1: rule__NavigatingArgCS__Group_0_1_2_0__0 : rule__NavigatingArgCS__Group_0_1_2_0__0__Impl rule__NavigatingArgCS__Group_0_1_2_0__1 ;
+    // InternalEssentialOCL.g:7514:1: rule__NavigatingArgCS__Group_0_1_2_0__0 : rule__NavigatingArgCS__Group_0_1_2_0__0__Impl rule__NavigatingArgCS__Group_0_1_2_0__1 ;
     public final void rule__NavigatingArgCS__Group_0_1_2_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7491:1: ( rule__NavigatingArgCS__Group_0_1_2_0__0__Impl rule__NavigatingArgCS__Group_0_1_2_0__1 )
-            // InternalEssentialOCL.g:7492:2: rule__NavigatingArgCS__Group_0_1_2_0__0__Impl rule__NavigatingArgCS__Group_0_1_2_0__1
+            // InternalEssentialOCL.g:7518:1: ( rule__NavigatingArgCS__Group_0_1_2_0__0__Impl rule__NavigatingArgCS__Group_0_1_2_0__1 )
+            // InternalEssentialOCL.g:7519:2: rule__NavigatingArgCS__Group_0_1_2_0__0__Impl rule__NavigatingArgCS__Group_0_1_2_0__1
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__NavigatingArgCS__Group_0_1_2_0__0__Impl();
@@ -25660,17 +25768,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2_0__0__Impl"
-    // InternalEssentialOCL.g:7499:1: rule__NavigatingArgCS__Group_0_1_2_0__0__Impl : ( ':' ) ;
+    // InternalEssentialOCL.g:7526:1: rule__NavigatingArgCS__Group_0_1_2_0__0__Impl : ( ':' ) ;
     public final void rule__NavigatingArgCS__Group_0_1_2_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7503:1: ( ( ':' ) )
-            // InternalEssentialOCL.g:7504:1: ( ':' )
+            // InternalEssentialOCL.g:7530:1: ( ( ':' ) )
+            // InternalEssentialOCL.g:7531:1: ( ':' )
             {
-            // InternalEssentialOCL.g:7504:1: ( ':' )
-            // InternalEssentialOCL.g:7505:2: ':'
+            // InternalEssentialOCL.g:7531:1: ( ':' )
+            // InternalEssentialOCL.g:7532:2: ':'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getColonKeyword_0_1_2_0_0());
@@ -25701,14 +25809,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2_0__1"
-    // InternalEssentialOCL.g:7514:1: rule__NavigatingArgCS__Group_0_1_2_0__1 : rule__NavigatingArgCS__Group_0_1_2_0__1__Impl ;
+    // InternalEssentialOCL.g:7541:1: rule__NavigatingArgCS__Group_0_1_2_0__1 : rule__NavigatingArgCS__Group_0_1_2_0__1__Impl ;
     public final void rule__NavigatingArgCS__Group_0_1_2_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7518:1: ( rule__NavigatingArgCS__Group_0_1_2_0__1__Impl )
-            // InternalEssentialOCL.g:7519:2: rule__NavigatingArgCS__Group_0_1_2_0__1__Impl
+            // InternalEssentialOCL.g:7545:1: ( rule__NavigatingArgCS__Group_0_1_2_0__1__Impl )
+            // InternalEssentialOCL.g:7546:2: rule__NavigatingArgCS__Group_0_1_2_0__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Group_0_1_2_0__1__Impl();
@@ -25734,23 +25842,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2_0__1__Impl"
-    // InternalEssentialOCL.g:7525:1: rule__NavigatingArgCS__Group_0_1_2_0__1__Impl : ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 ) ) ;
+    // InternalEssentialOCL.g:7552:1: rule__NavigatingArgCS__Group_0_1_2_0__1__Impl : ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 ) ) ;
     public final void rule__NavigatingArgCS__Group_0_1_2_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7529:1: ( ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 ) ) )
-            // InternalEssentialOCL.g:7530:1: ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 ) )
+            // InternalEssentialOCL.g:7556:1: ( ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 ) ) )
+            // InternalEssentialOCL.g:7557:1: ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 ) )
             {
-            // InternalEssentialOCL.g:7530:1: ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 ) )
-            // InternalEssentialOCL.g:7531:2: ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 )
+            // InternalEssentialOCL.g:7557:1: ( ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 ) )
+            // InternalEssentialOCL.g:7558:2: ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedTypeAssignment_0_1_2_0_1());
             }
-            // InternalEssentialOCL.g:7532:2: ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 )
-            // InternalEssentialOCL.g:7532:3: rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1
+            // InternalEssentialOCL.g:7559:2: ( rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 )
+            // InternalEssentialOCL.g:7559:3: rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1();
@@ -25785,14 +25893,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2_1__0"
-    // InternalEssentialOCL.g:7541:1: rule__NavigatingArgCS__Group_0_1_2_1__0 : rule__NavigatingArgCS__Group_0_1_2_1__0__Impl rule__NavigatingArgCS__Group_0_1_2_1__1 ;
+    // InternalEssentialOCL.g:7568:1: rule__NavigatingArgCS__Group_0_1_2_1__0 : rule__NavigatingArgCS__Group_0_1_2_1__0__Impl rule__NavigatingArgCS__Group_0_1_2_1__1 ;
     public final void rule__NavigatingArgCS__Group_0_1_2_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7545:1: ( rule__NavigatingArgCS__Group_0_1_2_1__0__Impl rule__NavigatingArgCS__Group_0_1_2_1__1 )
-            // InternalEssentialOCL.g:7546:2: rule__NavigatingArgCS__Group_0_1_2_1__0__Impl rule__NavigatingArgCS__Group_0_1_2_1__1
+            // InternalEssentialOCL.g:7572:1: ( rule__NavigatingArgCS__Group_0_1_2_1__0__Impl rule__NavigatingArgCS__Group_0_1_2_1__1 )
+            // InternalEssentialOCL.g:7573:2: rule__NavigatingArgCS__Group_0_1_2_1__0__Impl rule__NavigatingArgCS__Group_0_1_2_1__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__NavigatingArgCS__Group_0_1_2_1__0__Impl();
@@ -25823,23 +25931,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2_1__0__Impl"
-    // InternalEssentialOCL.g:7553:1: rule__NavigatingArgCS__Group_0_1_2_1__0__Impl : ( ( rule__NavigatingArgCS__Alternatives_0_1_2_1_0 ) ) ;
+    // InternalEssentialOCL.g:7580:1: rule__NavigatingArgCS__Group_0_1_2_1__0__Impl : ( ( rule__NavigatingArgCS__Alternatives_0_1_2_1_0 ) ) ;
     public final void rule__NavigatingArgCS__Group_0_1_2_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7557:1: ( ( ( rule__NavigatingArgCS__Alternatives_0_1_2_1_0 ) ) )
-            // InternalEssentialOCL.g:7558:1: ( ( rule__NavigatingArgCS__Alternatives_0_1_2_1_0 ) )
+            // InternalEssentialOCL.g:7584:1: ( ( ( rule__NavigatingArgCS__Alternatives_0_1_2_1_0 ) ) )
+            // InternalEssentialOCL.g:7585:1: ( ( rule__NavigatingArgCS__Alternatives_0_1_2_1_0 ) )
             {
-            // InternalEssentialOCL.g:7558:1: ( ( rule__NavigatingArgCS__Alternatives_0_1_2_1_0 ) )
-            // InternalEssentialOCL.g:7559:2: ( rule__NavigatingArgCS__Alternatives_0_1_2_1_0 )
+            // InternalEssentialOCL.g:7585:1: ( ( rule__NavigatingArgCS__Alternatives_0_1_2_1_0 ) )
+            // InternalEssentialOCL.g:7586:2: ( rule__NavigatingArgCS__Alternatives_0_1_2_1_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getAlternatives_0_1_2_1_0());
             }
-            // InternalEssentialOCL.g:7560:2: ( rule__NavigatingArgCS__Alternatives_0_1_2_1_0 )
-            // InternalEssentialOCL.g:7560:3: rule__NavigatingArgCS__Alternatives_0_1_2_1_0
+            // InternalEssentialOCL.g:7587:2: ( rule__NavigatingArgCS__Alternatives_0_1_2_1_0 )
+            // InternalEssentialOCL.g:7587:3: rule__NavigatingArgCS__Alternatives_0_1_2_1_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Alternatives_0_1_2_1_0();
@@ -25874,14 +25982,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2_1__1"
-    // InternalEssentialOCL.g:7568:1: rule__NavigatingArgCS__Group_0_1_2_1__1 : rule__NavigatingArgCS__Group_0_1_2_1__1__Impl ;
+    // InternalEssentialOCL.g:7595:1: rule__NavigatingArgCS__Group_0_1_2_1__1 : rule__NavigatingArgCS__Group_0_1_2_1__1__Impl ;
     public final void rule__NavigatingArgCS__Group_0_1_2_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7572:1: ( rule__NavigatingArgCS__Group_0_1_2_1__1__Impl )
-            // InternalEssentialOCL.g:7573:2: rule__NavigatingArgCS__Group_0_1_2_1__1__Impl
+            // InternalEssentialOCL.g:7599:1: ( rule__NavigatingArgCS__Group_0_1_2_1__1__Impl )
+            // InternalEssentialOCL.g:7600:2: rule__NavigatingArgCS__Group_0_1_2_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Group_0_1_2_1__1__Impl();
@@ -25907,23 +26015,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_0_1_2_1__1__Impl"
-    // InternalEssentialOCL.g:7579:1: rule__NavigatingArgCS__Group_0_1_2_1__1__Impl : ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 ) ) ;
+    // InternalEssentialOCL.g:7606:1: rule__NavigatingArgCS__Group_0_1_2_1__1__Impl : ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 ) ) ;
     public final void rule__NavigatingArgCS__Group_0_1_2_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7583:1: ( ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 ) ) )
-            // InternalEssentialOCL.g:7584:1: ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 ) )
+            // InternalEssentialOCL.g:7610:1: ( ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 ) ) )
+            // InternalEssentialOCL.g:7611:1: ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 ) )
             {
-            // InternalEssentialOCL.g:7584:1: ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 ) )
-            // InternalEssentialOCL.g:7585:2: ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 )
+            // InternalEssentialOCL.g:7611:1: ( ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 ) )
+            // InternalEssentialOCL.g:7612:2: ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedCoIteratorAssignment_0_1_2_1_1());
             }
-            // InternalEssentialOCL.g:7586:2: ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 )
-            // InternalEssentialOCL.g:7586:3: rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1
+            // InternalEssentialOCL.g:7613:2: ( rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 )
+            // InternalEssentialOCL.g:7613:3: rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1();
@@ -25958,14 +26066,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_1__0"
-    // InternalEssentialOCL.g:7595:1: rule__NavigatingArgCS__Group_1__0 : rule__NavigatingArgCS__Group_1__0__Impl rule__NavigatingArgCS__Group_1__1 ;
+    // InternalEssentialOCL.g:7622:1: rule__NavigatingArgCS__Group_1__0 : rule__NavigatingArgCS__Group_1__0__Impl rule__NavigatingArgCS__Group_1__1 ;
     public final void rule__NavigatingArgCS__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7599:1: ( rule__NavigatingArgCS__Group_1__0__Impl rule__NavigatingArgCS__Group_1__1 )
-            // InternalEssentialOCL.g:7600:2: rule__NavigatingArgCS__Group_1__0__Impl rule__NavigatingArgCS__Group_1__1
+            // InternalEssentialOCL.g:7626:1: ( rule__NavigatingArgCS__Group_1__0__Impl rule__NavigatingArgCS__Group_1__1 )
+            // InternalEssentialOCL.g:7627:2: rule__NavigatingArgCS__Group_1__0__Impl rule__NavigatingArgCS__Group_1__1
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__NavigatingArgCS__Group_1__0__Impl();
@@ -25996,17 +26104,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_1__0__Impl"
-    // InternalEssentialOCL.g:7607:1: rule__NavigatingArgCS__Group_1__0__Impl : ( ':' ) ;
+    // InternalEssentialOCL.g:7634:1: rule__NavigatingArgCS__Group_1__0__Impl : ( ':' ) ;
     public final void rule__NavigatingArgCS__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7611:1: ( ( ':' ) )
-            // InternalEssentialOCL.g:7612:1: ( ':' )
+            // InternalEssentialOCL.g:7638:1: ( ( ':' ) )
+            // InternalEssentialOCL.g:7639:1: ( ':' )
             {
-            // InternalEssentialOCL.g:7612:1: ( ':' )
-            // InternalEssentialOCL.g:7613:2: ':'
+            // InternalEssentialOCL.g:7639:1: ( ':' )
+            // InternalEssentialOCL.g:7640:2: ':'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getColonKeyword_1_0());
@@ -26037,14 +26145,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_1__1"
-    // InternalEssentialOCL.g:7622:1: rule__NavigatingArgCS__Group_1__1 : rule__NavigatingArgCS__Group_1__1__Impl ;
+    // InternalEssentialOCL.g:7649:1: rule__NavigatingArgCS__Group_1__1 : rule__NavigatingArgCS__Group_1__1__Impl ;
     public final void rule__NavigatingArgCS__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7626:1: ( rule__NavigatingArgCS__Group_1__1__Impl )
-            // InternalEssentialOCL.g:7627:2: rule__NavigatingArgCS__Group_1__1__Impl
+            // InternalEssentialOCL.g:7653:1: ( rule__NavigatingArgCS__Group_1__1__Impl )
+            // InternalEssentialOCL.g:7654:2: rule__NavigatingArgCS__Group_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__Group_1__1__Impl();
@@ -26070,23 +26178,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__Group_1__1__Impl"
-    // InternalEssentialOCL.g:7633:1: rule__NavigatingArgCS__Group_1__1__Impl : ( ( rule__NavigatingArgCS__OwnedTypeAssignment_1_1 ) ) ;
+    // InternalEssentialOCL.g:7660:1: rule__NavigatingArgCS__Group_1__1__Impl : ( ( rule__NavigatingArgCS__OwnedTypeAssignment_1_1 ) ) ;
     public final void rule__NavigatingArgCS__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7637:1: ( ( ( rule__NavigatingArgCS__OwnedTypeAssignment_1_1 ) ) )
-            // InternalEssentialOCL.g:7638:1: ( ( rule__NavigatingArgCS__OwnedTypeAssignment_1_1 ) )
+            // InternalEssentialOCL.g:7664:1: ( ( ( rule__NavigatingArgCS__OwnedTypeAssignment_1_1 ) ) )
+            // InternalEssentialOCL.g:7665:1: ( ( rule__NavigatingArgCS__OwnedTypeAssignment_1_1 ) )
             {
-            // InternalEssentialOCL.g:7638:1: ( ( rule__NavigatingArgCS__OwnedTypeAssignment_1_1 ) )
-            // InternalEssentialOCL.g:7639:2: ( rule__NavigatingArgCS__OwnedTypeAssignment_1_1 )
+            // InternalEssentialOCL.g:7665:1: ( ( rule__NavigatingArgCS__OwnedTypeAssignment_1_1 ) )
+            // InternalEssentialOCL.g:7666:2: ( rule__NavigatingArgCS__OwnedTypeAssignment_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedTypeAssignment_1_1());
             }
-            // InternalEssentialOCL.g:7640:2: ( rule__NavigatingArgCS__OwnedTypeAssignment_1_1 )
-            // InternalEssentialOCL.g:7640:3: rule__NavigatingArgCS__OwnedTypeAssignment_1_1
+            // InternalEssentialOCL.g:7667:2: ( rule__NavigatingArgCS__OwnedTypeAssignment_1_1 )
+            // InternalEssentialOCL.g:7667:3: rule__NavigatingArgCS__OwnedTypeAssignment_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingArgCS__OwnedTypeAssignment_1_1();
@@ -26121,14 +26229,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group__0"
-    // InternalEssentialOCL.g:7649:1: rule__NavigatingBarArgCS__Group__0 : rule__NavigatingBarArgCS__Group__0__Impl rule__NavigatingBarArgCS__Group__1 ;
+    // InternalEssentialOCL.g:7676:1: rule__NavigatingBarArgCS__Group__0 : rule__NavigatingBarArgCS__Group__0__Impl rule__NavigatingBarArgCS__Group__1 ;
     public final void rule__NavigatingBarArgCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7653:1: ( rule__NavigatingBarArgCS__Group__0__Impl rule__NavigatingBarArgCS__Group__1 )
-            // InternalEssentialOCL.g:7654:2: rule__NavigatingBarArgCS__Group__0__Impl rule__NavigatingBarArgCS__Group__1
+            // InternalEssentialOCL.g:7680:1: ( rule__NavigatingBarArgCS__Group__0__Impl rule__NavigatingBarArgCS__Group__1 )
+            // InternalEssentialOCL.g:7681:2: rule__NavigatingBarArgCS__Group__0__Impl rule__NavigatingBarArgCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__NavigatingBarArgCS__Group__0__Impl();
@@ -26159,23 +26267,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group__0__Impl"
-    // InternalEssentialOCL.g:7661:1: rule__NavigatingBarArgCS__Group__0__Impl : ( ( rule__NavigatingBarArgCS__PrefixAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:7688:1: rule__NavigatingBarArgCS__Group__0__Impl : ( ( rule__NavigatingBarArgCS__PrefixAssignment_0 ) ) ;
     public final void rule__NavigatingBarArgCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7665:1: ( ( ( rule__NavigatingBarArgCS__PrefixAssignment_0 ) ) )
-            // InternalEssentialOCL.g:7666:1: ( ( rule__NavigatingBarArgCS__PrefixAssignment_0 ) )
+            // InternalEssentialOCL.g:7692:1: ( ( ( rule__NavigatingBarArgCS__PrefixAssignment_0 ) ) )
+            // InternalEssentialOCL.g:7693:1: ( ( rule__NavigatingBarArgCS__PrefixAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:7666:1: ( ( rule__NavigatingBarArgCS__PrefixAssignment_0 ) )
-            // InternalEssentialOCL.g:7667:2: ( rule__NavigatingBarArgCS__PrefixAssignment_0 )
+            // InternalEssentialOCL.g:7693:1: ( ( rule__NavigatingBarArgCS__PrefixAssignment_0 ) )
+            // InternalEssentialOCL.g:7694:2: ( rule__NavigatingBarArgCS__PrefixAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getPrefixAssignment_0());
             }
-            // InternalEssentialOCL.g:7668:2: ( rule__NavigatingBarArgCS__PrefixAssignment_0 )
-            // InternalEssentialOCL.g:7668:3: rule__NavigatingBarArgCS__PrefixAssignment_0
+            // InternalEssentialOCL.g:7695:2: ( rule__NavigatingBarArgCS__PrefixAssignment_0 )
+            // InternalEssentialOCL.g:7695:3: rule__NavigatingBarArgCS__PrefixAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingBarArgCS__PrefixAssignment_0();
@@ -26210,14 +26318,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group__1"
-    // InternalEssentialOCL.g:7676:1: rule__NavigatingBarArgCS__Group__1 : rule__NavigatingBarArgCS__Group__1__Impl rule__NavigatingBarArgCS__Group__2 ;
+    // InternalEssentialOCL.g:7703:1: rule__NavigatingBarArgCS__Group__1 : rule__NavigatingBarArgCS__Group__1__Impl rule__NavigatingBarArgCS__Group__2 ;
     public final void rule__NavigatingBarArgCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7680:1: ( rule__NavigatingBarArgCS__Group__1__Impl rule__NavigatingBarArgCS__Group__2 )
-            // InternalEssentialOCL.g:7681:2: rule__NavigatingBarArgCS__Group__1__Impl rule__NavigatingBarArgCS__Group__2
+            // InternalEssentialOCL.g:7707:1: ( rule__NavigatingBarArgCS__Group__1__Impl rule__NavigatingBarArgCS__Group__2 )
+            // InternalEssentialOCL.g:7708:2: rule__NavigatingBarArgCS__Group__1__Impl rule__NavigatingBarArgCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_13);
             rule__NavigatingBarArgCS__Group__1__Impl();
@@ -26248,23 +26356,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group__1__Impl"
-    // InternalEssentialOCL.g:7688:1: rule__NavigatingBarArgCS__Group__1__Impl : ( ( rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 ) ) ;
+    // InternalEssentialOCL.g:7715:1: rule__NavigatingBarArgCS__Group__1__Impl : ( ( rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 ) ) ;
     public final void rule__NavigatingBarArgCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7692:1: ( ( ( rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 ) ) )
-            // InternalEssentialOCL.g:7693:1: ( ( rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 ) )
+            // InternalEssentialOCL.g:7719:1: ( ( ( rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 ) ) )
+            // InternalEssentialOCL.g:7720:1: ( ( rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 ) )
             {
-            // InternalEssentialOCL.g:7693:1: ( ( rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 ) )
-            // InternalEssentialOCL.g:7694:2: ( rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 )
+            // InternalEssentialOCL.g:7720:1: ( ( rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 ) )
+            // InternalEssentialOCL.g:7721:2: ( rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getOwnedNameExpressionAssignment_1());
             }
-            // InternalEssentialOCL.g:7695:2: ( rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 )
-            // InternalEssentialOCL.g:7695:3: rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1
+            // InternalEssentialOCL.g:7722:2: ( rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 )
+            // InternalEssentialOCL.g:7722:3: rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1();
@@ -26299,14 +26407,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group__2"
-    // InternalEssentialOCL.g:7703:1: rule__NavigatingBarArgCS__Group__2 : rule__NavigatingBarArgCS__Group__2__Impl ;
+    // InternalEssentialOCL.g:7730:1: rule__NavigatingBarArgCS__Group__2 : rule__NavigatingBarArgCS__Group__2__Impl ;
     public final void rule__NavigatingBarArgCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7707:1: ( rule__NavigatingBarArgCS__Group__2__Impl )
-            // InternalEssentialOCL.g:7708:2: rule__NavigatingBarArgCS__Group__2__Impl
+            // InternalEssentialOCL.g:7734:1: ( rule__NavigatingBarArgCS__Group__2__Impl )
+            // InternalEssentialOCL.g:7735:2: rule__NavigatingBarArgCS__Group__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingBarArgCS__Group__2__Impl();
@@ -26332,31 +26440,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group__2__Impl"
-    // InternalEssentialOCL.g:7714:1: rule__NavigatingBarArgCS__Group__2__Impl : ( ( rule__NavigatingBarArgCS__Group_2__0 )? ) ;
+    // InternalEssentialOCL.g:7741:1: rule__NavigatingBarArgCS__Group__2__Impl : ( ( rule__NavigatingBarArgCS__Group_2__0 )? ) ;
     public final void rule__NavigatingBarArgCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7718:1: ( ( ( rule__NavigatingBarArgCS__Group_2__0 )? ) )
-            // InternalEssentialOCL.g:7719:1: ( ( rule__NavigatingBarArgCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:7745:1: ( ( ( rule__NavigatingBarArgCS__Group_2__0 )? ) )
+            // InternalEssentialOCL.g:7746:1: ( ( rule__NavigatingBarArgCS__Group_2__0 )? )
             {
-            // InternalEssentialOCL.g:7719:1: ( ( rule__NavigatingBarArgCS__Group_2__0 )? )
-            // InternalEssentialOCL.g:7720:2: ( rule__NavigatingBarArgCS__Group_2__0 )?
+            // InternalEssentialOCL.g:7746:1: ( ( rule__NavigatingBarArgCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:7747:2: ( rule__NavigatingBarArgCS__Group_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getGroup_2());
             }
-            // InternalEssentialOCL.g:7721:2: ( rule__NavigatingBarArgCS__Group_2__0 )?
-            int alt75=2;
-            int LA75_0 = input.LA(1);
+            // InternalEssentialOCL.g:7748:2: ( rule__NavigatingBarArgCS__Group_2__0 )?
+            int alt76=2;
+            int LA76_0 = input.LA(1);
 
-            if ( (LA75_0==62) ) {
-                alt75=1;
+            if ( (LA76_0==62) ) {
+                alt76=1;
             }
-            switch (alt75) {
+            switch (alt76) {
                 case 1 :
-                    // InternalEssentialOCL.g:7721:3: rule__NavigatingBarArgCS__Group_2__0
+                    // InternalEssentialOCL.g:7748:3: rule__NavigatingBarArgCS__Group_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingBarArgCS__Group_2__0();
@@ -26394,14 +26502,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group_2__0"
-    // InternalEssentialOCL.g:7730:1: rule__NavigatingBarArgCS__Group_2__0 : rule__NavigatingBarArgCS__Group_2__0__Impl rule__NavigatingBarArgCS__Group_2__1 ;
+    // InternalEssentialOCL.g:7757:1: rule__NavigatingBarArgCS__Group_2__0 : rule__NavigatingBarArgCS__Group_2__0__Impl rule__NavigatingBarArgCS__Group_2__1 ;
     public final void rule__NavigatingBarArgCS__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7734:1: ( rule__NavigatingBarArgCS__Group_2__0__Impl rule__NavigatingBarArgCS__Group_2__1 )
-            // InternalEssentialOCL.g:7735:2: rule__NavigatingBarArgCS__Group_2__0__Impl rule__NavigatingBarArgCS__Group_2__1
+            // InternalEssentialOCL.g:7761:1: ( rule__NavigatingBarArgCS__Group_2__0__Impl rule__NavigatingBarArgCS__Group_2__1 )
+            // InternalEssentialOCL.g:7762:2: rule__NavigatingBarArgCS__Group_2__0__Impl rule__NavigatingBarArgCS__Group_2__1
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__NavigatingBarArgCS__Group_2__0__Impl();
@@ -26432,17 +26540,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group_2__0__Impl"
-    // InternalEssentialOCL.g:7742:1: rule__NavigatingBarArgCS__Group_2__0__Impl : ( ':' ) ;
+    // InternalEssentialOCL.g:7769:1: rule__NavigatingBarArgCS__Group_2__0__Impl : ( ':' ) ;
     public final void rule__NavigatingBarArgCS__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7746:1: ( ( ':' ) )
-            // InternalEssentialOCL.g:7747:1: ( ':' )
+            // InternalEssentialOCL.g:7773:1: ( ( ':' ) )
+            // InternalEssentialOCL.g:7774:1: ( ':' )
             {
-            // InternalEssentialOCL.g:7747:1: ( ':' )
-            // InternalEssentialOCL.g:7748:2: ':'
+            // InternalEssentialOCL.g:7774:1: ( ':' )
+            // InternalEssentialOCL.g:7775:2: ':'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getColonKeyword_2_0());
@@ -26473,14 +26581,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group_2__1"
-    // InternalEssentialOCL.g:7757:1: rule__NavigatingBarArgCS__Group_2__1 : rule__NavigatingBarArgCS__Group_2__1__Impl rule__NavigatingBarArgCS__Group_2__2 ;
+    // InternalEssentialOCL.g:7784:1: rule__NavigatingBarArgCS__Group_2__1 : rule__NavigatingBarArgCS__Group_2__1__Impl rule__NavigatingBarArgCS__Group_2__2 ;
     public final void rule__NavigatingBarArgCS__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7761:1: ( rule__NavigatingBarArgCS__Group_2__1__Impl rule__NavigatingBarArgCS__Group_2__2 )
-            // InternalEssentialOCL.g:7762:2: rule__NavigatingBarArgCS__Group_2__1__Impl rule__NavigatingBarArgCS__Group_2__2
+            // InternalEssentialOCL.g:7788:1: ( rule__NavigatingBarArgCS__Group_2__1__Impl rule__NavigatingBarArgCS__Group_2__2 )
+            // InternalEssentialOCL.g:7789:2: rule__NavigatingBarArgCS__Group_2__1__Impl rule__NavigatingBarArgCS__Group_2__2
             {
             pushFollow(FollowSets000.FOLLOW_20);
             rule__NavigatingBarArgCS__Group_2__1__Impl();
@@ -26511,23 +26619,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group_2__1__Impl"
-    // InternalEssentialOCL.g:7769:1: rule__NavigatingBarArgCS__Group_2__1__Impl : ( ( rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 ) ) ;
+    // InternalEssentialOCL.g:7796:1: rule__NavigatingBarArgCS__Group_2__1__Impl : ( ( rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 ) ) ;
     public final void rule__NavigatingBarArgCS__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7773:1: ( ( ( rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 ) ) )
-            // InternalEssentialOCL.g:7774:1: ( ( rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 ) )
+            // InternalEssentialOCL.g:7800:1: ( ( ( rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 ) ) )
+            // InternalEssentialOCL.g:7801:1: ( ( rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 ) )
             {
-            // InternalEssentialOCL.g:7774:1: ( ( rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 ) )
-            // InternalEssentialOCL.g:7775:2: ( rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 )
+            // InternalEssentialOCL.g:7801:1: ( ( rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 ) )
+            // InternalEssentialOCL.g:7802:2: ( rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getOwnedTypeAssignment_2_1());
             }
-            // InternalEssentialOCL.g:7776:2: ( rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 )
-            // InternalEssentialOCL.g:7776:3: rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1
+            // InternalEssentialOCL.g:7803:2: ( rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 )
+            // InternalEssentialOCL.g:7803:3: rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1();
@@ -26562,14 +26670,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group_2__2"
-    // InternalEssentialOCL.g:7784:1: rule__NavigatingBarArgCS__Group_2__2 : rule__NavigatingBarArgCS__Group_2__2__Impl ;
+    // InternalEssentialOCL.g:7811:1: rule__NavigatingBarArgCS__Group_2__2 : rule__NavigatingBarArgCS__Group_2__2__Impl ;
     public final void rule__NavigatingBarArgCS__Group_2__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7788:1: ( rule__NavigatingBarArgCS__Group_2__2__Impl )
-            // InternalEssentialOCL.g:7789:2: rule__NavigatingBarArgCS__Group_2__2__Impl
+            // InternalEssentialOCL.g:7815:1: ( rule__NavigatingBarArgCS__Group_2__2__Impl )
+            // InternalEssentialOCL.g:7816:2: rule__NavigatingBarArgCS__Group_2__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingBarArgCS__Group_2__2__Impl();
@@ -26595,31 +26703,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group_2__2__Impl"
-    // InternalEssentialOCL.g:7795:1: rule__NavigatingBarArgCS__Group_2__2__Impl : ( ( rule__NavigatingBarArgCS__Group_2_2__0 )? ) ;
+    // InternalEssentialOCL.g:7822:1: rule__NavigatingBarArgCS__Group_2__2__Impl : ( ( rule__NavigatingBarArgCS__Group_2_2__0 )? ) ;
     public final void rule__NavigatingBarArgCS__Group_2__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7799:1: ( ( ( rule__NavigatingBarArgCS__Group_2_2__0 )? ) )
-            // InternalEssentialOCL.g:7800:1: ( ( rule__NavigatingBarArgCS__Group_2_2__0 )? )
+            // InternalEssentialOCL.g:7826:1: ( ( ( rule__NavigatingBarArgCS__Group_2_2__0 )? ) )
+            // InternalEssentialOCL.g:7827:1: ( ( rule__NavigatingBarArgCS__Group_2_2__0 )? )
             {
-            // InternalEssentialOCL.g:7800:1: ( ( rule__NavigatingBarArgCS__Group_2_2__0 )? )
-            // InternalEssentialOCL.g:7801:2: ( rule__NavigatingBarArgCS__Group_2_2__0 )?
+            // InternalEssentialOCL.g:7827:1: ( ( rule__NavigatingBarArgCS__Group_2_2__0 )? )
+            // InternalEssentialOCL.g:7828:2: ( rule__NavigatingBarArgCS__Group_2_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getGroup_2_2());
             }
-            // InternalEssentialOCL.g:7802:2: ( rule__NavigatingBarArgCS__Group_2_2__0 )?
-            int alt76=2;
-            int LA76_0 = input.LA(1);
+            // InternalEssentialOCL.g:7829:2: ( rule__NavigatingBarArgCS__Group_2_2__0 )?
+            int alt77=2;
+            int LA77_0 = input.LA(1);
 
-            if ( (LA76_0==26) ) {
-                alt76=1;
+            if ( (LA77_0==26) ) {
+                alt77=1;
             }
-            switch (alt76) {
+            switch (alt77) {
                 case 1 :
-                    // InternalEssentialOCL.g:7802:3: rule__NavigatingBarArgCS__Group_2_2__0
+                    // InternalEssentialOCL.g:7829:3: rule__NavigatingBarArgCS__Group_2_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingBarArgCS__Group_2_2__0();
@@ -26657,14 +26765,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group_2_2__0"
-    // InternalEssentialOCL.g:7811:1: rule__NavigatingBarArgCS__Group_2_2__0 : rule__NavigatingBarArgCS__Group_2_2__0__Impl rule__NavigatingBarArgCS__Group_2_2__1 ;
+    // InternalEssentialOCL.g:7838:1: rule__NavigatingBarArgCS__Group_2_2__0 : rule__NavigatingBarArgCS__Group_2_2__0__Impl rule__NavigatingBarArgCS__Group_2_2__1 ;
     public final void rule__NavigatingBarArgCS__Group_2_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7815:1: ( rule__NavigatingBarArgCS__Group_2_2__0__Impl rule__NavigatingBarArgCS__Group_2_2__1 )
-            // InternalEssentialOCL.g:7816:2: rule__NavigatingBarArgCS__Group_2_2__0__Impl rule__NavigatingBarArgCS__Group_2_2__1
+            // InternalEssentialOCL.g:7842:1: ( rule__NavigatingBarArgCS__Group_2_2__0__Impl rule__NavigatingBarArgCS__Group_2_2__1 )
+            // InternalEssentialOCL.g:7843:2: rule__NavigatingBarArgCS__Group_2_2__0__Impl rule__NavigatingBarArgCS__Group_2_2__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__NavigatingBarArgCS__Group_2_2__0__Impl();
@@ -26695,17 +26803,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group_2_2__0__Impl"
-    // InternalEssentialOCL.g:7823:1: rule__NavigatingBarArgCS__Group_2_2__0__Impl : ( '=' ) ;
+    // InternalEssentialOCL.g:7850:1: rule__NavigatingBarArgCS__Group_2_2__0__Impl : ( '=' ) ;
     public final void rule__NavigatingBarArgCS__Group_2_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7827:1: ( ( '=' ) )
-            // InternalEssentialOCL.g:7828:1: ( '=' )
+            // InternalEssentialOCL.g:7854:1: ( ( '=' ) )
+            // InternalEssentialOCL.g:7855:1: ( '=' )
             {
-            // InternalEssentialOCL.g:7828:1: ( '=' )
-            // InternalEssentialOCL.g:7829:2: '='
+            // InternalEssentialOCL.g:7855:1: ( '=' )
+            // InternalEssentialOCL.g:7856:2: '='
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getEqualsSignKeyword_2_2_0());
@@ -26736,14 +26844,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group_2_2__1"
-    // InternalEssentialOCL.g:7838:1: rule__NavigatingBarArgCS__Group_2_2__1 : rule__NavigatingBarArgCS__Group_2_2__1__Impl ;
+    // InternalEssentialOCL.g:7865:1: rule__NavigatingBarArgCS__Group_2_2__1 : rule__NavigatingBarArgCS__Group_2_2__1__Impl ;
     public final void rule__NavigatingBarArgCS__Group_2_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7842:1: ( rule__NavigatingBarArgCS__Group_2_2__1__Impl )
-            // InternalEssentialOCL.g:7843:2: rule__NavigatingBarArgCS__Group_2_2__1__Impl
+            // InternalEssentialOCL.g:7869:1: ( rule__NavigatingBarArgCS__Group_2_2__1__Impl )
+            // InternalEssentialOCL.g:7870:2: rule__NavigatingBarArgCS__Group_2_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingBarArgCS__Group_2_2__1__Impl();
@@ -26769,23 +26877,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__Group_2_2__1__Impl"
-    // InternalEssentialOCL.g:7849:1: rule__NavigatingBarArgCS__Group_2_2__1__Impl : ( ( rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 ) ) ;
+    // InternalEssentialOCL.g:7876:1: rule__NavigatingBarArgCS__Group_2_2__1__Impl : ( ( rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 ) ) ;
     public final void rule__NavigatingBarArgCS__Group_2_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7853:1: ( ( ( rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 ) ) )
-            // InternalEssentialOCL.g:7854:1: ( ( rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 ) )
+            // InternalEssentialOCL.g:7880:1: ( ( ( rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 ) ) )
+            // InternalEssentialOCL.g:7881:1: ( ( rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 ) )
             {
-            // InternalEssentialOCL.g:7854:1: ( ( rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 ) )
-            // InternalEssentialOCL.g:7855:2: ( rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 )
+            // InternalEssentialOCL.g:7881:1: ( ( rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 ) )
+            // InternalEssentialOCL.g:7882:2: ( rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getOwnedInitExpressionAssignment_2_2_1());
             }
-            // InternalEssentialOCL.g:7856:2: ( rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 )
-            // InternalEssentialOCL.g:7856:3: rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1
+            // InternalEssentialOCL.g:7883:2: ( rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 )
+            // InternalEssentialOCL.g:7883:3: rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1();
@@ -26820,14 +26928,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group__0"
-    // InternalEssentialOCL.g:7865:1: rule__NavigatingCommaArgCS__Group__0 : rule__NavigatingCommaArgCS__Group__0__Impl rule__NavigatingCommaArgCS__Group__1 ;
+    // InternalEssentialOCL.g:7892:1: rule__NavigatingCommaArgCS__Group__0 : rule__NavigatingCommaArgCS__Group__0__Impl rule__NavigatingCommaArgCS__Group__1 ;
     public final void rule__NavigatingCommaArgCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7869:1: ( rule__NavigatingCommaArgCS__Group__0__Impl rule__NavigatingCommaArgCS__Group__1 )
-            // InternalEssentialOCL.g:7870:2: rule__NavigatingCommaArgCS__Group__0__Impl rule__NavigatingCommaArgCS__Group__1
+            // InternalEssentialOCL.g:7896:1: ( rule__NavigatingCommaArgCS__Group__0__Impl rule__NavigatingCommaArgCS__Group__1 )
+            // InternalEssentialOCL.g:7897:2: rule__NavigatingCommaArgCS__Group__0__Impl rule__NavigatingCommaArgCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__NavigatingCommaArgCS__Group__0__Impl();
@@ -26858,23 +26966,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group__0__Impl"
-    // InternalEssentialOCL.g:7877:1: rule__NavigatingCommaArgCS__Group__0__Impl : ( ( rule__NavigatingCommaArgCS__PrefixAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:7904:1: rule__NavigatingCommaArgCS__Group__0__Impl : ( ( rule__NavigatingCommaArgCS__PrefixAssignment_0 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7881:1: ( ( ( rule__NavigatingCommaArgCS__PrefixAssignment_0 ) ) )
-            // InternalEssentialOCL.g:7882:1: ( ( rule__NavigatingCommaArgCS__PrefixAssignment_0 ) )
+            // InternalEssentialOCL.g:7908:1: ( ( ( rule__NavigatingCommaArgCS__PrefixAssignment_0 ) ) )
+            // InternalEssentialOCL.g:7909:1: ( ( rule__NavigatingCommaArgCS__PrefixAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:7882:1: ( ( rule__NavigatingCommaArgCS__PrefixAssignment_0 ) )
-            // InternalEssentialOCL.g:7883:2: ( rule__NavigatingCommaArgCS__PrefixAssignment_0 )
+            // InternalEssentialOCL.g:7909:1: ( ( rule__NavigatingCommaArgCS__PrefixAssignment_0 ) )
+            // InternalEssentialOCL.g:7910:2: ( rule__NavigatingCommaArgCS__PrefixAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getPrefixAssignment_0());
             }
-            // InternalEssentialOCL.g:7884:2: ( rule__NavigatingCommaArgCS__PrefixAssignment_0 )
-            // InternalEssentialOCL.g:7884:3: rule__NavigatingCommaArgCS__PrefixAssignment_0
+            // InternalEssentialOCL.g:7911:2: ( rule__NavigatingCommaArgCS__PrefixAssignment_0 )
+            // InternalEssentialOCL.g:7911:3: rule__NavigatingCommaArgCS__PrefixAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__PrefixAssignment_0();
@@ -26909,14 +27017,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group__1"
-    // InternalEssentialOCL.g:7892:1: rule__NavigatingCommaArgCS__Group__1 : rule__NavigatingCommaArgCS__Group__1__Impl rule__NavigatingCommaArgCS__Group__2 ;
+    // InternalEssentialOCL.g:7919:1: rule__NavigatingCommaArgCS__Group__1 : rule__NavigatingCommaArgCS__Group__1__Impl rule__NavigatingCommaArgCS__Group__2 ;
     public final void rule__NavigatingCommaArgCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7896:1: ( rule__NavigatingCommaArgCS__Group__1__Impl rule__NavigatingCommaArgCS__Group__2 )
-            // InternalEssentialOCL.g:7897:2: rule__NavigatingCommaArgCS__Group__1__Impl rule__NavigatingCommaArgCS__Group__2
+            // InternalEssentialOCL.g:7923:1: ( rule__NavigatingCommaArgCS__Group__1__Impl rule__NavigatingCommaArgCS__Group__2 )
+            // InternalEssentialOCL.g:7924:2: rule__NavigatingCommaArgCS__Group__1__Impl rule__NavigatingCommaArgCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_42);
             rule__NavigatingCommaArgCS__Group__1__Impl();
@@ -26947,23 +27055,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group__1__Impl"
-    // InternalEssentialOCL.g:7904:1: rule__NavigatingCommaArgCS__Group__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 ) ) ;
+    // InternalEssentialOCL.g:7931:1: rule__NavigatingCommaArgCS__Group__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7908:1: ( ( ( rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 ) ) )
-            // InternalEssentialOCL.g:7909:1: ( ( rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 ) )
+            // InternalEssentialOCL.g:7935:1: ( ( ( rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 ) ) )
+            // InternalEssentialOCL.g:7936:1: ( ( rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 ) )
             {
-            // InternalEssentialOCL.g:7909:1: ( ( rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 ) )
-            // InternalEssentialOCL.g:7910:2: ( rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 )
+            // InternalEssentialOCL.g:7936:1: ( ( rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 ) )
+            // InternalEssentialOCL.g:7937:2: ( rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedNameExpressionAssignment_1());
             }
-            // InternalEssentialOCL.g:7911:2: ( rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 )
-            // InternalEssentialOCL.g:7911:3: rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1
+            // InternalEssentialOCL.g:7938:2: ( rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 )
+            // InternalEssentialOCL.g:7938:3: rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1();
@@ -26998,14 +27106,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group__2"
-    // InternalEssentialOCL.g:7919:1: rule__NavigatingCommaArgCS__Group__2 : rule__NavigatingCommaArgCS__Group__2__Impl ;
+    // InternalEssentialOCL.g:7946:1: rule__NavigatingCommaArgCS__Group__2 : rule__NavigatingCommaArgCS__Group__2__Impl ;
     public final void rule__NavigatingCommaArgCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7923:1: ( rule__NavigatingCommaArgCS__Group__2__Impl )
-            // InternalEssentialOCL.g:7924:2: rule__NavigatingCommaArgCS__Group__2__Impl
+            // InternalEssentialOCL.g:7950:1: ( rule__NavigatingCommaArgCS__Group__2__Impl )
+            // InternalEssentialOCL.g:7951:2: rule__NavigatingCommaArgCS__Group__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__Group__2__Impl();
@@ -27031,31 +27139,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group__2__Impl"
-    // InternalEssentialOCL.g:7930:1: rule__NavigatingCommaArgCS__Group__2__Impl : ( ( rule__NavigatingCommaArgCS__Alternatives_2 )? ) ;
+    // InternalEssentialOCL.g:7957:1: rule__NavigatingCommaArgCS__Group__2__Impl : ( ( rule__NavigatingCommaArgCS__Alternatives_2 )? ) ;
     public final void rule__NavigatingCommaArgCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7934:1: ( ( ( rule__NavigatingCommaArgCS__Alternatives_2 )? ) )
-            // InternalEssentialOCL.g:7935:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2 )? )
+            // InternalEssentialOCL.g:7961:1: ( ( ( rule__NavigatingCommaArgCS__Alternatives_2 )? ) )
+            // InternalEssentialOCL.g:7962:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2 )? )
             {
-            // InternalEssentialOCL.g:7935:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2 )? )
-            // InternalEssentialOCL.g:7936:2: ( rule__NavigatingCommaArgCS__Alternatives_2 )?
+            // InternalEssentialOCL.g:7962:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2 )? )
+            // InternalEssentialOCL.g:7963:2: ( rule__NavigatingCommaArgCS__Alternatives_2 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getAlternatives_2());
             }
-            // InternalEssentialOCL.g:7937:2: ( rule__NavigatingCommaArgCS__Alternatives_2 )?
-            int alt77=2;
-            int LA77_0 = input.LA(1);
+            // InternalEssentialOCL.g:7964:2: ( rule__NavigatingCommaArgCS__Alternatives_2 )?
+            int alt78=2;
+            int LA78_0 = input.LA(1);
 
-            if ( ((LA77_0>=55 && LA77_0<=56)||LA77_0==62||LA77_0==73) ) {
-                alt77=1;
+            if ( ((LA78_0>=55 && LA78_0<=56)||LA78_0==62||LA78_0==73) ) {
+                alt78=1;
             }
-            switch (alt77) {
+            switch (alt78) {
                 case 1 :
-                    // InternalEssentialOCL.g:7937:3: rule__NavigatingCommaArgCS__Alternatives_2
+                    // InternalEssentialOCL.g:7964:3: rule__NavigatingCommaArgCS__Alternatives_2
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingCommaArgCS__Alternatives_2();
@@ -27093,14 +27201,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_0__0"
-    // InternalEssentialOCL.g:7946:1: rule__NavigatingCommaArgCS__Group_2_0__0 : rule__NavigatingCommaArgCS__Group_2_0__0__Impl rule__NavigatingCommaArgCS__Group_2_0__1 ;
+    // InternalEssentialOCL.g:7973:1: rule__NavigatingCommaArgCS__Group_2_0__0 : rule__NavigatingCommaArgCS__Group_2_0__0__Impl rule__NavigatingCommaArgCS__Group_2_0__1 ;
     public final void rule__NavigatingCommaArgCS__Group_2_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7950:1: ( rule__NavigatingCommaArgCS__Group_2_0__0__Impl rule__NavigatingCommaArgCS__Group_2_0__1 )
-            // InternalEssentialOCL.g:7951:2: rule__NavigatingCommaArgCS__Group_2_0__0__Impl rule__NavigatingCommaArgCS__Group_2_0__1
+            // InternalEssentialOCL.g:7977:1: ( rule__NavigatingCommaArgCS__Group_2_0__0__Impl rule__NavigatingCommaArgCS__Group_2_0__1 )
+            // InternalEssentialOCL.g:7978:2: rule__NavigatingCommaArgCS__Group_2_0__0__Impl rule__NavigatingCommaArgCS__Group_2_0__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__NavigatingCommaArgCS__Group_2_0__0__Impl();
@@ -27131,23 +27239,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_0__0__Impl"
-    // InternalEssentialOCL.g:7958:1: rule__NavigatingCommaArgCS__Group_2_0__0__Impl : ( ( rule__NavigatingCommaArgCS__Alternatives_2_0_0 ) ) ;
+    // InternalEssentialOCL.g:7985:1: rule__NavigatingCommaArgCS__Group_2_0__0__Impl : ( ( rule__NavigatingCommaArgCS__Alternatives_2_0_0 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7962:1: ( ( ( rule__NavigatingCommaArgCS__Alternatives_2_0_0 ) ) )
-            // InternalEssentialOCL.g:7963:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2_0_0 ) )
+            // InternalEssentialOCL.g:7989:1: ( ( ( rule__NavigatingCommaArgCS__Alternatives_2_0_0 ) ) )
+            // InternalEssentialOCL.g:7990:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2_0_0 ) )
             {
-            // InternalEssentialOCL.g:7963:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2_0_0 ) )
-            // InternalEssentialOCL.g:7964:2: ( rule__NavigatingCommaArgCS__Alternatives_2_0_0 )
+            // InternalEssentialOCL.g:7990:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2_0_0 ) )
+            // InternalEssentialOCL.g:7991:2: ( rule__NavigatingCommaArgCS__Alternatives_2_0_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getAlternatives_2_0_0());
             }
-            // InternalEssentialOCL.g:7965:2: ( rule__NavigatingCommaArgCS__Alternatives_2_0_0 )
-            // InternalEssentialOCL.g:7965:3: rule__NavigatingCommaArgCS__Alternatives_2_0_0
+            // InternalEssentialOCL.g:7992:2: ( rule__NavigatingCommaArgCS__Alternatives_2_0_0 )
+            // InternalEssentialOCL.g:7992:3: rule__NavigatingCommaArgCS__Alternatives_2_0_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__Alternatives_2_0_0();
@@ -27182,14 +27290,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_0__1"
-    // InternalEssentialOCL.g:7973:1: rule__NavigatingCommaArgCS__Group_2_0__1 : rule__NavigatingCommaArgCS__Group_2_0__1__Impl rule__NavigatingCommaArgCS__Group_2_0__2 ;
+    // InternalEssentialOCL.g:8000:1: rule__NavigatingCommaArgCS__Group_2_0__1 : rule__NavigatingCommaArgCS__Group_2_0__1__Impl rule__NavigatingCommaArgCS__Group_2_0__2 ;
     public final void rule__NavigatingCommaArgCS__Group_2_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7977:1: ( rule__NavigatingCommaArgCS__Group_2_0__1__Impl rule__NavigatingCommaArgCS__Group_2_0__2 )
-            // InternalEssentialOCL.g:7978:2: rule__NavigatingCommaArgCS__Group_2_0__1__Impl rule__NavigatingCommaArgCS__Group_2_0__2
+            // InternalEssentialOCL.g:8004:1: ( rule__NavigatingCommaArgCS__Group_2_0__1__Impl rule__NavigatingCommaArgCS__Group_2_0__2 )
+            // InternalEssentialOCL.g:8005:2: rule__NavigatingCommaArgCS__Group_2_0__1__Impl rule__NavigatingCommaArgCS__Group_2_0__2
             {
             pushFollow(FollowSets000.FOLLOW_20);
             rule__NavigatingCommaArgCS__Group_2_0__1__Impl();
@@ -27220,23 +27328,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_0__1__Impl"
-    // InternalEssentialOCL.g:7985:1: rule__NavigatingCommaArgCS__Group_2_0__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 ) ) ;
+    // InternalEssentialOCL.g:8012:1: rule__NavigatingCommaArgCS__Group_2_0__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:7989:1: ( ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 ) ) )
-            // InternalEssentialOCL.g:7990:1: ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 ) )
+            // InternalEssentialOCL.g:8016:1: ( ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 ) ) )
+            // InternalEssentialOCL.g:8017:1: ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 ) )
             {
-            // InternalEssentialOCL.g:7990:1: ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 ) )
-            // InternalEssentialOCL.g:7991:2: ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 )
+            // InternalEssentialOCL.g:8017:1: ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 ) )
+            // InternalEssentialOCL.g:8018:2: ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedCoIteratorAssignment_2_0_1());
             }
-            // InternalEssentialOCL.g:7992:2: ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 )
-            // InternalEssentialOCL.g:7992:3: rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1
+            // InternalEssentialOCL.g:8019:2: ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 )
+            // InternalEssentialOCL.g:8019:3: rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1();
@@ -27271,14 +27379,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_0__2"
-    // InternalEssentialOCL.g:8000:1: rule__NavigatingCommaArgCS__Group_2_0__2 : rule__NavigatingCommaArgCS__Group_2_0__2__Impl ;
+    // InternalEssentialOCL.g:8027:1: rule__NavigatingCommaArgCS__Group_2_0__2 : rule__NavigatingCommaArgCS__Group_2_0__2__Impl ;
     public final void rule__NavigatingCommaArgCS__Group_2_0__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8004:1: ( rule__NavigatingCommaArgCS__Group_2_0__2__Impl )
-            // InternalEssentialOCL.g:8005:2: rule__NavigatingCommaArgCS__Group_2_0__2__Impl
+            // InternalEssentialOCL.g:8031:1: ( rule__NavigatingCommaArgCS__Group_2_0__2__Impl )
+            // InternalEssentialOCL.g:8032:2: rule__NavigatingCommaArgCS__Group_2_0__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__Group_2_0__2__Impl();
@@ -27304,31 +27412,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_0__2__Impl"
-    // InternalEssentialOCL.g:8011:1: rule__NavigatingCommaArgCS__Group_2_0__2__Impl : ( ( rule__NavigatingCommaArgCS__Group_2_0_2__0 )? ) ;
+    // InternalEssentialOCL.g:8038:1: rule__NavigatingCommaArgCS__Group_2_0__2__Impl : ( ( rule__NavigatingCommaArgCS__Group_2_0_2__0 )? ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_0__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8015:1: ( ( ( rule__NavigatingCommaArgCS__Group_2_0_2__0 )? ) )
-            // InternalEssentialOCL.g:8016:1: ( ( rule__NavigatingCommaArgCS__Group_2_0_2__0 )? )
+            // InternalEssentialOCL.g:8042:1: ( ( ( rule__NavigatingCommaArgCS__Group_2_0_2__0 )? ) )
+            // InternalEssentialOCL.g:8043:1: ( ( rule__NavigatingCommaArgCS__Group_2_0_2__0 )? )
             {
-            // InternalEssentialOCL.g:8016:1: ( ( rule__NavigatingCommaArgCS__Group_2_0_2__0 )? )
-            // InternalEssentialOCL.g:8017:2: ( rule__NavigatingCommaArgCS__Group_2_0_2__0 )?
+            // InternalEssentialOCL.g:8043:1: ( ( rule__NavigatingCommaArgCS__Group_2_0_2__0 )? )
+            // InternalEssentialOCL.g:8044:2: ( rule__NavigatingCommaArgCS__Group_2_0_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getGroup_2_0_2());
             }
-            // InternalEssentialOCL.g:8018:2: ( rule__NavigatingCommaArgCS__Group_2_0_2__0 )?
-            int alt78=2;
-            int LA78_0 = input.LA(1);
+            // InternalEssentialOCL.g:8045:2: ( rule__NavigatingCommaArgCS__Group_2_0_2__0 )?
+            int alt79=2;
+            int LA79_0 = input.LA(1);
 
-            if ( (LA78_0==26) ) {
-                alt78=1;
+            if ( (LA79_0==26) ) {
+                alt79=1;
             }
-            switch (alt78) {
+            switch (alt79) {
                 case 1 :
-                    // InternalEssentialOCL.g:8018:3: rule__NavigatingCommaArgCS__Group_2_0_2__0
+                    // InternalEssentialOCL.g:8045:3: rule__NavigatingCommaArgCS__Group_2_0_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingCommaArgCS__Group_2_0_2__0();
@@ -27366,14 +27474,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_0_2__0"
-    // InternalEssentialOCL.g:8027:1: rule__NavigatingCommaArgCS__Group_2_0_2__0 : rule__NavigatingCommaArgCS__Group_2_0_2__0__Impl rule__NavigatingCommaArgCS__Group_2_0_2__1 ;
+    // InternalEssentialOCL.g:8054:1: rule__NavigatingCommaArgCS__Group_2_0_2__0 : rule__NavigatingCommaArgCS__Group_2_0_2__0__Impl rule__NavigatingCommaArgCS__Group_2_0_2__1 ;
     public final void rule__NavigatingCommaArgCS__Group_2_0_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8031:1: ( rule__NavigatingCommaArgCS__Group_2_0_2__0__Impl rule__NavigatingCommaArgCS__Group_2_0_2__1 )
-            // InternalEssentialOCL.g:8032:2: rule__NavigatingCommaArgCS__Group_2_0_2__0__Impl rule__NavigatingCommaArgCS__Group_2_0_2__1
+            // InternalEssentialOCL.g:8058:1: ( rule__NavigatingCommaArgCS__Group_2_0_2__0__Impl rule__NavigatingCommaArgCS__Group_2_0_2__1 )
+            // InternalEssentialOCL.g:8059:2: rule__NavigatingCommaArgCS__Group_2_0_2__0__Impl rule__NavigatingCommaArgCS__Group_2_0_2__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__NavigatingCommaArgCS__Group_2_0_2__0__Impl();
@@ -27404,17 +27512,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_0_2__0__Impl"
-    // InternalEssentialOCL.g:8039:1: rule__NavigatingCommaArgCS__Group_2_0_2__0__Impl : ( '=' ) ;
+    // InternalEssentialOCL.g:8066:1: rule__NavigatingCommaArgCS__Group_2_0_2__0__Impl : ( '=' ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_0_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8043:1: ( ( '=' ) )
-            // InternalEssentialOCL.g:8044:1: ( '=' )
+            // InternalEssentialOCL.g:8070:1: ( ( '=' ) )
+            // InternalEssentialOCL.g:8071:1: ( '=' )
             {
-            // InternalEssentialOCL.g:8044:1: ( '=' )
-            // InternalEssentialOCL.g:8045:2: '='
+            // InternalEssentialOCL.g:8071:1: ( '=' )
+            // InternalEssentialOCL.g:8072:2: '='
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getEqualsSignKeyword_2_0_2_0());
@@ -27445,14 +27553,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_0_2__1"
-    // InternalEssentialOCL.g:8054:1: rule__NavigatingCommaArgCS__Group_2_0_2__1 : rule__NavigatingCommaArgCS__Group_2_0_2__1__Impl ;
+    // InternalEssentialOCL.g:8081:1: rule__NavigatingCommaArgCS__Group_2_0_2__1 : rule__NavigatingCommaArgCS__Group_2_0_2__1__Impl ;
     public final void rule__NavigatingCommaArgCS__Group_2_0_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8058:1: ( rule__NavigatingCommaArgCS__Group_2_0_2__1__Impl )
-            // InternalEssentialOCL.g:8059:2: rule__NavigatingCommaArgCS__Group_2_0_2__1__Impl
+            // InternalEssentialOCL.g:8085:1: ( rule__NavigatingCommaArgCS__Group_2_0_2__1__Impl )
+            // InternalEssentialOCL.g:8086:2: rule__NavigatingCommaArgCS__Group_2_0_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__Group_2_0_2__1__Impl();
@@ -27478,23 +27586,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_0_2__1__Impl"
-    // InternalEssentialOCL.g:8065:1: rule__NavigatingCommaArgCS__Group_2_0_2__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 ) ) ;
+    // InternalEssentialOCL.g:8092:1: rule__NavigatingCommaArgCS__Group_2_0_2__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_0_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8069:1: ( ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 ) ) )
-            // InternalEssentialOCL.g:8070:1: ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 ) )
+            // InternalEssentialOCL.g:8096:1: ( ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 ) ) )
+            // InternalEssentialOCL.g:8097:1: ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 ) )
             {
-            // InternalEssentialOCL.g:8070:1: ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 ) )
-            // InternalEssentialOCL.g:8071:2: ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 )
+            // InternalEssentialOCL.g:8097:1: ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 ) )
+            // InternalEssentialOCL.g:8098:2: ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedInitExpressionAssignment_2_0_2_1());
             }
-            // InternalEssentialOCL.g:8072:2: ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 )
-            // InternalEssentialOCL.g:8072:3: rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1
+            // InternalEssentialOCL.g:8099:2: ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 )
+            // InternalEssentialOCL.g:8099:3: rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1();
@@ -27529,14 +27637,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1__0"
-    // InternalEssentialOCL.g:8081:1: rule__NavigatingCommaArgCS__Group_2_1__0 : rule__NavigatingCommaArgCS__Group_2_1__0__Impl rule__NavigatingCommaArgCS__Group_2_1__1 ;
+    // InternalEssentialOCL.g:8108:1: rule__NavigatingCommaArgCS__Group_2_1__0 : rule__NavigatingCommaArgCS__Group_2_1__0__Impl rule__NavigatingCommaArgCS__Group_2_1__1 ;
     public final void rule__NavigatingCommaArgCS__Group_2_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8085:1: ( rule__NavigatingCommaArgCS__Group_2_1__0__Impl rule__NavigatingCommaArgCS__Group_2_1__1 )
-            // InternalEssentialOCL.g:8086:2: rule__NavigatingCommaArgCS__Group_2_1__0__Impl rule__NavigatingCommaArgCS__Group_2_1__1
+            // InternalEssentialOCL.g:8112:1: ( rule__NavigatingCommaArgCS__Group_2_1__0__Impl rule__NavigatingCommaArgCS__Group_2_1__1 )
+            // InternalEssentialOCL.g:8113:2: rule__NavigatingCommaArgCS__Group_2_1__0__Impl rule__NavigatingCommaArgCS__Group_2_1__1
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__NavigatingCommaArgCS__Group_2_1__0__Impl();
@@ -27567,17 +27675,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1__0__Impl"
-    // InternalEssentialOCL.g:8093:1: rule__NavigatingCommaArgCS__Group_2_1__0__Impl : ( ':' ) ;
+    // InternalEssentialOCL.g:8120:1: rule__NavigatingCommaArgCS__Group_2_1__0__Impl : ( ':' ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8097:1: ( ( ':' ) )
-            // InternalEssentialOCL.g:8098:1: ( ':' )
+            // InternalEssentialOCL.g:8124:1: ( ( ':' ) )
+            // InternalEssentialOCL.g:8125:1: ( ':' )
             {
-            // InternalEssentialOCL.g:8098:1: ( ':' )
-            // InternalEssentialOCL.g:8099:2: ':'
+            // InternalEssentialOCL.g:8125:1: ( ':' )
+            // InternalEssentialOCL.g:8126:2: ':'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getColonKeyword_2_1_0());
@@ -27608,14 +27716,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1__1"
-    // InternalEssentialOCL.g:8108:1: rule__NavigatingCommaArgCS__Group_2_1__1 : rule__NavigatingCommaArgCS__Group_2_1__1__Impl rule__NavigatingCommaArgCS__Group_2_1__2 ;
+    // InternalEssentialOCL.g:8135:1: rule__NavigatingCommaArgCS__Group_2_1__1 : rule__NavigatingCommaArgCS__Group_2_1__1__Impl rule__NavigatingCommaArgCS__Group_2_1__2 ;
     public final void rule__NavigatingCommaArgCS__Group_2_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8112:1: ( rule__NavigatingCommaArgCS__Group_2_1__1__Impl rule__NavigatingCommaArgCS__Group_2_1__2 )
-            // InternalEssentialOCL.g:8113:2: rule__NavigatingCommaArgCS__Group_2_1__1__Impl rule__NavigatingCommaArgCS__Group_2_1__2
+            // InternalEssentialOCL.g:8139:1: ( rule__NavigatingCommaArgCS__Group_2_1__1__Impl rule__NavigatingCommaArgCS__Group_2_1__2 )
+            // InternalEssentialOCL.g:8140:2: rule__NavigatingCommaArgCS__Group_2_1__1__Impl rule__NavigatingCommaArgCS__Group_2_1__2
             {
             pushFollow(FollowSets000.FOLLOW_43);
             rule__NavigatingCommaArgCS__Group_2_1__1__Impl();
@@ -27646,23 +27754,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1__1__Impl"
-    // InternalEssentialOCL.g:8120:1: rule__NavigatingCommaArgCS__Group_2_1__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 ) ) ;
+    // InternalEssentialOCL.g:8147:1: rule__NavigatingCommaArgCS__Group_2_1__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8124:1: ( ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 ) ) )
-            // InternalEssentialOCL.g:8125:1: ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 ) )
+            // InternalEssentialOCL.g:8151:1: ( ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 ) ) )
+            // InternalEssentialOCL.g:8152:1: ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 ) )
             {
-            // InternalEssentialOCL.g:8125:1: ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 ) )
-            // InternalEssentialOCL.g:8126:2: ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 )
+            // InternalEssentialOCL.g:8152:1: ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 ) )
+            // InternalEssentialOCL.g:8153:2: ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedTypeAssignment_2_1_1());
             }
-            // InternalEssentialOCL.g:8127:2: ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 )
-            // InternalEssentialOCL.g:8127:3: rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1
+            // InternalEssentialOCL.g:8154:2: ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 )
+            // InternalEssentialOCL.g:8154:3: rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1();
@@ -27697,14 +27805,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1__2"
-    // InternalEssentialOCL.g:8135:1: rule__NavigatingCommaArgCS__Group_2_1__2 : rule__NavigatingCommaArgCS__Group_2_1__2__Impl rule__NavigatingCommaArgCS__Group_2_1__3 ;
+    // InternalEssentialOCL.g:8162:1: rule__NavigatingCommaArgCS__Group_2_1__2 : rule__NavigatingCommaArgCS__Group_2_1__2__Impl rule__NavigatingCommaArgCS__Group_2_1__3 ;
     public final void rule__NavigatingCommaArgCS__Group_2_1__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8139:1: ( rule__NavigatingCommaArgCS__Group_2_1__2__Impl rule__NavigatingCommaArgCS__Group_2_1__3 )
-            // InternalEssentialOCL.g:8140:2: rule__NavigatingCommaArgCS__Group_2_1__2__Impl rule__NavigatingCommaArgCS__Group_2_1__3
+            // InternalEssentialOCL.g:8166:1: ( rule__NavigatingCommaArgCS__Group_2_1__2__Impl rule__NavigatingCommaArgCS__Group_2_1__3 )
+            // InternalEssentialOCL.g:8167:2: rule__NavigatingCommaArgCS__Group_2_1__2__Impl rule__NavigatingCommaArgCS__Group_2_1__3
             {
             pushFollow(FollowSets000.FOLLOW_43);
             rule__NavigatingCommaArgCS__Group_2_1__2__Impl();
@@ -27735,31 +27843,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1__2__Impl"
-    // InternalEssentialOCL.g:8147:1: rule__NavigatingCommaArgCS__Group_2_1__2__Impl : ( ( rule__NavigatingCommaArgCS__Group_2_1_2__0 )? ) ;
+    // InternalEssentialOCL.g:8174:1: rule__NavigatingCommaArgCS__Group_2_1__2__Impl : ( ( rule__NavigatingCommaArgCS__Group_2_1_2__0 )? ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_1__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8151:1: ( ( ( rule__NavigatingCommaArgCS__Group_2_1_2__0 )? ) )
-            // InternalEssentialOCL.g:8152:1: ( ( rule__NavigatingCommaArgCS__Group_2_1_2__0 )? )
+            // InternalEssentialOCL.g:8178:1: ( ( ( rule__NavigatingCommaArgCS__Group_2_1_2__0 )? ) )
+            // InternalEssentialOCL.g:8179:1: ( ( rule__NavigatingCommaArgCS__Group_2_1_2__0 )? )
             {
-            // InternalEssentialOCL.g:8152:1: ( ( rule__NavigatingCommaArgCS__Group_2_1_2__0 )? )
-            // InternalEssentialOCL.g:8153:2: ( rule__NavigatingCommaArgCS__Group_2_1_2__0 )?
+            // InternalEssentialOCL.g:8179:1: ( ( rule__NavigatingCommaArgCS__Group_2_1_2__0 )? )
+            // InternalEssentialOCL.g:8180:2: ( rule__NavigatingCommaArgCS__Group_2_1_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getGroup_2_1_2());
             }
-            // InternalEssentialOCL.g:8154:2: ( rule__NavigatingCommaArgCS__Group_2_1_2__0 )?
-            int alt79=2;
-            int LA79_0 = input.LA(1);
+            // InternalEssentialOCL.g:8181:2: ( rule__NavigatingCommaArgCS__Group_2_1_2__0 )?
+            int alt80=2;
+            int LA80_0 = input.LA(1);
 
-            if ( ((LA79_0>=55 && LA79_0<=56)) ) {
-                alt79=1;
+            if ( ((LA80_0>=55 && LA80_0<=56)) ) {
+                alt80=1;
             }
-            switch (alt79) {
+            switch (alt80) {
                 case 1 :
-                    // InternalEssentialOCL.g:8154:3: rule__NavigatingCommaArgCS__Group_2_1_2__0
+                    // InternalEssentialOCL.g:8181:3: rule__NavigatingCommaArgCS__Group_2_1_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingCommaArgCS__Group_2_1_2__0();
@@ -27797,14 +27905,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1__3"
-    // InternalEssentialOCL.g:8162:1: rule__NavigatingCommaArgCS__Group_2_1__3 : rule__NavigatingCommaArgCS__Group_2_1__3__Impl ;
+    // InternalEssentialOCL.g:8189:1: rule__NavigatingCommaArgCS__Group_2_1__3 : rule__NavigatingCommaArgCS__Group_2_1__3__Impl ;
     public final void rule__NavigatingCommaArgCS__Group_2_1__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8166:1: ( rule__NavigatingCommaArgCS__Group_2_1__3__Impl )
-            // InternalEssentialOCL.g:8167:2: rule__NavigatingCommaArgCS__Group_2_1__3__Impl
+            // InternalEssentialOCL.g:8193:1: ( rule__NavigatingCommaArgCS__Group_2_1__3__Impl )
+            // InternalEssentialOCL.g:8194:2: rule__NavigatingCommaArgCS__Group_2_1__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__Group_2_1__3__Impl();
@@ -27830,31 +27938,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1__3__Impl"
-    // InternalEssentialOCL.g:8173:1: rule__NavigatingCommaArgCS__Group_2_1__3__Impl : ( ( rule__NavigatingCommaArgCS__Group_2_1_3__0 )? ) ;
+    // InternalEssentialOCL.g:8200:1: rule__NavigatingCommaArgCS__Group_2_1__3__Impl : ( ( rule__NavigatingCommaArgCS__Group_2_1_3__0 )? ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_1__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8177:1: ( ( ( rule__NavigatingCommaArgCS__Group_2_1_3__0 )? ) )
-            // InternalEssentialOCL.g:8178:1: ( ( rule__NavigatingCommaArgCS__Group_2_1_3__0 )? )
+            // InternalEssentialOCL.g:8204:1: ( ( ( rule__NavigatingCommaArgCS__Group_2_1_3__0 )? ) )
+            // InternalEssentialOCL.g:8205:1: ( ( rule__NavigatingCommaArgCS__Group_2_1_3__0 )? )
             {
-            // InternalEssentialOCL.g:8178:1: ( ( rule__NavigatingCommaArgCS__Group_2_1_3__0 )? )
-            // InternalEssentialOCL.g:8179:2: ( rule__NavigatingCommaArgCS__Group_2_1_3__0 )?
+            // InternalEssentialOCL.g:8205:1: ( ( rule__NavigatingCommaArgCS__Group_2_1_3__0 )? )
+            // InternalEssentialOCL.g:8206:2: ( rule__NavigatingCommaArgCS__Group_2_1_3__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getGroup_2_1_3());
             }
-            // InternalEssentialOCL.g:8180:2: ( rule__NavigatingCommaArgCS__Group_2_1_3__0 )?
-            int alt80=2;
-            int LA80_0 = input.LA(1);
+            // InternalEssentialOCL.g:8207:2: ( rule__NavigatingCommaArgCS__Group_2_1_3__0 )?
+            int alt81=2;
+            int LA81_0 = input.LA(1);
 
-            if ( (LA80_0==26) ) {
-                alt80=1;
+            if ( (LA81_0==26) ) {
+                alt81=1;
             }
-            switch (alt80) {
+            switch (alt81) {
                 case 1 :
-                    // InternalEssentialOCL.g:8180:3: rule__NavigatingCommaArgCS__Group_2_1_3__0
+                    // InternalEssentialOCL.g:8207:3: rule__NavigatingCommaArgCS__Group_2_1_3__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingCommaArgCS__Group_2_1_3__0();
@@ -27892,14 +28000,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1_2__0"
-    // InternalEssentialOCL.g:8189:1: rule__NavigatingCommaArgCS__Group_2_1_2__0 : rule__NavigatingCommaArgCS__Group_2_1_2__0__Impl rule__NavigatingCommaArgCS__Group_2_1_2__1 ;
+    // InternalEssentialOCL.g:8216:1: rule__NavigatingCommaArgCS__Group_2_1_2__0 : rule__NavigatingCommaArgCS__Group_2_1_2__0__Impl rule__NavigatingCommaArgCS__Group_2_1_2__1 ;
     public final void rule__NavigatingCommaArgCS__Group_2_1_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8193:1: ( rule__NavigatingCommaArgCS__Group_2_1_2__0__Impl rule__NavigatingCommaArgCS__Group_2_1_2__1 )
-            // InternalEssentialOCL.g:8194:2: rule__NavigatingCommaArgCS__Group_2_1_2__0__Impl rule__NavigatingCommaArgCS__Group_2_1_2__1
+            // InternalEssentialOCL.g:8220:1: ( rule__NavigatingCommaArgCS__Group_2_1_2__0__Impl rule__NavigatingCommaArgCS__Group_2_1_2__1 )
+            // InternalEssentialOCL.g:8221:2: rule__NavigatingCommaArgCS__Group_2_1_2__0__Impl rule__NavigatingCommaArgCS__Group_2_1_2__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__NavigatingCommaArgCS__Group_2_1_2__0__Impl();
@@ -27930,23 +28038,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1_2__0__Impl"
-    // InternalEssentialOCL.g:8201:1: rule__NavigatingCommaArgCS__Group_2_1_2__0__Impl : ( ( rule__NavigatingCommaArgCS__Alternatives_2_1_2_0 ) ) ;
+    // InternalEssentialOCL.g:8228:1: rule__NavigatingCommaArgCS__Group_2_1_2__0__Impl : ( ( rule__NavigatingCommaArgCS__Alternatives_2_1_2_0 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_1_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8205:1: ( ( ( rule__NavigatingCommaArgCS__Alternatives_2_1_2_0 ) ) )
-            // InternalEssentialOCL.g:8206:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2_1_2_0 ) )
+            // InternalEssentialOCL.g:8232:1: ( ( ( rule__NavigatingCommaArgCS__Alternatives_2_1_2_0 ) ) )
+            // InternalEssentialOCL.g:8233:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2_1_2_0 ) )
             {
-            // InternalEssentialOCL.g:8206:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2_1_2_0 ) )
-            // InternalEssentialOCL.g:8207:2: ( rule__NavigatingCommaArgCS__Alternatives_2_1_2_0 )
+            // InternalEssentialOCL.g:8233:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2_1_2_0 ) )
+            // InternalEssentialOCL.g:8234:2: ( rule__NavigatingCommaArgCS__Alternatives_2_1_2_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getAlternatives_2_1_2_0());
             }
-            // InternalEssentialOCL.g:8208:2: ( rule__NavigatingCommaArgCS__Alternatives_2_1_2_0 )
-            // InternalEssentialOCL.g:8208:3: rule__NavigatingCommaArgCS__Alternatives_2_1_2_0
+            // InternalEssentialOCL.g:8235:2: ( rule__NavigatingCommaArgCS__Alternatives_2_1_2_0 )
+            // InternalEssentialOCL.g:8235:3: rule__NavigatingCommaArgCS__Alternatives_2_1_2_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__Alternatives_2_1_2_0();
@@ -27981,14 +28089,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1_2__1"
-    // InternalEssentialOCL.g:8216:1: rule__NavigatingCommaArgCS__Group_2_1_2__1 : rule__NavigatingCommaArgCS__Group_2_1_2__1__Impl ;
+    // InternalEssentialOCL.g:8243:1: rule__NavigatingCommaArgCS__Group_2_1_2__1 : rule__NavigatingCommaArgCS__Group_2_1_2__1__Impl ;
     public final void rule__NavigatingCommaArgCS__Group_2_1_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8220:1: ( rule__NavigatingCommaArgCS__Group_2_1_2__1__Impl )
-            // InternalEssentialOCL.g:8221:2: rule__NavigatingCommaArgCS__Group_2_1_2__1__Impl
+            // InternalEssentialOCL.g:8247:1: ( rule__NavigatingCommaArgCS__Group_2_1_2__1__Impl )
+            // InternalEssentialOCL.g:8248:2: rule__NavigatingCommaArgCS__Group_2_1_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__Group_2_1_2__1__Impl();
@@ -28014,23 +28122,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1_2__1__Impl"
-    // InternalEssentialOCL.g:8227:1: rule__NavigatingCommaArgCS__Group_2_1_2__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 ) ) ;
+    // InternalEssentialOCL.g:8254:1: rule__NavigatingCommaArgCS__Group_2_1_2__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_1_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8231:1: ( ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 ) ) )
-            // InternalEssentialOCL.g:8232:1: ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 ) )
+            // InternalEssentialOCL.g:8258:1: ( ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 ) ) )
+            // InternalEssentialOCL.g:8259:1: ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 ) )
             {
-            // InternalEssentialOCL.g:8232:1: ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 ) )
-            // InternalEssentialOCL.g:8233:2: ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 )
+            // InternalEssentialOCL.g:8259:1: ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 ) )
+            // InternalEssentialOCL.g:8260:2: ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedCoIteratorAssignment_2_1_2_1());
             }
-            // InternalEssentialOCL.g:8234:2: ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 )
-            // InternalEssentialOCL.g:8234:3: rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1
+            // InternalEssentialOCL.g:8261:2: ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 )
+            // InternalEssentialOCL.g:8261:3: rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1();
@@ -28065,14 +28173,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1_3__0"
-    // InternalEssentialOCL.g:8243:1: rule__NavigatingCommaArgCS__Group_2_1_3__0 : rule__NavigatingCommaArgCS__Group_2_1_3__0__Impl rule__NavigatingCommaArgCS__Group_2_1_3__1 ;
+    // InternalEssentialOCL.g:8270:1: rule__NavigatingCommaArgCS__Group_2_1_3__0 : rule__NavigatingCommaArgCS__Group_2_1_3__0__Impl rule__NavigatingCommaArgCS__Group_2_1_3__1 ;
     public final void rule__NavigatingCommaArgCS__Group_2_1_3__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8247:1: ( rule__NavigatingCommaArgCS__Group_2_1_3__0__Impl rule__NavigatingCommaArgCS__Group_2_1_3__1 )
-            // InternalEssentialOCL.g:8248:2: rule__NavigatingCommaArgCS__Group_2_1_3__0__Impl rule__NavigatingCommaArgCS__Group_2_1_3__1
+            // InternalEssentialOCL.g:8274:1: ( rule__NavigatingCommaArgCS__Group_2_1_3__0__Impl rule__NavigatingCommaArgCS__Group_2_1_3__1 )
+            // InternalEssentialOCL.g:8275:2: rule__NavigatingCommaArgCS__Group_2_1_3__0__Impl rule__NavigatingCommaArgCS__Group_2_1_3__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__NavigatingCommaArgCS__Group_2_1_3__0__Impl();
@@ -28103,17 +28211,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1_3__0__Impl"
-    // InternalEssentialOCL.g:8255:1: rule__NavigatingCommaArgCS__Group_2_1_3__0__Impl : ( '=' ) ;
+    // InternalEssentialOCL.g:8282:1: rule__NavigatingCommaArgCS__Group_2_1_3__0__Impl : ( '=' ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_1_3__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8259:1: ( ( '=' ) )
-            // InternalEssentialOCL.g:8260:1: ( '=' )
+            // InternalEssentialOCL.g:8286:1: ( ( '=' ) )
+            // InternalEssentialOCL.g:8287:1: ( '=' )
             {
-            // InternalEssentialOCL.g:8260:1: ( '=' )
-            // InternalEssentialOCL.g:8261:2: '='
+            // InternalEssentialOCL.g:8287:1: ( '=' )
+            // InternalEssentialOCL.g:8288:2: '='
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getEqualsSignKeyword_2_1_3_0());
@@ -28144,14 +28252,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1_3__1"
-    // InternalEssentialOCL.g:8270:1: rule__NavigatingCommaArgCS__Group_2_1_3__1 : rule__NavigatingCommaArgCS__Group_2_1_3__1__Impl ;
+    // InternalEssentialOCL.g:8297:1: rule__NavigatingCommaArgCS__Group_2_1_3__1 : rule__NavigatingCommaArgCS__Group_2_1_3__1__Impl ;
     public final void rule__NavigatingCommaArgCS__Group_2_1_3__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8274:1: ( rule__NavigatingCommaArgCS__Group_2_1_3__1__Impl )
-            // InternalEssentialOCL.g:8275:2: rule__NavigatingCommaArgCS__Group_2_1_3__1__Impl
+            // InternalEssentialOCL.g:8301:1: ( rule__NavigatingCommaArgCS__Group_2_1_3__1__Impl )
+            // InternalEssentialOCL.g:8302:2: rule__NavigatingCommaArgCS__Group_2_1_3__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__Group_2_1_3__1__Impl();
@@ -28177,23 +28285,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_1_3__1__Impl"
-    // InternalEssentialOCL.g:8281:1: rule__NavigatingCommaArgCS__Group_2_1_3__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 ) ) ;
+    // InternalEssentialOCL.g:8308:1: rule__NavigatingCommaArgCS__Group_2_1_3__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_1_3__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8285:1: ( ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 ) ) )
-            // InternalEssentialOCL.g:8286:1: ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 ) )
+            // InternalEssentialOCL.g:8312:1: ( ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 ) ) )
+            // InternalEssentialOCL.g:8313:1: ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 ) )
             {
-            // InternalEssentialOCL.g:8286:1: ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 ) )
-            // InternalEssentialOCL.g:8287:2: ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 )
+            // InternalEssentialOCL.g:8313:1: ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 ) )
+            // InternalEssentialOCL.g:8314:2: ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedInitExpressionAssignment_2_1_3_1());
             }
-            // InternalEssentialOCL.g:8288:2: ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 )
-            // InternalEssentialOCL.g:8288:3: rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1
+            // InternalEssentialOCL.g:8315:2: ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 )
+            // InternalEssentialOCL.g:8315:3: rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1();
@@ -28228,14 +28336,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2__0"
-    // InternalEssentialOCL.g:8297:1: rule__NavigatingCommaArgCS__Group_2_2__0 : rule__NavigatingCommaArgCS__Group_2_2__0__Impl rule__NavigatingCommaArgCS__Group_2_2__1 ;
+    // InternalEssentialOCL.g:8324:1: rule__NavigatingCommaArgCS__Group_2_2__0 : rule__NavigatingCommaArgCS__Group_2_2__0__Impl rule__NavigatingCommaArgCS__Group_2_2__1 ;
     public final void rule__NavigatingCommaArgCS__Group_2_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8301:1: ( rule__NavigatingCommaArgCS__Group_2_2__0__Impl rule__NavigatingCommaArgCS__Group_2_2__1 )
-            // InternalEssentialOCL.g:8302:2: rule__NavigatingCommaArgCS__Group_2_2__0__Impl rule__NavigatingCommaArgCS__Group_2_2__1
+            // InternalEssentialOCL.g:8328:1: ( rule__NavigatingCommaArgCS__Group_2_2__0__Impl rule__NavigatingCommaArgCS__Group_2_2__1 )
+            // InternalEssentialOCL.g:8329:2: rule__NavigatingCommaArgCS__Group_2_2__0__Impl rule__NavigatingCommaArgCS__Group_2_2__1
             {
             pushFollow(FollowSets000.FOLLOW_42);
             rule__NavigatingCommaArgCS__Group_2_2__0__Impl();
@@ -28266,31 +28374,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2__0__Impl"
-    // InternalEssentialOCL.g:8309:1: rule__NavigatingCommaArgCS__Group_2_2__0__Impl : ( ( rule__NavigatingCommaArgCS__Group_2_2_0__0 )? ) ;
+    // InternalEssentialOCL.g:8336:1: rule__NavigatingCommaArgCS__Group_2_2__0__Impl : ( ( rule__NavigatingCommaArgCS__Group_2_2_0__0 )? ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8313:1: ( ( ( rule__NavigatingCommaArgCS__Group_2_2_0__0 )? ) )
-            // InternalEssentialOCL.g:8314:1: ( ( rule__NavigatingCommaArgCS__Group_2_2_0__0 )? )
+            // InternalEssentialOCL.g:8340:1: ( ( ( rule__NavigatingCommaArgCS__Group_2_2_0__0 )? ) )
+            // InternalEssentialOCL.g:8341:1: ( ( rule__NavigatingCommaArgCS__Group_2_2_0__0 )? )
             {
-            // InternalEssentialOCL.g:8314:1: ( ( rule__NavigatingCommaArgCS__Group_2_2_0__0 )? )
-            // InternalEssentialOCL.g:8315:2: ( rule__NavigatingCommaArgCS__Group_2_2_0__0 )?
+            // InternalEssentialOCL.g:8341:1: ( ( rule__NavigatingCommaArgCS__Group_2_2_0__0 )? )
+            // InternalEssentialOCL.g:8342:2: ( rule__NavigatingCommaArgCS__Group_2_2_0__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getGroup_2_2_0());
             }
-            // InternalEssentialOCL.g:8316:2: ( rule__NavigatingCommaArgCS__Group_2_2_0__0 )?
-            int alt81=2;
-            int LA81_0 = input.LA(1);
+            // InternalEssentialOCL.g:8343:2: ( rule__NavigatingCommaArgCS__Group_2_2_0__0 )?
+            int alt82=2;
+            int LA82_0 = input.LA(1);
 
-            if ( (LA81_0==62) ) {
-                alt81=1;
+            if ( (LA82_0==62) ) {
+                alt82=1;
             }
-            switch (alt81) {
+            switch (alt82) {
                 case 1 :
-                    // InternalEssentialOCL.g:8316:3: rule__NavigatingCommaArgCS__Group_2_2_0__0
+                    // InternalEssentialOCL.g:8343:3: rule__NavigatingCommaArgCS__Group_2_2_0__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingCommaArgCS__Group_2_2_0__0();
@@ -28328,14 +28436,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2__1"
-    // InternalEssentialOCL.g:8324:1: rule__NavigatingCommaArgCS__Group_2_2__1 : rule__NavigatingCommaArgCS__Group_2_2__1__Impl rule__NavigatingCommaArgCS__Group_2_2__2 ;
+    // InternalEssentialOCL.g:8351:1: rule__NavigatingCommaArgCS__Group_2_2__1 : rule__NavigatingCommaArgCS__Group_2_2__1__Impl rule__NavigatingCommaArgCS__Group_2_2__2 ;
     public final void rule__NavigatingCommaArgCS__Group_2_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8328:1: ( rule__NavigatingCommaArgCS__Group_2_2__1__Impl rule__NavigatingCommaArgCS__Group_2_2__2 )
-            // InternalEssentialOCL.g:8329:2: rule__NavigatingCommaArgCS__Group_2_2__1__Impl rule__NavigatingCommaArgCS__Group_2_2__2
+            // InternalEssentialOCL.g:8355:1: ( rule__NavigatingCommaArgCS__Group_2_2__1__Impl rule__NavigatingCommaArgCS__Group_2_2__2 )
+            // InternalEssentialOCL.g:8356:2: rule__NavigatingCommaArgCS__Group_2_2__1__Impl rule__NavigatingCommaArgCS__Group_2_2__2
             {
             pushFollow(FollowSets000.FOLLOW_42);
             rule__NavigatingCommaArgCS__Group_2_2__1__Impl();
@@ -28366,31 +28474,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2__1__Impl"
-    // InternalEssentialOCL.g:8336:1: rule__NavigatingCommaArgCS__Group_2_2__1__Impl : ( ( rule__NavigatingCommaArgCS__Group_2_2_1__0 )? ) ;
+    // InternalEssentialOCL.g:8363:1: rule__NavigatingCommaArgCS__Group_2_2__1__Impl : ( ( rule__NavigatingCommaArgCS__Group_2_2_1__0 )? ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8340:1: ( ( ( rule__NavigatingCommaArgCS__Group_2_2_1__0 )? ) )
-            // InternalEssentialOCL.g:8341:1: ( ( rule__NavigatingCommaArgCS__Group_2_2_1__0 )? )
+            // InternalEssentialOCL.g:8367:1: ( ( ( rule__NavigatingCommaArgCS__Group_2_2_1__0 )? ) )
+            // InternalEssentialOCL.g:8368:1: ( ( rule__NavigatingCommaArgCS__Group_2_2_1__0 )? )
             {
-            // InternalEssentialOCL.g:8341:1: ( ( rule__NavigatingCommaArgCS__Group_2_2_1__0 )? )
-            // InternalEssentialOCL.g:8342:2: ( rule__NavigatingCommaArgCS__Group_2_2_1__0 )?
+            // InternalEssentialOCL.g:8368:1: ( ( rule__NavigatingCommaArgCS__Group_2_2_1__0 )? )
+            // InternalEssentialOCL.g:8369:2: ( rule__NavigatingCommaArgCS__Group_2_2_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getGroup_2_2_1());
             }
-            // InternalEssentialOCL.g:8343:2: ( rule__NavigatingCommaArgCS__Group_2_2_1__0 )?
-            int alt82=2;
-            int LA82_0 = input.LA(1);
+            // InternalEssentialOCL.g:8370:2: ( rule__NavigatingCommaArgCS__Group_2_2_1__0 )?
+            int alt83=2;
+            int LA83_0 = input.LA(1);
 
-            if ( ((LA82_0>=55 && LA82_0<=56)) ) {
-                alt82=1;
+            if ( ((LA83_0>=55 && LA83_0<=56)) ) {
+                alt83=1;
             }
-            switch (alt82) {
+            switch (alt83) {
                 case 1 :
-                    // InternalEssentialOCL.g:8343:3: rule__NavigatingCommaArgCS__Group_2_2_1__0
+                    // InternalEssentialOCL.g:8370:3: rule__NavigatingCommaArgCS__Group_2_2_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingCommaArgCS__Group_2_2_1__0();
@@ -28428,14 +28536,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2__2"
-    // InternalEssentialOCL.g:8351:1: rule__NavigatingCommaArgCS__Group_2_2__2 : rule__NavigatingCommaArgCS__Group_2_2__2__Impl rule__NavigatingCommaArgCS__Group_2_2__3 ;
+    // InternalEssentialOCL.g:8378:1: rule__NavigatingCommaArgCS__Group_2_2__2 : rule__NavigatingCommaArgCS__Group_2_2__2__Impl rule__NavigatingCommaArgCS__Group_2_2__3 ;
     public final void rule__NavigatingCommaArgCS__Group_2_2__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8355:1: ( rule__NavigatingCommaArgCS__Group_2_2__2__Impl rule__NavigatingCommaArgCS__Group_2_2__3 )
-            // InternalEssentialOCL.g:8356:2: rule__NavigatingCommaArgCS__Group_2_2__2__Impl rule__NavigatingCommaArgCS__Group_2_2__3
+            // InternalEssentialOCL.g:8382:1: ( rule__NavigatingCommaArgCS__Group_2_2__2__Impl rule__NavigatingCommaArgCS__Group_2_2__3 )
+            // InternalEssentialOCL.g:8383:2: rule__NavigatingCommaArgCS__Group_2_2__2__Impl rule__NavigatingCommaArgCS__Group_2_2__3
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__NavigatingCommaArgCS__Group_2_2__2__Impl();
@@ -28466,17 +28574,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2__2__Impl"
-    // InternalEssentialOCL.g:8363:1: rule__NavigatingCommaArgCS__Group_2_2__2__Impl : ( 'in' ) ;
+    // InternalEssentialOCL.g:8390:1: rule__NavigatingCommaArgCS__Group_2_2__2__Impl : ( 'in' ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_2__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8367:1: ( ( 'in' ) )
-            // InternalEssentialOCL.g:8368:1: ( 'in' )
+            // InternalEssentialOCL.g:8394:1: ( ( 'in' ) )
+            // InternalEssentialOCL.g:8395:1: ( 'in' )
             {
-            // InternalEssentialOCL.g:8368:1: ( 'in' )
-            // InternalEssentialOCL.g:8369:2: 'in'
+            // InternalEssentialOCL.g:8395:1: ( 'in' )
+            // InternalEssentialOCL.g:8396:2: 'in'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getInKeyword_2_2_2());
@@ -28507,14 +28615,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2__3"
-    // InternalEssentialOCL.g:8378:1: rule__NavigatingCommaArgCS__Group_2_2__3 : rule__NavigatingCommaArgCS__Group_2_2__3__Impl ;
+    // InternalEssentialOCL.g:8405:1: rule__NavigatingCommaArgCS__Group_2_2__3 : rule__NavigatingCommaArgCS__Group_2_2__3__Impl ;
     public final void rule__NavigatingCommaArgCS__Group_2_2__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8382:1: ( rule__NavigatingCommaArgCS__Group_2_2__3__Impl )
-            // InternalEssentialOCL.g:8383:2: rule__NavigatingCommaArgCS__Group_2_2__3__Impl
+            // InternalEssentialOCL.g:8409:1: ( rule__NavigatingCommaArgCS__Group_2_2__3__Impl )
+            // InternalEssentialOCL.g:8410:2: rule__NavigatingCommaArgCS__Group_2_2__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__Group_2_2__3__Impl();
@@ -28540,23 +28648,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2__3__Impl"
-    // InternalEssentialOCL.g:8389:1: rule__NavigatingCommaArgCS__Group_2_2__3__Impl : ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 ) ) ;
+    // InternalEssentialOCL.g:8416:1: rule__NavigatingCommaArgCS__Group_2_2__3__Impl : ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_2__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8393:1: ( ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 ) ) )
-            // InternalEssentialOCL.g:8394:1: ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 ) )
+            // InternalEssentialOCL.g:8420:1: ( ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 ) ) )
+            // InternalEssentialOCL.g:8421:1: ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 ) )
             {
-            // InternalEssentialOCL.g:8394:1: ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 ) )
-            // InternalEssentialOCL.g:8395:2: ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 )
+            // InternalEssentialOCL.g:8421:1: ( ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 ) )
+            // InternalEssentialOCL.g:8422:2: ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedInitExpressionAssignment_2_2_3());
             }
-            // InternalEssentialOCL.g:8396:2: ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 )
-            // InternalEssentialOCL.g:8396:3: rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3
+            // InternalEssentialOCL.g:8423:2: ( rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 )
+            // InternalEssentialOCL.g:8423:3: rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3();
@@ -28591,14 +28699,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2_0__0"
-    // InternalEssentialOCL.g:8405:1: rule__NavigatingCommaArgCS__Group_2_2_0__0 : rule__NavigatingCommaArgCS__Group_2_2_0__0__Impl rule__NavigatingCommaArgCS__Group_2_2_0__1 ;
+    // InternalEssentialOCL.g:8432:1: rule__NavigatingCommaArgCS__Group_2_2_0__0 : rule__NavigatingCommaArgCS__Group_2_2_0__0__Impl rule__NavigatingCommaArgCS__Group_2_2_0__1 ;
     public final void rule__NavigatingCommaArgCS__Group_2_2_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8409:1: ( rule__NavigatingCommaArgCS__Group_2_2_0__0__Impl rule__NavigatingCommaArgCS__Group_2_2_0__1 )
-            // InternalEssentialOCL.g:8410:2: rule__NavigatingCommaArgCS__Group_2_2_0__0__Impl rule__NavigatingCommaArgCS__Group_2_2_0__1
+            // InternalEssentialOCL.g:8436:1: ( rule__NavigatingCommaArgCS__Group_2_2_0__0__Impl rule__NavigatingCommaArgCS__Group_2_2_0__1 )
+            // InternalEssentialOCL.g:8437:2: rule__NavigatingCommaArgCS__Group_2_2_0__0__Impl rule__NavigatingCommaArgCS__Group_2_2_0__1
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__NavigatingCommaArgCS__Group_2_2_0__0__Impl();
@@ -28629,17 +28737,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2_0__0__Impl"
-    // InternalEssentialOCL.g:8417:1: rule__NavigatingCommaArgCS__Group_2_2_0__0__Impl : ( ':' ) ;
+    // InternalEssentialOCL.g:8444:1: rule__NavigatingCommaArgCS__Group_2_2_0__0__Impl : ( ':' ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_2_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8421:1: ( ( ':' ) )
-            // InternalEssentialOCL.g:8422:1: ( ':' )
+            // InternalEssentialOCL.g:8448:1: ( ( ':' ) )
+            // InternalEssentialOCL.g:8449:1: ( ':' )
             {
-            // InternalEssentialOCL.g:8422:1: ( ':' )
-            // InternalEssentialOCL.g:8423:2: ':'
+            // InternalEssentialOCL.g:8449:1: ( ':' )
+            // InternalEssentialOCL.g:8450:2: ':'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getColonKeyword_2_2_0_0());
@@ -28670,14 +28778,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2_0__1"
-    // InternalEssentialOCL.g:8432:1: rule__NavigatingCommaArgCS__Group_2_2_0__1 : rule__NavigatingCommaArgCS__Group_2_2_0__1__Impl ;
+    // InternalEssentialOCL.g:8459:1: rule__NavigatingCommaArgCS__Group_2_2_0__1 : rule__NavigatingCommaArgCS__Group_2_2_0__1__Impl ;
     public final void rule__NavigatingCommaArgCS__Group_2_2_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8436:1: ( rule__NavigatingCommaArgCS__Group_2_2_0__1__Impl )
-            // InternalEssentialOCL.g:8437:2: rule__NavigatingCommaArgCS__Group_2_2_0__1__Impl
+            // InternalEssentialOCL.g:8463:1: ( rule__NavigatingCommaArgCS__Group_2_2_0__1__Impl )
+            // InternalEssentialOCL.g:8464:2: rule__NavigatingCommaArgCS__Group_2_2_0__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__Group_2_2_0__1__Impl();
@@ -28703,23 +28811,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2_0__1__Impl"
-    // InternalEssentialOCL.g:8443:1: rule__NavigatingCommaArgCS__Group_2_2_0__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 ) ) ;
+    // InternalEssentialOCL.g:8470:1: rule__NavigatingCommaArgCS__Group_2_2_0__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_2_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8447:1: ( ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 ) ) )
-            // InternalEssentialOCL.g:8448:1: ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 ) )
+            // InternalEssentialOCL.g:8474:1: ( ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 ) ) )
+            // InternalEssentialOCL.g:8475:1: ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 ) )
             {
-            // InternalEssentialOCL.g:8448:1: ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 ) )
-            // InternalEssentialOCL.g:8449:2: ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 )
+            // InternalEssentialOCL.g:8475:1: ( ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 ) )
+            // InternalEssentialOCL.g:8476:2: ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedTypeAssignment_2_2_0_1());
             }
-            // InternalEssentialOCL.g:8450:2: ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 )
-            // InternalEssentialOCL.g:8450:3: rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1
+            // InternalEssentialOCL.g:8477:2: ( rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 )
+            // InternalEssentialOCL.g:8477:3: rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1();
@@ -28754,14 +28862,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2_1__0"
-    // InternalEssentialOCL.g:8459:1: rule__NavigatingCommaArgCS__Group_2_2_1__0 : rule__NavigatingCommaArgCS__Group_2_2_1__0__Impl rule__NavigatingCommaArgCS__Group_2_2_1__1 ;
+    // InternalEssentialOCL.g:8486:1: rule__NavigatingCommaArgCS__Group_2_2_1__0 : rule__NavigatingCommaArgCS__Group_2_2_1__0__Impl rule__NavigatingCommaArgCS__Group_2_2_1__1 ;
     public final void rule__NavigatingCommaArgCS__Group_2_2_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8463:1: ( rule__NavigatingCommaArgCS__Group_2_2_1__0__Impl rule__NavigatingCommaArgCS__Group_2_2_1__1 )
-            // InternalEssentialOCL.g:8464:2: rule__NavigatingCommaArgCS__Group_2_2_1__0__Impl rule__NavigatingCommaArgCS__Group_2_2_1__1
+            // InternalEssentialOCL.g:8490:1: ( rule__NavigatingCommaArgCS__Group_2_2_1__0__Impl rule__NavigatingCommaArgCS__Group_2_2_1__1 )
+            // InternalEssentialOCL.g:8491:2: rule__NavigatingCommaArgCS__Group_2_2_1__0__Impl rule__NavigatingCommaArgCS__Group_2_2_1__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__NavigatingCommaArgCS__Group_2_2_1__0__Impl();
@@ -28792,23 +28900,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2_1__0__Impl"
-    // InternalEssentialOCL.g:8471:1: rule__NavigatingCommaArgCS__Group_2_2_1__0__Impl : ( ( rule__NavigatingCommaArgCS__Alternatives_2_2_1_0 ) ) ;
+    // InternalEssentialOCL.g:8498:1: rule__NavigatingCommaArgCS__Group_2_2_1__0__Impl : ( ( rule__NavigatingCommaArgCS__Alternatives_2_2_1_0 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_2_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8475:1: ( ( ( rule__NavigatingCommaArgCS__Alternatives_2_2_1_0 ) ) )
-            // InternalEssentialOCL.g:8476:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2_2_1_0 ) )
+            // InternalEssentialOCL.g:8502:1: ( ( ( rule__NavigatingCommaArgCS__Alternatives_2_2_1_0 ) ) )
+            // InternalEssentialOCL.g:8503:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2_2_1_0 ) )
             {
-            // InternalEssentialOCL.g:8476:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2_2_1_0 ) )
-            // InternalEssentialOCL.g:8477:2: ( rule__NavigatingCommaArgCS__Alternatives_2_2_1_0 )
+            // InternalEssentialOCL.g:8503:1: ( ( rule__NavigatingCommaArgCS__Alternatives_2_2_1_0 ) )
+            // InternalEssentialOCL.g:8504:2: ( rule__NavigatingCommaArgCS__Alternatives_2_2_1_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getAlternatives_2_2_1_0());
             }
-            // InternalEssentialOCL.g:8478:2: ( rule__NavigatingCommaArgCS__Alternatives_2_2_1_0 )
-            // InternalEssentialOCL.g:8478:3: rule__NavigatingCommaArgCS__Alternatives_2_2_1_0
+            // InternalEssentialOCL.g:8505:2: ( rule__NavigatingCommaArgCS__Alternatives_2_2_1_0 )
+            // InternalEssentialOCL.g:8505:3: rule__NavigatingCommaArgCS__Alternatives_2_2_1_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__Alternatives_2_2_1_0();
@@ -28843,14 +28951,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2_1__1"
-    // InternalEssentialOCL.g:8486:1: rule__NavigatingCommaArgCS__Group_2_2_1__1 : rule__NavigatingCommaArgCS__Group_2_2_1__1__Impl ;
+    // InternalEssentialOCL.g:8513:1: rule__NavigatingCommaArgCS__Group_2_2_1__1 : rule__NavigatingCommaArgCS__Group_2_2_1__1__Impl ;
     public final void rule__NavigatingCommaArgCS__Group_2_2_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8490:1: ( rule__NavigatingCommaArgCS__Group_2_2_1__1__Impl )
-            // InternalEssentialOCL.g:8491:2: rule__NavigatingCommaArgCS__Group_2_2_1__1__Impl
+            // InternalEssentialOCL.g:8517:1: ( rule__NavigatingCommaArgCS__Group_2_2_1__1__Impl )
+            // InternalEssentialOCL.g:8518:2: rule__NavigatingCommaArgCS__Group_2_2_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__Group_2_2_1__1__Impl();
@@ -28876,23 +28984,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__Group_2_2_1__1__Impl"
-    // InternalEssentialOCL.g:8497:1: rule__NavigatingCommaArgCS__Group_2_2_1__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 ) ) ;
+    // InternalEssentialOCL.g:8524:1: rule__NavigatingCommaArgCS__Group_2_2_1__1__Impl : ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 ) ) ;
     public final void rule__NavigatingCommaArgCS__Group_2_2_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8501:1: ( ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 ) ) )
-            // InternalEssentialOCL.g:8502:1: ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 ) )
+            // InternalEssentialOCL.g:8528:1: ( ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 ) ) )
+            // InternalEssentialOCL.g:8529:1: ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 ) )
             {
-            // InternalEssentialOCL.g:8502:1: ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 ) )
-            // InternalEssentialOCL.g:8503:2: ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 )
+            // InternalEssentialOCL.g:8529:1: ( ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 ) )
+            // InternalEssentialOCL.g:8530:2: ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedCoIteratorAssignment_2_2_1_1());
             }
-            // InternalEssentialOCL.g:8504:2: ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 )
-            // InternalEssentialOCL.g:8504:3: rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1
+            // InternalEssentialOCL.g:8531:2: ( rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 )
+            // InternalEssentialOCL.g:8531:3: rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1();
@@ -28927,14 +29035,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group__0"
-    // InternalEssentialOCL.g:8513:1: rule__NavigatingSemiArgCS__Group__0 : rule__NavigatingSemiArgCS__Group__0__Impl rule__NavigatingSemiArgCS__Group__1 ;
+    // InternalEssentialOCL.g:8540:1: rule__NavigatingSemiArgCS__Group__0 : rule__NavigatingSemiArgCS__Group__0__Impl rule__NavigatingSemiArgCS__Group__1 ;
     public final void rule__NavigatingSemiArgCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8517:1: ( rule__NavigatingSemiArgCS__Group__0__Impl rule__NavigatingSemiArgCS__Group__1 )
-            // InternalEssentialOCL.g:8518:2: rule__NavigatingSemiArgCS__Group__0__Impl rule__NavigatingSemiArgCS__Group__1
+            // InternalEssentialOCL.g:8544:1: ( rule__NavigatingSemiArgCS__Group__0__Impl rule__NavigatingSemiArgCS__Group__1 )
+            // InternalEssentialOCL.g:8545:2: rule__NavigatingSemiArgCS__Group__0__Impl rule__NavigatingSemiArgCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__NavigatingSemiArgCS__Group__0__Impl();
@@ -28965,23 +29073,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group__0__Impl"
-    // InternalEssentialOCL.g:8525:1: rule__NavigatingSemiArgCS__Group__0__Impl : ( ( rule__NavigatingSemiArgCS__PrefixAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:8552:1: rule__NavigatingSemiArgCS__Group__0__Impl : ( ( rule__NavigatingSemiArgCS__PrefixAssignment_0 ) ) ;
     public final void rule__NavigatingSemiArgCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8529:1: ( ( ( rule__NavigatingSemiArgCS__PrefixAssignment_0 ) ) )
-            // InternalEssentialOCL.g:8530:1: ( ( rule__NavigatingSemiArgCS__PrefixAssignment_0 ) )
+            // InternalEssentialOCL.g:8556:1: ( ( ( rule__NavigatingSemiArgCS__PrefixAssignment_0 ) ) )
+            // InternalEssentialOCL.g:8557:1: ( ( rule__NavigatingSemiArgCS__PrefixAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:8530:1: ( ( rule__NavigatingSemiArgCS__PrefixAssignment_0 ) )
-            // InternalEssentialOCL.g:8531:2: ( rule__NavigatingSemiArgCS__PrefixAssignment_0 )
+            // InternalEssentialOCL.g:8557:1: ( ( rule__NavigatingSemiArgCS__PrefixAssignment_0 ) )
+            // InternalEssentialOCL.g:8558:2: ( rule__NavigatingSemiArgCS__PrefixAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getPrefixAssignment_0());
             }
-            // InternalEssentialOCL.g:8532:2: ( rule__NavigatingSemiArgCS__PrefixAssignment_0 )
-            // InternalEssentialOCL.g:8532:3: rule__NavigatingSemiArgCS__PrefixAssignment_0
+            // InternalEssentialOCL.g:8559:2: ( rule__NavigatingSemiArgCS__PrefixAssignment_0 )
+            // InternalEssentialOCL.g:8559:3: rule__NavigatingSemiArgCS__PrefixAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingSemiArgCS__PrefixAssignment_0();
@@ -29016,14 +29124,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group__1"
-    // InternalEssentialOCL.g:8540:1: rule__NavigatingSemiArgCS__Group__1 : rule__NavigatingSemiArgCS__Group__1__Impl rule__NavigatingSemiArgCS__Group__2 ;
+    // InternalEssentialOCL.g:8567:1: rule__NavigatingSemiArgCS__Group__1 : rule__NavigatingSemiArgCS__Group__1__Impl rule__NavigatingSemiArgCS__Group__2 ;
     public final void rule__NavigatingSemiArgCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8544:1: ( rule__NavigatingSemiArgCS__Group__1__Impl rule__NavigatingSemiArgCS__Group__2 )
-            // InternalEssentialOCL.g:8545:2: rule__NavigatingSemiArgCS__Group__1__Impl rule__NavigatingSemiArgCS__Group__2
+            // InternalEssentialOCL.g:8571:1: ( rule__NavigatingSemiArgCS__Group__1__Impl rule__NavigatingSemiArgCS__Group__2 )
+            // InternalEssentialOCL.g:8572:2: rule__NavigatingSemiArgCS__Group__1__Impl rule__NavigatingSemiArgCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_13);
             rule__NavigatingSemiArgCS__Group__1__Impl();
@@ -29054,23 +29162,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group__1__Impl"
-    // InternalEssentialOCL.g:8552:1: rule__NavigatingSemiArgCS__Group__1__Impl : ( ( rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 ) ) ;
+    // InternalEssentialOCL.g:8579:1: rule__NavigatingSemiArgCS__Group__1__Impl : ( ( rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 ) ) ;
     public final void rule__NavigatingSemiArgCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8556:1: ( ( ( rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 ) ) )
-            // InternalEssentialOCL.g:8557:1: ( ( rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 ) )
+            // InternalEssentialOCL.g:8583:1: ( ( ( rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 ) ) )
+            // InternalEssentialOCL.g:8584:1: ( ( rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 ) )
             {
-            // InternalEssentialOCL.g:8557:1: ( ( rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 ) )
-            // InternalEssentialOCL.g:8558:2: ( rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 )
+            // InternalEssentialOCL.g:8584:1: ( ( rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 ) )
+            // InternalEssentialOCL.g:8585:2: ( rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getOwnedNameExpressionAssignment_1());
             }
-            // InternalEssentialOCL.g:8559:2: ( rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 )
-            // InternalEssentialOCL.g:8559:3: rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1
+            // InternalEssentialOCL.g:8586:2: ( rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 )
+            // InternalEssentialOCL.g:8586:3: rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1();
@@ -29105,14 +29213,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group__2"
-    // InternalEssentialOCL.g:8567:1: rule__NavigatingSemiArgCS__Group__2 : rule__NavigatingSemiArgCS__Group__2__Impl ;
+    // InternalEssentialOCL.g:8594:1: rule__NavigatingSemiArgCS__Group__2 : rule__NavigatingSemiArgCS__Group__2__Impl ;
     public final void rule__NavigatingSemiArgCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8571:1: ( rule__NavigatingSemiArgCS__Group__2__Impl )
-            // InternalEssentialOCL.g:8572:2: rule__NavigatingSemiArgCS__Group__2__Impl
+            // InternalEssentialOCL.g:8598:1: ( rule__NavigatingSemiArgCS__Group__2__Impl )
+            // InternalEssentialOCL.g:8599:2: rule__NavigatingSemiArgCS__Group__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingSemiArgCS__Group__2__Impl();
@@ -29138,31 +29246,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group__2__Impl"
-    // InternalEssentialOCL.g:8578:1: rule__NavigatingSemiArgCS__Group__2__Impl : ( ( rule__NavigatingSemiArgCS__Group_2__0 )? ) ;
+    // InternalEssentialOCL.g:8605:1: rule__NavigatingSemiArgCS__Group__2__Impl : ( ( rule__NavigatingSemiArgCS__Group_2__0 )? ) ;
     public final void rule__NavigatingSemiArgCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8582:1: ( ( ( rule__NavigatingSemiArgCS__Group_2__0 )? ) )
-            // InternalEssentialOCL.g:8583:1: ( ( rule__NavigatingSemiArgCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:8609:1: ( ( ( rule__NavigatingSemiArgCS__Group_2__0 )? ) )
+            // InternalEssentialOCL.g:8610:1: ( ( rule__NavigatingSemiArgCS__Group_2__0 )? )
             {
-            // InternalEssentialOCL.g:8583:1: ( ( rule__NavigatingSemiArgCS__Group_2__0 )? )
-            // InternalEssentialOCL.g:8584:2: ( rule__NavigatingSemiArgCS__Group_2__0 )?
+            // InternalEssentialOCL.g:8610:1: ( ( rule__NavigatingSemiArgCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:8611:2: ( rule__NavigatingSemiArgCS__Group_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getGroup_2());
             }
-            // InternalEssentialOCL.g:8585:2: ( rule__NavigatingSemiArgCS__Group_2__0 )?
-            int alt83=2;
-            int LA83_0 = input.LA(1);
+            // InternalEssentialOCL.g:8612:2: ( rule__NavigatingSemiArgCS__Group_2__0 )?
+            int alt84=2;
+            int LA84_0 = input.LA(1);
 
-            if ( (LA83_0==62) ) {
-                alt83=1;
+            if ( (LA84_0==62) ) {
+                alt84=1;
             }
-            switch (alt83) {
+            switch (alt84) {
                 case 1 :
-                    // InternalEssentialOCL.g:8585:3: rule__NavigatingSemiArgCS__Group_2__0
+                    // InternalEssentialOCL.g:8612:3: rule__NavigatingSemiArgCS__Group_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingSemiArgCS__Group_2__0();
@@ -29200,14 +29308,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group_2__0"
-    // InternalEssentialOCL.g:8594:1: rule__NavigatingSemiArgCS__Group_2__0 : rule__NavigatingSemiArgCS__Group_2__0__Impl rule__NavigatingSemiArgCS__Group_2__1 ;
+    // InternalEssentialOCL.g:8621:1: rule__NavigatingSemiArgCS__Group_2__0 : rule__NavigatingSemiArgCS__Group_2__0__Impl rule__NavigatingSemiArgCS__Group_2__1 ;
     public final void rule__NavigatingSemiArgCS__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8598:1: ( rule__NavigatingSemiArgCS__Group_2__0__Impl rule__NavigatingSemiArgCS__Group_2__1 )
-            // InternalEssentialOCL.g:8599:2: rule__NavigatingSemiArgCS__Group_2__0__Impl rule__NavigatingSemiArgCS__Group_2__1
+            // InternalEssentialOCL.g:8625:1: ( rule__NavigatingSemiArgCS__Group_2__0__Impl rule__NavigatingSemiArgCS__Group_2__1 )
+            // InternalEssentialOCL.g:8626:2: rule__NavigatingSemiArgCS__Group_2__0__Impl rule__NavigatingSemiArgCS__Group_2__1
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__NavigatingSemiArgCS__Group_2__0__Impl();
@@ -29238,17 +29346,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group_2__0__Impl"
-    // InternalEssentialOCL.g:8606:1: rule__NavigatingSemiArgCS__Group_2__0__Impl : ( ':' ) ;
+    // InternalEssentialOCL.g:8633:1: rule__NavigatingSemiArgCS__Group_2__0__Impl : ( ':' ) ;
     public final void rule__NavigatingSemiArgCS__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8610:1: ( ( ':' ) )
-            // InternalEssentialOCL.g:8611:1: ( ':' )
+            // InternalEssentialOCL.g:8637:1: ( ( ':' ) )
+            // InternalEssentialOCL.g:8638:1: ( ':' )
             {
-            // InternalEssentialOCL.g:8611:1: ( ':' )
-            // InternalEssentialOCL.g:8612:2: ':'
+            // InternalEssentialOCL.g:8638:1: ( ':' )
+            // InternalEssentialOCL.g:8639:2: ':'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getColonKeyword_2_0());
@@ -29279,14 +29387,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group_2__1"
-    // InternalEssentialOCL.g:8621:1: rule__NavigatingSemiArgCS__Group_2__1 : rule__NavigatingSemiArgCS__Group_2__1__Impl rule__NavigatingSemiArgCS__Group_2__2 ;
+    // InternalEssentialOCL.g:8648:1: rule__NavigatingSemiArgCS__Group_2__1 : rule__NavigatingSemiArgCS__Group_2__1__Impl rule__NavigatingSemiArgCS__Group_2__2 ;
     public final void rule__NavigatingSemiArgCS__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8625:1: ( rule__NavigatingSemiArgCS__Group_2__1__Impl rule__NavigatingSemiArgCS__Group_2__2 )
-            // InternalEssentialOCL.g:8626:2: rule__NavigatingSemiArgCS__Group_2__1__Impl rule__NavigatingSemiArgCS__Group_2__2
+            // InternalEssentialOCL.g:8652:1: ( rule__NavigatingSemiArgCS__Group_2__1__Impl rule__NavigatingSemiArgCS__Group_2__2 )
+            // InternalEssentialOCL.g:8653:2: rule__NavigatingSemiArgCS__Group_2__1__Impl rule__NavigatingSemiArgCS__Group_2__2
             {
             pushFollow(FollowSets000.FOLLOW_20);
             rule__NavigatingSemiArgCS__Group_2__1__Impl();
@@ -29317,23 +29425,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group_2__1__Impl"
-    // InternalEssentialOCL.g:8633:1: rule__NavigatingSemiArgCS__Group_2__1__Impl : ( ( rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 ) ) ;
+    // InternalEssentialOCL.g:8660:1: rule__NavigatingSemiArgCS__Group_2__1__Impl : ( ( rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 ) ) ;
     public final void rule__NavigatingSemiArgCS__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8637:1: ( ( ( rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 ) ) )
-            // InternalEssentialOCL.g:8638:1: ( ( rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 ) )
+            // InternalEssentialOCL.g:8664:1: ( ( ( rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 ) ) )
+            // InternalEssentialOCL.g:8665:1: ( ( rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 ) )
             {
-            // InternalEssentialOCL.g:8638:1: ( ( rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 ) )
-            // InternalEssentialOCL.g:8639:2: ( rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 )
+            // InternalEssentialOCL.g:8665:1: ( ( rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 ) )
+            // InternalEssentialOCL.g:8666:2: ( rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getOwnedTypeAssignment_2_1());
             }
-            // InternalEssentialOCL.g:8640:2: ( rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 )
-            // InternalEssentialOCL.g:8640:3: rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1
+            // InternalEssentialOCL.g:8667:2: ( rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 )
+            // InternalEssentialOCL.g:8667:3: rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1();
@@ -29368,14 +29476,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group_2__2"
-    // InternalEssentialOCL.g:8648:1: rule__NavigatingSemiArgCS__Group_2__2 : rule__NavigatingSemiArgCS__Group_2__2__Impl ;
+    // InternalEssentialOCL.g:8675:1: rule__NavigatingSemiArgCS__Group_2__2 : rule__NavigatingSemiArgCS__Group_2__2__Impl ;
     public final void rule__NavigatingSemiArgCS__Group_2__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8652:1: ( rule__NavigatingSemiArgCS__Group_2__2__Impl )
-            // InternalEssentialOCL.g:8653:2: rule__NavigatingSemiArgCS__Group_2__2__Impl
+            // InternalEssentialOCL.g:8679:1: ( rule__NavigatingSemiArgCS__Group_2__2__Impl )
+            // InternalEssentialOCL.g:8680:2: rule__NavigatingSemiArgCS__Group_2__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingSemiArgCS__Group_2__2__Impl();
@@ -29401,31 +29509,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group_2__2__Impl"
-    // InternalEssentialOCL.g:8659:1: rule__NavigatingSemiArgCS__Group_2__2__Impl : ( ( rule__NavigatingSemiArgCS__Group_2_2__0 )? ) ;
+    // InternalEssentialOCL.g:8686:1: rule__NavigatingSemiArgCS__Group_2__2__Impl : ( ( rule__NavigatingSemiArgCS__Group_2_2__0 )? ) ;
     public final void rule__NavigatingSemiArgCS__Group_2__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8663:1: ( ( ( rule__NavigatingSemiArgCS__Group_2_2__0 )? ) )
-            // InternalEssentialOCL.g:8664:1: ( ( rule__NavigatingSemiArgCS__Group_2_2__0 )? )
+            // InternalEssentialOCL.g:8690:1: ( ( ( rule__NavigatingSemiArgCS__Group_2_2__0 )? ) )
+            // InternalEssentialOCL.g:8691:1: ( ( rule__NavigatingSemiArgCS__Group_2_2__0 )? )
             {
-            // InternalEssentialOCL.g:8664:1: ( ( rule__NavigatingSemiArgCS__Group_2_2__0 )? )
-            // InternalEssentialOCL.g:8665:2: ( rule__NavigatingSemiArgCS__Group_2_2__0 )?
+            // InternalEssentialOCL.g:8691:1: ( ( rule__NavigatingSemiArgCS__Group_2_2__0 )? )
+            // InternalEssentialOCL.g:8692:2: ( rule__NavigatingSemiArgCS__Group_2_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getGroup_2_2());
             }
-            // InternalEssentialOCL.g:8666:2: ( rule__NavigatingSemiArgCS__Group_2_2__0 )?
-            int alt84=2;
-            int LA84_0 = input.LA(1);
+            // InternalEssentialOCL.g:8693:2: ( rule__NavigatingSemiArgCS__Group_2_2__0 )?
+            int alt85=2;
+            int LA85_0 = input.LA(1);
 
-            if ( (LA84_0==26) ) {
-                alt84=1;
+            if ( (LA85_0==26) ) {
+                alt85=1;
             }
-            switch (alt84) {
+            switch (alt85) {
                 case 1 :
-                    // InternalEssentialOCL.g:8666:3: rule__NavigatingSemiArgCS__Group_2_2__0
+                    // InternalEssentialOCL.g:8693:3: rule__NavigatingSemiArgCS__Group_2_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__NavigatingSemiArgCS__Group_2_2__0();
@@ -29463,14 +29571,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group_2_2__0"
-    // InternalEssentialOCL.g:8675:1: rule__NavigatingSemiArgCS__Group_2_2__0 : rule__NavigatingSemiArgCS__Group_2_2__0__Impl rule__NavigatingSemiArgCS__Group_2_2__1 ;
+    // InternalEssentialOCL.g:8702:1: rule__NavigatingSemiArgCS__Group_2_2__0 : rule__NavigatingSemiArgCS__Group_2_2__0__Impl rule__NavigatingSemiArgCS__Group_2_2__1 ;
     public final void rule__NavigatingSemiArgCS__Group_2_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8679:1: ( rule__NavigatingSemiArgCS__Group_2_2__0__Impl rule__NavigatingSemiArgCS__Group_2_2__1 )
-            // InternalEssentialOCL.g:8680:2: rule__NavigatingSemiArgCS__Group_2_2__0__Impl rule__NavigatingSemiArgCS__Group_2_2__1
+            // InternalEssentialOCL.g:8706:1: ( rule__NavigatingSemiArgCS__Group_2_2__0__Impl rule__NavigatingSemiArgCS__Group_2_2__1 )
+            // InternalEssentialOCL.g:8707:2: rule__NavigatingSemiArgCS__Group_2_2__0__Impl rule__NavigatingSemiArgCS__Group_2_2__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__NavigatingSemiArgCS__Group_2_2__0__Impl();
@@ -29501,17 +29609,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group_2_2__0__Impl"
-    // InternalEssentialOCL.g:8687:1: rule__NavigatingSemiArgCS__Group_2_2__0__Impl : ( '=' ) ;
+    // InternalEssentialOCL.g:8714:1: rule__NavigatingSemiArgCS__Group_2_2__0__Impl : ( '=' ) ;
     public final void rule__NavigatingSemiArgCS__Group_2_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8691:1: ( ( '=' ) )
-            // InternalEssentialOCL.g:8692:1: ( '=' )
+            // InternalEssentialOCL.g:8718:1: ( ( '=' ) )
+            // InternalEssentialOCL.g:8719:1: ( '=' )
             {
-            // InternalEssentialOCL.g:8692:1: ( '=' )
-            // InternalEssentialOCL.g:8693:2: '='
+            // InternalEssentialOCL.g:8719:1: ( '=' )
+            // InternalEssentialOCL.g:8720:2: '='
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getEqualsSignKeyword_2_2_0());
@@ -29542,14 +29650,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group_2_2__1"
-    // InternalEssentialOCL.g:8702:1: rule__NavigatingSemiArgCS__Group_2_2__1 : rule__NavigatingSemiArgCS__Group_2_2__1__Impl ;
+    // InternalEssentialOCL.g:8729:1: rule__NavigatingSemiArgCS__Group_2_2__1 : rule__NavigatingSemiArgCS__Group_2_2__1__Impl ;
     public final void rule__NavigatingSemiArgCS__Group_2_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8706:1: ( rule__NavigatingSemiArgCS__Group_2_2__1__Impl )
-            // InternalEssentialOCL.g:8707:2: rule__NavigatingSemiArgCS__Group_2_2__1__Impl
+            // InternalEssentialOCL.g:8733:1: ( rule__NavigatingSemiArgCS__Group_2_2__1__Impl )
+            // InternalEssentialOCL.g:8734:2: rule__NavigatingSemiArgCS__Group_2_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingSemiArgCS__Group_2_2__1__Impl();
@@ -29575,23 +29683,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__Group_2_2__1__Impl"
-    // InternalEssentialOCL.g:8713:1: rule__NavigatingSemiArgCS__Group_2_2__1__Impl : ( ( rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 ) ) ;
+    // InternalEssentialOCL.g:8740:1: rule__NavigatingSemiArgCS__Group_2_2__1__Impl : ( ( rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 ) ) ;
     public final void rule__NavigatingSemiArgCS__Group_2_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8717:1: ( ( ( rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 ) ) )
-            // InternalEssentialOCL.g:8718:1: ( ( rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 ) )
+            // InternalEssentialOCL.g:8744:1: ( ( ( rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 ) ) )
+            // InternalEssentialOCL.g:8745:1: ( ( rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 ) )
             {
-            // InternalEssentialOCL.g:8718:1: ( ( rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 ) )
-            // InternalEssentialOCL.g:8719:2: ( rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 )
+            // InternalEssentialOCL.g:8745:1: ( ( rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 ) )
+            // InternalEssentialOCL.g:8746:2: ( rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getOwnedInitExpressionAssignment_2_2_1());
             }
-            // InternalEssentialOCL.g:8720:2: ( rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 )
-            // InternalEssentialOCL.g:8720:3: rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1
+            // InternalEssentialOCL.g:8747:2: ( rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 )
+            // InternalEssentialOCL.g:8747:3: rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1();
@@ -29626,14 +29734,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CoIteratorVariableCS__Group__0"
-    // InternalEssentialOCL.g:8729:1: rule__CoIteratorVariableCS__Group__0 : rule__CoIteratorVariableCS__Group__0__Impl rule__CoIteratorVariableCS__Group__1 ;
+    // InternalEssentialOCL.g:8756:1: rule__CoIteratorVariableCS__Group__0 : rule__CoIteratorVariableCS__Group__0__Impl rule__CoIteratorVariableCS__Group__1 ;
     public final void rule__CoIteratorVariableCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8733:1: ( rule__CoIteratorVariableCS__Group__0__Impl rule__CoIteratorVariableCS__Group__1 )
-            // InternalEssentialOCL.g:8734:2: rule__CoIteratorVariableCS__Group__0__Impl rule__CoIteratorVariableCS__Group__1
+            // InternalEssentialOCL.g:8760:1: ( rule__CoIteratorVariableCS__Group__0__Impl rule__CoIteratorVariableCS__Group__1 )
+            // InternalEssentialOCL.g:8761:2: rule__CoIteratorVariableCS__Group__0__Impl rule__CoIteratorVariableCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_13);
             rule__CoIteratorVariableCS__Group__0__Impl();
@@ -29664,23 +29772,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CoIteratorVariableCS__Group__0__Impl"
-    // InternalEssentialOCL.g:8741:1: rule__CoIteratorVariableCS__Group__0__Impl : ( ( rule__CoIteratorVariableCS__NameAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:8768:1: rule__CoIteratorVariableCS__Group__0__Impl : ( ( rule__CoIteratorVariableCS__NameAssignment_0 ) ) ;
     public final void rule__CoIteratorVariableCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8745:1: ( ( ( rule__CoIteratorVariableCS__NameAssignment_0 ) ) )
-            // InternalEssentialOCL.g:8746:1: ( ( rule__CoIteratorVariableCS__NameAssignment_0 ) )
+            // InternalEssentialOCL.g:8772:1: ( ( ( rule__CoIteratorVariableCS__NameAssignment_0 ) ) )
+            // InternalEssentialOCL.g:8773:1: ( ( rule__CoIteratorVariableCS__NameAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:8746:1: ( ( rule__CoIteratorVariableCS__NameAssignment_0 ) )
-            // InternalEssentialOCL.g:8747:2: ( rule__CoIteratorVariableCS__NameAssignment_0 )
+            // InternalEssentialOCL.g:8773:1: ( ( rule__CoIteratorVariableCS__NameAssignment_0 ) )
+            // InternalEssentialOCL.g:8774:2: ( rule__CoIteratorVariableCS__NameAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCoIteratorVariableCSAccess().getNameAssignment_0());
             }
-            // InternalEssentialOCL.g:8748:2: ( rule__CoIteratorVariableCS__NameAssignment_0 )
-            // InternalEssentialOCL.g:8748:3: rule__CoIteratorVariableCS__NameAssignment_0
+            // InternalEssentialOCL.g:8775:2: ( rule__CoIteratorVariableCS__NameAssignment_0 )
+            // InternalEssentialOCL.g:8775:3: rule__CoIteratorVariableCS__NameAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CoIteratorVariableCS__NameAssignment_0();
@@ -29715,14 +29823,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CoIteratorVariableCS__Group__1"
-    // InternalEssentialOCL.g:8756:1: rule__CoIteratorVariableCS__Group__1 : rule__CoIteratorVariableCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:8783:1: rule__CoIteratorVariableCS__Group__1 : rule__CoIteratorVariableCS__Group__1__Impl ;
     public final void rule__CoIteratorVariableCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8760:1: ( rule__CoIteratorVariableCS__Group__1__Impl )
-            // InternalEssentialOCL.g:8761:2: rule__CoIteratorVariableCS__Group__1__Impl
+            // InternalEssentialOCL.g:8787:1: ( rule__CoIteratorVariableCS__Group__1__Impl )
+            // InternalEssentialOCL.g:8788:2: rule__CoIteratorVariableCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CoIteratorVariableCS__Group__1__Impl();
@@ -29748,31 +29856,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CoIteratorVariableCS__Group__1__Impl"
-    // InternalEssentialOCL.g:8767:1: rule__CoIteratorVariableCS__Group__1__Impl : ( ( rule__CoIteratorVariableCS__Group_1__0 )? ) ;
+    // InternalEssentialOCL.g:8794:1: rule__CoIteratorVariableCS__Group__1__Impl : ( ( rule__CoIteratorVariableCS__Group_1__0 )? ) ;
     public final void rule__CoIteratorVariableCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8771:1: ( ( ( rule__CoIteratorVariableCS__Group_1__0 )? ) )
-            // InternalEssentialOCL.g:8772:1: ( ( rule__CoIteratorVariableCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:8798:1: ( ( ( rule__CoIteratorVariableCS__Group_1__0 )? ) )
+            // InternalEssentialOCL.g:8799:1: ( ( rule__CoIteratorVariableCS__Group_1__0 )? )
             {
-            // InternalEssentialOCL.g:8772:1: ( ( rule__CoIteratorVariableCS__Group_1__0 )? )
-            // InternalEssentialOCL.g:8773:2: ( rule__CoIteratorVariableCS__Group_1__0 )?
+            // InternalEssentialOCL.g:8799:1: ( ( rule__CoIteratorVariableCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:8800:2: ( rule__CoIteratorVariableCS__Group_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCoIteratorVariableCSAccess().getGroup_1());
             }
-            // InternalEssentialOCL.g:8774:2: ( rule__CoIteratorVariableCS__Group_1__0 )?
-            int alt85=2;
-            int LA85_0 = input.LA(1);
+            // InternalEssentialOCL.g:8801:2: ( rule__CoIteratorVariableCS__Group_1__0 )?
+            int alt86=2;
+            int LA86_0 = input.LA(1);
 
-            if ( (LA85_0==62) ) {
-                alt85=1;
+            if ( (LA86_0==62) ) {
+                alt86=1;
             }
-            switch (alt85) {
+            switch (alt86) {
                 case 1 :
-                    // InternalEssentialOCL.g:8774:3: rule__CoIteratorVariableCS__Group_1__0
+                    // InternalEssentialOCL.g:8801:3: rule__CoIteratorVariableCS__Group_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__CoIteratorVariableCS__Group_1__0();
@@ -29810,14 +29918,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CoIteratorVariableCS__Group_1__0"
-    // InternalEssentialOCL.g:8783:1: rule__CoIteratorVariableCS__Group_1__0 : rule__CoIteratorVariableCS__Group_1__0__Impl rule__CoIteratorVariableCS__Group_1__1 ;
+    // InternalEssentialOCL.g:8810:1: rule__CoIteratorVariableCS__Group_1__0 : rule__CoIteratorVariableCS__Group_1__0__Impl rule__CoIteratorVariableCS__Group_1__1 ;
     public final void rule__CoIteratorVariableCS__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8787:1: ( rule__CoIteratorVariableCS__Group_1__0__Impl rule__CoIteratorVariableCS__Group_1__1 )
-            // InternalEssentialOCL.g:8788:2: rule__CoIteratorVariableCS__Group_1__0__Impl rule__CoIteratorVariableCS__Group_1__1
+            // InternalEssentialOCL.g:8814:1: ( rule__CoIteratorVariableCS__Group_1__0__Impl rule__CoIteratorVariableCS__Group_1__1 )
+            // InternalEssentialOCL.g:8815:2: rule__CoIteratorVariableCS__Group_1__0__Impl rule__CoIteratorVariableCS__Group_1__1
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__CoIteratorVariableCS__Group_1__0__Impl();
@@ -29848,17 +29956,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CoIteratorVariableCS__Group_1__0__Impl"
-    // InternalEssentialOCL.g:8795:1: rule__CoIteratorVariableCS__Group_1__0__Impl : ( ':' ) ;
+    // InternalEssentialOCL.g:8822:1: rule__CoIteratorVariableCS__Group_1__0__Impl : ( ':' ) ;
     public final void rule__CoIteratorVariableCS__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8799:1: ( ( ':' ) )
-            // InternalEssentialOCL.g:8800:1: ( ':' )
+            // InternalEssentialOCL.g:8826:1: ( ( ':' ) )
+            // InternalEssentialOCL.g:8827:1: ( ':' )
             {
-            // InternalEssentialOCL.g:8800:1: ( ':' )
-            // InternalEssentialOCL.g:8801:2: ':'
+            // InternalEssentialOCL.g:8827:1: ( ':' )
+            // InternalEssentialOCL.g:8828:2: ':'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCoIteratorVariableCSAccess().getColonKeyword_1_0());
@@ -29889,14 +29997,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CoIteratorVariableCS__Group_1__1"
-    // InternalEssentialOCL.g:8810:1: rule__CoIteratorVariableCS__Group_1__1 : rule__CoIteratorVariableCS__Group_1__1__Impl ;
+    // InternalEssentialOCL.g:8837:1: rule__CoIteratorVariableCS__Group_1__1 : rule__CoIteratorVariableCS__Group_1__1__Impl ;
     public final void rule__CoIteratorVariableCS__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8814:1: ( rule__CoIteratorVariableCS__Group_1__1__Impl )
-            // InternalEssentialOCL.g:8815:2: rule__CoIteratorVariableCS__Group_1__1__Impl
+            // InternalEssentialOCL.g:8841:1: ( rule__CoIteratorVariableCS__Group_1__1__Impl )
+            // InternalEssentialOCL.g:8842:2: rule__CoIteratorVariableCS__Group_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CoIteratorVariableCS__Group_1__1__Impl();
@@ -29922,23 +30030,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CoIteratorVariableCS__Group_1__1__Impl"
-    // InternalEssentialOCL.g:8821:1: rule__CoIteratorVariableCS__Group_1__1__Impl : ( ( rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 ) ) ;
+    // InternalEssentialOCL.g:8848:1: rule__CoIteratorVariableCS__Group_1__1__Impl : ( ( rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 ) ) ;
     public final void rule__CoIteratorVariableCS__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8825:1: ( ( ( rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 ) ) )
-            // InternalEssentialOCL.g:8826:1: ( ( rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 ) )
+            // InternalEssentialOCL.g:8852:1: ( ( ( rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 ) ) )
+            // InternalEssentialOCL.g:8853:1: ( ( rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 ) )
             {
-            // InternalEssentialOCL.g:8826:1: ( ( rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 ) )
-            // InternalEssentialOCL.g:8827:2: ( rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 )
+            // InternalEssentialOCL.g:8853:1: ( ( rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 ) )
+            // InternalEssentialOCL.g:8854:2: ( rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCoIteratorVariableCSAccess().getOwnedTypeAssignment_1_1());
             }
-            // InternalEssentialOCL.g:8828:2: ( rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 )
-            // InternalEssentialOCL.g:8828:3: rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1
+            // InternalEssentialOCL.g:8855:2: ( rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 )
+            // InternalEssentialOCL.g:8855:3: rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1();
@@ -29973,14 +30081,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__0"
-    // InternalEssentialOCL.g:8837:1: rule__IfExpCS__Group__0 : rule__IfExpCS__Group__0__Impl rule__IfExpCS__Group__1 ;
+    // InternalEssentialOCL.g:8864:1: rule__IfExpCS__Group__0 : rule__IfExpCS__Group__0__Impl rule__IfExpCS__Group__1 ;
     public final void rule__IfExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8841:1: ( rule__IfExpCS__Group__0__Impl rule__IfExpCS__Group__1 )
-            // InternalEssentialOCL.g:8842:2: rule__IfExpCS__Group__0__Impl rule__IfExpCS__Group__1
+            // InternalEssentialOCL.g:8868:1: ( rule__IfExpCS__Group__0__Impl rule__IfExpCS__Group__1 )
+            // InternalEssentialOCL.g:8869:2: rule__IfExpCS__Group__0__Impl rule__IfExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_16);
             rule__IfExpCS__Group__0__Impl();
@@ -30011,17 +30119,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:8849:1: rule__IfExpCS__Group__0__Impl : ( 'if' ) ;
+    // InternalEssentialOCL.g:8876:1: rule__IfExpCS__Group__0__Impl : ( 'if' ) ;
     public final void rule__IfExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8853:1: ( ( 'if' ) )
-            // InternalEssentialOCL.g:8854:1: ( 'if' )
+            // InternalEssentialOCL.g:8880:1: ( ( 'if' ) )
+            // InternalEssentialOCL.g:8881:1: ( 'if' )
             {
-            // InternalEssentialOCL.g:8854:1: ( 'if' )
-            // InternalEssentialOCL.g:8855:2: 'if'
+            // InternalEssentialOCL.g:8881:1: ( 'if' )
+            // InternalEssentialOCL.g:8882:2: 'if'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getIfExpCSAccess().getIfKeyword_0());
@@ -30052,14 +30160,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__1"
-    // InternalEssentialOCL.g:8864:1: rule__IfExpCS__Group__1 : rule__IfExpCS__Group__1__Impl rule__IfExpCS__Group__2 ;
+    // InternalEssentialOCL.g:8891:1: rule__IfExpCS__Group__1 : rule__IfExpCS__Group__1__Impl rule__IfExpCS__Group__2 ;
     public final void rule__IfExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8868:1: ( rule__IfExpCS__Group__1__Impl rule__IfExpCS__Group__2 )
-            // InternalEssentialOCL.g:8869:2: rule__IfExpCS__Group__1__Impl rule__IfExpCS__Group__2
+            // InternalEssentialOCL.g:8895:1: ( rule__IfExpCS__Group__1__Impl rule__IfExpCS__Group__2 )
+            // InternalEssentialOCL.g:8896:2: rule__IfExpCS__Group__1__Impl rule__IfExpCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_44);
             rule__IfExpCS__Group__1__Impl();
@@ -30090,23 +30198,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:8876:1: rule__IfExpCS__Group__1__Impl : ( ( rule__IfExpCS__OwnedConditionAssignment_1 ) ) ;
+    // InternalEssentialOCL.g:8903:1: rule__IfExpCS__Group__1__Impl : ( ( rule__IfExpCS__OwnedConditionAssignment_1 ) ) ;
     public final void rule__IfExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8880:1: ( ( ( rule__IfExpCS__OwnedConditionAssignment_1 ) ) )
-            // InternalEssentialOCL.g:8881:1: ( ( rule__IfExpCS__OwnedConditionAssignment_1 ) )
+            // InternalEssentialOCL.g:8907:1: ( ( ( rule__IfExpCS__OwnedConditionAssignment_1 ) ) )
+            // InternalEssentialOCL.g:8908:1: ( ( rule__IfExpCS__OwnedConditionAssignment_1 ) )
             {
-            // InternalEssentialOCL.g:8881:1: ( ( rule__IfExpCS__OwnedConditionAssignment_1 ) )
-            // InternalEssentialOCL.g:8882:2: ( rule__IfExpCS__OwnedConditionAssignment_1 )
+            // InternalEssentialOCL.g:8908:1: ( ( rule__IfExpCS__OwnedConditionAssignment_1 ) )
+            // InternalEssentialOCL.g:8909:2: ( rule__IfExpCS__OwnedConditionAssignment_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getIfExpCSAccess().getOwnedConditionAssignment_1());
             }
-            // InternalEssentialOCL.g:8883:2: ( rule__IfExpCS__OwnedConditionAssignment_1 )
-            // InternalEssentialOCL.g:8883:3: rule__IfExpCS__OwnedConditionAssignment_1
+            // InternalEssentialOCL.g:8910:2: ( rule__IfExpCS__OwnedConditionAssignment_1 )
+            // InternalEssentialOCL.g:8910:3: rule__IfExpCS__OwnedConditionAssignment_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__IfExpCS__OwnedConditionAssignment_1();
@@ -30141,14 +30249,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__2"
-    // InternalEssentialOCL.g:8891:1: rule__IfExpCS__Group__2 : rule__IfExpCS__Group__2__Impl rule__IfExpCS__Group__3 ;
+    // InternalEssentialOCL.g:8918:1: rule__IfExpCS__Group__2 : rule__IfExpCS__Group__2__Impl rule__IfExpCS__Group__3 ;
     public final void rule__IfExpCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8895:1: ( rule__IfExpCS__Group__2__Impl rule__IfExpCS__Group__3 )
-            // InternalEssentialOCL.g:8896:2: rule__IfExpCS__Group__2__Impl rule__IfExpCS__Group__3
+            // InternalEssentialOCL.g:8922:1: ( rule__IfExpCS__Group__2__Impl rule__IfExpCS__Group__3 )
+            // InternalEssentialOCL.g:8923:2: rule__IfExpCS__Group__2__Impl rule__IfExpCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__IfExpCS__Group__2__Impl();
@@ -30179,17 +30287,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__2__Impl"
-    // InternalEssentialOCL.g:8903:1: rule__IfExpCS__Group__2__Impl : ( 'then' ) ;
+    // InternalEssentialOCL.g:8930:1: rule__IfExpCS__Group__2__Impl : ( 'then' ) ;
     public final void rule__IfExpCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8907:1: ( ( 'then' ) )
-            // InternalEssentialOCL.g:8908:1: ( 'then' )
+            // InternalEssentialOCL.g:8934:1: ( ( 'then' ) )
+            // InternalEssentialOCL.g:8935:1: ( 'then' )
             {
-            // InternalEssentialOCL.g:8908:1: ( 'then' )
-            // InternalEssentialOCL.g:8909:2: 'then'
+            // InternalEssentialOCL.g:8935:1: ( 'then' )
+            // InternalEssentialOCL.g:8936:2: 'then'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getIfExpCSAccess().getThenKeyword_2());
@@ -30220,14 +30328,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__3"
-    // InternalEssentialOCL.g:8918:1: rule__IfExpCS__Group__3 : rule__IfExpCS__Group__3__Impl rule__IfExpCS__Group__4 ;
+    // InternalEssentialOCL.g:8945:1: rule__IfExpCS__Group__3 : rule__IfExpCS__Group__3__Impl rule__IfExpCS__Group__4 ;
     public final void rule__IfExpCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8922:1: ( rule__IfExpCS__Group__3__Impl rule__IfExpCS__Group__4 )
-            // InternalEssentialOCL.g:8923:2: rule__IfExpCS__Group__3__Impl rule__IfExpCS__Group__4
+            // InternalEssentialOCL.g:8949:1: ( rule__IfExpCS__Group__3__Impl rule__IfExpCS__Group__4 )
+            // InternalEssentialOCL.g:8950:2: rule__IfExpCS__Group__3__Impl rule__IfExpCS__Group__4
             {
             pushFollow(FollowSets000.FOLLOW_45);
             rule__IfExpCS__Group__3__Impl();
@@ -30258,23 +30366,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__3__Impl"
-    // InternalEssentialOCL.g:8930:1: rule__IfExpCS__Group__3__Impl : ( ( rule__IfExpCS__OwnedThenExpressionAssignment_3 ) ) ;
+    // InternalEssentialOCL.g:8957:1: rule__IfExpCS__Group__3__Impl : ( ( rule__IfExpCS__OwnedThenExpressionAssignment_3 ) ) ;
     public final void rule__IfExpCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8934:1: ( ( ( rule__IfExpCS__OwnedThenExpressionAssignment_3 ) ) )
-            // InternalEssentialOCL.g:8935:1: ( ( rule__IfExpCS__OwnedThenExpressionAssignment_3 ) )
+            // InternalEssentialOCL.g:8961:1: ( ( ( rule__IfExpCS__OwnedThenExpressionAssignment_3 ) ) )
+            // InternalEssentialOCL.g:8962:1: ( ( rule__IfExpCS__OwnedThenExpressionAssignment_3 ) )
             {
-            // InternalEssentialOCL.g:8935:1: ( ( rule__IfExpCS__OwnedThenExpressionAssignment_3 ) )
-            // InternalEssentialOCL.g:8936:2: ( rule__IfExpCS__OwnedThenExpressionAssignment_3 )
+            // InternalEssentialOCL.g:8962:1: ( ( rule__IfExpCS__OwnedThenExpressionAssignment_3 ) )
+            // InternalEssentialOCL.g:8963:2: ( rule__IfExpCS__OwnedThenExpressionAssignment_3 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getIfExpCSAccess().getOwnedThenExpressionAssignment_3());
             }
-            // InternalEssentialOCL.g:8937:2: ( rule__IfExpCS__OwnedThenExpressionAssignment_3 )
-            // InternalEssentialOCL.g:8937:3: rule__IfExpCS__OwnedThenExpressionAssignment_3
+            // InternalEssentialOCL.g:8964:2: ( rule__IfExpCS__OwnedThenExpressionAssignment_3 )
+            // InternalEssentialOCL.g:8964:3: rule__IfExpCS__OwnedThenExpressionAssignment_3
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__IfExpCS__OwnedThenExpressionAssignment_3();
@@ -30309,14 +30417,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__4"
-    // InternalEssentialOCL.g:8945:1: rule__IfExpCS__Group__4 : rule__IfExpCS__Group__4__Impl rule__IfExpCS__Group__5 ;
+    // InternalEssentialOCL.g:8972:1: rule__IfExpCS__Group__4 : rule__IfExpCS__Group__4__Impl rule__IfExpCS__Group__5 ;
     public final void rule__IfExpCS__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8949:1: ( rule__IfExpCS__Group__4__Impl rule__IfExpCS__Group__5 )
-            // InternalEssentialOCL.g:8950:2: rule__IfExpCS__Group__4__Impl rule__IfExpCS__Group__5
+            // InternalEssentialOCL.g:8976:1: ( rule__IfExpCS__Group__4__Impl rule__IfExpCS__Group__5 )
+            // InternalEssentialOCL.g:8977:2: rule__IfExpCS__Group__4__Impl rule__IfExpCS__Group__5
             {
             pushFollow(FollowSets000.FOLLOW_45);
             rule__IfExpCS__Group__4__Impl();
@@ -30347,35 +30455,35 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__4__Impl"
-    // InternalEssentialOCL.g:8957:1: rule__IfExpCS__Group__4__Impl : ( ( rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 )* ) ;
+    // InternalEssentialOCL.g:8984:1: rule__IfExpCS__Group__4__Impl : ( ( rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 )* ) ;
     public final void rule__IfExpCS__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8961:1: ( ( ( rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 )* ) )
-            // InternalEssentialOCL.g:8962:1: ( ( rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 )* )
+            // InternalEssentialOCL.g:8988:1: ( ( ( rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 )* ) )
+            // InternalEssentialOCL.g:8989:1: ( ( rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 )* )
             {
-            // InternalEssentialOCL.g:8962:1: ( ( rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 )* )
-            // InternalEssentialOCL.g:8963:2: ( rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 )*
+            // InternalEssentialOCL.g:8989:1: ( ( rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 )* )
+            // InternalEssentialOCL.g:8990:2: ( rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getIfExpCSAccess().getOwnedIfThenExpressionsAssignment_4());
             }
-            // InternalEssentialOCL.g:8964:2: ( rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 )*
-            loop86:
+            // InternalEssentialOCL.g:8991:2: ( rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 )*
+            loop87:
             do {
-                int alt86=2;
-                int LA86_0 = input.LA(1);
+                int alt87=2;
+                int LA87_0 = input.LA(1);
 
-                if ( (LA86_0==78) ) {
-                    alt86=1;
+                if ( (LA87_0==78) ) {
+                    alt87=1;
                 }
 
 
-                switch (alt86) {
+                switch (alt87) {
             	case 1 :
-            	    // InternalEssentialOCL.g:8964:3: rule__IfExpCS__OwnedIfThenExpressionsAssignment_4
+            	    // InternalEssentialOCL.g:8991:3: rule__IfExpCS__OwnedIfThenExpressionsAssignment_4
             	    {
             	    pushFollow(FollowSets000.FOLLOW_46);
             	    rule__IfExpCS__OwnedIfThenExpressionsAssignment_4();
@@ -30387,7 +30495,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop86;
+            	    break loop87;
                 }
             } while (true);
 
@@ -30416,14 +30524,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__5"
-    // InternalEssentialOCL.g:8972:1: rule__IfExpCS__Group__5 : rule__IfExpCS__Group__5__Impl rule__IfExpCS__Group__6 ;
+    // InternalEssentialOCL.g:8999:1: rule__IfExpCS__Group__5 : rule__IfExpCS__Group__5__Impl rule__IfExpCS__Group__6 ;
     public final void rule__IfExpCS__Group__5() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8976:1: ( rule__IfExpCS__Group__5__Impl rule__IfExpCS__Group__6 )
-            // InternalEssentialOCL.g:8977:2: rule__IfExpCS__Group__5__Impl rule__IfExpCS__Group__6
+            // InternalEssentialOCL.g:9003:1: ( rule__IfExpCS__Group__5__Impl rule__IfExpCS__Group__6 )
+            // InternalEssentialOCL.g:9004:2: rule__IfExpCS__Group__5__Impl rule__IfExpCS__Group__6
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__IfExpCS__Group__5__Impl();
@@ -30454,17 +30562,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__5__Impl"
-    // InternalEssentialOCL.g:8984:1: rule__IfExpCS__Group__5__Impl : ( 'else' ) ;
+    // InternalEssentialOCL.g:9011:1: rule__IfExpCS__Group__5__Impl : ( 'else' ) ;
     public final void rule__IfExpCS__Group__5__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:8988:1: ( ( 'else' ) )
-            // InternalEssentialOCL.g:8989:1: ( 'else' )
+            // InternalEssentialOCL.g:9015:1: ( ( 'else' ) )
+            // InternalEssentialOCL.g:9016:1: ( 'else' )
             {
-            // InternalEssentialOCL.g:8989:1: ( 'else' )
-            // InternalEssentialOCL.g:8990:2: 'else'
+            // InternalEssentialOCL.g:9016:1: ( 'else' )
+            // InternalEssentialOCL.g:9017:2: 'else'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getIfExpCSAccess().getElseKeyword_5());
@@ -30495,14 +30603,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__6"
-    // InternalEssentialOCL.g:8999:1: rule__IfExpCS__Group__6 : rule__IfExpCS__Group__6__Impl rule__IfExpCS__Group__7 ;
+    // InternalEssentialOCL.g:9026:1: rule__IfExpCS__Group__6 : rule__IfExpCS__Group__6__Impl rule__IfExpCS__Group__7 ;
     public final void rule__IfExpCS__Group__6() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9003:1: ( rule__IfExpCS__Group__6__Impl rule__IfExpCS__Group__7 )
-            // InternalEssentialOCL.g:9004:2: rule__IfExpCS__Group__6__Impl rule__IfExpCS__Group__7
+            // InternalEssentialOCL.g:9030:1: ( rule__IfExpCS__Group__6__Impl rule__IfExpCS__Group__7 )
+            // InternalEssentialOCL.g:9031:2: rule__IfExpCS__Group__6__Impl rule__IfExpCS__Group__7
             {
             pushFollow(FollowSets000.FOLLOW_47);
             rule__IfExpCS__Group__6__Impl();
@@ -30533,23 +30641,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__6__Impl"
-    // InternalEssentialOCL.g:9011:1: rule__IfExpCS__Group__6__Impl : ( ( rule__IfExpCS__OwnedElseExpressionAssignment_6 ) ) ;
+    // InternalEssentialOCL.g:9038:1: rule__IfExpCS__Group__6__Impl : ( ( rule__IfExpCS__OwnedElseExpressionAssignment_6 ) ) ;
     public final void rule__IfExpCS__Group__6__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9015:1: ( ( ( rule__IfExpCS__OwnedElseExpressionAssignment_6 ) ) )
-            // InternalEssentialOCL.g:9016:1: ( ( rule__IfExpCS__OwnedElseExpressionAssignment_6 ) )
+            // InternalEssentialOCL.g:9042:1: ( ( ( rule__IfExpCS__OwnedElseExpressionAssignment_6 ) ) )
+            // InternalEssentialOCL.g:9043:1: ( ( rule__IfExpCS__OwnedElseExpressionAssignment_6 ) )
             {
-            // InternalEssentialOCL.g:9016:1: ( ( rule__IfExpCS__OwnedElseExpressionAssignment_6 ) )
-            // InternalEssentialOCL.g:9017:2: ( rule__IfExpCS__OwnedElseExpressionAssignment_6 )
+            // InternalEssentialOCL.g:9043:1: ( ( rule__IfExpCS__OwnedElseExpressionAssignment_6 ) )
+            // InternalEssentialOCL.g:9044:2: ( rule__IfExpCS__OwnedElseExpressionAssignment_6 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getIfExpCSAccess().getOwnedElseExpressionAssignment_6());
             }
-            // InternalEssentialOCL.g:9018:2: ( rule__IfExpCS__OwnedElseExpressionAssignment_6 )
-            // InternalEssentialOCL.g:9018:3: rule__IfExpCS__OwnedElseExpressionAssignment_6
+            // InternalEssentialOCL.g:9045:2: ( rule__IfExpCS__OwnedElseExpressionAssignment_6 )
+            // InternalEssentialOCL.g:9045:3: rule__IfExpCS__OwnedElseExpressionAssignment_6
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__IfExpCS__OwnedElseExpressionAssignment_6();
@@ -30584,14 +30692,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__7"
-    // InternalEssentialOCL.g:9026:1: rule__IfExpCS__Group__7 : rule__IfExpCS__Group__7__Impl ;
+    // InternalEssentialOCL.g:9053:1: rule__IfExpCS__Group__7 : rule__IfExpCS__Group__7__Impl ;
     public final void rule__IfExpCS__Group__7() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9030:1: ( rule__IfExpCS__Group__7__Impl )
-            // InternalEssentialOCL.g:9031:2: rule__IfExpCS__Group__7__Impl
+            // InternalEssentialOCL.g:9057:1: ( rule__IfExpCS__Group__7__Impl )
+            // InternalEssentialOCL.g:9058:2: rule__IfExpCS__Group__7__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__IfExpCS__Group__7__Impl();
@@ -30617,17 +30725,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__Group__7__Impl"
-    // InternalEssentialOCL.g:9037:1: rule__IfExpCS__Group__7__Impl : ( 'endif' ) ;
+    // InternalEssentialOCL.g:9064:1: rule__IfExpCS__Group__7__Impl : ( 'endif' ) ;
     public final void rule__IfExpCS__Group__7__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9041:1: ( ( 'endif' ) )
-            // InternalEssentialOCL.g:9042:1: ( 'endif' )
+            // InternalEssentialOCL.g:9068:1: ( ( 'endif' ) )
+            // InternalEssentialOCL.g:9069:1: ( 'endif' )
             {
-            // InternalEssentialOCL.g:9042:1: ( 'endif' )
-            // InternalEssentialOCL.g:9043:2: 'endif'
+            // InternalEssentialOCL.g:9069:1: ( 'endif' )
+            // InternalEssentialOCL.g:9070:2: 'endif'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getIfExpCSAccess().getEndifKeyword_7());
@@ -30658,14 +30766,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ElseIfThenExpCS__Group__0"
-    // InternalEssentialOCL.g:9053:1: rule__ElseIfThenExpCS__Group__0 : rule__ElseIfThenExpCS__Group__0__Impl rule__ElseIfThenExpCS__Group__1 ;
+    // InternalEssentialOCL.g:9080:1: rule__ElseIfThenExpCS__Group__0 : rule__ElseIfThenExpCS__Group__0__Impl rule__ElseIfThenExpCS__Group__1 ;
     public final void rule__ElseIfThenExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9057:1: ( rule__ElseIfThenExpCS__Group__0__Impl rule__ElseIfThenExpCS__Group__1 )
-            // InternalEssentialOCL.g:9058:2: rule__ElseIfThenExpCS__Group__0__Impl rule__ElseIfThenExpCS__Group__1
+            // InternalEssentialOCL.g:9084:1: ( rule__ElseIfThenExpCS__Group__0__Impl rule__ElseIfThenExpCS__Group__1 )
+            // InternalEssentialOCL.g:9085:2: rule__ElseIfThenExpCS__Group__0__Impl rule__ElseIfThenExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__ElseIfThenExpCS__Group__0__Impl();
@@ -30696,17 +30804,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ElseIfThenExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:9065:1: rule__ElseIfThenExpCS__Group__0__Impl : ( 'elseif' ) ;
+    // InternalEssentialOCL.g:9092:1: rule__ElseIfThenExpCS__Group__0__Impl : ( 'elseif' ) ;
     public final void rule__ElseIfThenExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9069:1: ( ( 'elseif' ) )
-            // InternalEssentialOCL.g:9070:1: ( 'elseif' )
+            // InternalEssentialOCL.g:9096:1: ( ( 'elseif' ) )
+            // InternalEssentialOCL.g:9097:1: ( 'elseif' )
             {
-            // InternalEssentialOCL.g:9070:1: ( 'elseif' )
-            // InternalEssentialOCL.g:9071:2: 'elseif'
+            // InternalEssentialOCL.g:9097:1: ( 'elseif' )
+            // InternalEssentialOCL.g:9098:2: 'elseif'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getElseIfThenExpCSAccess().getElseifKeyword_0());
@@ -30737,14 +30845,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ElseIfThenExpCS__Group__1"
-    // InternalEssentialOCL.g:9080:1: rule__ElseIfThenExpCS__Group__1 : rule__ElseIfThenExpCS__Group__1__Impl rule__ElseIfThenExpCS__Group__2 ;
+    // InternalEssentialOCL.g:9107:1: rule__ElseIfThenExpCS__Group__1 : rule__ElseIfThenExpCS__Group__1__Impl rule__ElseIfThenExpCS__Group__2 ;
     public final void rule__ElseIfThenExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9084:1: ( rule__ElseIfThenExpCS__Group__1__Impl rule__ElseIfThenExpCS__Group__2 )
-            // InternalEssentialOCL.g:9085:2: rule__ElseIfThenExpCS__Group__1__Impl rule__ElseIfThenExpCS__Group__2
+            // InternalEssentialOCL.g:9111:1: ( rule__ElseIfThenExpCS__Group__1__Impl rule__ElseIfThenExpCS__Group__2 )
+            // InternalEssentialOCL.g:9112:2: rule__ElseIfThenExpCS__Group__1__Impl rule__ElseIfThenExpCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_44);
             rule__ElseIfThenExpCS__Group__1__Impl();
@@ -30775,23 +30883,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ElseIfThenExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:9092:1: rule__ElseIfThenExpCS__Group__1__Impl : ( ( rule__ElseIfThenExpCS__OwnedConditionAssignment_1 ) ) ;
+    // InternalEssentialOCL.g:9119:1: rule__ElseIfThenExpCS__Group__1__Impl : ( ( rule__ElseIfThenExpCS__OwnedConditionAssignment_1 ) ) ;
     public final void rule__ElseIfThenExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9096:1: ( ( ( rule__ElseIfThenExpCS__OwnedConditionAssignment_1 ) ) )
-            // InternalEssentialOCL.g:9097:1: ( ( rule__ElseIfThenExpCS__OwnedConditionAssignment_1 ) )
+            // InternalEssentialOCL.g:9123:1: ( ( ( rule__ElseIfThenExpCS__OwnedConditionAssignment_1 ) ) )
+            // InternalEssentialOCL.g:9124:1: ( ( rule__ElseIfThenExpCS__OwnedConditionAssignment_1 ) )
             {
-            // InternalEssentialOCL.g:9097:1: ( ( rule__ElseIfThenExpCS__OwnedConditionAssignment_1 ) )
-            // InternalEssentialOCL.g:9098:2: ( rule__ElseIfThenExpCS__OwnedConditionAssignment_1 )
+            // InternalEssentialOCL.g:9124:1: ( ( rule__ElseIfThenExpCS__OwnedConditionAssignment_1 ) )
+            // InternalEssentialOCL.g:9125:2: ( rule__ElseIfThenExpCS__OwnedConditionAssignment_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getElseIfThenExpCSAccess().getOwnedConditionAssignment_1());
             }
-            // InternalEssentialOCL.g:9099:2: ( rule__ElseIfThenExpCS__OwnedConditionAssignment_1 )
-            // InternalEssentialOCL.g:9099:3: rule__ElseIfThenExpCS__OwnedConditionAssignment_1
+            // InternalEssentialOCL.g:9126:2: ( rule__ElseIfThenExpCS__OwnedConditionAssignment_1 )
+            // InternalEssentialOCL.g:9126:3: rule__ElseIfThenExpCS__OwnedConditionAssignment_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__ElseIfThenExpCS__OwnedConditionAssignment_1();
@@ -30826,14 +30934,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ElseIfThenExpCS__Group__2"
-    // InternalEssentialOCL.g:9107:1: rule__ElseIfThenExpCS__Group__2 : rule__ElseIfThenExpCS__Group__2__Impl rule__ElseIfThenExpCS__Group__3 ;
+    // InternalEssentialOCL.g:9134:1: rule__ElseIfThenExpCS__Group__2 : rule__ElseIfThenExpCS__Group__2__Impl rule__ElseIfThenExpCS__Group__3 ;
     public final void rule__ElseIfThenExpCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9111:1: ( rule__ElseIfThenExpCS__Group__2__Impl rule__ElseIfThenExpCS__Group__3 )
-            // InternalEssentialOCL.g:9112:2: rule__ElseIfThenExpCS__Group__2__Impl rule__ElseIfThenExpCS__Group__3
+            // InternalEssentialOCL.g:9138:1: ( rule__ElseIfThenExpCS__Group__2__Impl rule__ElseIfThenExpCS__Group__3 )
+            // InternalEssentialOCL.g:9139:2: rule__ElseIfThenExpCS__Group__2__Impl rule__ElseIfThenExpCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__ElseIfThenExpCS__Group__2__Impl();
@@ -30864,17 +30972,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ElseIfThenExpCS__Group__2__Impl"
-    // InternalEssentialOCL.g:9119:1: rule__ElseIfThenExpCS__Group__2__Impl : ( 'then' ) ;
+    // InternalEssentialOCL.g:9146:1: rule__ElseIfThenExpCS__Group__2__Impl : ( 'then' ) ;
     public final void rule__ElseIfThenExpCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9123:1: ( ( 'then' ) )
-            // InternalEssentialOCL.g:9124:1: ( 'then' )
+            // InternalEssentialOCL.g:9150:1: ( ( 'then' ) )
+            // InternalEssentialOCL.g:9151:1: ( 'then' )
             {
-            // InternalEssentialOCL.g:9124:1: ( 'then' )
-            // InternalEssentialOCL.g:9125:2: 'then'
+            // InternalEssentialOCL.g:9151:1: ( 'then' )
+            // InternalEssentialOCL.g:9152:2: 'then'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getElseIfThenExpCSAccess().getThenKeyword_2());
@@ -30905,14 +31013,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ElseIfThenExpCS__Group__3"
-    // InternalEssentialOCL.g:9134:1: rule__ElseIfThenExpCS__Group__3 : rule__ElseIfThenExpCS__Group__3__Impl ;
+    // InternalEssentialOCL.g:9161:1: rule__ElseIfThenExpCS__Group__3 : rule__ElseIfThenExpCS__Group__3__Impl ;
     public final void rule__ElseIfThenExpCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9138:1: ( rule__ElseIfThenExpCS__Group__3__Impl )
-            // InternalEssentialOCL.g:9139:2: rule__ElseIfThenExpCS__Group__3__Impl
+            // InternalEssentialOCL.g:9165:1: ( rule__ElseIfThenExpCS__Group__3__Impl )
+            // InternalEssentialOCL.g:9166:2: rule__ElseIfThenExpCS__Group__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__ElseIfThenExpCS__Group__3__Impl();
@@ -30938,23 +31046,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ElseIfThenExpCS__Group__3__Impl"
-    // InternalEssentialOCL.g:9145:1: rule__ElseIfThenExpCS__Group__3__Impl : ( ( rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 ) ) ;
+    // InternalEssentialOCL.g:9172:1: rule__ElseIfThenExpCS__Group__3__Impl : ( ( rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 ) ) ;
     public final void rule__ElseIfThenExpCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9149:1: ( ( ( rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 ) ) )
-            // InternalEssentialOCL.g:9150:1: ( ( rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 ) )
+            // InternalEssentialOCL.g:9176:1: ( ( ( rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 ) ) )
+            // InternalEssentialOCL.g:9177:1: ( ( rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 ) )
             {
-            // InternalEssentialOCL.g:9150:1: ( ( rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 ) )
-            // InternalEssentialOCL.g:9151:2: ( rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 )
+            // InternalEssentialOCL.g:9177:1: ( ( rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 ) )
+            // InternalEssentialOCL.g:9178:2: ( rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getElseIfThenExpCSAccess().getOwnedThenExpressionAssignment_3());
             }
-            // InternalEssentialOCL.g:9152:2: ( rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 )
-            // InternalEssentialOCL.g:9152:3: rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3
+            // InternalEssentialOCL.g:9179:2: ( rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 )
+            // InternalEssentialOCL.g:9179:3: rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3();
@@ -30989,14 +31097,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group__0"
-    // InternalEssentialOCL.g:9161:1: rule__LetExpCS__Group__0 : rule__LetExpCS__Group__0__Impl rule__LetExpCS__Group__1 ;
+    // InternalEssentialOCL.g:9188:1: rule__LetExpCS__Group__0 : rule__LetExpCS__Group__0__Impl rule__LetExpCS__Group__1 ;
     public final void rule__LetExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9165:1: ( rule__LetExpCS__Group__0__Impl rule__LetExpCS__Group__1 )
-            // InternalEssentialOCL.g:9166:2: rule__LetExpCS__Group__0__Impl rule__LetExpCS__Group__1
+            // InternalEssentialOCL.g:9192:1: ( rule__LetExpCS__Group__0__Impl rule__LetExpCS__Group__1 )
+            // InternalEssentialOCL.g:9193:2: rule__LetExpCS__Group__0__Impl rule__LetExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__LetExpCS__Group__0__Impl();
@@ -31027,17 +31135,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:9173:1: rule__LetExpCS__Group__0__Impl : ( 'let' ) ;
+    // InternalEssentialOCL.g:9200:1: rule__LetExpCS__Group__0__Impl : ( 'let' ) ;
     public final void rule__LetExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9177:1: ( ( 'let' ) )
-            // InternalEssentialOCL.g:9178:1: ( 'let' )
+            // InternalEssentialOCL.g:9204:1: ( ( 'let' ) )
+            // InternalEssentialOCL.g:9205:1: ( 'let' )
             {
-            // InternalEssentialOCL.g:9178:1: ( 'let' )
-            // InternalEssentialOCL.g:9179:2: 'let'
+            // InternalEssentialOCL.g:9205:1: ( 'let' )
+            // InternalEssentialOCL.g:9206:2: 'let'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetExpCSAccess().getLetKeyword_0());
@@ -31068,14 +31176,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group__1"
-    // InternalEssentialOCL.g:9188:1: rule__LetExpCS__Group__1 : rule__LetExpCS__Group__1__Impl rule__LetExpCS__Group__2 ;
+    // InternalEssentialOCL.g:9215:1: rule__LetExpCS__Group__1 : rule__LetExpCS__Group__1__Impl rule__LetExpCS__Group__2 ;
     public final void rule__LetExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9192:1: ( rule__LetExpCS__Group__1__Impl rule__LetExpCS__Group__2 )
-            // InternalEssentialOCL.g:9193:2: rule__LetExpCS__Group__1__Impl rule__LetExpCS__Group__2
+            // InternalEssentialOCL.g:9219:1: ( rule__LetExpCS__Group__1__Impl rule__LetExpCS__Group__2 )
+            // InternalEssentialOCL.g:9220:2: rule__LetExpCS__Group__1__Impl rule__LetExpCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_48);
             rule__LetExpCS__Group__1__Impl();
@@ -31106,23 +31214,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:9200:1: rule__LetExpCS__Group__1__Impl : ( ( rule__LetExpCS__OwnedVariablesAssignment_1 ) ) ;
+    // InternalEssentialOCL.g:9227:1: rule__LetExpCS__Group__1__Impl : ( ( rule__LetExpCS__OwnedVariablesAssignment_1 ) ) ;
     public final void rule__LetExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9204:1: ( ( ( rule__LetExpCS__OwnedVariablesAssignment_1 ) ) )
-            // InternalEssentialOCL.g:9205:1: ( ( rule__LetExpCS__OwnedVariablesAssignment_1 ) )
+            // InternalEssentialOCL.g:9231:1: ( ( ( rule__LetExpCS__OwnedVariablesAssignment_1 ) ) )
+            // InternalEssentialOCL.g:9232:1: ( ( rule__LetExpCS__OwnedVariablesAssignment_1 ) )
             {
-            // InternalEssentialOCL.g:9205:1: ( ( rule__LetExpCS__OwnedVariablesAssignment_1 ) )
-            // InternalEssentialOCL.g:9206:2: ( rule__LetExpCS__OwnedVariablesAssignment_1 )
+            // InternalEssentialOCL.g:9232:1: ( ( rule__LetExpCS__OwnedVariablesAssignment_1 ) )
+            // InternalEssentialOCL.g:9233:2: ( rule__LetExpCS__OwnedVariablesAssignment_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetExpCSAccess().getOwnedVariablesAssignment_1());
             }
-            // InternalEssentialOCL.g:9207:2: ( rule__LetExpCS__OwnedVariablesAssignment_1 )
-            // InternalEssentialOCL.g:9207:3: rule__LetExpCS__OwnedVariablesAssignment_1
+            // InternalEssentialOCL.g:9234:2: ( rule__LetExpCS__OwnedVariablesAssignment_1 )
+            // InternalEssentialOCL.g:9234:3: rule__LetExpCS__OwnedVariablesAssignment_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__LetExpCS__OwnedVariablesAssignment_1();
@@ -31157,14 +31265,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group__2"
-    // InternalEssentialOCL.g:9215:1: rule__LetExpCS__Group__2 : rule__LetExpCS__Group__2__Impl rule__LetExpCS__Group__3 ;
+    // InternalEssentialOCL.g:9242:1: rule__LetExpCS__Group__2 : rule__LetExpCS__Group__2__Impl rule__LetExpCS__Group__3 ;
     public final void rule__LetExpCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9219:1: ( rule__LetExpCS__Group__2__Impl rule__LetExpCS__Group__3 )
-            // InternalEssentialOCL.g:9220:2: rule__LetExpCS__Group__2__Impl rule__LetExpCS__Group__3
+            // InternalEssentialOCL.g:9246:1: ( rule__LetExpCS__Group__2__Impl rule__LetExpCS__Group__3 )
+            // InternalEssentialOCL.g:9247:2: rule__LetExpCS__Group__2__Impl rule__LetExpCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_48);
             rule__LetExpCS__Group__2__Impl();
@@ -31195,35 +31303,35 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group__2__Impl"
-    // InternalEssentialOCL.g:9227:1: rule__LetExpCS__Group__2__Impl : ( ( rule__LetExpCS__Group_2__0 )* ) ;
+    // InternalEssentialOCL.g:9254:1: rule__LetExpCS__Group__2__Impl : ( ( rule__LetExpCS__Group_2__0 )* ) ;
     public final void rule__LetExpCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9231:1: ( ( ( rule__LetExpCS__Group_2__0 )* ) )
-            // InternalEssentialOCL.g:9232:1: ( ( rule__LetExpCS__Group_2__0 )* )
+            // InternalEssentialOCL.g:9258:1: ( ( ( rule__LetExpCS__Group_2__0 )* ) )
+            // InternalEssentialOCL.g:9259:1: ( ( rule__LetExpCS__Group_2__0 )* )
             {
-            // InternalEssentialOCL.g:9232:1: ( ( rule__LetExpCS__Group_2__0 )* )
-            // InternalEssentialOCL.g:9233:2: ( rule__LetExpCS__Group_2__0 )*
+            // InternalEssentialOCL.g:9259:1: ( ( rule__LetExpCS__Group_2__0 )* )
+            // InternalEssentialOCL.g:9260:2: ( rule__LetExpCS__Group_2__0 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetExpCSAccess().getGroup_2());
             }
-            // InternalEssentialOCL.g:9234:2: ( rule__LetExpCS__Group_2__0 )*
-            loop87:
+            // InternalEssentialOCL.g:9261:2: ( rule__LetExpCS__Group_2__0 )*
+            loop88:
             do {
-                int alt87=2;
-                int LA87_0 = input.LA(1);
+                int alt88=2;
+                int LA88_0 = input.LA(1);
 
-                if ( (LA87_0==61) ) {
-                    alt87=1;
+                if ( (LA88_0==61) ) {
+                    alt88=1;
                 }
 
 
-                switch (alt87) {
+                switch (alt88) {
             	case 1 :
-            	    // InternalEssentialOCL.g:9234:3: rule__LetExpCS__Group_2__0
+            	    // InternalEssentialOCL.g:9261:3: rule__LetExpCS__Group_2__0
             	    {
             	    pushFollow(FollowSets000.FOLLOW_11);
             	    rule__LetExpCS__Group_2__0();
@@ -31235,7 +31343,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop87;
+            	    break loop88;
                 }
             } while (true);
 
@@ -31264,14 +31372,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group__3"
-    // InternalEssentialOCL.g:9242:1: rule__LetExpCS__Group__3 : rule__LetExpCS__Group__3__Impl rule__LetExpCS__Group__4 ;
+    // InternalEssentialOCL.g:9269:1: rule__LetExpCS__Group__3 : rule__LetExpCS__Group__3__Impl rule__LetExpCS__Group__4 ;
     public final void rule__LetExpCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9246:1: ( rule__LetExpCS__Group__3__Impl rule__LetExpCS__Group__4 )
-            // InternalEssentialOCL.g:9247:2: rule__LetExpCS__Group__3__Impl rule__LetExpCS__Group__4
+            // InternalEssentialOCL.g:9273:1: ( rule__LetExpCS__Group__3__Impl rule__LetExpCS__Group__4 )
+            // InternalEssentialOCL.g:9274:2: rule__LetExpCS__Group__3__Impl rule__LetExpCS__Group__4
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__LetExpCS__Group__3__Impl();
@@ -31302,17 +31410,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group__3__Impl"
-    // InternalEssentialOCL.g:9254:1: rule__LetExpCS__Group__3__Impl : ( 'in' ) ;
+    // InternalEssentialOCL.g:9281:1: rule__LetExpCS__Group__3__Impl : ( 'in' ) ;
     public final void rule__LetExpCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9258:1: ( ( 'in' ) )
-            // InternalEssentialOCL.g:9259:1: ( 'in' )
+            // InternalEssentialOCL.g:9285:1: ( ( 'in' ) )
+            // InternalEssentialOCL.g:9286:1: ( 'in' )
             {
-            // InternalEssentialOCL.g:9259:1: ( 'in' )
-            // InternalEssentialOCL.g:9260:2: 'in'
+            // InternalEssentialOCL.g:9286:1: ( 'in' )
+            // InternalEssentialOCL.g:9287:2: 'in'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetExpCSAccess().getInKeyword_3());
@@ -31343,14 +31451,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group__4"
-    // InternalEssentialOCL.g:9269:1: rule__LetExpCS__Group__4 : rule__LetExpCS__Group__4__Impl ;
+    // InternalEssentialOCL.g:9296:1: rule__LetExpCS__Group__4 : rule__LetExpCS__Group__4__Impl ;
     public final void rule__LetExpCS__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9273:1: ( rule__LetExpCS__Group__4__Impl )
-            // InternalEssentialOCL.g:9274:2: rule__LetExpCS__Group__4__Impl
+            // InternalEssentialOCL.g:9300:1: ( rule__LetExpCS__Group__4__Impl )
+            // InternalEssentialOCL.g:9301:2: rule__LetExpCS__Group__4__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__LetExpCS__Group__4__Impl();
@@ -31376,23 +31484,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group__4__Impl"
-    // InternalEssentialOCL.g:9280:1: rule__LetExpCS__Group__4__Impl : ( ( rule__LetExpCS__OwnedInExpressionAssignment_4 ) ) ;
+    // InternalEssentialOCL.g:9307:1: rule__LetExpCS__Group__4__Impl : ( ( rule__LetExpCS__OwnedInExpressionAssignment_4 ) ) ;
     public final void rule__LetExpCS__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9284:1: ( ( ( rule__LetExpCS__OwnedInExpressionAssignment_4 ) ) )
-            // InternalEssentialOCL.g:9285:1: ( ( rule__LetExpCS__OwnedInExpressionAssignment_4 ) )
+            // InternalEssentialOCL.g:9311:1: ( ( ( rule__LetExpCS__OwnedInExpressionAssignment_4 ) ) )
+            // InternalEssentialOCL.g:9312:1: ( ( rule__LetExpCS__OwnedInExpressionAssignment_4 ) )
             {
-            // InternalEssentialOCL.g:9285:1: ( ( rule__LetExpCS__OwnedInExpressionAssignment_4 ) )
-            // InternalEssentialOCL.g:9286:2: ( rule__LetExpCS__OwnedInExpressionAssignment_4 )
+            // InternalEssentialOCL.g:9312:1: ( ( rule__LetExpCS__OwnedInExpressionAssignment_4 ) )
+            // InternalEssentialOCL.g:9313:2: ( rule__LetExpCS__OwnedInExpressionAssignment_4 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetExpCSAccess().getOwnedInExpressionAssignment_4());
             }
-            // InternalEssentialOCL.g:9287:2: ( rule__LetExpCS__OwnedInExpressionAssignment_4 )
-            // InternalEssentialOCL.g:9287:3: rule__LetExpCS__OwnedInExpressionAssignment_4
+            // InternalEssentialOCL.g:9314:2: ( rule__LetExpCS__OwnedInExpressionAssignment_4 )
+            // InternalEssentialOCL.g:9314:3: rule__LetExpCS__OwnedInExpressionAssignment_4
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__LetExpCS__OwnedInExpressionAssignment_4();
@@ -31427,14 +31535,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group_2__0"
-    // InternalEssentialOCL.g:9296:1: rule__LetExpCS__Group_2__0 : rule__LetExpCS__Group_2__0__Impl rule__LetExpCS__Group_2__1 ;
+    // InternalEssentialOCL.g:9323:1: rule__LetExpCS__Group_2__0 : rule__LetExpCS__Group_2__0__Impl rule__LetExpCS__Group_2__1 ;
     public final void rule__LetExpCS__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9300:1: ( rule__LetExpCS__Group_2__0__Impl rule__LetExpCS__Group_2__1 )
-            // InternalEssentialOCL.g:9301:2: rule__LetExpCS__Group_2__0__Impl rule__LetExpCS__Group_2__1
+            // InternalEssentialOCL.g:9327:1: ( rule__LetExpCS__Group_2__0__Impl rule__LetExpCS__Group_2__1 )
+            // InternalEssentialOCL.g:9328:2: rule__LetExpCS__Group_2__0__Impl rule__LetExpCS__Group_2__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__LetExpCS__Group_2__0__Impl();
@@ -31465,17 +31573,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group_2__0__Impl"
-    // InternalEssentialOCL.g:9308:1: rule__LetExpCS__Group_2__0__Impl : ( ',' ) ;
+    // InternalEssentialOCL.g:9335:1: rule__LetExpCS__Group_2__0__Impl : ( ',' ) ;
     public final void rule__LetExpCS__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9312:1: ( ( ',' ) )
-            // InternalEssentialOCL.g:9313:1: ( ',' )
+            // InternalEssentialOCL.g:9339:1: ( ( ',' ) )
+            // InternalEssentialOCL.g:9340:1: ( ',' )
             {
-            // InternalEssentialOCL.g:9313:1: ( ',' )
-            // InternalEssentialOCL.g:9314:2: ','
+            // InternalEssentialOCL.g:9340:1: ( ',' )
+            // InternalEssentialOCL.g:9341:2: ','
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetExpCSAccess().getCommaKeyword_2_0());
@@ -31506,14 +31614,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group_2__1"
-    // InternalEssentialOCL.g:9323:1: rule__LetExpCS__Group_2__1 : rule__LetExpCS__Group_2__1__Impl ;
+    // InternalEssentialOCL.g:9350:1: rule__LetExpCS__Group_2__1 : rule__LetExpCS__Group_2__1__Impl ;
     public final void rule__LetExpCS__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9327:1: ( rule__LetExpCS__Group_2__1__Impl )
-            // InternalEssentialOCL.g:9328:2: rule__LetExpCS__Group_2__1__Impl
+            // InternalEssentialOCL.g:9354:1: ( rule__LetExpCS__Group_2__1__Impl )
+            // InternalEssentialOCL.g:9355:2: rule__LetExpCS__Group_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__LetExpCS__Group_2__1__Impl();
@@ -31539,23 +31647,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__Group_2__1__Impl"
-    // InternalEssentialOCL.g:9334:1: rule__LetExpCS__Group_2__1__Impl : ( ( rule__LetExpCS__OwnedVariablesAssignment_2_1 ) ) ;
+    // InternalEssentialOCL.g:9361:1: rule__LetExpCS__Group_2__1__Impl : ( ( rule__LetExpCS__OwnedVariablesAssignment_2_1 ) ) ;
     public final void rule__LetExpCS__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9338:1: ( ( ( rule__LetExpCS__OwnedVariablesAssignment_2_1 ) ) )
-            // InternalEssentialOCL.g:9339:1: ( ( rule__LetExpCS__OwnedVariablesAssignment_2_1 ) )
+            // InternalEssentialOCL.g:9365:1: ( ( ( rule__LetExpCS__OwnedVariablesAssignment_2_1 ) ) )
+            // InternalEssentialOCL.g:9366:1: ( ( rule__LetExpCS__OwnedVariablesAssignment_2_1 ) )
             {
-            // InternalEssentialOCL.g:9339:1: ( ( rule__LetExpCS__OwnedVariablesAssignment_2_1 ) )
-            // InternalEssentialOCL.g:9340:2: ( rule__LetExpCS__OwnedVariablesAssignment_2_1 )
+            // InternalEssentialOCL.g:9366:1: ( ( rule__LetExpCS__OwnedVariablesAssignment_2_1 ) )
+            // InternalEssentialOCL.g:9367:2: ( rule__LetExpCS__OwnedVariablesAssignment_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetExpCSAccess().getOwnedVariablesAssignment_2_1());
             }
-            // InternalEssentialOCL.g:9341:2: ( rule__LetExpCS__OwnedVariablesAssignment_2_1 )
-            // InternalEssentialOCL.g:9341:3: rule__LetExpCS__OwnedVariablesAssignment_2_1
+            // InternalEssentialOCL.g:9368:2: ( rule__LetExpCS__OwnedVariablesAssignment_2_1 )
+            // InternalEssentialOCL.g:9368:3: rule__LetExpCS__OwnedVariablesAssignment_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__LetExpCS__OwnedVariablesAssignment_2_1();
@@ -31590,14 +31698,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group__0"
-    // InternalEssentialOCL.g:9350:1: rule__LetVariableCS__Group__0 : rule__LetVariableCS__Group__0__Impl rule__LetVariableCS__Group__1 ;
+    // InternalEssentialOCL.g:9377:1: rule__LetVariableCS__Group__0 : rule__LetVariableCS__Group__0__Impl rule__LetVariableCS__Group__1 ;
     public final void rule__LetVariableCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9354:1: ( rule__LetVariableCS__Group__0__Impl rule__LetVariableCS__Group__1 )
-            // InternalEssentialOCL.g:9355:2: rule__LetVariableCS__Group__0__Impl rule__LetVariableCS__Group__1
+            // InternalEssentialOCL.g:9381:1: ( rule__LetVariableCS__Group__0__Impl rule__LetVariableCS__Group__1 )
+            // InternalEssentialOCL.g:9382:2: rule__LetVariableCS__Group__0__Impl rule__LetVariableCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_49);
             rule__LetVariableCS__Group__0__Impl();
@@ -31628,23 +31736,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group__0__Impl"
-    // InternalEssentialOCL.g:9362:1: rule__LetVariableCS__Group__0__Impl : ( ( rule__LetVariableCS__NameAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:9389:1: rule__LetVariableCS__Group__0__Impl : ( ( rule__LetVariableCS__NameAssignment_0 ) ) ;
     public final void rule__LetVariableCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9366:1: ( ( ( rule__LetVariableCS__NameAssignment_0 ) ) )
-            // InternalEssentialOCL.g:9367:1: ( ( rule__LetVariableCS__NameAssignment_0 ) )
+            // InternalEssentialOCL.g:9393:1: ( ( ( rule__LetVariableCS__NameAssignment_0 ) ) )
+            // InternalEssentialOCL.g:9394:1: ( ( rule__LetVariableCS__NameAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:9367:1: ( ( rule__LetVariableCS__NameAssignment_0 ) )
-            // InternalEssentialOCL.g:9368:2: ( rule__LetVariableCS__NameAssignment_0 )
+            // InternalEssentialOCL.g:9394:1: ( ( rule__LetVariableCS__NameAssignment_0 ) )
+            // InternalEssentialOCL.g:9395:2: ( rule__LetVariableCS__NameAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetVariableCSAccess().getNameAssignment_0());
             }
-            // InternalEssentialOCL.g:9369:2: ( rule__LetVariableCS__NameAssignment_0 )
-            // InternalEssentialOCL.g:9369:3: rule__LetVariableCS__NameAssignment_0
+            // InternalEssentialOCL.g:9396:2: ( rule__LetVariableCS__NameAssignment_0 )
+            // InternalEssentialOCL.g:9396:3: rule__LetVariableCS__NameAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__LetVariableCS__NameAssignment_0();
@@ -31679,14 +31787,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group__1"
-    // InternalEssentialOCL.g:9377:1: rule__LetVariableCS__Group__1 : rule__LetVariableCS__Group__1__Impl rule__LetVariableCS__Group__2 ;
+    // InternalEssentialOCL.g:9404:1: rule__LetVariableCS__Group__1 : rule__LetVariableCS__Group__1__Impl rule__LetVariableCS__Group__2 ;
     public final void rule__LetVariableCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9381:1: ( rule__LetVariableCS__Group__1__Impl rule__LetVariableCS__Group__2 )
-            // InternalEssentialOCL.g:9382:2: rule__LetVariableCS__Group__1__Impl rule__LetVariableCS__Group__2
+            // InternalEssentialOCL.g:9408:1: ( rule__LetVariableCS__Group__1__Impl rule__LetVariableCS__Group__2 )
+            // InternalEssentialOCL.g:9409:2: rule__LetVariableCS__Group__1__Impl rule__LetVariableCS__Group__2
             {
             pushFollow(FollowSets000.FOLLOW_49);
             rule__LetVariableCS__Group__1__Impl();
@@ -31717,31 +31825,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group__1__Impl"
-    // InternalEssentialOCL.g:9389:1: rule__LetVariableCS__Group__1__Impl : ( ( rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 )? ) ;
+    // InternalEssentialOCL.g:9416:1: rule__LetVariableCS__Group__1__Impl : ( ( rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 )? ) ;
     public final void rule__LetVariableCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9393:1: ( ( ( rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 )? ) )
-            // InternalEssentialOCL.g:9394:1: ( ( rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 )? )
+            // InternalEssentialOCL.g:9420:1: ( ( ( rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 )? ) )
+            // InternalEssentialOCL.g:9421:1: ( ( rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 )? )
             {
-            // InternalEssentialOCL.g:9394:1: ( ( rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 )? )
-            // InternalEssentialOCL.g:9395:2: ( rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 )?
+            // InternalEssentialOCL.g:9421:1: ( ( rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 )? )
+            // InternalEssentialOCL.g:9422:2: ( rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetVariableCSAccess().getOwnedRoundBracketedClauseAssignment_1());
             }
-            // InternalEssentialOCL.g:9396:2: ( rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 )?
-            int alt88=2;
-            int LA88_0 = input.LA(1);
+            // InternalEssentialOCL.g:9423:2: ( rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 )?
+            int alt89=2;
+            int LA89_0 = input.LA(1);
 
-            if ( (LA88_0==59) ) {
-                alt88=1;
+            if ( (LA89_0==59) ) {
+                alt89=1;
             }
-            switch (alt88) {
+            switch (alt89) {
                 case 1 :
-                    // InternalEssentialOCL.g:9396:3: rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1
+                    // InternalEssentialOCL.g:9423:3: rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1();
@@ -31779,14 +31887,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group__2"
-    // InternalEssentialOCL.g:9404:1: rule__LetVariableCS__Group__2 : rule__LetVariableCS__Group__2__Impl rule__LetVariableCS__Group__3 ;
+    // InternalEssentialOCL.g:9431:1: rule__LetVariableCS__Group__2 : rule__LetVariableCS__Group__2__Impl rule__LetVariableCS__Group__3 ;
     public final void rule__LetVariableCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9408:1: ( rule__LetVariableCS__Group__2__Impl rule__LetVariableCS__Group__3 )
-            // InternalEssentialOCL.g:9409:2: rule__LetVariableCS__Group__2__Impl rule__LetVariableCS__Group__3
+            // InternalEssentialOCL.g:9435:1: ( rule__LetVariableCS__Group__2__Impl rule__LetVariableCS__Group__3 )
+            // InternalEssentialOCL.g:9436:2: rule__LetVariableCS__Group__2__Impl rule__LetVariableCS__Group__3
             {
             pushFollow(FollowSets000.FOLLOW_49);
             rule__LetVariableCS__Group__2__Impl();
@@ -31817,31 +31925,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group__2__Impl"
-    // InternalEssentialOCL.g:9416:1: rule__LetVariableCS__Group__2__Impl : ( ( rule__LetVariableCS__Group_2__0 )? ) ;
+    // InternalEssentialOCL.g:9443:1: rule__LetVariableCS__Group__2__Impl : ( ( rule__LetVariableCS__Group_2__0 )? ) ;
     public final void rule__LetVariableCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9420:1: ( ( ( rule__LetVariableCS__Group_2__0 )? ) )
-            // InternalEssentialOCL.g:9421:1: ( ( rule__LetVariableCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:9447:1: ( ( ( rule__LetVariableCS__Group_2__0 )? ) )
+            // InternalEssentialOCL.g:9448:1: ( ( rule__LetVariableCS__Group_2__0 )? )
             {
-            // InternalEssentialOCL.g:9421:1: ( ( rule__LetVariableCS__Group_2__0 )? )
-            // InternalEssentialOCL.g:9422:2: ( rule__LetVariableCS__Group_2__0 )?
+            // InternalEssentialOCL.g:9448:1: ( ( rule__LetVariableCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:9449:2: ( rule__LetVariableCS__Group_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetVariableCSAccess().getGroup_2());
             }
-            // InternalEssentialOCL.g:9423:2: ( rule__LetVariableCS__Group_2__0 )?
-            int alt89=2;
-            int LA89_0 = input.LA(1);
+            // InternalEssentialOCL.g:9450:2: ( rule__LetVariableCS__Group_2__0 )?
+            int alt90=2;
+            int LA90_0 = input.LA(1);
 
-            if ( (LA89_0==62) ) {
-                alt89=1;
+            if ( (LA90_0==62) ) {
+                alt90=1;
             }
-            switch (alt89) {
+            switch (alt90) {
                 case 1 :
-                    // InternalEssentialOCL.g:9423:3: rule__LetVariableCS__Group_2__0
+                    // InternalEssentialOCL.g:9450:3: rule__LetVariableCS__Group_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__LetVariableCS__Group_2__0();
@@ -31879,14 +31987,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group__3"
-    // InternalEssentialOCL.g:9431:1: rule__LetVariableCS__Group__3 : rule__LetVariableCS__Group__3__Impl rule__LetVariableCS__Group__4 ;
+    // InternalEssentialOCL.g:9458:1: rule__LetVariableCS__Group__3 : rule__LetVariableCS__Group__3__Impl rule__LetVariableCS__Group__4 ;
     public final void rule__LetVariableCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9435:1: ( rule__LetVariableCS__Group__3__Impl rule__LetVariableCS__Group__4 )
-            // InternalEssentialOCL.g:9436:2: rule__LetVariableCS__Group__3__Impl rule__LetVariableCS__Group__4
+            // InternalEssentialOCL.g:9462:1: ( rule__LetVariableCS__Group__3__Impl rule__LetVariableCS__Group__4 )
+            // InternalEssentialOCL.g:9463:2: rule__LetVariableCS__Group__3__Impl rule__LetVariableCS__Group__4
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__LetVariableCS__Group__3__Impl();
@@ -31917,17 +32025,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group__3__Impl"
-    // InternalEssentialOCL.g:9443:1: rule__LetVariableCS__Group__3__Impl : ( '=' ) ;
+    // InternalEssentialOCL.g:9470:1: rule__LetVariableCS__Group__3__Impl : ( '=' ) ;
     public final void rule__LetVariableCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9447:1: ( ( '=' ) )
-            // InternalEssentialOCL.g:9448:1: ( '=' )
+            // InternalEssentialOCL.g:9474:1: ( ( '=' ) )
+            // InternalEssentialOCL.g:9475:1: ( '=' )
             {
-            // InternalEssentialOCL.g:9448:1: ( '=' )
-            // InternalEssentialOCL.g:9449:2: '='
+            // InternalEssentialOCL.g:9475:1: ( '=' )
+            // InternalEssentialOCL.g:9476:2: '='
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetVariableCSAccess().getEqualsSignKeyword_3());
@@ -31958,14 +32066,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group__4"
-    // InternalEssentialOCL.g:9458:1: rule__LetVariableCS__Group__4 : rule__LetVariableCS__Group__4__Impl ;
+    // InternalEssentialOCL.g:9485:1: rule__LetVariableCS__Group__4 : rule__LetVariableCS__Group__4__Impl ;
     public final void rule__LetVariableCS__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9462:1: ( rule__LetVariableCS__Group__4__Impl )
-            // InternalEssentialOCL.g:9463:2: rule__LetVariableCS__Group__4__Impl
+            // InternalEssentialOCL.g:9489:1: ( rule__LetVariableCS__Group__4__Impl )
+            // InternalEssentialOCL.g:9490:2: rule__LetVariableCS__Group__4__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__LetVariableCS__Group__4__Impl();
@@ -31991,23 +32099,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group__4__Impl"
-    // InternalEssentialOCL.g:9469:1: rule__LetVariableCS__Group__4__Impl : ( ( rule__LetVariableCS__OwnedInitExpressionAssignment_4 ) ) ;
+    // InternalEssentialOCL.g:9496:1: rule__LetVariableCS__Group__4__Impl : ( ( rule__LetVariableCS__OwnedInitExpressionAssignment_4 ) ) ;
     public final void rule__LetVariableCS__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9473:1: ( ( ( rule__LetVariableCS__OwnedInitExpressionAssignment_4 ) ) )
-            // InternalEssentialOCL.g:9474:1: ( ( rule__LetVariableCS__OwnedInitExpressionAssignment_4 ) )
+            // InternalEssentialOCL.g:9500:1: ( ( ( rule__LetVariableCS__OwnedInitExpressionAssignment_4 ) ) )
+            // InternalEssentialOCL.g:9501:1: ( ( rule__LetVariableCS__OwnedInitExpressionAssignment_4 ) )
             {
-            // InternalEssentialOCL.g:9474:1: ( ( rule__LetVariableCS__OwnedInitExpressionAssignment_4 ) )
-            // InternalEssentialOCL.g:9475:2: ( rule__LetVariableCS__OwnedInitExpressionAssignment_4 )
+            // InternalEssentialOCL.g:9501:1: ( ( rule__LetVariableCS__OwnedInitExpressionAssignment_4 ) )
+            // InternalEssentialOCL.g:9502:2: ( rule__LetVariableCS__OwnedInitExpressionAssignment_4 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetVariableCSAccess().getOwnedInitExpressionAssignment_4());
             }
-            // InternalEssentialOCL.g:9476:2: ( rule__LetVariableCS__OwnedInitExpressionAssignment_4 )
-            // InternalEssentialOCL.g:9476:3: rule__LetVariableCS__OwnedInitExpressionAssignment_4
+            // InternalEssentialOCL.g:9503:2: ( rule__LetVariableCS__OwnedInitExpressionAssignment_4 )
+            // InternalEssentialOCL.g:9503:3: rule__LetVariableCS__OwnedInitExpressionAssignment_4
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__LetVariableCS__OwnedInitExpressionAssignment_4();
@@ -32042,14 +32150,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group_2__0"
-    // InternalEssentialOCL.g:9485:1: rule__LetVariableCS__Group_2__0 : rule__LetVariableCS__Group_2__0__Impl rule__LetVariableCS__Group_2__1 ;
+    // InternalEssentialOCL.g:9512:1: rule__LetVariableCS__Group_2__0 : rule__LetVariableCS__Group_2__0__Impl rule__LetVariableCS__Group_2__1 ;
     public final void rule__LetVariableCS__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9489:1: ( rule__LetVariableCS__Group_2__0__Impl rule__LetVariableCS__Group_2__1 )
-            // InternalEssentialOCL.g:9490:2: rule__LetVariableCS__Group_2__0__Impl rule__LetVariableCS__Group_2__1
+            // InternalEssentialOCL.g:9516:1: ( rule__LetVariableCS__Group_2__0__Impl rule__LetVariableCS__Group_2__1 )
+            // InternalEssentialOCL.g:9517:2: rule__LetVariableCS__Group_2__0__Impl rule__LetVariableCS__Group_2__1
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__LetVariableCS__Group_2__0__Impl();
@@ -32080,17 +32188,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group_2__0__Impl"
-    // InternalEssentialOCL.g:9497:1: rule__LetVariableCS__Group_2__0__Impl : ( ':' ) ;
+    // InternalEssentialOCL.g:9524:1: rule__LetVariableCS__Group_2__0__Impl : ( ':' ) ;
     public final void rule__LetVariableCS__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9501:1: ( ( ':' ) )
-            // InternalEssentialOCL.g:9502:1: ( ':' )
+            // InternalEssentialOCL.g:9528:1: ( ( ':' ) )
+            // InternalEssentialOCL.g:9529:1: ( ':' )
             {
-            // InternalEssentialOCL.g:9502:1: ( ':' )
-            // InternalEssentialOCL.g:9503:2: ':'
+            // InternalEssentialOCL.g:9529:1: ( ':' )
+            // InternalEssentialOCL.g:9530:2: ':'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetVariableCSAccess().getColonKeyword_2_0());
@@ -32121,14 +32229,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group_2__1"
-    // InternalEssentialOCL.g:9512:1: rule__LetVariableCS__Group_2__1 : rule__LetVariableCS__Group_2__1__Impl ;
+    // InternalEssentialOCL.g:9539:1: rule__LetVariableCS__Group_2__1 : rule__LetVariableCS__Group_2__1__Impl ;
     public final void rule__LetVariableCS__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9516:1: ( rule__LetVariableCS__Group_2__1__Impl )
-            // InternalEssentialOCL.g:9517:2: rule__LetVariableCS__Group_2__1__Impl
+            // InternalEssentialOCL.g:9543:1: ( rule__LetVariableCS__Group_2__1__Impl )
+            // InternalEssentialOCL.g:9544:2: rule__LetVariableCS__Group_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__LetVariableCS__Group_2__1__Impl();
@@ -32154,23 +32262,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__Group_2__1__Impl"
-    // InternalEssentialOCL.g:9523:1: rule__LetVariableCS__Group_2__1__Impl : ( ( rule__LetVariableCS__OwnedTypeAssignment_2_1 ) ) ;
+    // InternalEssentialOCL.g:9550:1: rule__LetVariableCS__Group_2__1__Impl : ( ( rule__LetVariableCS__OwnedTypeAssignment_2_1 ) ) ;
     public final void rule__LetVariableCS__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9527:1: ( ( ( rule__LetVariableCS__OwnedTypeAssignment_2_1 ) ) )
-            // InternalEssentialOCL.g:9528:1: ( ( rule__LetVariableCS__OwnedTypeAssignment_2_1 ) )
+            // InternalEssentialOCL.g:9554:1: ( ( ( rule__LetVariableCS__OwnedTypeAssignment_2_1 ) ) )
+            // InternalEssentialOCL.g:9555:1: ( ( rule__LetVariableCS__OwnedTypeAssignment_2_1 ) )
             {
-            // InternalEssentialOCL.g:9528:1: ( ( rule__LetVariableCS__OwnedTypeAssignment_2_1 ) )
-            // InternalEssentialOCL.g:9529:2: ( rule__LetVariableCS__OwnedTypeAssignment_2_1 )
+            // InternalEssentialOCL.g:9555:1: ( ( rule__LetVariableCS__OwnedTypeAssignment_2_1 ) )
+            // InternalEssentialOCL.g:9556:2: ( rule__LetVariableCS__OwnedTypeAssignment_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetVariableCSAccess().getOwnedTypeAssignment_2_1());
             }
-            // InternalEssentialOCL.g:9530:2: ( rule__LetVariableCS__OwnedTypeAssignment_2_1 )
-            // InternalEssentialOCL.g:9530:3: rule__LetVariableCS__OwnedTypeAssignment_2_1
+            // InternalEssentialOCL.g:9557:2: ( rule__LetVariableCS__OwnedTypeAssignment_2_1 )
+            // InternalEssentialOCL.g:9557:3: rule__LetVariableCS__OwnedTypeAssignment_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__LetVariableCS__OwnedTypeAssignment_2_1();
@@ -32205,14 +32313,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NestedExpCS__Group__0"
-    // InternalEssentialOCL.g:9539:1: rule__NestedExpCS__Group__0 : rule__NestedExpCS__Group__0__Impl rule__NestedExpCS__Group__1 ;
+    // InternalEssentialOCL.g:9566:1: rule__NestedExpCS__Group__0 : rule__NestedExpCS__Group__0__Impl rule__NestedExpCS__Group__1 ;
     public final void rule__NestedExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9543:1: ( rule__NestedExpCS__Group__0__Impl rule__NestedExpCS__Group__1 )
-            // InternalEssentialOCL.g:9544:2: rule__NestedExpCS__Group__0__Impl rule__NestedExpCS__Group__1
+            // InternalEssentialOCL.g:9570:1: ( rule__NestedExpCS__Group__0__Impl rule__NestedExpCS__Group__1 )
+            // InternalEssentialOCL.g:9571:2: rule__NestedExpCS__Group__0__Impl rule__NestedExpCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_18);
             rule__NestedExpCS__Group__0__Impl();
@@ -32243,17 +32351,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NestedExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:9551:1: rule__NestedExpCS__Group__0__Impl : ( '(' ) ;
+    // InternalEssentialOCL.g:9578:1: rule__NestedExpCS__Group__0__Impl : ( '(' ) ;
     public final void rule__NestedExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9555:1: ( ( '(' ) )
-            // InternalEssentialOCL.g:9556:1: ( '(' )
+            // InternalEssentialOCL.g:9582:1: ( ( '(' ) )
+            // InternalEssentialOCL.g:9583:1: ( '(' )
             {
-            // InternalEssentialOCL.g:9556:1: ( '(' )
-            // InternalEssentialOCL.g:9557:2: '('
+            // InternalEssentialOCL.g:9583:1: ( '(' )
+            // InternalEssentialOCL.g:9584:2: '('
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNestedExpCSAccess().getLeftParenthesisKeyword_0());
@@ -32284,16 +32392,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NestedExpCS__Group__1"
-    // InternalEssentialOCL.g:9566:1: rule__NestedExpCS__Group__1 : rule__NestedExpCS__Group__1__Impl rule__NestedExpCS__Group__2 ;
+    // InternalEssentialOCL.g:9593:1: rule__NestedExpCS__Group__1 : rule__NestedExpCS__Group__1__Impl rule__NestedExpCS__Group__2 ;
     public final void rule__NestedExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9570:1: ( rule__NestedExpCS__Group__1__Impl rule__NestedExpCS__Group__2 )
-            // InternalEssentialOCL.g:9571:2: rule__NestedExpCS__Group__1__Impl rule__NestedExpCS__Group__2
+            // InternalEssentialOCL.g:9597:1: ( rule__NestedExpCS__Group__1__Impl rule__NestedExpCS__Group__2 )
+            // InternalEssentialOCL.g:9598:2: rule__NestedExpCS__Group__1__Impl rule__NestedExpCS__Group__2
             {
-            pushFollow(FollowSets000.FOLLOW_9);
+            pushFollow(FollowSets000.FOLLOW_50);
             rule__NestedExpCS__Group__1__Impl();
 
             state._fsp--;
@@ -32322,23 +32430,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NestedExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:9578:1: rule__NestedExpCS__Group__1__Impl : ( ( rule__NestedExpCS__OwnedExpressionAssignment_1 ) ) ;
+    // InternalEssentialOCL.g:9605:1: rule__NestedExpCS__Group__1__Impl : ( ( rule__NestedExpCS__OwnedExpressionAssignment_1 ) ) ;
     public final void rule__NestedExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9582:1: ( ( ( rule__NestedExpCS__OwnedExpressionAssignment_1 ) ) )
-            // InternalEssentialOCL.g:9583:1: ( ( rule__NestedExpCS__OwnedExpressionAssignment_1 ) )
+            // InternalEssentialOCL.g:9609:1: ( ( ( rule__NestedExpCS__OwnedExpressionAssignment_1 ) ) )
+            // InternalEssentialOCL.g:9610:1: ( ( rule__NestedExpCS__OwnedExpressionAssignment_1 ) )
             {
-            // InternalEssentialOCL.g:9583:1: ( ( rule__NestedExpCS__OwnedExpressionAssignment_1 ) )
-            // InternalEssentialOCL.g:9584:2: ( rule__NestedExpCS__OwnedExpressionAssignment_1 )
+            // InternalEssentialOCL.g:9610:1: ( ( rule__NestedExpCS__OwnedExpressionAssignment_1 ) )
+            // InternalEssentialOCL.g:9611:2: ( rule__NestedExpCS__OwnedExpressionAssignment_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNestedExpCSAccess().getOwnedExpressionAssignment_1());
             }
-            // InternalEssentialOCL.g:9585:2: ( rule__NestedExpCS__OwnedExpressionAssignment_1 )
-            // InternalEssentialOCL.g:9585:3: rule__NestedExpCS__OwnedExpressionAssignment_1
+            // InternalEssentialOCL.g:9612:2: ( rule__NestedExpCS__OwnedExpressionAssignment_1 )
+            // InternalEssentialOCL.g:9612:3: rule__NestedExpCS__OwnedExpressionAssignment_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NestedExpCS__OwnedExpressionAssignment_1();
@@ -32373,14 +32481,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NestedExpCS__Group__2"
-    // InternalEssentialOCL.g:9593:1: rule__NestedExpCS__Group__2 : rule__NestedExpCS__Group__2__Impl ;
+    // InternalEssentialOCL.g:9620:1: rule__NestedExpCS__Group__2 : rule__NestedExpCS__Group__2__Impl ;
     public final void rule__NestedExpCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9597:1: ( rule__NestedExpCS__Group__2__Impl )
-            // InternalEssentialOCL.g:9598:2: rule__NestedExpCS__Group__2__Impl
+            // InternalEssentialOCL.g:9624:1: ( rule__NestedExpCS__Group__2__Impl )
+            // InternalEssentialOCL.g:9625:2: rule__NestedExpCS__Group__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__NestedExpCS__Group__2__Impl();
@@ -32406,17 +32514,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NestedExpCS__Group__2__Impl"
-    // InternalEssentialOCL.g:9604:1: rule__NestedExpCS__Group__2__Impl : ( ')' ) ;
+    // InternalEssentialOCL.g:9631:1: rule__NestedExpCS__Group__2__Impl : ( ')' ) ;
     public final void rule__NestedExpCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9608:1: ( ( ')' ) )
-            // InternalEssentialOCL.g:9609:1: ( ')' )
+            // InternalEssentialOCL.g:9635:1: ( ( ')' ) )
+            // InternalEssentialOCL.g:9636:1: ( ')' )
             {
-            // InternalEssentialOCL.g:9609:1: ( ')' )
-            // InternalEssentialOCL.g:9610:2: ')'
+            // InternalEssentialOCL.g:9636:1: ( ')' )
+            // InternalEssentialOCL.g:9637:2: ')'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNestedExpCSAccess().getRightParenthesisKeyword_2());
@@ -32447,16 +32555,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SelfExpCS__Group__0"
-    // InternalEssentialOCL.g:9620:1: rule__SelfExpCS__Group__0 : rule__SelfExpCS__Group__0__Impl rule__SelfExpCS__Group__1 ;
+    // InternalEssentialOCL.g:9647:1: rule__SelfExpCS__Group__0 : rule__SelfExpCS__Group__0__Impl rule__SelfExpCS__Group__1 ;
     public final void rule__SelfExpCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9624:1: ( rule__SelfExpCS__Group__0__Impl rule__SelfExpCS__Group__1 )
-            // InternalEssentialOCL.g:9625:2: rule__SelfExpCS__Group__0__Impl rule__SelfExpCS__Group__1
+            // InternalEssentialOCL.g:9651:1: ( rule__SelfExpCS__Group__0__Impl rule__SelfExpCS__Group__1 )
+            // InternalEssentialOCL.g:9652:2: rule__SelfExpCS__Group__0__Impl rule__SelfExpCS__Group__1
             {
-            pushFollow(FollowSets000.FOLLOW_50);
+            pushFollow(FollowSets000.FOLLOW_51);
             rule__SelfExpCS__Group__0__Impl();
 
             state._fsp--;
@@ -32485,23 +32593,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SelfExpCS__Group__0__Impl"
-    // InternalEssentialOCL.g:9632:1: rule__SelfExpCS__Group__0__Impl : ( () ) ;
+    // InternalEssentialOCL.g:9659:1: rule__SelfExpCS__Group__0__Impl : ( () ) ;
     public final void rule__SelfExpCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9636:1: ( ( () ) )
-            // InternalEssentialOCL.g:9637:1: ( () )
+            // InternalEssentialOCL.g:9663:1: ( ( () ) )
+            // InternalEssentialOCL.g:9664:1: ( () )
             {
-            // InternalEssentialOCL.g:9637:1: ( () )
-            // InternalEssentialOCL.g:9638:2: ()
+            // InternalEssentialOCL.g:9664:1: ( () )
+            // InternalEssentialOCL.g:9665:2: ()
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getSelfExpCSAccess().getSelfExpCSAction_0());
             }
-            // InternalEssentialOCL.g:9639:2: ()
-            // InternalEssentialOCL.g:9639:3:
+            // InternalEssentialOCL.g:9666:2: ()
+            // InternalEssentialOCL.g:9666:3:
             {
             }
 
@@ -32526,14 +32634,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SelfExpCS__Group__1"
-    // InternalEssentialOCL.g:9647:1: rule__SelfExpCS__Group__1 : rule__SelfExpCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:9674:1: rule__SelfExpCS__Group__1 : rule__SelfExpCS__Group__1__Impl ;
     public final void rule__SelfExpCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9651:1: ( rule__SelfExpCS__Group__1__Impl )
-            // InternalEssentialOCL.g:9652:2: rule__SelfExpCS__Group__1__Impl
+            // InternalEssentialOCL.g:9678:1: ( rule__SelfExpCS__Group__1__Impl )
+            // InternalEssentialOCL.g:9679:2: rule__SelfExpCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__SelfExpCS__Group__1__Impl();
@@ -32559,17 +32667,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SelfExpCS__Group__1__Impl"
-    // InternalEssentialOCL.g:9658:1: rule__SelfExpCS__Group__1__Impl : ( 'self' ) ;
+    // InternalEssentialOCL.g:9685:1: rule__SelfExpCS__Group__1__Impl : ( 'self' ) ;
     public final void rule__SelfExpCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9662:1: ( ( 'self' ) )
-            // InternalEssentialOCL.g:9663:1: ( 'self' )
+            // InternalEssentialOCL.g:9689:1: ( ( 'self' ) )
+            // InternalEssentialOCL.g:9690:1: ( 'self' )
             {
-            // InternalEssentialOCL.g:9663:1: ( 'self' )
-            // InternalEssentialOCL.g:9664:2: 'self'
+            // InternalEssentialOCL.g:9690:1: ( 'self' )
+            // InternalEssentialOCL.g:9691:2: 'self'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getSelfExpCSAccess().getSelfKeyword_1());
@@ -32600,14 +32708,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityBoundsCS__Group__0"
-    // InternalEssentialOCL.g:9674:1: rule__MultiplicityBoundsCS__Group__0 : rule__MultiplicityBoundsCS__Group__0__Impl rule__MultiplicityBoundsCS__Group__1 ;
+    // InternalEssentialOCL.g:9701:1: rule__MultiplicityBoundsCS__Group__0 : rule__MultiplicityBoundsCS__Group__0__Impl rule__MultiplicityBoundsCS__Group__1 ;
     public final void rule__MultiplicityBoundsCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9678:1: ( rule__MultiplicityBoundsCS__Group__0__Impl rule__MultiplicityBoundsCS__Group__1 )
-            // InternalEssentialOCL.g:9679:2: rule__MultiplicityBoundsCS__Group__0__Impl rule__MultiplicityBoundsCS__Group__1
+            // InternalEssentialOCL.g:9705:1: ( rule__MultiplicityBoundsCS__Group__0__Impl rule__MultiplicityBoundsCS__Group__1 )
+            // InternalEssentialOCL.g:9706:2: rule__MultiplicityBoundsCS__Group__0__Impl rule__MultiplicityBoundsCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_17);
             rule__MultiplicityBoundsCS__Group__0__Impl();
@@ -32638,23 +32746,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityBoundsCS__Group__0__Impl"
-    // InternalEssentialOCL.g:9686:1: rule__MultiplicityBoundsCS__Group__0__Impl : ( ( rule__MultiplicityBoundsCS__LowerBoundAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:9713:1: rule__MultiplicityBoundsCS__Group__0__Impl : ( ( rule__MultiplicityBoundsCS__LowerBoundAssignment_0 ) ) ;
     public final void rule__MultiplicityBoundsCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9690:1: ( ( ( rule__MultiplicityBoundsCS__LowerBoundAssignment_0 ) ) )
-            // InternalEssentialOCL.g:9691:1: ( ( rule__MultiplicityBoundsCS__LowerBoundAssignment_0 ) )
+            // InternalEssentialOCL.g:9717:1: ( ( ( rule__MultiplicityBoundsCS__LowerBoundAssignment_0 ) ) )
+            // InternalEssentialOCL.g:9718:1: ( ( rule__MultiplicityBoundsCS__LowerBoundAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:9691:1: ( ( rule__MultiplicityBoundsCS__LowerBoundAssignment_0 ) )
-            // InternalEssentialOCL.g:9692:2: ( rule__MultiplicityBoundsCS__LowerBoundAssignment_0 )
+            // InternalEssentialOCL.g:9718:1: ( ( rule__MultiplicityBoundsCS__LowerBoundAssignment_0 ) )
+            // InternalEssentialOCL.g:9719:2: ( rule__MultiplicityBoundsCS__LowerBoundAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityBoundsCSAccess().getLowerBoundAssignment_0());
             }
-            // InternalEssentialOCL.g:9693:2: ( rule__MultiplicityBoundsCS__LowerBoundAssignment_0 )
-            // InternalEssentialOCL.g:9693:3: rule__MultiplicityBoundsCS__LowerBoundAssignment_0
+            // InternalEssentialOCL.g:9720:2: ( rule__MultiplicityBoundsCS__LowerBoundAssignment_0 )
+            // InternalEssentialOCL.g:9720:3: rule__MultiplicityBoundsCS__LowerBoundAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MultiplicityBoundsCS__LowerBoundAssignment_0();
@@ -32689,14 +32797,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityBoundsCS__Group__1"
-    // InternalEssentialOCL.g:9701:1: rule__MultiplicityBoundsCS__Group__1 : rule__MultiplicityBoundsCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:9728:1: rule__MultiplicityBoundsCS__Group__1 : rule__MultiplicityBoundsCS__Group__1__Impl ;
     public final void rule__MultiplicityBoundsCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9705:1: ( rule__MultiplicityBoundsCS__Group__1__Impl )
-            // InternalEssentialOCL.g:9706:2: rule__MultiplicityBoundsCS__Group__1__Impl
+            // InternalEssentialOCL.g:9732:1: ( rule__MultiplicityBoundsCS__Group__1__Impl )
+            // InternalEssentialOCL.g:9733:2: rule__MultiplicityBoundsCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MultiplicityBoundsCS__Group__1__Impl();
@@ -32722,31 +32830,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityBoundsCS__Group__1__Impl"
-    // InternalEssentialOCL.g:9712:1: rule__MultiplicityBoundsCS__Group__1__Impl : ( ( rule__MultiplicityBoundsCS__Group_1__0 )? ) ;
+    // InternalEssentialOCL.g:9739:1: rule__MultiplicityBoundsCS__Group__1__Impl : ( ( rule__MultiplicityBoundsCS__Group_1__0 )? ) ;
     public final void rule__MultiplicityBoundsCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9716:1: ( ( ( rule__MultiplicityBoundsCS__Group_1__0 )? ) )
-            // InternalEssentialOCL.g:9717:1: ( ( rule__MultiplicityBoundsCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:9743:1: ( ( ( rule__MultiplicityBoundsCS__Group_1__0 )? ) )
+            // InternalEssentialOCL.g:9744:1: ( ( rule__MultiplicityBoundsCS__Group_1__0 )? )
             {
-            // InternalEssentialOCL.g:9717:1: ( ( rule__MultiplicityBoundsCS__Group_1__0 )? )
-            // InternalEssentialOCL.g:9718:2: ( rule__MultiplicityBoundsCS__Group_1__0 )?
+            // InternalEssentialOCL.g:9744:1: ( ( rule__MultiplicityBoundsCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:9745:2: ( rule__MultiplicityBoundsCS__Group_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityBoundsCSAccess().getGroup_1());
             }
-            // InternalEssentialOCL.g:9719:2: ( rule__MultiplicityBoundsCS__Group_1__0 )?
-            int alt90=2;
-            int LA90_0 = input.LA(1);
+            // InternalEssentialOCL.g:9746:2: ( rule__MultiplicityBoundsCS__Group_1__0 )?
+            int alt91=2;
+            int LA91_0 = input.LA(1);
 
-            if ( (LA90_0==65) ) {
-                alt90=1;
+            if ( (LA91_0==65) ) {
+                alt91=1;
             }
-            switch (alt90) {
+            switch (alt91) {
                 case 1 :
-                    // InternalEssentialOCL.g:9719:3: rule__MultiplicityBoundsCS__Group_1__0
+                    // InternalEssentialOCL.g:9746:3: rule__MultiplicityBoundsCS__Group_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__MultiplicityBoundsCS__Group_1__0();
@@ -32784,16 +32892,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityBoundsCS__Group_1__0"
-    // InternalEssentialOCL.g:9728:1: rule__MultiplicityBoundsCS__Group_1__0 : rule__MultiplicityBoundsCS__Group_1__0__Impl rule__MultiplicityBoundsCS__Group_1__1 ;
+    // InternalEssentialOCL.g:9755:1: rule__MultiplicityBoundsCS__Group_1__0 : rule__MultiplicityBoundsCS__Group_1__0__Impl rule__MultiplicityBoundsCS__Group_1__1 ;
     public final void rule__MultiplicityBoundsCS__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9732:1: ( rule__MultiplicityBoundsCS__Group_1__0__Impl rule__MultiplicityBoundsCS__Group_1__1 )
-            // InternalEssentialOCL.g:9733:2: rule__MultiplicityBoundsCS__Group_1__0__Impl rule__MultiplicityBoundsCS__Group_1__1
+            // InternalEssentialOCL.g:9759:1: ( rule__MultiplicityBoundsCS__Group_1__0__Impl rule__MultiplicityBoundsCS__Group_1__1 )
+            // InternalEssentialOCL.g:9760:2: rule__MultiplicityBoundsCS__Group_1__0__Impl rule__MultiplicityBoundsCS__Group_1__1
             {
-            pushFollow(FollowSets000.FOLLOW_51);
+            pushFollow(FollowSets000.FOLLOW_52);
             rule__MultiplicityBoundsCS__Group_1__0__Impl();
 
             state._fsp--;
@@ -32822,17 +32930,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityBoundsCS__Group_1__0__Impl"
-    // InternalEssentialOCL.g:9740:1: rule__MultiplicityBoundsCS__Group_1__0__Impl : ( '..' ) ;
+    // InternalEssentialOCL.g:9767:1: rule__MultiplicityBoundsCS__Group_1__0__Impl : ( '..' ) ;
     public final void rule__MultiplicityBoundsCS__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9744:1: ( ( '..' ) )
-            // InternalEssentialOCL.g:9745:1: ( '..' )
+            // InternalEssentialOCL.g:9771:1: ( ( '..' ) )
+            // InternalEssentialOCL.g:9772:1: ( '..' )
             {
-            // InternalEssentialOCL.g:9745:1: ( '..' )
-            // InternalEssentialOCL.g:9746:2: '..'
+            // InternalEssentialOCL.g:9772:1: ( '..' )
+            // InternalEssentialOCL.g:9773:2: '..'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityBoundsCSAccess().getFullStopFullStopKeyword_1_0());
@@ -32863,14 +32971,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityBoundsCS__Group_1__1"
-    // InternalEssentialOCL.g:9755:1: rule__MultiplicityBoundsCS__Group_1__1 : rule__MultiplicityBoundsCS__Group_1__1__Impl ;
+    // InternalEssentialOCL.g:9782:1: rule__MultiplicityBoundsCS__Group_1__1 : rule__MultiplicityBoundsCS__Group_1__1__Impl ;
     public final void rule__MultiplicityBoundsCS__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9759:1: ( rule__MultiplicityBoundsCS__Group_1__1__Impl )
-            // InternalEssentialOCL.g:9760:2: rule__MultiplicityBoundsCS__Group_1__1__Impl
+            // InternalEssentialOCL.g:9786:1: ( rule__MultiplicityBoundsCS__Group_1__1__Impl )
+            // InternalEssentialOCL.g:9787:2: rule__MultiplicityBoundsCS__Group_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MultiplicityBoundsCS__Group_1__1__Impl();
@@ -32896,23 +33004,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityBoundsCS__Group_1__1__Impl"
-    // InternalEssentialOCL.g:9766:1: rule__MultiplicityBoundsCS__Group_1__1__Impl : ( ( rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 ) ) ;
+    // InternalEssentialOCL.g:9793:1: rule__MultiplicityBoundsCS__Group_1__1__Impl : ( ( rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 ) ) ;
     public final void rule__MultiplicityBoundsCS__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9770:1: ( ( ( rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 ) ) )
-            // InternalEssentialOCL.g:9771:1: ( ( rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 ) )
+            // InternalEssentialOCL.g:9797:1: ( ( ( rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 ) ) )
+            // InternalEssentialOCL.g:9798:1: ( ( rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 ) )
             {
-            // InternalEssentialOCL.g:9771:1: ( ( rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 ) )
-            // InternalEssentialOCL.g:9772:2: ( rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 )
+            // InternalEssentialOCL.g:9798:1: ( ( rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 ) )
+            // InternalEssentialOCL.g:9799:2: ( rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityBoundsCSAccess().getUpperBoundAssignment_1_1());
             }
-            // InternalEssentialOCL.g:9773:2: ( rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 )
-            // InternalEssentialOCL.g:9773:3: rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1
+            // InternalEssentialOCL.g:9800:2: ( rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 )
+            // InternalEssentialOCL.g:9800:3: rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1();
@@ -32947,16 +33055,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityCS__Group__0"
-    // InternalEssentialOCL.g:9782:1: rule__MultiplicityCS__Group__0 : rule__MultiplicityCS__Group__0__Impl rule__MultiplicityCS__Group__1 ;
+    // InternalEssentialOCL.g:9809:1: rule__MultiplicityCS__Group__0 : rule__MultiplicityCS__Group__0__Impl rule__MultiplicityCS__Group__1 ;
     public final void rule__MultiplicityCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9786:1: ( rule__MultiplicityCS__Group__0__Impl rule__MultiplicityCS__Group__1 )
-            // InternalEssentialOCL.g:9787:2: rule__MultiplicityCS__Group__0__Impl rule__MultiplicityCS__Group__1
+            // InternalEssentialOCL.g:9813:1: ( rule__MultiplicityCS__Group__0__Impl rule__MultiplicityCS__Group__1 )
+            // InternalEssentialOCL.g:9814:2: rule__MultiplicityCS__Group__0__Impl rule__MultiplicityCS__Group__1
             {
-            pushFollow(FollowSets000.FOLLOW_52);
+            pushFollow(FollowSets000.FOLLOW_53);
             rule__MultiplicityCS__Group__0__Impl();
 
             state._fsp--;
@@ -32985,17 +33093,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityCS__Group__0__Impl"
-    // InternalEssentialOCL.g:9794:1: rule__MultiplicityCS__Group__0__Impl : ( '[' ) ;
+    // InternalEssentialOCL.g:9821:1: rule__MultiplicityCS__Group__0__Impl : ( '[' ) ;
     public final void rule__MultiplicityCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9798:1: ( ( '[' ) )
-            // InternalEssentialOCL.g:9799:1: ( '[' )
+            // InternalEssentialOCL.g:9825:1: ( ( '[' ) )
+            // InternalEssentialOCL.g:9826:1: ( '[' )
             {
-            // InternalEssentialOCL.g:9799:1: ( '[' )
-            // InternalEssentialOCL.g:9800:2: '['
+            // InternalEssentialOCL.g:9826:1: ( '[' )
+            // InternalEssentialOCL.g:9827:2: '['
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityCSAccess().getLeftSquareBracketKeyword_0());
@@ -33026,16 +33134,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityCS__Group__1"
-    // InternalEssentialOCL.g:9809:1: rule__MultiplicityCS__Group__1 : rule__MultiplicityCS__Group__1__Impl rule__MultiplicityCS__Group__2 ;
+    // InternalEssentialOCL.g:9836:1: rule__MultiplicityCS__Group__1 : rule__MultiplicityCS__Group__1__Impl rule__MultiplicityCS__Group__2 ;
     public final void rule__MultiplicityCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9813:1: ( rule__MultiplicityCS__Group__1__Impl rule__MultiplicityCS__Group__2 )
-            // InternalEssentialOCL.g:9814:2: rule__MultiplicityCS__Group__1__Impl rule__MultiplicityCS__Group__2
+            // InternalEssentialOCL.g:9840:1: ( rule__MultiplicityCS__Group__1__Impl rule__MultiplicityCS__Group__2 )
+            // InternalEssentialOCL.g:9841:2: rule__MultiplicityCS__Group__1__Impl rule__MultiplicityCS__Group__2
             {
-            pushFollow(FollowSets000.FOLLOW_53);
+            pushFollow(FollowSets000.FOLLOW_54);
             rule__MultiplicityCS__Group__1__Impl();
 
             state._fsp--;
@@ -33064,23 +33172,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityCS__Group__1__Impl"
-    // InternalEssentialOCL.g:9821:1: rule__MultiplicityCS__Group__1__Impl : ( ( rule__MultiplicityCS__Alternatives_1 ) ) ;
+    // InternalEssentialOCL.g:9848:1: rule__MultiplicityCS__Group__1__Impl : ( ( rule__MultiplicityCS__Alternatives_1 ) ) ;
     public final void rule__MultiplicityCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9825:1: ( ( ( rule__MultiplicityCS__Alternatives_1 ) ) )
-            // InternalEssentialOCL.g:9826:1: ( ( rule__MultiplicityCS__Alternatives_1 ) )
+            // InternalEssentialOCL.g:9852:1: ( ( ( rule__MultiplicityCS__Alternatives_1 ) ) )
+            // InternalEssentialOCL.g:9853:1: ( ( rule__MultiplicityCS__Alternatives_1 ) )
             {
-            // InternalEssentialOCL.g:9826:1: ( ( rule__MultiplicityCS__Alternatives_1 ) )
-            // InternalEssentialOCL.g:9827:2: ( rule__MultiplicityCS__Alternatives_1 )
+            // InternalEssentialOCL.g:9853:1: ( ( rule__MultiplicityCS__Alternatives_1 ) )
+            // InternalEssentialOCL.g:9854:2: ( rule__MultiplicityCS__Alternatives_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityCSAccess().getAlternatives_1());
             }
-            // InternalEssentialOCL.g:9828:2: ( rule__MultiplicityCS__Alternatives_1 )
-            // InternalEssentialOCL.g:9828:3: rule__MultiplicityCS__Alternatives_1
+            // InternalEssentialOCL.g:9855:2: ( rule__MultiplicityCS__Alternatives_1 )
+            // InternalEssentialOCL.g:9855:3: rule__MultiplicityCS__Alternatives_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MultiplicityCS__Alternatives_1();
@@ -33115,16 +33223,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityCS__Group__2"
-    // InternalEssentialOCL.g:9836:1: rule__MultiplicityCS__Group__2 : rule__MultiplicityCS__Group__2__Impl rule__MultiplicityCS__Group__3 ;
+    // InternalEssentialOCL.g:9863:1: rule__MultiplicityCS__Group__2 : rule__MultiplicityCS__Group__2__Impl rule__MultiplicityCS__Group__3 ;
     public final void rule__MultiplicityCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9840:1: ( rule__MultiplicityCS__Group__2__Impl rule__MultiplicityCS__Group__3 )
-            // InternalEssentialOCL.g:9841:2: rule__MultiplicityCS__Group__2__Impl rule__MultiplicityCS__Group__3
+            // InternalEssentialOCL.g:9867:1: ( rule__MultiplicityCS__Group__2__Impl rule__MultiplicityCS__Group__3 )
+            // InternalEssentialOCL.g:9868:2: rule__MultiplicityCS__Group__2__Impl rule__MultiplicityCS__Group__3
             {
-            pushFollow(FollowSets000.FOLLOW_53);
+            pushFollow(FollowSets000.FOLLOW_54);
             rule__MultiplicityCS__Group__2__Impl();
 
             state._fsp--;
@@ -33153,31 +33261,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityCS__Group__2__Impl"
-    // InternalEssentialOCL.g:9848:1: rule__MultiplicityCS__Group__2__Impl : ( ( rule__MultiplicityCS__Alternatives_2 )? ) ;
+    // InternalEssentialOCL.g:9875:1: rule__MultiplicityCS__Group__2__Impl : ( ( rule__MultiplicityCS__Alternatives_2 )? ) ;
     public final void rule__MultiplicityCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9852:1: ( ( ( rule__MultiplicityCS__Alternatives_2 )? ) )
-            // InternalEssentialOCL.g:9853:1: ( ( rule__MultiplicityCS__Alternatives_2 )? )
+            // InternalEssentialOCL.g:9879:1: ( ( ( rule__MultiplicityCS__Alternatives_2 )? ) )
+            // InternalEssentialOCL.g:9880:1: ( ( rule__MultiplicityCS__Alternatives_2 )? )
             {
-            // InternalEssentialOCL.g:9853:1: ( ( rule__MultiplicityCS__Alternatives_2 )? )
-            // InternalEssentialOCL.g:9854:2: ( rule__MultiplicityCS__Alternatives_2 )?
+            // InternalEssentialOCL.g:9880:1: ( ( rule__MultiplicityCS__Alternatives_2 )? )
+            // InternalEssentialOCL.g:9881:2: ( rule__MultiplicityCS__Alternatives_2 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityCSAccess().getAlternatives_2());
             }
-            // InternalEssentialOCL.g:9855:2: ( rule__MultiplicityCS__Alternatives_2 )?
-            int alt91=2;
-            int LA91_0 = input.LA(1);
+            // InternalEssentialOCL.g:9882:2: ( rule__MultiplicityCS__Alternatives_2 )?
+            int alt92=2;
+            int LA92_0 = input.LA(1);
 
-            if ( (LA91_0==57||LA91_0==89) ) {
-                alt91=1;
+            if ( (LA92_0==57||LA92_0==89) ) {
+                alt92=1;
             }
-            switch (alt91) {
+            switch (alt92) {
                 case 1 :
-                    // InternalEssentialOCL.g:9855:3: rule__MultiplicityCS__Alternatives_2
+                    // InternalEssentialOCL.g:9882:3: rule__MultiplicityCS__Alternatives_2
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__MultiplicityCS__Alternatives_2();
@@ -33215,14 +33323,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityCS__Group__3"
-    // InternalEssentialOCL.g:9863:1: rule__MultiplicityCS__Group__3 : rule__MultiplicityCS__Group__3__Impl ;
+    // InternalEssentialOCL.g:9890:1: rule__MultiplicityCS__Group__3 : rule__MultiplicityCS__Group__3__Impl ;
     public final void rule__MultiplicityCS__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9867:1: ( rule__MultiplicityCS__Group__3__Impl )
-            // InternalEssentialOCL.g:9868:2: rule__MultiplicityCS__Group__3__Impl
+            // InternalEssentialOCL.g:9894:1: ( rule__MultiplicityCS__Group__3__Impl )
+            // InternalEssentialOCL.g:9895:2: rule__MultiplicityCS__Group__3__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MultiplicityCS__Group__3__Impl();
@@ -33248,17 +33356,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityCS__Group__3__Impl"
-    // InternalEssentialOCL.g:9874:1: rule__MultiplicityCS__Group__3__Impl : ( ']' ) ;
+    // InternalEssentialOCL.g:9901:1: rule__MultiplicityCS__Group__3__Impl : ( ']' ) ;
     public final void rule__MultiplicityCS__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9878:1: ( ( ']' ) )
-            // InternalEssentialOCL.g:9879:1: ( ']' )
+            // InternalEssentialOCL.g:9905:1: ( ( ']' ) )
+            // InternalEssentialOCL.g:9906:1: ( ']' )
             {
-            // InternalEssentialOCL.g:9879:1: ( ']' )
-            // InternalEssentialOCL.g:9880:2: ']'
+            // InternalEssentialOCL.g:9906:1: ( ']' )
+            // InternalEssentialOCL.g:9907:2: ']'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityCSAccess().getRightSquareBracketKeyword_3());
@@ -33289,16 +33397,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PathNameCS__Group__0"
-    // InternalEssentialOCL.g:9890:1: rule__PathNameCS__Group__0 : rule__PathNameCS__Group__0__Impl rule__PathNameCS__Group__1 ;
+    // InternalEssentialOCL.g:9917:1: rule__PathNameCS__Group__0 : rule__PathNameCS__Group__0__Impl rule__PathNameCS__Group__1 ;
     public final void rule__PathNameCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9894:1: ( rule__PathNameCS__Group__0__Impl rule__PathNameCS__Group__1 )
-            // InternalEssentialOCL.g:9895:2: rule__PathNameCS__Group__0__Impl rule__PathNameCS__Group__1
+            // InternalEssentialOCL.g:9921:1: ( rule__PathNameCS__Group__0__Impl rule__PathNameCS__Group__1 )
+            // InternalEssentialOCL.g:9922:2: rule__PathNameCS__Group__0__Impl rule__PathNameCS__Group__1
             {
-            pushFollow(FollowSets000.FOLLOW_54);
+            pushFollow(FollowSets000.FOLLOW_55);
             rule__PathNameCS__Group__0__Impl();
 
             state._fsp--;
@@ -33327,23 +33435,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PathNameCS__Group__0__Impl"
-    // InternalEssentialOCL.g:9902:1: rule__PathNameCS__Group__0__Impl : ( ( rule__PathNameCS__OwnedPathElementsAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:9929:1: rule__PathNameCS__Group__0__Impl : ( ( rule__PathNameCS__OwnedPathElementsAssignment_0 ) ) ;
     public final void rule__PathNameCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9906:1: ( ( ( rule__PathNameCS__OwnedPathElementsAssignment_0 ) ) )
-            // InternalEssentialOCL.g:9907:1: ( ( rule__PathNameCS__OwnedPathElementsAssignment_0 ) )
+            // InternalEssentialOCL.g:9933:1: ( ( ( rule__PathNameCS__OwnedPathElementsAssignment_0 ) ) )
+            // InternalEssentialOCL.g:9934:1: ( ( rule__PathNameCS__OwnedPathElementsAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:9907:1: ( ( rule__PathNameCS__OwnedPathElementsAssignment_0 ) )
-            // InternalEssentialOCL.g:9908:2: ( rule__PathNameCS__OwnedPathElementsAssignment_0 )
+            // InternalEssentialOCL.g:9934:1: ( ( rule__PathNameCS__OwnedPathElementsAssignment_0 ) )
+            // InternalEssentialOCL.g:9935:2: ( rule__PathNameCS__OwnedPathElementsAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPathNameCSAccess().getOwnedPathElementsAssignment_0());
             }
-            // InternalEssentialOCL.g:9909:2: ( rule__PathNameCS__OwnedPathElementsAssignment_0 )
-            // InternalEssentialOCL.g:9909:3: rule__PathNameCS__OwnedPathElementsAssignment_0
+            // InternalEssentialOCL.g:9936:2: ( rule__PathNameCS__OwnedPathElementsAssignment_0 )
+            // InternalEssentialOCL.g:9936:3: rule__PathNameCS__OwnedPathElementsAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__PathNameCS__OwnedPathElementsAssignment_0();
@@ -33378,14 +33486,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PathNameCS__Group__1"
-    // InternalEssentialOCL.g:9917:1: rule__PathNameCS__Group__1 : rule__PathNameCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:9944:1: rule__PathNameCS__Group__1 : rule__PathNameCS__Group__1__Impl ;
     public final void rule__PathNameCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9921:1: ( rule__PathNameCS__Group__1__Impl )
-            // InternalEssentialOCL.g:9922:2: rule__PathNameCS__Group__1__Impl
+            // InternalEssentialOCL.g:9948:1: ( rule__PathNameCS__Group__1__Impl )
+            // InternalEssentialOCL.g:9949:2: rule__PathNameCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__PathNameCS__Group__1__Impl();
@@ -33411,37 +33519,37 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PathNameCS__Group__1__Impl"
-    // InternalEssentialOCL.g:9928:1: rule__PathNameCS__Group__1__Impl : ( ( rule__PathNameCS__Group_1__0 )* ) ;
+    // InternalEssentialOCL.g:9955:1: rule__PathNameCS__Group__1__Impl : ( ( rule__PathNameCS__Group_1__0 )* ) ;
     public final void rule__PathNameCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9932:1: ( ( ( rule__PathNameCS__Group_1__0 )* ) )
-            // InternalEssentialOCL.g:9933:1: ( ( rule__PathNameCS__Group_1__0 )* )
+            // InternalEssentialOCL.g:9959:1: ( ( ( rule__PathNameCS__Group_1__0 )* ) )
+            // InternalEssentialOCL.g:9960:1: ( ( rule__PathNameCS__Group_1__0 )* )
             {
-            // InternalEssentialOCL.g:9933:1: ( ( rule__PathNameCS__Group_1__0 )* )
-            // InternalEssentialOCL.g:9934:2: ( rule__PathNameCS__Group_1__0 )*
+            // InternalEssentialOCL.g:9960:1: ( ( rule__PathNameCS__Group_1__0 )* )
+            // InternalEssentialOCL.g:9961:2: ( rule__PathNameCS__Group_1__0 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPathNameCSAccess().getGroup_1());
             }
-            // InternalEssentialOCL.g:9935:2: ( rule__PathNameCS__Group_1__0 )*
-            loop92:
+            // InternalEssentialOCL.g:9962:2: ( rule__PathNameCS__Group_1__0 )*
+            loop93:
             do {
-                int alt92=2;
-                int LA92_0 = input.LA(1);
+                int alt93=2;
+                int LA93_0 = input.LA(1);
 
-                if ( (LA92_0==81) ) {
-                    alt92=1;
+                if ( (LA93_0==81) ) {
+                    alt93=1;
                 }
 
 
-                switch (alt92) {
+                switch (alt93) {
             	case 1 :
-            	    // InternalEssentialOCL.g:9935:3: rule__PathNameCS__Group_1__0
+            	    // InternalEssentialOCL.g:9962:3: rule__PathNameCS__Group_1__0
             	    {
-            	    pushFollow(FollowSets000.FOLLOW_55);
+            	    pushFollow(FollowSets000.FOLLOW_56);
             	    rule__PathNameCS__Group_1__0();
 
             	    state._fsp--;
@@ -33451,7 +33559,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop92;
+            	    break loop93;
                 }
             } while (true);
 
@@ -33480,14 +33588,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PathNameCS__Group_1__0"
-    // InternalEssentialOCL.g:9944:1: rule__PathNameCS__Group_1__0 : rule__PathNameCS__Group_1__0__Impl rule__PathNameCS__Group_1__1 ;
+    // InternalEssentialOCL.g:9971:1: rule__PathNameCS__Group_1__0 : rule__PathNameCS__Group_1__0__Impl rule__PathNameCS__Group_1__1 ;
     public final void rule__PathNameCS__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9948:1: ( rule__PathNameCS__Group_1__0__Impl rule__PathNameCS__Group_1__1 )
-            // InternalEssentialOCL.g:9949:2: rule__PathNameCS__Group_1__0__Impl rule__PathNameCS__Group_1__1
+            // InternalEssentialOCL.g:9975:1: ( rule__PathNameCS__Group_1__0__Impl rule__PathNameCS__Group_1__1 )
+            // InternalEssentialOCL.g:9976:2: rule__PathNameCS__Group_1__0__Impl rule__PathNameCS__Group_1__1
             {
             pushFollow(FollowSets000.FOLLOW_6);
             rule__PathNameCS__Group_1__0__Impl();
@@ -33518,17 +33626,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PathNameCS__Group_1__0__Impl"
-    // InternalEssentialOCL.g:9956:1: rule__PathNameCS__Group_1__0__Impl : ( '::' ) ;
+    // InternalEssentialOCL.g:9983:1: rule__PathNameCS__Group_1__0__Impl : ( '::' ) ;
     public final void rule__PathNameCS__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9960:1: ( ( '::' ) )
-            // InternalEssentialOCL.g:9961:1: ( '::' )
+            // InternalEssentialOCL.g:9987:1: ( ( '::' ) )
+            // InternalEssentialOCL.g:9988:1: ( '::' )
             {
-            // InternalEssentialOCL.g:9961:1: ( '::' )
-            // InternalEssentialOCL.g:9962:2: '::'
+            // InternalEssentialOCL.g:9988:1: ( '::' )
+            // InternalEssentialOCL.g:9989:2: '::'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPathNameCSAccess().getColonColonKeyword_1_0());
@@ -33559,14 +33667,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PathNameCS__Group_1__1"
-    // InternalEssentialOCL.g:9971:1: rule__PathNameCS__Group_1__1 : rule__PathNameCS__Group_1__1__Impl ;
+    // InternalEssentialOCL.g:9998:1: rule__PathNameCS__Group_1__1 : rule__PathNameCS__Group_1__1__Impl ;
     public final void rule__PathNameCS__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9975:1: ( rule__PathNameCS__Group_1__1__Impl )
-            // InternalEssentialOCL.g:9976:2: rule__PathNameCS__Group_1__1__Impl
+            // InternalEssentialOCL.g:10002:1: ( rule__PathNameCS__Group_1__1__Impl )
+            // InternalEssentialOCL.g:10003:2: rule__PathNameCS__Group_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__PathNameCS__Group_1__1__Impl();
@@ -33592,23 +33700,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PathNameCS__Group_1__1__Impl"
-    // InternalEssentialOCL.g:9982:1: rule__PathNameCS__Group_1__1__Impl : ( ( rule__PathNameCS__OwnedPathElementsAssignment_1_1 ) ) ;
+    // InternalEssentialOCL.g:10009:1: rule__PathNameCS__Group_1__1__Impl : ( ( rule__PathNameCS__OwnedPathElementsAssignment_1_1 ) ) ;
     public final void rule__PathNameCS__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:9986:1: ( ( ( rule__PathNameCS__OwnedPathElementsAssignment_1_1 ) ) )
-            // InternalEssentialOCL.g:9987:1: ( ( rule__PathNameCS__OwnedPathElementsAssignment_1_1 ) )
+            // InternalEssentialOCL.g:10013:1: ( ( ( rule__PathNameCS__OwnedPathElementsAssignment_1_1 ) ) )
+            // InternalEssentialOCL.g:10014:1: ( ( rule__PathNameCS__OwnedPathElementsAssignment_1_1 ) )
             {
-            // InternalEssentialOCL.g:9987:1: ( ( rule__PathNameCS__OwnedPathElementsAssignment_1_1 ) )
-            // InternalEssentialOCL.g:9988:2: ( rule__PathNameCS__OwnedPathElementsAssignment_1_1 )
+            // InternalEssentialOCL.g:10014:1: ( ( rule__PathNameCS__OwnedPathElementsAssignment_1_1 ) )
+            // InternalEssentialOCL.g:10015:2: ( rule__PathNameCS__OwnedPathElementsAssignment_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPathNameCSAccess().getOwnedPathElementsAssignment_1_1());
             }
-            // InternalEssentialOCL.g:9989:2: ( rule__PathNameCS__OwnedPathElementsAssignment_1_1 )
-            // InternalEssentialOCL.g:9989:3: rule__PathNameCS__OwnedPathElementsAssignment_1_1
+            // InternalEssentialOCL.g:10016:2: ( rule__PathNameCS__OwnedPathElementsAssignment_1_1 )
+            // InternalEssentialOCL.g:10016:3: rule__PathNameCS__OwnedPathElementsAssignment_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__PathNameCS__OwnedPathElementsAssignment_1_1();
@@ -33643,16 +33751,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__Group__0"
-    // InternalEssentialOCL.g:9998:1: rule__TemplateBindingCS__Group__0 : rule__TemplateBindingCS__Group__0__Impl rule__TemplateBindingCS__Group__1 ;
+    // InternalEssentialOCL.g:10025:1: rule__TemplateBindingCS__Group__0 : rule__TemplateBindingCS__Group__0__Impl rule__TemplateBindingCS__Group__1 ;
     public final void rule__TemplateBindingCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10002:1: ( rule__TemplateBindingCS__Group__0__Impl rule__TemplateBindingCS__Group__1 )
-            // InternalEssentialOCL.g:10003:2: rule__TemplateBindingCS__Group__0__Impl rule__TemplateBindingCS__Group__1
+            // InternalEssentialOCL.g:10029:1: ( rule__TemplateBindingCS__Group__0__Impl rule__TemplateBindingCS__Group__1 )
+            // InternalEssentialOCL.g:10030:2: rule__TemplateBindingCS__Group__0__Impl rule__TemplateBindingCS__Group__1
             {
-            pushFollow(FollowSets000.FOLLOW_56);
+            pushFollow(FollowSets000.FOLLOW_57);
             rule__TemplateBindingCS__Group__0__Impl();
 
             state._fsp--;
@@ -33681,23 +33789,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__Group__0__Impl"
-    // InternalEssentialOCL.g:10010:1: rule__TemplateBindingCS__Group__0__Impl : ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:10037:1: rule__TemplateBindingCS__Group__0__Impl : ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 ) ) ;
     public final void rule__TemplateBindingCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10014:1: ( ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 ) ) )
-            // InternalEssentialOCL.g:10015:1: ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 ) )
+            // InternalEssentialOCL.g:10041:1: ( ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 ) ) )
+            // InternalEssentialOCL.g:10042:1: ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:10015:1: ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 ) )
-            // InternalEssentialOCL.g:10016:2: ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 )
+            // InternalEssentialOCL.g:10042:1: ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 ) )
+            // InternalEssentialOCL.g:10043:2: ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTemplateBindingCSAccess().getOwnedSubstitutionsAssignment_0());
             }
-            // InternalEssentialOCL.g:10017:2: ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 )
-            // InternalEssentialOCL.g:10017:3: rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0
+            // InternalEssentialOCL.g:10044:2: ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 )
+            // InternalEssentialOCL.g:10044:3: rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0();
@@ -33732,16 +33840,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__Group__1"
-    // InternalEssentialOCL.g:10025:1: rule__TemplateBindingCS__Group__1 : rule__TemplateBindingCS__Group__1__Impl rule__TemplateBindingCS__Group__2 ;
+    // InternalEssentialOCL.g:10052:1: rule__TemplateBindingCS__Group__1 : rule__TemplateBindingCS__Group__1__Impl rule__TemplateBindingCS__Group__2 ;
     public final void rule__TemplateBindingCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10029:1: ( rule__TemplateBindingCS__Group__1__Impl rule__TemplateBindingCS__Group__2 )
-            // InternalEssentialOCL.g:10030:2: rule__TemplateBindingCS__Group__1__Impl rule__TemplateBindingCS__Group__2
+            // InternalEssentialOCL.g:10056:1: ( rule__TemplateBindingCS__Group__1__Impl rule__TemplateBindingCS__Group__2 )
+            // InternalEssentialOCL.g:10057:2: rule__TemplateBindingCS__Group__1__Impl rule__TemplateBindingCS__Group__2
             {
-            pushFollow(FollowSets000.FOLLOW_56);
+            pushFollow(FollowSets000.FOLLOW_57);
             rule__TemplateBindingCS__Group__1__Impl();
 
             state._fsp--;
@@ -33770,35 +33878,35 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__Group__1__Impl"
-    // InternalEssentialOCL.g:10037:1: rule__TemplateBindingCS__Group__1__Impl : ( ( rule__TemplateBindingCS__Group_1__0 )* ) ;
+    // InternalEssentialOCL.g:10064:1: rule__TemplateBindingCS__Group__1__Impl : ( ( rule__TemplateBindingCS__Group_1__0 )* ) ;
     public final void rule__TemplateBindingCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10041:1: ( ( ( rule__TemplateBindingCS__Group_1__0 )* ) )
-            // InternalEssentialOCL.g:10042:1: ( ( rule__TemplateBindingCS__Group_1__0 )* )
+            // InternalEssentialOCL.g:10068:1: ( ( ( rule__TemplateBindingCS__Group_1__0 )* ) )
+            // InternalEssentialOCL.g:10069:1: ( ( rule__TemplateBindingCS__Group_1__0 )* )
             {
-            // InternalEssentialOCL.g:10042:1: ( ( rule__TemplateBindingCS__Group_1__0 )* )
-            // InternalEssentialOCL.g:10043:2: ( rule__TemplateBindingCS__Group_1__0 )*
+            // InternalEssentialOCL.g:10069:1: ( ( rule__TemplateBindingCS__Group_1__0 )* )
+            // InternalEssentialOCL.g:10070:2: ( rule__TemplateBindingCS__Group_1__0 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTemplateBindingCSAccess().getGroup_1());
             }
-            // InternalEssentialOCL.g:10044:2: ( rule__TemplateBindingCS__Group_1__0 )*
-            loop93:
+            // InternalEssentialOCL.g:10071:2: ( rule__TemplateBindingCS__Group_1__0 )*
+            loop94:
             do {
-                int alt93=2;
-                int LA93_0 = input.LA(1);
+                int alt94=2;
+                int LA94_0 = input.LA(1);
 
-                if ( (LA93_0==61) ) {
-                    alt93=1;
+                if ( (LA94_0==61) ) {
+                    alt94=1;
                 }
 
 
-                switch (alt93) {
+                switch (alt94) {
             	case 1 :
-            	    // InternalEssentialOCL.g:10044:3: rule__TemplateBindingCS__Group_1__0
+            	    // InternalEssentialOCL.g:10071:3: rule__TemplateBindingCS__Group_1__0
             	    {
             	    pushFollow(FollowSets000.FOLLOW_11);
             	    rule__TemplateBindingCS__Group_1__0();
@@ -33810,7 +33918,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop93;
+            	    break loop94;
                 }
             } while (true);
 
@@ -33839,14 +33947,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__Group__2"
-    // InternalEssentialOCL.g:10052:1: rule__TemplateBindingCS__Group__2 : rule__TemplateBindingCS__Group__2__Impl ;
+    // InternalEssentialOCL.g:10079:1: rule__TemplateBindingCS__Group__2 : rule__TemplateBindingCS__Group__2__Impl ;
     public final void rule__TemplateBindingCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10056:1: ( rule__TemplateBindingCS__Group__2__Impl )
-            // InternalEssentialOCL.g:10057:2: rule__TemplateBindingCS__Group__2__Impl
+            // InternalEssentialOCL.g:10083:1: ( rule__TemplateBindingCS__Group__2__Impl )
+            // InternalEssentialOCL.g:10084:2: rule__TemplateBindingCS__Group__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TemplateBindingCS__Group__2__Impl();
@@ -33872,31 +33980,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__Group__2__Impl"
-    // InternalEssentialOCL.g:10063:1: rule__TemplateBindingCS__Group__2__Impl : ( ( rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 )? ) ;
+    // InternalEssentialOCL.g:10090:1: rule__TemplateBindingCS__Group__2__Impl : ( ( rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 )? ) ;
     public final void rule__TemplateBindingCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10067:1: ( ( ( rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 )? ) )
-            // InternalEssentialOCL.g:10068:1: ( ( rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 )? )
+            // InternalEssentialOCL.g:10094:1: ( ( ( rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 )? ) )
+            // InternalEssentialOCL.g:10095:1: ( ( rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 )? )
             {
-            // InternalEssentialOCL.g:10068:1: ( ( rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 )? )
-            // InternalEssentialOCL.g:10069:2: ( rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 )?
+            // InternalEssentialOCL.g:10095:1: ( ( rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 )? )
+            // InternalEssentialOCL.g:10096:2: ( rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTemplateBindingCSAccess().getOwnedMultiplicityAssignment_2());
             }
-            // InternalEssentialOCL.g:10070:2: ( rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 )?
-            int alt94=2;
-            int LA94_0 = input.LA(1);
+            // InternalEssentialOCL.g:10097:2: ( rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 )?
+            int alt95=2;
+            int LA95_0 = input.LA(1);
 
-            if ( (LA94_0==71) ) {
-                alt94=1;
+            if ( (LA95_0==71) ) {
+                alt95=1;
             }
-            switch (alt94) {
+            switch (alt95) {
                 case 1 :
-                    // InternalEssentialOCL.g:10070:3: rule__TemplateBindingCS__OwnedMultiplicityAssignment_2
+                    // InternalEssentialOCL.g:10097:3: rule__TemplateBindingCS__OwnedMultiplicityAssignment_2
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__TemplateBindingCS__OwnedMultiplicityAssignment_2();
@@ -33934,16 +34042,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__Group_1__0"
-    // InternalEssentialOCL.g:10079:1: rule__TemplateBindingCS__Group_1__0 : rule__TemplateBindingCS__Group_1__0__Impl rule__TemplateBindingCS__Group_1__1 ;
+    // InternalEssentialOCL.g:10106:1: rule__TemplateBindingCS__Group_1__0 : rule__TemplateBindingCS__Group_1__0__Impl rule__TemplateBindingCS__Group_1__1 ;
     public final void rule__TemplateBindingCS__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10083:1: ( rule__TemplateBindingCS__Group_1__0__Impl rule__TemplateBindingCS__Group_1__1 )
-            // InternalEssentialOCL.g:10084:2: rule__TemplateBindingCS__Group_1__0__Impl rule__TemplateBindingCS__Group_1__1
+            // InternalEssentialOCL.g:10110:1: ( rule__TemplateBindingCS__Group_1__0__Impl rule__TemplateBindingCS__Group_1__1 )
+            // InternalEssentialOCL.g:10111:2: rule__TemplateBindingCS__Group_1__0__Impl rule__TemplateBindingCS__Group_1__1
             {
-            pushFollow(FollowSets000.FOLLOW_57);
+            pushFollow(FollowSets000.FOLLOW_58);
             rule__TemplateBindingCS__Group_1__0__Impl();
 
             state._fsp--;
@@ -33972,17 +34080,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__Group_1__0__Impl"
-    // InternalEssentialOCL.g:10091:1: rule__TemplateBindingCS__Group_1__0__Impl : ( ',' ) ;
+    // InternalEssentialOCL.g:10118:1: rule__TemplateBindingCS__Group_1__0__Impl : ( ',' ) ;
     public final void rule__TemplateBindingCS__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10095:1: ( ( ',' ) )
-            // InternalEssentialOCL.g:10096:1: ( ',' )
+            // InternalEssentialOCL.g:10122:1: ( ( ',' ) )
+            // InternalEssentialOCL.g:10123:1: ( ',' )
             {
-            // InternalEssentialOCL.g:10096:1: ( ',' )
-            // InternalEssentialOCL.g:10097:2: ','
+            // InternalEssentialOCL.g:10123:1: ( ',' )
+            // InternalEssentialOCL.g:10124:2: ','
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTemplateBindingCSAccess().getCommaKeyword_1_0());
@@ -34013,14 +34121,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__Group_1__1"
-    // InternalEssentialOCL.g:10106:1: rule__TemplateBindingCS__Group_1__1 : rule__TemplateBindingCS__Group_1__1__Impl ;
+    // InternalEssentialOCL.g:10133:1: rule__TemplateBindingCS__Group_1__1 : rule__TemplateBindingCS__Group_1__1__Impl ;
     public final void rule__TemplateBindingCS__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10110:1: ( rule__TemplateBindingCS__Group_1__1__Impl )
-            // InternalEssentialOCL.g:10111:2: rule__TemplateBindingCS__Group_1__1__Impl
+            // InternalEssentialOCL.g:10137:1: ( rule__TemplateBindingCS__Group_1__1__Impl )
+            // InternalEssentialOCL.g:10138:2: rule__TemplateBindingCS__Group_1__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TemplateBindingCS__Group_1__1__Impl();
@@ -34046,23 +34154,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__Group_1__1__Impl"
-    // InternalEssentialOCL.g:10117:1: rule__TemplateBindingCS__Group_1__1__Impl : ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 ) ) ;
+    // InternalEssentialOCL.g:10144:1: rule__TemplateBindingCS__Group_1__1__Impl : ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 ) ) ;
     public final void rule__TemplateBindingCS__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10121:1: ( ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 ) ) )
-            // InternalEssentialOCL.g:10122:1: ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 ) )
+            // InternalEssentialOCL.g:10148:1: ( ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 ) ) )
+            // InternalEssentialOCL.g:10149:1: ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 ) )
             {
-            // InternalEssentialOCL.g:10122:1: ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 ) )
-            // InternalEssentialOCL.g:10123:2: ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 )
+            // InternalEssentialOCL.g:10149:1: ( ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 ) )
+            // InternalEssentialOCL.g:10150:2: ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTemplateBindingCSAccess().getOwnedSubstitutionsAssignment_1_1());
             }
-            // InternalEssentialOCL.g:10124:2: ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 )
-            // InternalEssentialOCL.g:10124:3: rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1
+            // InternalEssentialOCL.g:10151:2: ( rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 )
+            // InternalEssentialOCL.g:10151:3: rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1();
@@ -34097,16 +34205,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group__0"
-    // InternalEssentialOCL.g:10133:1: rule__TypeParameterCS__Group__0 : rule__TypeParameterCS__Group__0__Impl rule__TypeParameterCS__Group__1 ;
+    // InternalEssentialOCL.g:10160:1: rule__TypeParameterCS__Group__0 : rule__TypeParameterCS__Group__0__Impl rule__TypeParameterCS__Group__1 ;
     public final void rule__TypeParameterCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10137:1: ( rule__TypeParameterCS__Group__0__Impl rule__TypeParameterCS__Group__1 )
-            // InternalEssentialOCL.g:10138:2: rule__TypeParameterCS__Group__0__Impl rule__TypeParameterCS__Group__1
+            // InternalEssentialOCL.g:10164:1: ( rule__TypeParameterCS__Group__0__Impl rule__TypeParameterCS__Group__1 )
+            // InternalEssentialOCL.g:10165:2: rule__TypeParameterCS__Group__0__Impl rule__TypeParameterCS__Group__1
             {
-            pushFollow(FollowSets000.FOLLOW_58);
+            pushFollow(FollowSets000.FOLLOW_59);
             rule__TypeParameterCS__Group__0__Impl();
 
             state._fsp--;
@@ -34135,23 +34243,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group__0__Impl"
-    // InternalEssentialOCL.g:10145:1: rule__TypeParameterCS__Group__0__Impl : ( ( rule__TypeParameterCS__NameAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:10172:1: rule__TypeParameterCS__Group__0__Impl : ( ( rule__TypeParameterCS__NameAssignment_0 ) ) ;
     public final void rule__TypeParameterCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10149:1: ( ( ( rule__TypeParameterCS__NameAssignment_0 ) ) )
-            // InternalEssentialOCL.g:10150:1: ( ( rule__TypeParameterCS__NameAssignment_0 ) )
+            // InternalEssentialOCL.g:10176:1: ( ( ( rule__TypeParameterCS__NameAssignment_0 ) ) )
+            // InternalEssentialOCL.g:10177:1: ( ( rule__TypeParameterCS__NameAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:10150:1: ( ( rule__TypeParameterCS__NameAssignment_0 ) )
-            // InternalEssentialOCL.g:10151:2: ( rule__TypeParameterCS__NameAssignment_0 )
+            // InternalEssentialOCL.g:10177:1: ( ( rule__TypeParameterCS__NameAssignment_0 ) )
+            // InternalEssentialOCL.g:10178:2: ( rule__TypeParameterCS__NameAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeParameterCSAccess().getNameAssignment_0());
             }
-            // InternalEssentialOCL.g:10152:2: ( rule__TypeParameterCS__NameAssignment_0 )
-            // InternalEssentialOCL.g:10152:3: rule__TypeParameterCS__NameAssignment_0
+            // InternalEssentialOCL.g:10179:2: ( rule__TypeParameterCS__NameAssignment_0 )
+            // InternalEssentialOCL.g:10179:3: rule__TypeParameterCS__NameAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeParameterCS__NameAssignment_0();
@@ -34186,14 +34294,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group__1"
-    // InternalEssentialOCL.g:10160:1: rule__TypeParameterCS__Group__1 : rule__TypeParameterCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:10187:1: rule__TypeParameterCS__Group__1 : rule__TypeParameterCS__Group__1__Impl ;
     public final void rule__TypeParameterCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10164:1: ( rule__TypeParameterCS__Group__1__Impl )
-            // InternalEssentialOCL.g:10165:2: rule__TypeParameterCS__Group__1__Impl
+            // InternalEssentialOCL.g:10191:1: ( rule__TypeParameterCS__Group__1__Impl )
+            // InternalEssentialOCL.g:10192:2: rule__TypeParameterCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeParameterCS__Group__1__Impl();
@@ -34219,31 +34327,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group__1__Impl"
-    // InternalEssentialOCL.g:10171:1: rule__TypeParameterCS__Group__1__Impl : ( ( rule__TypeParameterCS__Group_1__0 )? ) ;
+    // InternalEssentialOCL.g:10198:1: rule__TypeParameterCS__Group__1__Impl : ( ( rule__TypeParameterCS__Group_1__0 )? ) ;
     public final void rule__TypeParameterCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10175:1: ( ( ( rule__TypeParameterCS__Group_1__0 )? ) )
-            // InternalEssentialOCL.g:10176:1: ( ( rule__TypeParameterCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:10202:1: ( ( ( rule__TypeParameterCS__Group_1__0 )? ) )
+            // InternalEssentialOCL.g:10203:1: ( ( rule__TypeParameterCS__Group_1__0 )? )
             {
-            // InternalEssentialOCL.g:10176:1: ( ( rule__TypeParameterCS__Group_1__0 )? )
-            // InternalEssentialOCL.g:10177:2: ( rule__TypeParameterCS__Group_1__0 )?
+            // InternalEssentialOCL.g:10203:1: ( ( rule__TypeParameterCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:10204:2: ( rule__TypeParameterCS__Group_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeParameterCSAccess().getGroup_1());
             }
-            // InternalEssentialOCL.g:10178:2: ( rule__TypeParameterCS__Group_1__0 )?
-            int alt95=2;
-            int LA95_0 = input.LA(1);
+            // InternalEssentialOCL.g:10205:2: ( rule__TypeParameterCS__Group_1__0 )?
+            int alt96=2;
+            int LA96_0 = input.LA(1);
 
-            if ( (LA95_0==82) ) {
-                alt95=1;
+            if ( (LA96_0==82) ) {
+                alt96=1;
             }
-            switch (alt95) {
+            switch (alt96) {
                 case 1 :
-                    // InternalEssentialOCL.g:10178:3: rule__TypeParameterCS__Group_1__0
+                    // InternalEssentialOCL.g:10205:3: rule__TypeParameterCS__Group_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__TypeParameterCS__Group_1__0();
@@ -34281,14 +34389,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group_1__0"
-    // InternalEssentialOCL.g:10187:1: rule__TypeParameterCS__Group_1__0 : rule__TypeParameterCS__Group_1__0__Impl rule__TypeParameterCS__Group_1__1 ;
+    // InternalEssentialOCL.g:10214:1: rule__TypeParameterCS__Group_1__0 : rule__TypeParameterCS__Group_1__0__Impl rule__TypeParameterCS__Group_1__1 ;
     public final void rule__TypeParameterCS__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10191:1: ( rule__TypeParameterCS__Group_1__0__Impl rule__TypeParameterCS__Group_1__1 )
-            // InternalEssentialOCL.g:10192:2: rule__TypeParameterCS__Group_1__0__Impl rule__TypeParameterCS__Group_1__1
+            // InternalEssentialOCL.g:10218:1: ( rule__TypeParameterCS__Group_1__0__Impl rule__TypeParameterCS__Group_1__1 )
+            // InternalEssentialOCL.g:10219:2: rule__TypeParameterCS__Group_1__0__Impl rule__TypeParameterCS__Group_1__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__TypeParameterCS__Group_1__0__Impl();
@@ -34319,17 +34427,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group_1__0__Impl"
-    // InternalEssentialOCL.g:10199:1: rule__TypeParameterCS__Group_1__0__Impl : ( 'extends' ) ;
+    // InternalEssentialOCL.g:10226:1: rule__TypeParameterCS__Group_1__0__Impl : ( 'extends' ) ;
     public final void rule__TypeParameterCS__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10203:1: ( ( 'extends' ) )
-            // InternalEssentialOCL.g:10204:1: ( 'extends' )
+            // InternalEssentialOCL.g:10230:1: ( ( 'extends' ) )
+            // InternalEssentialOCL.g:10231:1: ( 'extends' )
             {
-            // InternalEssentialOCL.g:10204:1: ( 'extends' )
-            // InternalEssentialOCL.g:10205:2: 'extends'
+            // InternalEssentialOCL.g:10231:1: ( 'extends' )
+            // InternalEssentialOCL.g:10232:2: 'extends'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeParameterCSAccess().getExtendsKeyword_1_0());
@@ -34360,16 +34468,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group_1__1"
-    // InternalEssentialOCL.g:10214:1: rule__TypeParameterCS__Group_1__1 : rule__TypeParameterCS__Group_1__1__Impl rule__TypeParameterCS__Group_1__2 ;
+    // InternalEssentialOCL.g:10241:1: rule__TypeParameterCS__Group_1__1 : rule__TypeParameterCS__Group_1__1__Impl rule__TypeParameterCS__Group_1__2 ;
     public final void rule__TypeParameterCS__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10218:1: ( rule__TypeParameterCS__Group_1__1__Impl rule__TypeParameterCS__Group_1__2 )
-            // InternalEssentialOCL.g:10219:2: rule__TypeParameterCS__Group_1__1__Impl rule__TypeParameterCS__Group_1__2
+            // InternalEssentialOCL.g:10245:1: ( rule__TypeParameterCS__Group_1__1__Impl rule__TypeParameterCS__Group_1__2 )
+            // InternalEssentialOCL.g:10246:2: rule__TypeParameterCS__Group_1__1__Impl rule__TypeParameterCS__Group_1__2
             {
-            pushFollow(FollowSets000.FOLLOW_59);
+            pushFollow(FollowSets000.FOLLOW_60);
             rule__TypeParameterCS__Group_1__1__Impl();
 
             state._fsp--;
@@ -34398,23 +34506,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group_1__1__Impl"
-    // InternalEssentialOCL.g:10226:1: rule__TypeParameterCS__Group_1__1__Impl : ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_1 ) ) ;
+    // InternalEssentialOCL.g:10253:1: rule__TypeParameterCS__Group_1__1__Impl : ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_1 ) ) ;
     public final void rule__TypeParameterCS__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10230:1: ( ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_1 ) ) )
-            // InternalEssentialOCL.g:10231:1: ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_1 ) )
+            // InternalEssentialOCL.g:10257:1: ( ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_1 ) ) )
+            // InternalEssentialOCL.g:10258:1: ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_1 ) )
             {
-            // InternalEssentialOCL.g:10231:1: ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_1 ) )
-            // InternalEssentialOCL.g:10232:2: ( rule__TypeParameterCS__OwnedExtendsAssignment_1_1 )
+            // InternalEssentialOCL.g:10258:1: ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_1 ) )
+            // InternalEssentialOCL.g:10259:2: ( rule__TypeParameterCS__OwnedExtendsAssignment_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeParameterCSAccess().getOwnedExtendsAssignment_1_1());
             }
-            // InternalEssentialOCL.g:10233:2: ( rule__TypeParameterCS__OwnedExtendsAssignment_1_1 )
-            // InternalEssentialOCL.g:10233:3: rule__TypeParameterCS__OwnedExtendsAssignment_1_1
+            // InternalEssentialOCL.g:10260:2: ( rule__TypeParameterCS__OwnedExtendsAssignment_1_1 )
+            // InternalEssentialOCL.g:10260:3: rule__TypeParameterCS__OwnedExtendsAssignment_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeParameterCS__OwnedExtendsAssignment_1_1();
@@ -34449,14 +34557,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group_1__2"
-    // InternalEssentialOCL.g:10241:1: rule__TypeParameterCS__Group_1__2 : rule__TypeParameterCS__Group_1__2__Impl ;
+    // InternalEssentialOCL.g:10268:1: rule__TypeParameterCS__Group_1__2 : rule__TypeParameterCS__Group_1__2__Impl ;
     public final void rule__TypeParameterCS__Group_1__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10245:1: ( rule__TypeParameterCS__Group_1__2__Impl )
-            // InternalEssentialOCL.g:10246:2: rule__TypeParameterCS__Group_1__2__Impl
+            // InternalEssentialOCL.g:10272:1: ( rule__TypeParameterCS__Group_1__2__Impl )
+            // InternalEssentialOCL.g:10273:2: rule__TypeParameterCS__Group_1__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeParameterCS__Group_1__2__Impl();
@@ -34482,37 +34590,37 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group_1__2__Impl"
-    // InternalEssentialOCL.g:10252:1: rule__TypeParameterCS__Group_1__2__Impl : ( ( rule__TypeParameterCS__Group_1_2__0 )* ) ;
+    // InternalEssentialOCL.g:10279:1: rule__TypeParameterCS__Group_1__2__Impl : ( ( rule__TypeParameterCS__Group_1_2__0 )* ) ;
     public final void rule__TypeParameterCS__Group_1__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10256:1: ( ( ( rule__TypeParameterCS__Group_1_2__0 )* ) )
-            // InternalEssentialOCL.g:10257:1: ( ( rule__TypeParameterCS__Group_1_2__0 )* )
+            // InternalEssentialOCL.g:10283:1: ( ( ( rule__TypeParameterCS__Group_1_2__0 )* ) )
+            // InternalEssentialOCL.g:10284:1: ( ( rule__TypeParameterCS__Group_1_2__0 )* )
             {
-            // InternalEssentialOCL.g:10257:1: ( ( rule__TypeParameterCS__Group_1_2__0 )* )
-            // InternalEssentialOCL.g:10258:2: ( rule__TypeParameterCS__Group_1_2__0 )*
+            // InternalEssentialOCL.g:10284:1: ( ( rule__TypeParameterCS__Group_1_2__0 )* )
+            // InternalEssentialOCL.g:10285:2: ( rule__TypeParameterCS__Group_1_2__0 )*
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeParameterCSAccess().getGroup_1_2());
             }
-            // InternalEssentialOCL.g:10259:2: ( rule__TypeParameterCS__Group_1_2__0 )*
-            loop96:
+            // InternalEssentialOCL.g:10286:2: ( rule__TypeParameterCS__Group_1_2__0 )*
+            loop97:
             do {
-                int alt96=2;
-                int LA96_0 = input.LA(1);
+                int alt97=2;
+                int LA97_0 = input.LA(1);
 
-                if ( (LA96_0==83) ) {
-                    alt96=1;
+                if ( (LA97_0==83) ) {
+                    alt97=1;
                 }
 
 
-                switch (alt96) {
+                switch (alt97) {
             	case 1 :
-            	    // InternalEssentialOCL.g:10259:3: rule__TypeParameterCS__Group_1_2__0
+            	    // InternalEssentialOCL.g:10286:3: rule__TypeParameterCS__Group_1_2__0
             	    {
-            	    pushFollow(FollowSets000.FOLLOW_60);
+            	    pushFollow(FollowSets000.FOLLOW_61);
             	    rule__TypeParameterCS__Group_1_2__0();
 
             	    state._fsp--;
@@ -34522,7 +34630,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             	    break;
 
             	default :
-            	    break loop96;
+            	    break loop97;
                 }
             } while (true);
 
@@ -34551,14 +34659,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group_1_2__0"
-    // InternalEssentialOCL.g:10268:1: rule__TypeParameterCS__Group_1_2__0 : rule__TypeParameterCS__Group_1_2__0__Impl rule__TypeParameterCS__Group_1_2__1 ;
+    // InternalEssentialOCL.g:10295:1: rule__TypeParameterCS__Group_1_2__0 : rule__TypeParameterCS__Group_1_2__0__Impl rule__TypeParameterCS__Group_1_2__1 ;
     public final void rule__TypeParameterCS__Group_1_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10272:1: ( rule__TypeParameterCS__Group_1_2__0__Impl rule__TypeParameterCS__Group_1_2__1 )
-            // InternalEssentialOCL.g:10273:2: rule__TypeParameterCS__Group_1_2__0__Impl rule__TypeParameterCS__Group_1_2__1
+            // InternalEssentialOCL.g:10299:1: ( rule__TypeParameterCS__Group_1_2__0__Impl rule__TypeParameterCS__Group_1_2__1 )
+            // InternalEssentialOCL.g:10300:2: rule__TypeParameterCS__Group_1_2__0__Impl rule__TypeParameterCS__Group_1_2__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__TypeParameterCS__Group_1_2__0__Impl();
@@ -34589,17 +34697,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group_1_2__0__Impl"
-    // InternalEssentialOCL.g:10280:1: rule__TypeParameterCS__Group_1_2__0__Impl : ( '&&' ) ;
+    // InternalEssentialOCL.g:10307:1: rule__TypeParameterCS__Group_1_2__0__Impl : ( '&&' ) ;
     public final void rule__TypeParameterCS__Group_1_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10284:1: ( ( '&&' ) )
-            // InternalEssentialOCL.g:10285:1: ( '&&' )
+            // InternalEssentialOCL.g:10311:1: ( ( '&&' ) )
+            // InternalEssentialOCL.g:10312:1: ( '&&' )
             {
-            // InternalEssentialOCL.g:10285:1: ( '&&' )
-            // InternalEssentialOCL.g:10286:2: '&&'
+            // InternalEssentialOCL.g:10312:1: ( '&&' )
+            // InternalEssentialOCL.g:10313:2: '&&'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeParameterCSAccess().getAmpersandAmpersandKeyword_1_2_0());
@@ -34630,14 +34738,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group_1_2__1"
-    // InternalEssentialOCL.g:10295:1: rule__TypeParameterCS__Group_1_2__1 : rule__TypeParameterCS__Group_1_2__1__Impl ;
+    // InternalEssentialOCL.g:10322:1: rule__TypeParameterCS__Group_1_2__1 : rule__TypeParameterCS__Group_1_2__1__Impl ;
     public final void rule__TypeParameterCS__Group_1_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10299:1: ( rule__TypeParameterCS__Group_1_2__1__Impl )
-            // InternalEssentialOCL.g:10300:2: rule__TypeParameterCS__Group_1_2__1__Impl
+            // InternalEssentialOCL.g:10326:1: ( rule__TypeParameterCS__Group_1_2__1__Impl )
+            // InternalEssentialOCL.g:10327:2: rule__TypeParameterCS__Group_1_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeParameterCS__Group_1_2__1__Impl();
@@ -34663,23 +34771,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__Group_1_2__1__Impl"
-    // InternalEssentialOCL.g:10306:1: rule__TypeParameterCS__Group_1_2__1__Impl : ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 ) ) ;
+    // InternalEssentialOCL.g:10333:1: rule__TypeParameterCS__Group_1_2__1__Impl : ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 ) ) ;
     public final void rule__TypeParameterCS__Group_1_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10310:1: ( ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 ) ) )
-            // InternalEssentialOCL.g:10311:1: ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 ) )
+            // InternalEssentialOCL.g:10337:1: ( ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 ) ) )
+            // InternalEssentialOCL.g:10338:1: ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 ) )
             {
-            // InternalEssentialOCL.g:10311:1: ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 ) )
-            // InternalEssentialOCL.g:10312:2: ( rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 )
+            // InternalEssentialOCL.g:10338:1: ( ( rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 ) )
+            // InternalEssentialOCL.g:10339:2: ( rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeParameterCSAccess().getOwnedExtendsAssignment_1_2_1());
             }
-            // InternalEssentialOCL.g:10313:2: ( rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 )
-            // InternalEssentialOCL.g:10313:3: rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1
+            // InternalEssentialOCL.g:10340:2: ( rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 )
+            // InternalEssentialOCL.g:10340:3: rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1();
@@ -34714,14 +34822,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypedTypeRefCS__Group__0"
-    // InternalEssentialOCL.g:10322:1: rule__TypedTypeRefCS__Group__0 : rule__TypedTypeRefCS__Group__0__Impl rule__TypedTypeRefCS__Group__1 ;
+    // InternalEssentialOCL.g:10349:1: rule__TypedTypeRefCS__Group__0 : rule__TypedTypeRefCS__Group__0__Impl rule__TypedTypeRefCS__Group__1 ;
     public final void rule__TypedTypeRefCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10326:1: ( rule__TypedTypeRefCS__Group__0__Impl rule__TypedTypeRefCS__Group__1 )
-            // InternalEssentialOCL.g:10327:2: rule__TypedTypeRefCS__Group__0__Impl rule__TypedTypeRefCS__Group__1
+            // InternalEssentialOCL.g:10353:1: ( rule__TypedTypeRefCS__Group__0__Impl rule__TypedTypeRefCS__Group__1 )
+            // InternalEssentialOCL.g:10354:2: rule__TypedTypeRefCS__Group__0__Impl rule__TypedTypeRefCS__Group__1
             {
             pushFollow(FollowSets000.FOLLOW_5);
             rule__TypedTypeRefCS__Group__0__Impl();
@@ -34752,23 +34860,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypedTypeRefCS__Group__0__Impl"
-    // InternalEssentialOCL.g:10334:1: rule__TypedTypeRefCS__Group__0__Impl : ( ( rule__TypedTypeRefCS__OwnedPathNameAssignment_0 ) ) ;
+    // InternalEssentialOCL.g:10361:1: rule__TypedTypeRefCS__Group__0__Impl : ( ( rule__TypedTypeRefCS__OwnedPathNameAssignment_0 ) ) ;
     public final void rule__TypedTypeRefCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10338:1: ( ( ( rule__TypedTypeRefCS__OwnedPathNameAssignment_0 ) ) )
-            // InternalEssentialOCL.g:10339:1: ( ( rule__TypedTypeRefCS__OwnedPathNameAssignment_0 ) )
+            // InternalEssentialOCL.g:10365:1: ( ( ( rule__TypedTypeRefCS__OwnedPathNameAssignment_0 ) ) )
+            // InternalEssentialOCL.g:10366:1: ( ( rule__TypedTypeRefCS__OwnedPathNameAssignment_0 ) )
             {
-            // InternalEssentialOCL.g:10339:1: ( ( rule__TypedTypeRefCS__OwnedPathNameAssignment_0 ) )
-            // InternalEssentialOCL.g:10340:2: ( rule__TypedTypeRefCS__OwnedPathNameAssignment_0 )
+            // InternalEssentialOCL.g:10366:1: ( ( rule__TypedTypeRefCS__OwnedPathNameAssignment_0 ) )
+            // InternalEssentialOCL.g:10367:2: ( rule__TypedTypeRefCS__OwnedPathNameAssignment_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypedTypeRefCSAccess().getOwnedPathNameAssignment_0());
             }
-            // InternalEssentialOCL.g:10341:2: ( rule__TypedTypeRefCS__OwnedPathNameAssignment_0 )
-            // InternalEssentialOCL.g:10341:3: rule__TypedTypeRefCS__OwnedPathNameAssignment_0
+            // InternalEssentialOCL.g:10368:2: ( rule__TypedTypeRefCS__OwnedPathNameAssignment_0 )
+            // InternalEssentialOCL.g:10368:3: rule__TypedTypeRefCS__OwnedPathNameAssignment_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypedTypeRefCS__OwnedPathNameAssignment_0();
@@ -34803,14 +34911,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypedTypeRefCS__Group__1"
-    // InternalEssentialOCL.g:10349:1: rule__TypedTypeRefCS__Group__1 : rule__TypedTypeRefCS__Group__1__Impl ;
+    // InternalEssentialOCL.g:10376:1: rule__TypedTypeRefCS__Group__1 : rule__TypedTypeRefCS__Group__1__Impl ;
     public final void rule__TypedTypeRefCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10353:1: ( rule__TypedTypeRefCS__Group__1__Impl )
-            // InternalEssentialOCL.g:10354:2: rule__TypedTypeRefCS__Group__1__Impl
+            // InternalEssentialOCL.g:10380:1: ( rule__TypedTypeRefCS__Group__1__Impl )
+            // InternalEssentialOCL.g:10381:2: rule__TypedTypeRefCS__Group__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypedTypeRefCS__Group__1__Impl();
@@ -34836,31 +34944,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypedTypeRefCS__Group__1__Impl"
-    // InternalEssentialOCL.g:10360:1: rule__TypedTypeRefCS__Group__1__Impl : ( ( rule__TypedTypeRefCS__Group_1__0 )? ) ;
+    // InternalEssentialOCL.g:10387:1: rule__TypedTypeRefCS__Group__1__Impl : ( ( rule__TypedTypeRefCS__Group_1__0 )? ) ;
     public final void rule__TypedTypeRefCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10364:1: ( ( ( rule__TypedTypeRefCS__Group_1__0 )? ) )
-            // InternalEssentialOCL.g:10365:1: ( ( rule__TypedTypeRefCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:10391:1: ( ( ( rule__TypedTypeRefCS__Group_1__0 )? ) )
+            // InternalEssentialOCL.g:10392:1: ( ( rule__TypedTypeRefCS__Group_1__0 )? )
             {
-            // InternalEssentialOCL.g:10365:1: ( ( rule__TypedTypeRefCS__Group_1__0 )? )
-            // InternalEssentialOCL.g:10366:2: ( rule__TypedTypeRefCS__Group_1__0 )?
+            // InternalEssentialOCL.g:10392:1: ( ( rule__TypedTypeRefCS__Group_1__0 )? )
+            // InternalEssentialOCL.g:10393:2: ( rule__TypedTypeRefCS__Group_1__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypedTypeRefCSAccess().getGroup_1());
             }
-            // InternalEssentialOCL.g:10367:2: ( rule__TypedTypeRefCS__Group_1__0 )?
-            int alt97=2;
-            int LA97_0 = input.LA(1);
+            // InternalEssentialOCL.g:10394:2: ( rule__TypedTypeRefCS__Group_1__0 )?
+            int alt98=2;
+            int LA98_0 = input.LA(1);
 
-            if ( (LA97_0==59) ) {
-                alt97=1;
+            if ( (LA98_0==59) ) {
+                alt98=1;
             }
-            switch (alt97) {
+            switch (alt98) {
                 case 1 :
-                    // InternalEssentialOCL.g:10367:3: rule__TypedTypeRefCS__Group_1__0
+                    // InternalEssentialOCL.g:10394:3: rule__TypedTypeRefCS__Group_1__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__TypedTypeRefCS__Group_1__0();
@@ -34898,16 +35006,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypedTypeRefCS__Group_1__0"
-    // InternalEssentialOCL.g:10376:1: rule__TypedTypeRefCS__Group_1__0 : rule__TypedTypeRefCS__Group_1__0__Impl rule__TypedTypeRefCS__Group_1__1 ;
+    // InternalEssentialOCL.g:10403:1: rule__TypedTypeRefCS__Group_1__0 : rule__TypedTypeRefCS__Group_1__0__Impl rule__TypedTypeRefCS__Group_1__1 ;
     public final void rule__TypedTypeRefCS__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10380:1: ( rule__TypedTypeRefCS__Group_1__0__Impl rule__TypedTypeRefCS__Group_1__1 )
-            // InternalEssentialOCL.g:10381:2: rule__TypedTypeRefCS__Group_1__0__Impl rule__TypedTypeRefCS__Group_1__1
+            // InternalEssentialOCL.g:10407:1: ( rule__TypedTypeRefCS__Group_1__0__Impl rule__TypedTypeRefCS__Group_1__1 )
+            // InternalEssentialOCL.g:10408:2: rule__TypedTypeRefCS__Group_1__0__Impl rule__TypedTypeRefCS__Group_1__1
             {
-            pushFollow(FollowSets000.FOLLOW_57);
+            pushFollow(FollowSets000.FOLLOW_58);
             rule__TypedTypeRefCS__Group_1__0__Impl();
 
             state._fsp--;
@@ -34936,17 +35044,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypedTypeRefCS__Group_1__0__Impl"
-    // InternalEssentialOCL.g:10388:1: rule__TypedTypeRefCS__Group_1__0__Impl : ( '(' ) ;
+    // InternalEssentialOCL.g:10415:1: rule__TypedTypeRefCS__Group_1__0__Impl : ( '(' ) ;
     public final void rule__TypedTypeRefCS__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10392:1: ( ( '(' ) )
-            // InternalEssentialOCL.g:10393:1: ( '(' )
+            // InternalEssentialOCL.g:10419:1: ( ( '(' ) )
+            // InternalEssentialOCL.g:10420:1: ( '(' )
             {
-            // InternalEssentialOCL.g:10393:1: ( '(' )
-            // InternalEssentialOCL.g:10394:2: '('
+            // InternalEssentialOCL.g:10420:1: ( '(' )
+            // InternalEssentialOCL.g:10421:2: '('
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypedTypeRefCSAccess().getLeftParenthesisKeyword_1_0());
@@ -34977,16 +35085,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypedTypeRefCS__Group_1__1"
-    // InternalEssentialOCL.g:10403:1: rule__TypedTypeRefCS__Group_1__1 : rule__TypedTypeRefCS__Group_1__1__Impl rule__TypedTypeRefCS__Group_1__2 ;
+    // InternalEssentialOCL.g:10430:1: rule__TypedTypeRefCS__Group_1__1 : rule__TypedTypeRefCS__Group_1__1__Impl rule__TypedTypeRefCS__Group_1__2 ;
     public final void rule__TypedTypeRefCS__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10407:1: ( rule__TypedTypeRefCS__Group_1__1__Impl rule__TypedTypeRefCS__Group_1__2 )
-            // InternalEssentialOCL.g:10408:2: rule__TypedTypeRefCS__Group_1__1__Impl rule__TypedTypeRefCS__Group_1__2
+            // InternalEssentialOCL.g:10434:1: ( rule__TypedTypeRefCS__Group_1__1__Impl rule__TypedTypeRefCS__Group_1__2 )
+            // InternalEssentialOCL.g:10435:2: rule__TypedTypeRefCS__Group_1__1__Impl rule__TypedTypeRefCS__Group_1__2
             {
-            pushFollow(FollowSets000.FOLLOW_9);
+            pushFollow(FollowSets000.FOLLOW_50);
             rule__TypedTypeRefCS__Group_1__1__Impl();
 
             state._fsp--;
@@ -35015,23 +35123,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypedTypeRefCS__Group_1__1__Impl"
-    // InternalEssentialOCL.g:10415:1: rule__TypedTypeRefCS__Group_1__1__Impl : ( ( rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 ) ) ;
+    // InternalEssentialOCL.g:10442:1: rule__TypedTypeRefCS__Group_1__1__Impl : ( ( rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 ) ) ;
     public final void rule__TypedTypeRefCS__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10419:1: ( ( ( rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 ) ) )
-            // InternalEssentialOCL.g:10420:1: ( ( rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 ) )
+            // InternalEssentialOCL.g:10446:1: ( ( ( rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 ) ) )
+            // InternalEssentialOCL.g:10447:1: ( ( rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 ) )
             {
-            // InternalEssentialOCL.g:10420:1: ( ( rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 ) )
-            // InternalEssentialOCL.g:10421:2: ( rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 )
+            // InternalEssentialOCL.g:10447:1: ( ( rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 ) )
+            // InternalEssentialOCL.g:10448:2: ( rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypedTypeRefCSAccess().getOwnedBindingAssignment_1_1());
             }
-            // InternalEssentialOCL.g:10422:2: ( rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 )
-            // InternalEssentialOCL.g:10422:3: rule__TypedTypeRefCS__OwnedBindingAssignment_1_1
+            // InternalEssentialOCL.g:10449:2: ( rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 )
+            // InternalEssentialOCL.g:10449:3: rule__TypedTypeRefCS__OwnedBindingAssignment_1_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypedTypeRefCS__OwnedBindingAssignment_1_1();
@@ -35066,14 +35174,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypedTypeRefCS__Group_1__2"
-    // InternalEssentialOCL.g:10430:1: rule__TypedTypeRefCS__Group_1__2 : rule__TypedTypeRefCS__Group_1__2__Impl ;
+    // InternalEssentialOCL.g:10457:1: rule__TypedTypeRefCS__Group_1__2 : rule__TypedTypeRefCS__Group_1__2__Impl ;
     public final void rule__TypedTypeRefCS__Group_1__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10434:1: ( rule__TypedTypeRefCS__Group_1__2__Impl )
-            // InternalEssentialOCL.g:10435:2: rule__TypedTypeRefCS__Group_1__2__Impl
+            // InternalEssentialOCL.g:10461:1: ( rule__TypedTypeRefCS__Group_1__2__Impl )
+            // InternalEssentialOCL.g:10462:2: rule__TypedTypeRefCS__Group_1__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__TypedTypeRefCS__Group_1__2__Impl();
@@ -35099,17 +35207,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypedTypeRefCS__Group_1__2__Impl"
-    // InternalEssentialOCL.g:10441:1: rule__TypedTypeRefCS__Group_1__2__Impl : ( ')' ) ;
+    // InternalEssentialOCL.g:10468:1: rule__TypedTypeRefCS__Group_1__2__Impl : ( ')' ) ;
     public final void rule__TypedTypeRefCS__Group_1__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10445:1: ( ( ')' ) )
-            // InternalEssentialOCL.g:10446:1: ( ')' )
+            // InternalEssentialOCL.g:10472:1: ( ( ')' ) )
+            // InternalEssentialOCL.g:10473:1: ( ')' )
             {
-            // InternalEssentialOCL.g:10446:1: ( ')' )
-            // InternalEssentialOCL.g:10447:2: ')'
+            // InternalEssentialOCL.g:10473:1: ( ')' )
+            // InternalEssentialOCL.g:10474:2: ')'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypedTypeRefCSAccess().getRightParenthesisKeyword_1_2());
@@ -35140,16 +35248,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__WildcardTypeRefCS__Group__0"
-    // InternalEssentialOCL.g:10457:1: rule__WildcardTypeRefCS__Group__0 : rule__WildcardTypeRefCS__Group__0__Impl rule__WildcardTypeRefCS__Group__1 ;
+    // InternalEssentialOCL.g:10484:1: rule__WildcardTypeRefCS__Group__0 : rule__WildcardTypeRefCS__Group__0__Impl rule__WildcardTypeRefCS__Group__1 ;
     public final void rule__WildcardTypeRefCS__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10461:1: ( rule__WildcardTypeRefCS__Group__0__Impl rule__WildcardTypeRefCS__Group__1 )
-            // InternalEssentialOCL.g:10462:2: rule__WildcardTypeRefCS__Group__0__Impl rule__WildcardTypeRefCS__Group__1
+            // InternalEssentialOCL.g:10488:1: ( rule__WildcardTypeRefCS__Group__0__Impl rule__WildcardTypeRefCS__Group__1 )
+            // InternalEssentialOCL.g:10489:2: rule__WildcardTypeRefCS__Group__0__Impl rule__WildcardTypeRefCS__Group__1
             {
-            pushFollow(FollowSets000.FOLLOW_57);
+            pushFollow(FollowSets000.FOLLOW_58);
             rule__WildcardTypeRefCS__Group__0__Impl();
 
             state._fsp--;
@@ -35178,23 +35286,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__WildcardTypeRefCS__Group__0__Impl"
-    // InternalEssentialOCL.g:10469:1: rule__WildcardTypeRefCS__Group__0__Impl : ( () ) ;
+    // InternalEssentialOCL.g:10496:1: rule__WildcardTypeRefCS__Group__0__Impl : ( () ) ;
     public final void rule__WildcardTypeRefCS__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10473:1: ( ( () ) )
-            // InternalEssentialOCL.g:10474:1: ( () )
+            // InternalEssentialOCL.g:10500:1: ( ( () ) )
+            // InternalEssentialOCL.g:10501:1: ( () )
             {
-            // InternalEssentialOCL.g:10474:1: ( () )
-            // InternalEssentialOCL.g:10475:2: ()
+            // InternalEssentialOCL.g:10501:1: ( () )
+            // InternalEssentialOCL.g:10502:2: ()
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getWildcardTypeRefCSAccess().getWildcardTypeRefCSAction_0());
             }
-            // InternalEssentialOCL.g:10476:2: ()
-            // InternalEssentialOCL.g:10476:3:
+            // InternalEssentialOCL.g:10503:2: ()
+            // InternalEssentialOCL.g:10503:3:
             {
             }
 
@@ -35219,16 +35327,16 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__WildcardTypeRefCS__Group__1"
-    // InternalEssentialOCL.g:10484:1: rule__WildcardTypeRefCS__Group__1 : rule__WildcardTypeRefCS__Group__1__Impl rule__WildcardTypeRefCS__Group__2 ;
+    // InternalEssentialOCL.g:10511:1: rule__WildcardTypeRefCS__Group__1 : rule__WildcardTypeRefCS__Group__1__Impl rule__WildcardTypeRefCS__Group__2 ;
     public final void rule__WildcardTypeRefCS__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10488:1: ( rule__WildcardTypeRefCS__Group__1__Impl rule__WildcardTypeRefCS__Group__2 )
-            // InternalEssentialOCL.g:10489:2: rule__WildcardTypeRefCS__Group__1__Impl rule__WildcardTypeRefCS__Group__2
+            // InternalEssentialOCL.g:10515:1: ( rule__WildcardTypeRefCS__Group__1__Impl rule__WildcardTypeRefCS__Group__2 )
+            // InternalEssentialOCL.g:10516:2: rule__WildcardTypeRefCS__Group__1__Impl rule__WildcardTypeRefCS__Group__2
             {
-            pushFollow(FollowSets000.FOLLOW_58);
+            pushFollow(FollowSets000.FOLLOW_59);
             rule__WildcardTypeRefCS__Group__1__Impl();
 
             state._fsp--;
@@ -35257,17 +35365,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__WildcardTypeRefCS__Group__1__Impl"
-    // InternalEssentialOCL.g:10496:1: rule__WildcardTypeRefCS__Group__1__Impl : ( '?' ) ;
+    // InternalEssentialOCL.g:10523:1: rule__WildcardTypeRefCS__Group__1__Impl : ( '?' ) ;
     public final void rule__WildcardTypeRefCS__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10500:1: ( ( '?' ) )
-            // InternalEssentialOCL.g:10501:1: ( '?' )
+            // InternalEssentialOCL.g:10527:1: ( ( '?' ) )
+            // InternalEssentialOCL.g:10528:1: ( '?' )
             {
-            // InternalEssentialOCL.g:10501:1: ( '?' )
-            // InternalEssentialOCL.g:10502:2: '?'
+            // InternalEssentialOCL.g:10528:1: ( '?' )
+            // InternalEssentialOCL.g:10529:2: '?'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getWildcardTypeRefCSAccess().getQuestionMarkKeyword_1());
@@ -35298,14 +35406,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__WildcardTypeRefCS__Group__2"
-    // InternalEssentialOCL.g:10511:1: rule__WildcardTypeRefCS__Group__2 : rule__WildcardTypeRefCS__Group__2__Impl ;
+    // InternalEssentialOCL.g:10538:1: rule__WildcardTypeRefCS__Group__2 : rule__WildcardTypeRefCS__Group__2__Impl ;
     public final void rule__WildcardTypeRefCS__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10515:1: ( rule__WildcardTypeRefCS__Group__2__Impl )
-            // InternalEssentialOCL.g:10516:2: rule__WildcardTypeRefCS__Group__2__Impl
+            // InternalEssentialOCL.g:10542:1: ( rule__WildcardTypeRefCS__Group__2__Impl )
+            // InternalEssentialOCL.g:10543:2: rule__WildcardTypeRefCS__Group__2__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__WildcardTypeRefCS__Group__2__Impl();
@@ -35331,31 +35439,31 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__WildcardTypeRefCS__Group__2__Impl"
-    // InternalEssentialOCL.g:10522:1: rule__WildcardTypeRefCS__Group__2__Impl : ( ( rule__WildcardTypeRefCS__Group_2__0 )? ) ;
+    // InternalEssentialOCL.g:10549:1: rule__WildcardTypeRefCS__Group__2__Impl : ( ( rule__WildcardTypeRefCS__Group_2__0 )? ) ;
     public final void rule__WildcardTypeRefCS__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10526:1: ( ( ( rule__WildcardTypeRefCS__Group_2__0 )? ) )
-            // InternalEssentialOCL.g:10527:1: ( ( rule__WildcardTypeRefCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:10553:1: ( ( ( rule__WildcardTypeRefCS__Group_2__0 )? ) )
+            // InternalEssentialOCL.g:10554:1: ( ( rule__WildcardTypeRefCS__Group_2__0 )? )
             {
-            // InternalEssentialOCL.g:10527:1: ( ( rule__WildcardTypeRefCS__Group_2__0 )? )
-            // InternalEssentialOCL.g:10528:2: ( rule__WildcardTypeRefCS__Group_2__0 )?
+            // InternalEssentialOCL.g:10554:1: ( ( rule__WildcardTypeRefCS__Group_2__0 )? )
+            // InternalEssentialOCL.g:10555:2: ( rule__WildcardTypeRefCS__Group_2__0 )?
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getWildcardTypeRefCSAccess().getGroup_2());
             }
-            // InternalEssentialOCL.g:10529:2: ( rule__WildcardTypeRefCS__Group_2__0 )?
-            int alt98=2;
-            int LA98_0 = input.LA(1);
+            // InternalEssentialOCL.g:10556:2: ( rule__WildcardTypeRefCS__Group_2__0 )?
+            int alt99=2;
+            int LA99_0 = input.LA(1);
 
-            if ( (LA98_0==82) ) {
-                alt98=1;
+            if ( (LA99_0==82) ) {
+                alt99=1;
             }
-            switch (alt98) {
+            switch (alt99) {
                 case 1 :
-                    // InternalEssentialOCL.g:10529:3: rule__WildcardTypeRefCS__Group_2__0
+                    // InternalEssentialOCL.g:10556:3: rule__WildcardTypeRefCS__Group_2__0
                     {
                     pushFollow(FollowSets000.FOLLOW_2);
                     rule__WildcardTypeRefCS__Group_2__0();
@@ -35393,14 +35501,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__WildcardTypeRefCS__Group_2__0"
-    // InternalEssentialOCL.g:10538:1: rule__WildcardTypeRefCS__Group_2__0 : rule__WildcardTypeRefCS__Group_2__0__Impl rule__WildcardTypeRefCS__Group_2__1 ;
+    // InternalEssentialOCL.g:10565:1: rule__WildcardTypeRefCS__Group_2__0 : rule__WildcardTypeRefCS__Group_2__0__Impl rule__WildcardTypeRefCS__Group_2__1 ;
     public final void rule__WildcardTypeRefCS__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10542:1: ( rule__WildcardTypeRefCS__Group_2__0__Impl rule__WildcardTypeRefCS__Group_2__1 )
-            // InternalEssentialOCL.g:10543:2: rule__WildcardTypeRefCS__Group_2__0__Impl rule__WildcardTypeRefCS__Group_2__1
+            // InternalEssentialOCL.g:10569:1: ( rule__WildcardTypeRefCS__Group_2__0__Impl rule__WildcardTypeRefCS__Group_2__1 )
+            // InternalEssentialOCL.g:10570:2: rule__WildcardTypeRefCS__Group_2__0__Impl rule__WildcardTypeRefCS__Group_2__1
             {
             pushFollow(FollowSets000.FOLLOW_12);
             rule__WildcardTypeRefCS__Group_2__0__Impl();
@@ -35431,17 +35539,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__WildcardTypeRefCS__Group_2__0__Impl"
-    // InternalEssentialOCL.g:10550:1: rule__WildcardTypeRefCS__Group_2__0__Impl : ( 'extends' ) ;
+    // InternalEssentialOCL.g:10577:1: rule__WildcardTypeRefCS__Group_2__0__Impl : ( 'extends' ) ;
     public final void rule__WildcardTypeRefCS__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10554:1: ( ( 'extends' ) )
-            // InternalEssentialOCL.g:10555:1: ( 'extends' )
+            // InternalEssentialOCL.g:10581:1: ( ( 'extends' ) )
+            // InternalEssentialOCL.g:10582:1: ( 'extends' )
             {
-            // InternalEssentialOCL.g:10555:1: ( 'extends' )
-            // InternalEssentialOCL.g:10556:2: 'extends'
+            // InternalEssentialOCL.g:10582:1: ( 'extends' )
+            // InternalEssentialOCL.g:10583:2: 'extends'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getWildcardTypeRefCSAccess().getExtendsKeyword_2_0());
@@ -35472,14 +35580,14 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__WildcardTypeRefCS__Group_2__1"
-    // InternalEssentialOCL.g:10565:1: rule__WildcardTypeRefCS__Group_2__1 : rule__WildcardTypeRefCS__Group_2__1__Impl ;
+    // InternalEssentialOCL.g:10592:1: rule__WildcardTypeRefCS__Group_2__1 : rule__WildcardTypeRefCS__Group_2__1__Impl ;
     public final void rule__WildcardTypeRefCS__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10569:1: ( rule__WildcardTypeRefCS__Group_2__1__Impl )
-            // InternalEssentialOCL.g:10570:2: rule__WildcardTypeRefCS__Group_2__1__Impl
+            // InternalEssentialOCL.g:10596:1: ( rule__WildcardTypeRefCS__Group_2__1__Impl )
+            // InternalEssentialOCL.g:10597:2: rule__WildcardTypeRefCS__Group_2__1__Impl
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__WildcardTypeRefCS__Group_2__1__Impl();
@@ -35505,23 +35613,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__WildcardTypeRefCS__Group_2__1__Impl"
-    // InternalEssentialOCL.g:10576:1: rule__WildcardTypeRefCS__Group_2__1__Impl : ( ( rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 ) ) ;
+    // InternalEssentialOCL.g:10603:1: rule__WildcardTypeRefCS__Group_2__1__Impl : ( ( rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 ) ) ;
     public final void rule__WildcardTypeRefCS__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10580:1: ( ( ( rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 ) ) )
-            // InternalEssentialOCL.g:10581:1: ( ( rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 ) )
+            // InternalEssentialOCL.g:10607:1: ( ( ( rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 ) ) )
+            // InternalEssentialOCL.g:10608:1: ( ( rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 ) )
             {
-            // InternalEssentialOCL.g:10581:1: ( ( rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 ) )
-            // InternalEssentialOCL.g:10582:2: ( rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 )
+            // InternalEssentialOCL.g:10608:1: ( ( rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 ) )
+            // InternalEssentialOCL.g:10609:2: ( rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getWildcardTypeRefCSAccess().getOwnedExtendsAssignment_2_1());
             }
-            // InternalEssentialOCL.g:10583:2: ( rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 )
-            // InternalEssentialOCL.g:10583:3: rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1
+            // InternalEssentialOCL.g:10610:2: ( rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 )
+            // InternalEssentialOCL.g:10610:3: rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1();
@@ -35556,17 +35664,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__Model__OwnedExpressionAssignment"
-    // InternalEssentialOCL.g:10592:1: rule__Model__OwnedExpressionAssignment : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:10619:1: rule__Model__OwnedExpressionAssignment : ( ruleExpCS ) ;
     public final void rule__Model__OwnedExpressionAssignment() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10596:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:10597:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:10623:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:10624:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:10597:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:10598:3: ruleExpCS
+            // InternalEssentialOCL.g:10624:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:10625:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getModelAccess().getOwnedExpressionExpCSParserRuleCall_0());
@@ -35601,23 +35709,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__URIFirstPathElementCS__ReferredElementAssignment_0"
-    // InternalEssentialOCL.g:10607:1: rule__URIFirstPathElementCS__ReferredElementAssignment_0 : ( ( ruleUnrestrictedName ) ) ;
+    // InternalEssentialOCL.g:10634:1: rule__URIFirstPathElementCS__ReferredElementAssignment_0 : ( ( ruleUnrestrictedName ) ) ;
     public final void rule__URIFirstPathElementCS__ReferredElementAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10611:1: ( ( ( ruleUnrestrictedName ) ) )
-            // InternalEssentialOCL.g:10612:2: ( ( ruleUnrestrictedName ) )
+            // InternalEssentialOCL.g:10638:1: ( ( ( ruleUnrestrictedName ) ) )
+            // InternalEssentialOCL.g:10639:2: ( ( ruleUnrestrictedName ) )
             {
-            // InternalEssentialOCL.g:10612:2: ( ( ruleUnrestrictedName ) )
-            // InternalEssentialOCL.g:10613:3: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:10639:2: ( ( ruleUnrestrictedName ) )
+            // InternalEssentialOCL.g:10640:3: ( ruleUnrestrictedName )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getURIFirstPathElementCSAccess().getReferredElementNamedElementCrossReference_0_0());
             }
-            // InternalEssentialOCL.g:10614:3: ( ruleUnrestrictedName )
-            // InternalEssentialOCL.g:10615:4: ruleUnrestrictedName
+            // InternalEssentialOCL.g:10641:3: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:10642:4: ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getURIFirstPathElementCSAccess().getReferredElementNamedElementUnrestrictedNameParserRuleCall_0_0_1());
@@ -35658,23 +35766,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__URIFirstPathElementCS__ReferredElementAssignment_1_1"
-    // InternalEssentialOCL.g:10626:1: rule__URIFirstPathElementCS__ReferredElementAssignment_1_1 : ( ( ruleURI ) ) ;
+    // InternalEssentialOCL.g:10653:1: rule__URIFirstPathElementCS__ReferredElementAssignment_1_1 : ( ( ruleURI ) ) ;
     public final void rule__URIFirstPathElementCS__ReferredElementAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10630:1: ( ( ( ruleURI ) ) )
-            // InternalEssentialOCL.g:10631:2: ( ( ruleURI ) )
+            // InternalEssentialOCL.g:10657:1: ( ( ( ruleURI ) ) )
+            // InternalEssentialOCL.g:10658:2: ( ( ruleURI ) )
             {
-            // InternalEssentialOCL.g:10631:2: ( ( ruleURI ) )
-            // InternalEssentialOCL.g:10632:3: ( ruleURI )
+            // InternalEssentialOCL.g:10658:2: ( ( ruleURI ) )
+            // InternalEssentialOCL.g:10659:3: ( ruleURI )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getURIFirstPathElementCSAccess().getReferredElementNamespaceCrossReference_1_1_0());
             }
-            // InternalEssentialOCL.g:10633:3: ( ruleURI )
-            // InternalEssentialOCL.g:10634:4: ruleURI
+            // InternalEssentialOCL.g:10660:3: ( ruleURI )
+            // InternalEssentialOCL.g:10661:4: ruleURI
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getURIFirstPathElementCSAccess().getReferredElementNamespaceURIParserRuleCall_1_1_0_1());
@@ -35715,17 +35823,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrimitiveTypeCS__NameAssignment"
-    // InternalEssentialOCL.g:10645:1: rule__PrimitiveTypeCS__NameAssignment : ( rulePrimitiveTypeIdentifier ) ;
+    // InternalEssentialOCL.g:10672:1: rule__PrimitiveTypeCS__NameAssignment : ( rulePrimitiveTypeIdentifier ) ;
     public final void rule__PrimitiveTypeCS__NameAssignment() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10649:1: ( ( rulePrimitiveTypeIdentifier ) )
-            // InternalEssentialOCL.g:10650:2: ( rulePrimitiveTypeIdentifier )
+            // InternalEssentialOCL.g:10676:1: ( ( rulePrimitiveTypeIdentifier ) )
+            // InternalEssentialOCL.g:10677:2: ( rulePrimitiveTypeIdentifier )
             {
-            // InternalEssentialOCL.g:10650:2: ( rulePrimitiveTypeIdentifier )
-            // InternalEssentialOCL.g:10651:3: rulePrimitiveTypeIdentifier
+            // InternalEssentialOCL.g:10677:2: ( rulePrimitiveTypeIdentifier )
+            // InternalEssentialOCL.g:10678:3: rulePrimitiveTypeIdentifier
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPrimitiveTypeCSAccess().getNamePrimitiveTypeIdentifierParserRuleCall_0());
@@ -35760,17 +35868,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionTypeCS__NameAssignment_0"
-    // InternalEssentialOCL.g:10660:1: rule__CollectionTypeCS__NameAssignment_0 : ( ruleCollectionTypeIdentifier ) ;
+    // InternalEssentialOCL.g:10687:1: rule__CollectionTypeCS__NameAssignment_0 : ( ruleCollectionTypeIdentifier ) ;
     public final void rule__CollectionTypeCS__NameAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10664:1: ( ( ruleCollectionTypeIdentifier ) )
-            // InternalEssentialOCL.g:10665:2: ( ruleCollectionTypeIdentifier )
+            // InternalEssentialOCL.g:10691:1: ( ( ruleCollectionTypeIdentifier ) )
+            // InternalEssentialOCL.g:10692:2: ( ruleCollectionTypeIdentifier )
             {
-            // InternalEssentialOCL.g:10665:2: ( ruleCollectionTypeIdentifier )
-            // InternalEssentialOCL.g:10666:3: ruleCollectionTypeIdentifier
+            // InternalEssentialOCL.g:10692:2: ( ruleCollectionTypeIdentifier )
+            // InternalEssentialOCL.g:10693:3: ruleCollectionTypeIdentifier
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionTypeCSAccess().getNameCollectionTypeIdentifierParserRuleCall_0_0());
@@ -35805,17 +35913,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionTypeCS__OwnedTypeAssignment_1_1"
-    // InternalEssentialOCL.g:10675:1: rule__CollectionTypeCS__OwnedTypeAssignment_1_1 : ( ruleTypeExpWithoutMultiplicityCS ) ;
+    // InternalEssentialOCL.g:10702:1: rule__CollectionTypeCS__OwnedTypeAssignment_1_1 : ( ruleTypeExpWithoutMultiplicityCS ) ;
     public final void rule__CollectionTypeCS__OwnedTypeAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10679:1: ( ( ruleTypeExpWithoutMultiplicityCS ) )
-            // InternalEssentialOCL.g:10680:2: ( ruleTypeExpWithoutMultiplicityCS )
+            // InternalEssentialOCL.g:10706:1: ( ( ruleTypeExpWithoutMultiplicityCS ) )
+            // InternalEssentialOCL.g:10707:2: ( ruleTypeExpWithoutMultiplicityCS )
             {
-            // InternalEssentialOCL.g:10680:2: ( ruleTypeExpWithoutMultiplicityCS )
-            // InternalEssentialOCL.g:10681:3: ruleTypeExpWithoutMultiplicityCS
+            // InternalEssentialOCL.g:10707:2: ( ruleTypeExpWithoutMultiplicityCS )
+            // InternalEssentialOCL.g:10708:3: ruleTypeExpWithoutMultiplicityCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionTypeCSAccess().getOwnedTypeTypeExpWithoutMultiplicityCSParserRuleCall_1_1_0());
@@ -35850,17 +35958,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionTypeCS__OwnedCollectionMultiplicityAssignment_1_2"
-    // InternalEssentialOCL.g:10690:1: rule__CollectionTypeCS__OwnedCollectionMultiplicityAssignment_1_2 : ( ruleMultiplicityCS ) ;
+    // InternalEssentialOCL.g:10717:1: rule__CollectionTypeCS__OwnedCollectionMultiplicityAssignment_1_2 : ( ruleMultiplicityCS ) ;
     public final void rule__CollectionTypeCS__OwnedCollectionMultiplicityAssignment_1_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10694:1: ( ( ruleMultiplicityCS ) )
-            // InternalEssentialOCL.g:10695:2: ( ruleMultiplicityCS )
+            // InternalEssentialOCL.g:10721:1: ( ( ruleMultiplicityCS ) )
+            // InternalEssentialOCL.g:10722:2: ( ruleMultiplicityCS )
             {
-            // InternalEssentialOCL.g:10695:2: ( ruleMultiplicityCS )
-            // InternalEssentialOCL.g:10696:3: ruleMultiplicityCS
+            // InternalEssentialOCL.g:10722:2: ( ruleMultiplicityCS )
+            // InternalEssentialOCL.g:10723:3: ruleMultiplicityCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionTypeCSAccess().getOwnedCollectionMultiplicityMultiplicityCSParserRuleCall_1_2_0());
@@ -35895,23 +36003,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapTypeCS__NameAssignment_0"
-    // InternalEssentialOCL.g:10705:1: rule__MapTypeCS__NameAssignment_0 : ( ( 'Map' ) ) ;
+    // InternalEssentialOCL.g:10732:1: rule__MapTypeCS__NameAssignment_0 : ( ( 'Map' ) ) ;
     public final void rule__MapTypeCS__NameAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10709:1: ( ( ( 'Map' ) ) )
-            // InternalEssentialOCL.g:10710:2: ( ( 'Map' ) )
+            // InternalEssentialOCL.g:10736:1: ( ( ( 'Map' ) ) )
+            // InternalEssentialOCL.g:10737:2: ( ( 'Map' ) )
             {
-            // InternalEssentialOCL.g:10710:2: ( ( 'Map' ) )
-            // InternalEssentialOCL.g:10711:3: ( 'Map' )
+            // InternalEssentialOCL.g:10737:2: ( ( 'Map' ) )
+            // InternalEssentialOCL.g:10738:3: ( 'Map' )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapTypeCSAccess().getNameMapKeyword_0_0());
             }
-            // InternalEssentialOCL.g:10712:3: ( 'Map' )
-            // InternalEssentialOCL.g:10713:4: 'Map'
+            // InternalEssentialOCL.g:10739:3: ( 'Map' )
+            // InternalEssentialOCL.g:10740:4: 'Map'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapTypeCSAccess().getNameMapKeyword_0_0());
@@ -35948,17 +36056,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapTypeCS__OwnedKeyTypeAssignment_1_1"
-    // InternalEssentialOCL.g:10724:1: rule__MapTypeCS__OwnedKeyTypeAssignment_1_1 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:10751:1: rule__MapTypeCS__OwnedKeyTypeAssignment_1_1 : ( ruleTypeExpCS ) ;
     public final void rule__MapTypeCS__OwnedKeyTypeAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10728:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:10729:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:10755:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:10756:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:10729:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:10730:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:10756:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:10757:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapTypeCSAccess().getOwnedKeyTypeTypeExpCSParserRuleCall_1_1_0());
@@ -35992,21 +36100,21 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
     // $ANTLR end "rule__MapTypeCS__OwnedKeyTypeAssignment_1_1"
 
 
-    // $ANTLR start "rule__MapTypeCS__OwnedValueTypeAssignment_1_3"
-    // InternalEssentialOCL.g:10739:1: rule__MapTypeCS__OwnedValueTypeAssignment_1_3 : ( ruleTypeExpCS ) ;
-    public final void rule__MapTypeCS__OwnedValueTypeAssignment_1_3() throws RecognitionException {
+    // $ANTLR start "rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1"
+    // InternalEssentialOCL.g:10766:1: rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1 : ( ruleTypeExpCS ) ;
+    public final void rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10743:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:10744:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:10770:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:10771:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:10744:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:10745:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:10771:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:10772:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
-               before(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_3_0());
+               before(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_2_1_0());
             }
             pushFollow(FollowSets000.FOLLOW_2);
             ruleTypeExpCS();
@@ -36014,7 +36122,7 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
             state._fsp--;
             if (state.failed) return ;
             if ( state.backtracking==0 ) {
-               after(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_3_0());
+               after(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_2_1_0());
             }
 
             }
@@ -36034,27 +36142,27 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
         }
         return ;
     }
-    // $ANTLR end "rule__MapTypeCS__OwnedValueTypeAssignment_1_3"
+    // $ANTLR end "rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1"
 
 
     // $ANTLR start "rule__TupleTypeCS__NameAssignment_0"
-    // InternalEssentialOCL.g:10754:1: rule__TupleTypeCS__NameAssignment_0 : ( ( 'Tuple' ) ) ;
+    // InternalEssentialOCL.g:10781:1: rule__TupleTypeCS__NameAssignment_0 : ( ( 'Tuple' ) ) ;
     public final void rule__TupleTypeCS__NameAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10758:1: ( ( ( 'Tuple' ) ) )
-            // InternalEssentialOCL.g:10759:2: ( ( 'Tuple' ) )
+            // InternalEssentialOCL.g:10785:1: ( ( ( 'Tuple' ) ) )
+            // InternalEssentialOCL.g:10786:2: ( ( 'Tuple' ) )
             {
-            // InternalEssentialOCL.g:10759:2: ( ( 'Tuple' ) )
-            // InternalEssentialOCL.g:10760:3: ( 'Tuple' )
+            // InternalEssentialOCL.g:10786:2: ( ( 'Tuple' ) )
+            // InternalEssentialOCL.g:10787:3: ( 'Tuple' )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getNameTupleKeyword_0_0());
             }
-            // InternalEssentialOCL.g:10761:3: ( 'Tuple' )
-            // InternalEssentialOCL.g:10762:4: 'Tuple'
+            // InternalEssentialOCL.g:10788:3: ( 'Tuple' )
+            // InternalEssentialOCL.g:10789:4: 'Tuple'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getNameTupleKeyword_0_0());
@@ -36091,17 +36199,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__OwnedPartsAssignment_1_1_0"
-    // InternalEssentialOCL.g:10773:1: rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 : ( ruleTuplePartCS ) ;
+    // InternalEssentialOCL.g:10800:1: rule__TupleTypeCS__OwnedPartsAssignment_1_1_0 : ( ruleTuplePartCS ) ;
     public final void rule__TupleTypeCS__OwnedPartsAssignment_1_1_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10777:1: ( ( ruleTuplePartCS ) )
-            // InternalEssentialOCL.g:10778:2: ( ruleTuplePartCS )
+            // InternalEssentialOCL.g:10804:1: ( ( ruleTuplePartCS ) )
+            // InternalEssentialOCL.g:10805:2: ( ruleTuplePartCS )
             {
-            // InternalEssentialOCL.g:10778:2: ( ruleTuplePartCS )
-            // InternalEssentialOCL.g:10779:3: ruleTuplePartCS
+            // InternalEssentialOCL.g:10805:2: ( ruleTuplePartCS )
+            // InternalEssentialOCL.g:10806:3: ruleTuplePartCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getOwnedPartsTuplePartCSParserRuleCall_1_1_0_0());
@@ -36136,17 +36244,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1"
-    // InternalEssentialOCL.g:10788:1: rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 : ( ruleTuplePartCS ) ;
+    // InternalEssentialOCL.g:10815:1: rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1 : ( ruleTuplePartCS ) ;
     public final void rule__TupleTypeCS__OwnedPartsAssignment_1_1_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10792:1: ( ( ruleTuplePartCS ) )
-            // InternalEssentialOCL.g:10793:2: ( ruleTuplePartCS )
+            // InternalEssentialOCL.g:10819:1: ( ( ruleTuplePartCS ) )
+            // InternalEssentialOCL.g:10820:2: ( ruleTuplePartCS )
             {
-            // InternalEssentialOCL.g:10793:2: ( ruleTuplePartCS )
-            // InternalEssentialOCL.g:10794:3: ruleTuplePartCS
+            // InternalEssentialOCL.g:10820:2: ( ruleTuplePartCS )
+            // InternalEssentialOCL.g:10821:3: ruleTuplePartCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleTypeCSAccess().getOwnedPartsTuplePartCSParserRuleCall_1_1_1_1_0());
@@ -36181,17 +36289,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TuplePartCS__NameAssignment_0"
-    // InternalEssentialOCL.g:10803:1: rule__TuplePartCS__NameAssignment_0 : ( ruleUnrestrictedName ) ;
+    // InternalEssentialOCL.g:10830:1: rule__TuplePartCS__NameAssignment_0 : ( ruleUnrestrictedName ) ;
     public final void rule__TuplePartCS__NameAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10807:1: ( ( ruleUnrestrictedName ) )
-            // InternalEssentialOCL.g:10808:2: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:10834:1: ( ( ruleUnrestrictedName ) )
+            // InternalEssentialOCL.g:10835:2: ( ruleUnrestrictedName )
             {
-            // InternalEssentialOCL.g:10808:2: ( ruleUnrestrictedName )
-            // InternalEssentialOCL.g:10809:3: ruleUnrestrictedName
+            // InternalEssentialOCL.g:10835:2: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:10836:3: ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTuplePartCSAccess().getNameUnrestrictedNameParserRuleCall_0_0());
@@ -36226,17 +36334,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TuplePartCS__OwnedTypeAssignment_2"
-    // InternalEssentialOCL.g:10818:1: rule__TuplePartCS__OwnedTypeAssignment_2 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:10845:1: rule__TuplePartCS__OwnedTypeAssignment_2 : ( ruleTypeExpCS ) ;
     public final void rule__TuplePartCS__OwnedTypeAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10822:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:10823:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:10849:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:10850:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:10823:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:10824:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:10850:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:10851:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTuplePartCSAccess().getOwnedTypeTypeExpCSParserRuleCall_2_0());
@@ -36271,17 +36379,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__OwnedTypeAssignment_0"
-    // InternalEssentialOCL.g:10833:1: rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 : ( ruleCollectionTypeCS ) ;
+    // InternalEssentialOCL.g:10860:1: rule__CollectionLiteralExpCS__OwnedTypeAssignment_0 : ( ruleCollectionTypeCS ) ;
     public final void rule__CollectionLiteralExpCS__OwnedTypeAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10837:1: ( ( ruleCollectionTypeCS ) )
-            // InternalEssentialOCL.g:10838:2: ( ruleCollectionTypeCS )
+            // InternalEssentialOCL.g:10864:1: ( ( ruleCollectionTypeCS ) )
+            // InternalEssentialOCL.g:10865:2: ( ruleCollectionTypeCS )
             {
-            // InternalEssentialOCL.g:10838:2: ( ruleCollectionTypeCS )
-            // InternalEssentialOCL.g:10839:3: ruleCollectionTypeCS
+            // InternalEssentialOCL.g:10865:2: ( ruleCollectionTypeCS )
+            // InternalEssentialOCL.g:10866:3: ruleCollectionTypeCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralExpCSAccess().getOwnedTypeCollectionTypeCSParserRuleCall_0_0());
@@ -36316,17 +36424,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0"
-    // InternalEssentialOCL.g:10848:1: rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 : ( ruleCollectionLiteralPartCS ) ;
+    // InternalEssentialOCL.g:10875:1: rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0 : ( ruleCollectionLiteralPartCS ) ;
     public final void rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10852:1: ( ( ruleCollectionLiteralPartCS ) )
-            // InternalEssentialOCL.g:10853:2: ( ruleCollectionLiteralPartCS )
+            // InternalEssentialOCL.g:10879:1: ( ( ruleCollectionLiteralPartCS ) )
+            // InternalEssentialOCL.g:10880:2: ( ruleCollectionLiteralPartCS )
             {
-            // InternalEssentialOCL.g:10853:2: ( ruleCollectionLiteralPartCS )
-            // InternalEssentialOCL.g:10854:3: ruleCollectionLiteralPartCS
+            // InternalEssentialOCL.g:10880:2: ( ruleCollectionLiteralPartCS )
+            // InternalEssentialOCL.g:10881:3: ruleCollectionLiteralPartCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralExpCSAccess().getOwnedPartsCollectionLiteralPartCSParserRuleCall_2_0_0());
@@ -36361,17 +36469,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1"
-    // InternalEssentialOCL.g:10863:1: rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 : ( ruleCollectionLiteralPartCS ) ;
+    // InternalEssentialOCL.g:10890:1: rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1 : ( ruleCollectionLiteralPartCS ) ;
     public final void rule__CollectionLiteralExpCS__OwnedPartsAssignment_2_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10867:1: ( ( ruleCollectionLiteralPartCS ) )
-            // InternalEssentialOCL.g:10868:2: ( ruleCollectionLiteralPartCS )
+            // InternalEssentialOCL.g:10894:1: ( ( ruleCollectionLiteralPartCS ) )
+            // InternalEssentialOCL.g:10895:2: ( ruleCollectionLiteralPartCS )
             {
-            // InternalEssentialOCL.g:10868:2: ( ruleCollectionLiteralPartCS )
-            // InternalEssentialOCL.g:10869:3: ruleCollectionLiteralPartCS
+            // InternalEssentialOCL.g:10895:2: ( ruleCollectionLiteralPartCS )
+            // InternalEssentialOCL.g:10896:3: ruleCollectionLiteralPartCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralExpCSAccess().getOwnedPartsCollectionLiteralPartCSParserRuleCall_2_1_1_0());
@@ -36406,17 +36514,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0"
-    // InternalEssentialOCL.g:10878:1: rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:10905:1: rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0 : ( ruleExpCS ) ;
     public final void rule__CollectionLiteralPartCS__OwnedExpressionAssignment_0_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10882:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:10883:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:10909:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:10910:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:10883:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:10884:3: ruleExpCS
+            // InternalEssentialOCL.g:10910:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:10911:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralPartCSAccess().getOwnedExpressionExpCSParserRuleCall_0_0_0());
@@ -36451,17 +36559,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1"
-    // InternalEssentialOCL.g:10893:1: rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:10920:1: rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1 : ( ruleExpCS ) ;
     public final void rule__CollectionLiteralPartCS__OwnedLastExpressionAssignment_0_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10897:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:10898:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:10924:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:10925:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:10898:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:10899:3: ruleExpCS
+            // InternalEssentialOCL.g:10925:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:10926:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralPartCSAccess().getOwnedLastExpressionExpCSParserRuleCall_0_1_1_0());
@@ -36496,17 +36604,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionLiteralPartCS__OwnedExpressionAssignment_1"
-    // InternalEssentialOCL.g:10908:1: rule__CollectionLiteralPartCS__OwnedExpressionAssignment_1 : ( rulePatternExpCS ) ;
+    // InternalEssentialOCL.g:10935:1: rule__CollectionLiteralPartCS__OwnedExpressionAssignment_1 : ( rulePatternExpCS ) ;
     public final void rule__CollectionLiteralPartCS__OwnedExpressionAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10912:1: ( ( rulePatternExpCS ) )
-            // InternalEssentialOCL.g:10913:2: ( rulePatternExpCS )
+            // InternalEssentialOCL.g:10939:1: ( ( rulePatternExpCS ) )
+            // InternalEssentialOCL.g:10940:2: ( rulePatternExpCS )
             {
-            // InternalEssentialOCL.g:10913:2: ( rulePatternExpCS )
-            // InternalEssentialOCL.g:10914:3: rulePatternExpCS
+            // InternalEssentialOCL.g:10940:2: ( rulePatternExpCS )
+            // InternalEssentialOCL.g:10941:3: rulePatternExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionLiteralPartCSAccess().getOwnedExpressionPatternExpCSParserRuleCall_1_0());
@@ -36541,17 +36649,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__OwnedTypeAssignment_0"
-    // InternalEssentialOCL.g:10923:1: rule__CollectionPatternCS__OwnedTypeAssignment_0 : ( ruleCollectionTypeCS ) ;
+    // InternalEssentialOCL.g:10950:1: rule__CollectionPatternCS__OwnedTypeAssignment_0 : ( ruleCollectionTypeCS ) ;
     public final void rule__CollectionPatternCS__OwnedTypeAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10927:1: ( ( ruleCollectionTypeCS ) )
-            // InternalEssentialOCL.g:10928:2: ( ruleCollectionTypeCS )
+            // InternalEssentialOCL.g:10954:1: ( ( ruleCollectionTypeCS ) )
+            // InternalEssentialOCL.g:10955:2: ( ruleCollectionTypeCS )
             {
-            // InternalEssentialOCL.g:10928:2: ( ruleCollectionTypeCS )
-            // InternalEssentialOCL.g:10929:3: ruleCollectionTypeCS
+            // InternalEssentialOCL.g:10955:2: ( ruleCollectionTypeCS )
+            // InternalEssentialOCL.g:10956:3: ruleCollectionTypeCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getOwnedTypeCollectionTypeCSParserRuleCall_0_0());
@@ -36586,17 +36694,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__OwnedPartsAssignment_2_0"
-    // InternalEssentialOCL.g:10938:1: rule__CollectionPatternCS__OwnedPartsAssignment_2_0 : ( rulePatternExpCS ) ;
+    // InternalEssentialOCL.g:10965:1: rule__CollectionPatternCS__OwnedPartsAssignment_2_0 : ( rulePatternExpCS ) ;
     public final void rule__CollectionPatternCS__OwnedPartsAssignment_2_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10942:1: ( ( rulePatternExpCS ) )
-            // InternalEssentialOCL.g:10943:2: ( rulePatternExpCS )
+            // InternalEssentialOCL.g:10969:1: ( ( rulePatternExpCS ) )
+            // InternalEssentialOCL.g:10970:2: ( rulePatternExpCS )
             {
-            // InternalEssentialOCL.g:10943:2: ( rulePatternExpCS )
-            // InternalEssentialOCL.g:10944:3: rulePatternExpCS
+            // InternalEssentialOCL.g:10970:2: ( rulePatternExpCS )
+            // InternalEssentialOCL.g:10971:3: rulePatternExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getOwnedPartsPatternExpCSParserRuleCall_2_0_0());
@@ -36631,17 +36739,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1"
-    // InternalEssentialOCL.g:10953:1: rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 : ( rulePatternExpCS ) ;
+    // InternalEssentialOCL.g:10980:1: rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1 : ( rulePatternExpCS ) ;
     public final void rule__CollectionPatternCS__OwnedPartsAssignment_2_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10957:1: ( ( rulePatternExpCS ) )
-            // InternalEssentialOCL.g:10958:2: ( rulePatternExpCS )
+            // InternalEssentialOCL.g:10984:1: ( ( rulePatternExpCS ) )
+            // InternalEssentialOCL.g:10985:2: ( rulePatternExpCS )
             {
-            // InternalEssentialOCL.g:10958:2: ( rulePatternExpCS )
-            // InternalEssentialOCL.g:10959:3: rulePatternExpCS
+            // InternalEssentialOCL.g:10985:2: ( rulePatternExpCS )
+            // InternalEssentialOCL.g:10986:3: rulePatternExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getOwnedPartsPatternExpCSParserRuleCall_2_1_1_0());
@@ -36676,17 +36784,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1"
-    // InternalEssentialOCL.g:10968:1: rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 : ( ruleIdentifier ) ;
+    // InternalEssentialOCL.g:10995:1: rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1 : ( ruleIdentifier ) ;
     public final void rule__CollectionPatternCS__RestVariableNameAssignment_2_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10972:1: ( ( ruleIdentifier ) )
-            // InternalEssentialOCL.g:10973:2: ( ruleIdentifier )
+            // InternalEssentialOCL.g:10999:1: ( ( ruleIdentifier ) )
+            // InternalEssentialOCL.g:11000:2: ( ruleIdentifier )
             {
-            // InternalEssentialOCL.g:10973:2: ( ruleIdentifier )
-            // InternalEssentialOCL.g:10974:3: ruleIdentifier
+            // InternalEssentialOCL.g:11000:2: ( ruleIdentifier )
+            // InternalEssentialOCL.g:11001:3: ruleIdentifier
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCollectionPatternCSAccess().getRestVariableNameIdentifierParserRuleCall_2_2_1_0());
@@ -36721,23 +36829,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ShadowPartCS__ReferredPropertyAssignment_0_0"
-    // InternalEssentialOCL.g:10983:1: rule__ShadowPartCS__ReferredPropertyAssignment_0_0 : ( ( ruleUnrestrictedName ) ) ;
+    // InternalEssentialOCL.g:11010:1: rule__ShadowPartCS__ReferredPropertyAssignment_0_0 : ( ( ruleUnrestrictedName ) ) ;
     public final void rule__ShadowPartCS__ReferredPropertyAssignment_0_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:10987:1: ( ( ( ruleUnrestrictedName ) ) )
-            // InternalEssentialOCL.g:10988:2: ( ( ruleUnrestrictedName ) )
+            // InternalEssentialOCL.g:11014:1: ( ( ( ruleUnrestrictedName ) ) )
+            // InternalEssentialOCL.g:11015:2: ( ( ruleUnrestrictedName ) )
             {
-            // InternalEssentialOCL.g:10988:2: ( ( ruleUnrestrictedName ) )
-            // InternalEssentialOCL.g:10989:3: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:11015:2: ( ( ruleUnrestrictedName ) )
+            // InternalEssentialOCL.g:11016:3: ( ruleUnrestrictedName )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getShadowPartCSAccess().getReferredPropertyPropertyCrossReference_0_0_0());
             }
-            // InternalEssentialOCL.g:10990:3: ( ruleUnrestrictedName )
-            // InternalEssentialOCL.g:10991:4: ruleUnrestrictedName
+            // InternalEssentialOCL.g:11017:3: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:11018:4: ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getShadowPartCSAccess().getReferredPropertyPropertyUnrestrictedNameParserRuleCall_0_0_0_1());
@@ -36778,23 +36886,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2"
-    // InternalEssentialOCL.g:11002:1: rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 : ( ( rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0 ) ) ;
+    // InternalEssentialOCL.g:11029:1: rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2 : ( ( rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0 ) ) ;
     public final void rule__ShadowPartCS__OwnedInitExpressionAssignment_0_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11006:1: ( ( ( rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0 ) ) )
-            // InternalEssentialOCL.g:11007:2: ( ( rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0 ) )
+            // InternalEssentialOCL.g:11033:1: ( ( ( rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0 ) ) )
+            // InternalEssentialOCL.g:11034:2: ( ( rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0 ) )
             {
-            // InternalEssentialOCL.g:11007:2: ( ( rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0 ) )
-            // InternalEssentialOCL.g:11008:3: ( rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0 )
+            // InternalEssentialOCL.g:11034:2: ( ( rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0 ) )
+            // InternalEssentialOCL.g:11035:3: ( rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getShadowPartCSAccess().getOwnedInitExpressionAlternatives_0_2_0());
             }
-            // InternalEssentialOCL.g:11009:3: ( rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0 )
-            // InternalEssentialOCL.g:11009:4: rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0
+            // InternalEssentialOCL.g:11036:3: ( rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0 )
+            // InternalEssentialOCL.g:11036:4: rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__ShadowPartCS__OwnedInitExpressionAlternatives_0_2_0();
@@ -36829,17 +36937,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ShadowPartCS__OwnedInitExpressionAssignment_1"
-    // InternalEssentialOCL.g:11017:1: rule__ShadowPartCS__OwnedInitExpressionAssignment_1 : ( ruleStringLiteralExpCS ) ;
+    // InternalEssentialOCL.g:11044:1: rule__ShadowPartCS__OwnedInitExpressionAssignment_1 : ( ruleStringLiteralExpCS ) ;
     public final void rule__ShadowPartCS__OwnedInitExpressionAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11021:1: ( ( ruleStringLiteralExpCS ) )
-            // InternalEssentialOCL.g:11022:2: ( ruleStringLiteralExpCS )
+            // InternalEssentialOCL.g:11048:1: ( ( ruleStringLiteralExpCS ) )
+            // InternalEssentialOCL.g:11049:2: ( ruleStringLiteralExpCS )
             {
-            // InternalEssentialOCL.g:11022:2: ( ruleStringLiteralExpCS )
-            // InternalEssentialOCL.g:11023:3: ruleStringLiteralExpCS
+            // InternalEssentialOCL.g:11049:2: ( ruleStringLiteralExpCS )
+            // InternalEssentialOCL.g:11050:3: ruleStringLiteralExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getShadowPartCSAccess().getOwnedInitExpressionStringLiteralExpCSParserRuleCall_1_0());
@@ -36874,17 +36982,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PatternExpCS__PatternVariableNameAssignment_0"
-    // InternalEssentialOCL.g:11032:1: rule__PatternExpCS__PatternVariableNameAssignment_0 : ( ruleUnrestrictedName ) ;
+    // InternalEssentialOCL.g:11059:1: rule__PatternExpCS__PatternVariableNameAssignment_0 : ( ruleUnrestrictedName ) ;
     public final void rule__PatternExpCS__PatternVariableNameAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11036:1: ( ( ruleUnrestrictedName ) )
-            // InternalEssentialOCL.g:11037:2: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:11063:1: ( ( ruleUnrestrictedName ) )
+            // InternalEssentialOCL.g:11064:2: ( ruleUnrestrictedName )
             {
-            // InternalEssentialOCL.g:11037:2: ( ruleUnrestrictedName )
-            // InternalEssentialOCL.g:11038:3: ruleUnrestrictedName
+            // InternalEssentialOCL.g:11064:2: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:11065:3: ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPatternExpCSAccess().getPatternVariableNameUnrestrictedNameParserRuleCall_0_0());
@@ -36919,17 +37027,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PatternExpCS__OwnedPatternTypeAssignment_2"
-    // InternalEssentialOCL.g:11047:1: rule__PatternExpCS__OwnedPatternTypeAssignment_2 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:11074:1: rule__PatternExpCS__OwnedPatternTypeAssignment_2 : ( ruleTypeExpCS ) ;
     public final void rule__PatternExpCS__OwnedPatternTypeAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11051:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:11052:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11078:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:11079:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:11052:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:11053:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:11079:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11080:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPatternExpCSAccess().getOwnedPatternTypeTypeExpCSParserRuleCall_2_0());
@@ -36964,17 +37072,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2"
-    // InternalEssentialOCL.g:11062:1: rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11089:1: rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2 : ( ruleExpCS ) ;
     public final void rule__LambdaLiteralExpCS__OwnedExpressionCSAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11066:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11067:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11093:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11094:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11067:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11068:3: ruleExpCS
+            // InternalEssentialOCL.g:11094:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11095:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLambdaLiteralExpCSAccess().getOwnedExpressionCSExpCSParserRuleCall_2_0());
@@ -37009,17 +37117,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__OwnedTypeAssignment_0"
-    // InternalEssentialOCL.g:11077:1: rule__MapLiteralExpCS__OwnedTypeAssignment_0 : ( ruleMapTypeCS ) ;
+    // InternalEssentialOCL.g:11104:1: rule__MapLiteralExpCS__OwnedTypeAssignment_0 : ( ruleMapTypeCS ) ;
     public final void rule__MapLiteralExpCS__OwnedTypeAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11081:1: ( ( ruleMapTypeCS ) )
-            // InternalEssentialOCL.g:11082:2: ( ruleMapTypeCS )
+            // InternalEssentialOCL.g:11108:1: ( ( ruleMapTypeCS ) )
+            // InternalEssentialOCL.g:11109:2: ( ruleMapTypeCS )
             {
-            // InternalEssentialOCL.g:11082:2: ( ruleMapTypeCS )
-            // InternalEssentialOCL.g:11083:3: ruleMapTypeCS
+            // InternalEssentialOCL.g:11109:2: ( ruleMapTypeCS )
+            // InternalEssentialOCL.g:11110:3: ruleMapTypeCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralExpCSAccess().getOwnedTypeMapTypeCSParserRuleCall_0_0());
@@ -37054,17 +37162,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__OwnedPartsAssignment_2_0"
-    // InternalEssentialOCL.g:11092:1: rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 : ( ruleMapLiteralPartCS ) ;
+    // InternalEssentialOCL.g:11119:1: rule__MapLiteralExpCS__OwnedPartsAssignment_2_0 : ( ruleMapLiteralPartCS ) ;
     public final void rule__MapLiteralExpCS__OwnedPartsAssignment_2_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11096:1: ( ( ruleMapLiteralPartCS ) )
-            // InternalEssentialOCL.g:11097:2: ( ruleMapLiteralPartCS )
+            // InternalEssentialOCL.g:11123:1: ( ( ruleMapLiteralPartCS ) )
+            // InternalEssentialOCL.g:11124:2: ( ruleMapLiteralPartCS )
             {
-            // InternalEssentialOCL.g:11097:2: ( ruleMapLiteralPartCS )
-            // InternalEssentialOCL.g:11098:3: ruleMapLiteralPartCS
+            // InternalEssentialOCL.g:11124:2: ( ruleMapLiteralPartCS )
+            // InternalEssentialOCL.g:11125:3: ruleMapLiteralPartCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralExpCSAccess().getOwnedPartsMapLiteralPartCSParserRuleCall_2_0_0());
@@ -37099,17 +37207,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1"
-    // InternalEssentialOCL.g:11107:1: rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 : ( ruleMapLiteralPartCS ) ;
+    // InternalEssentialOCL.g:11134:1: rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1 : ( ruleMapLiteralPartCS ) ;
     public final void rule__MapLiteralExpCS__OwnedPartsAssignment_2_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11111:1: ( ( ruleMapLiteralPartCS ) )
-            // InternalEssentialOCL.g:11112:2: ( ruleMapLiteralPartCS )
+            // InternalEssentialOCL.g:11138:1: ( ( ruleMapLiteralPartCS ) )
+            // InternalEssentialOCL.g:11139:2: ( ruleMapLiteralPartCS )
             {
-            // InternalEssentialOCL.g:11112:2: ( ruleMapLiteralPartCS )
-            // InternalEssentialOCL.g:11113:3: ruleMapLiteralPartCS
+            // InternalEssentialOCL.g:11139:2: ( ruleMapLiteralPartCS )
+            // InternalEssentialOCL.g:11140:3: ruleMapLiteralPartCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralExpCSAccess().getOwnedPartsMapLiteralPartCSParserRuleCall_2_1_1_0());
@@ -37144,17 +37252,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralPartCS__OwnedKeyAssignment_0"
-    // InternalEssentialOCL.g:11122:1: rule__MapLiteralPartCS__OwnedKeyAssignment_0 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11149:1: rule__MapLiteralPartCS__OwnedKeyAssignment_0 : ( ruleExpCS ) ;
     public final void rule__MapLiteralPartCS__OwnedKeyAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11126:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11127:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11153:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11154:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11127:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11128:3: ruleExpCS
+            // InternalEssentialOCL.g:11154:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11155:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralPartCSAccess().getOwnedKeyExpCSParserRuleCall_0_0());
@@ -37189,17 +37297,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MapLiteralPartCS__OwnedValueAssignment_2"
-    // InternalEssentialOCL.g:11137:1: rule__MapLiteralPartCS__OwnedValueAssignment_2 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11164:1: rule__MapLiteralPartCS__OwnedValueAssignment_2 : ( ruleExpCS ) ;
     public final void rule__MapLiteralPartCS__OwnedValueAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11141:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11142:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11168:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11169:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11142:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11143:3: ruleExpCS
+            // InternalEssentialOCL.g:11169:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11170:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMapLiteralPartCSAccess().getOwnedValueExpCSParserRuleCall_2_0());
@@ -37234,17 +37342,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__OwnedPartsAssignment_2"
-    // InternalEssentialOCL.g:11152:1: rule__TupleLiteralExpCS__OwnedPartsAssignment_2 : ( ruleTupleLiteralPartCS ) ;
+    // InternalEssentialOCL.g:11179:1: rule__TupleLiteralExpCS__OwnedPartsAssignment_2 : ( ruleTupleLiteralPartCS ) ;
     public final void rule__TupleLiteralExpCS__OwnedPartsAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11156:1: ( ( ruleTupleLiteralPartCS ) )
-            // InternalEssentialOCL.g:11157:2: ( ruleTupleLiteralPartCS )
+            // InternalEssentialOCL.g:11183:1: ( ( ruleTupleLiteralPartCS ) )
+            // InternalEssentialOCL.g:11184:2: ( ruleTupleLiteralPartCS )
             {
-            // InternalEssentialOCL.g:11157:2: ( ruleTupleLiteralPartCS )
-            // InternalEssentialOCL.g:11158:3: ruleTupleLiteralPartCS
+            // InternalEssentialOCL.g:11184:2: ( ruleTupleLiteralPartCS )
+            // InternalEssentialOCL.g:11185:3: ruleTupleLiteralPartCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralExpCSAccess().getOwnedPartsTupleLiteralPartCSParserRuleCall_2_0());
@@ -37279,17 +37387,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1"
-    // InternalEssentialOCL.g:11167:1: rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 : ( ruleTupleLiteralPartCS ) ;
+    // InternalEssentialOCL.g:11194:1: rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1 : ( ruleTupleLiteralPartCS ) ;
     public final void rule__TupleLiteralExpCS__OwnedPartsAssignment_3_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11171:1: ( ( ruleTupleLiteralPartCS ) )
-            // InternalEssentialOCL.g:11172:2: ( ruleTupleLiteralPartCS )
+            // InternalEssentialOCL.g:11198:1: ( ( ruleTupleLiteralPartCS ) )
+            // InternalEssentialOCL.g:11199:2: ( ruleTupleLiteralPartCS )
             {
-            // InternalEssentialOCL.g:11172:2: ( ruleTupleLiteralPartCS )
-            // InternalEssentialOCL.g:11173:3: ruleTupleLiteralPartCS
+            // InternalEssentialOCL.g:11199:2: ( ruleTupleLiteralPartCS )
+            // InternalEssentialOCL.g:11200:3: ruleTupleLiteralPartCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralExpCSAccess().getOwnedPartsTupleLiteralPartCSParserRuleCall_3_1_0());
@@ -37324,17 +37432,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__NameAssignment_0"
-    // InternalEssentialOCL.g:11182:1: rule__TupleLiteralPartCS__NameAssignment_0 : ( ruleUnrestrictedName ) ;
+    // InternalEssentialOCL.g:11209:1: rule__TupleLiteralPartCS__NameAssignment_0 : ( ruleUnrestrictedName ) ;
     public final void rule__TupleLiteralPartCS__NameAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11186:1: ( ( ruleUnrestrictedName ) )
-            // InternalEssentialOCL.g:11187:2: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:11213:1: ( ( ruleUnrestrictedName ) )
+            // InternalEssentialOCL.g:11214:2: ( ruleUnrestrictedName )
             {
-            // InternalEssentialOCL.g:11187:2: ( ruleUnrestrictedName )
-            // InternalEssentialOCL.g:11188:3: ruleUnrestrictedName
+            // InternalEssentialOCL.g:11214:2: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:11215:3: ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralPartCSAccess().getNameUnrestrictedNameParserRuleCall_0_0());
@@ -37369,17 +37477,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1"
-    // InternalEssentialOCL.g:11197:1: rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:11224:1: rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1 : ( ruleTypeExpCS ) ;
     public final void rule__TupleLiteralPartCS__OwnedTypeAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11201:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:11202:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11228:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:11229:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:11202:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:11203:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:11229:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11230:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralPartCSAccess().getOwnedTypeTypeExpCSParserRuleCall_1_1_0());
@@ -37414,17 +37522,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3"
-    // InternalEssentialOCL.g:11212:1: rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11239:1: rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3 : ( ruleExpCS ) ;
     public final void rule__TupleLiteralPartCS__OwnedInitExpressionAssignment_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11216:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11217:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11243:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11244:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11217:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11218:3: ruleExpCS
+            // InternalEssentialOCL.g:11244:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11245:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTupleLiteralPartCSAccess().getOwnedInitExpressionExpCSParserRuleCall_3_0());
@@ -37459,17 +37567,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NumberLiteralExpCS__SymbolAssignment"
-    // InternalEssentialOCL.g:11227:1: rule__NumberLiteralExpCS__SymbolAssignment : ( ruleNUMBER_LITERAL ) ;
+    // InternalEssentialOCL.g:11254:1: rule__NumberLiteralExpCS__SymbolAssignment : ( ruleNUMBER_LITERAL ) ;
     public final void rule__NumberLiteralExpCS__SymbolAssignment() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11231:1: ( ( ruleNUMBER_LITERAL ) )
-            // InternalEssentialOCL.g:11232:2: ( ruleNUMBER_LITERAL )
+            // InternalEssentialOCL.g:11258:1: ( ( ruleNUMBER_LITERAL ) )
+            // InternalEssentialOCL.g:11259:2: ( ruleNUMBER_LITERAL )
             {
-            // InternalEssentialOCL.g:11232:2: ( ruleNUMBER_LITERAL )
-            // InternalEssentialOCL.g:11233:3: ruleNUMBER_LITERAL
+            // InternalEssentialOCL.g:11259:2: ( ruleNUMBER_LITERAL )
+            // InternalEssentialOCL.g:11260:3: ruleNUMBER_LITERAL
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNumberLiteralExpCSAccess().getSymbolNUMBER_LITERALParserRuleCall_0());
@@ -37504,17 +37612,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__StringLiteralExpCS__SegmentsAssignment"
-    // InternalEssentialOCL.g:11242:1: rule__StringLiteralExpCS__SegmentsAssignment : ( ruleStringLiteral ) ;
+    // InternalEssentialOCL.g:11269:1: rule__StringLiteralExpCS__SegmentsAssignment : ( ruleStringLiteral ) ;
     public final void rule__StringLiteralExpCS__SegmentsAssignment() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11246:1: ( ( ruleStringLiteral ) )
-            // InternalEssentialOCL.g:11247:2: ( ruleStringLiteral )
+            // InternalEssentialOCL.g:11273:1: ( ( ruleStringLiteral ) )
+            // InternalEssentialOCL.g:11274:2: ( ruleStringLiteral )
             {
-            // InternalEssentialOCL.g:11247:2: ( ruleStringLiteral )
-            // InternalEssentialOCL.g:11248:3: ruleStringLiteral
+            // InternalEssentialOCL.g:11274:2: ( ruleStringLiteral )
+            // InternalEssentialOCL.g:11275:3: ruleStringLiteral
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getStringLiteralExpCSAccess().getSegmentsStringLiteralParserRuleCall_0());
@@ -37549,23 +37657,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__BooleanLiteralExpCS__SymbolAssignment_0"
-    // InternalEssentialOCL.g:11257:1: rule__BooleanLiteralExpCS__SymbolAssignment_0 : ( ( 'true' ) ) ;
+    // InternalEssentialOCL.g:11284:1: rule__BooleanLiteralExpCS__SymbolAssignment_0 : ( ( 'true' ) ) ;
     public final void rule__BooleanLiteralExpCS__SymbolAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11261:1: ( ( ( 'true' ) ) )
-            // InternalEssentialOCL.g:11262:2: ( ( 'true' ) )
+            // InternalEssentialOCL.g:11288:1: ( ( ( 'true' ) ) )
+            // InternalEssentialOCL.g:11289:2: ( ( 'true' ) )
             {
-            // InternalEssentialOCL.g:11262:2: ( ( 'true' ) )
-            // InternalEssentialOCL.g:11263:3: ( 'true' )
+            // InternalEssentialOCL.g:11289:2: ( ( 'true' ) )
+            // InternalEssentialOCL.g:11290:3: ( 'true' )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getBooleanLiteralExpCSAccess().getSymbolTrueKeyword_0_0());
             }
-            // InternalEssentialOCL.g:11264:3: ( 'true' )
-            // InternalEssentialOCL.g:11265:4: 'true'
+            // InternalEssentialOCL.g:11291:3: ( 'true' )
+            // InternalEssentialOCL.g:11292:4: 'true'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getBooleanLiteralExpCSAccess().getSymbolTrueKeyword_0_0());
@@ -37602,23 +37710,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__BooleanLiteralExpCS__SymbolAssignment_1"
-    // InternalEssentialOCL.g:11276:1: rule__BooleanLiteralExpCS__SymbolAssignment_1 : ( ( 'false' ) ) ;
+    // InternalEssentialOCL.g:11303:1: rule__BooleanLiteralExpCS__SymbolAssignment_1 : ( ( 'false' ) ) ;
     public final void rule__BooleanLiteralExpCS__SymbolAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11280:1: ( ( ( 'false' ) ) )
-            // InternalEssentialOCL.g:11281:2: ( ( 'false' ) )
+            // InternalEssentialOCL.g:11307:1: ( ( ( 'false' ) ) )
+            // InternalEssentialOCL.g:11308:2: ( ( 'false' ) )
             {
-            // InternalEssentialOCL.g:11281:2: ( ( 'false' ) )
-            // InternalEssentialOCL.g:11282:3: ( 'false' )
+            // InternalEssentialOCL.g:11308:2: ( ( 'false' ) )
+            // InternalEssentialOCL.g:11309:3: ( 'false' )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getBooleanLiteralExpCSAccess().getSymbolFalseKeyword_1_0());
             }
-            // InternalEssentialOCL.g:11283:3: ( 'false' )
-            // InternalEssentialOCL.g:11284:4: 'false'
+            // InternalEssentialOCL.g:11310:3: ( 'false' )
+            // InternalEssentialOCL.g:11311:4: 'false'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getBooleanLiteralExpCSAccess().getSymbolFalseKeyword_1_0());
@@ -37655,17 +37763,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1"
-    // InternalEssentialOCL.g:11295:1: rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 : ( ruleMultiplicityCS ) ;
+    // InternalEssentialOCL.g:11322:1: rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1 : ( ruleMultiplicityCS ) ;
     public final void rule__TypeLiteralWithMultiplicityCS__OwnedMultiplicityAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11299:1: ( ( ruleMultiplicityCS ) )
-            // InternalEssentialOCL.g:11300:2: ( ruleMultiplicityCS )
+            // InternalEssentialOCL.g:11326:1: ( ( ruleMultiplicityCS ) )
+            // InternalEssentialOCL.g:11327:2: ( ruleMultiplicityCS )
             {
-            // InternalEssentialOCL.g:11300:2: ( ruleMultiplicityCS )
-            // InternalEssentialOCL.g:11301:3: ruleMultiplicityCS
+            // InternalEssentialOCL.g:11327:2: ( ruleMultiplicityCS )
+            // InternalEssentialOCL.g:11328:3: ruleMultiplicityCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeLiteralWithMultiplicityCSAccess().getOwnedMultiplicityMultiplicityCSParserRuleCall_1_0());
@@ -37700,17 +37808,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeLiteralExpCS__OwnedTypeAssignment"
-    // InternalEssentialOCL.g:11310:1: rule__TypeLiteralExpCS__OwnedTypeAssignment : ( ruleTypeLiteralWithMultiplicityCS ) ;
+    // InternalEssentialOCL.g:11337:1: rule__TypeLiteralExpCS__OwnedTypeAssignment : ( ruleTypeLiteralWithMultiplicityCS ) ;
     public final void rule__TypeLiteralExpCS__OwnedTypeAssignment() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11314:1: ( ( ruleTypeLiteralWithMultiplicityCS ) )
-            // InternalEssentialOCL.g:11315:2: ( ruleTypeLiteralWithMultiplicityCS )
+            // InternalEssentialOCL.g:11341:1: ( ( ruleTypeLiteralWithMultiplicityCS ) )
+            // InternalEssentialOCL.g:11342:2: ( ruleTypeLiteralWithMultiplicityCS )
             {
-            // InternalEssentialOCL.g:11315:2: ( ruleTypeLiteralWithMultiplicityCS )
-            // InternalEssentialOCL.g:11316:3: ruleTypeLiteralWithMultiplicityCS
+            // InternalEssentialOCL.g:11342:2: ( ruleTypeLiteralWithMultiplicityCS )
+            // InternalEssentialOCL.g:11343:3: ruleTypeLiteralWithMultiplicityCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeLiteralExpCSAccess().getOwnedTypeTypeLiteralWithMultiplicityCSParserRuleCall_0());
@@ -37745,17 +37853,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__OwnedPathNameAssignment_0"
-    // InternalEssentialOCL.g:11325:1: rule__TypeNameExpCS__OwnedPathNameAssignment_0 : ( rulePathNameCS ) ;
+    // InternalEssentialOCL.g:11352:1: rule__TypeNameExpCS__OwnedPathNameAssignment_0 : ( rulePathNameCS ) ;
     public final void rule__TypeNameExpCS__OwnedPathNameAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11329:1: ( ( rulePathNameCS ) )
-            // InternalEssentialOCL.g:11330:2: ( rulePathNameCS )
+            // InternalEssentialOCL.g:11356:1: ( ( rulePathNameCS ) )
+            // InternalEssentialOCL.g:11357:2: ( rulePathNameCS )
             {
-            // InternalEssentialOCL.g:11330:2: ( rulePathNameCS )
-            // InternalEssentialOCL.g:11331:3: rulePathNameCS
+            // InternalEssentialOCL.g:11357:2: ( rulePathNameCS )
+            // InternalEssentialOCL.g:11358:3: rulePathNameCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeNameExpCSAccess().getOwnedPathNamePathNameCSParserRuleCall_0_0());
@@ -37790,17 +37898,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0"
-    // InternalEssentialOCL.g:11340:1: rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 : ( ruleCurlyBracketedClauseCS ) ;
+    // InternalEssentialOCL.g:11367:1: rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0 : ( ruleCurlyBracketedClauseCS ) ;
     public final void rule__TypeNameExpCS__OwnedCurlyBracketedClauseAssignment_1_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11344:1: ( ( ruleCurlyBracketedClauseCS ) )
-            // InternalEssentialOCL.g:11345:2: ( ruleCurlyBracketedClauseCS )
+            // InternalEssentialOCL.g:11371:1: ( ( ruleCurlyBracketedClauseCS ) )
+            // InternalEssentialOCL.g:11372:2: ( ruleCurlyBracketedClauseCS )
             {
-            // InternalEssentialOCL.g:11345:2: ( ruleCurlyBracketedClauseCS )
-            // InternalEssentialOCL.g:11346:3: ruleCurlyBracketedClauseCS
+            // InternalEssentialOCL.g:11372:2: ( ruleCurlyBracketedClauseCS )
+            // InternalEssentialOCL.g:11373:3: ruleCurlyBracketedClauseCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeNameExpCSAccess().getOwnedCurlyBracketedClauseCurlyBracketedClauseCSParserRuleCall_1_0_0());
@@ -37835,17 +37943,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1"
-    // InternalEssentialOCL.g:11355:1: rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11382:1: rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1 : ( ruleExpCS ) ;
     public final void rule__TypeNameExpCS__OwnedPatternGuardAssignment_1_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11359:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11360:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11386:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11387:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11360:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11361:3: ruleExpCS
+            // InternalEssentialOCL.g:11387:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11388:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeNameExpCSAccess().getOwnedPatternGuardExpCSParserRuleCall_1_1_1_0());
@@ -37880,17 +37988,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeExpCS__OwnedMultiplicityAssignment_1"
-    // InternalEssentialOCL.g:11370:1: rule__TypeExpCS__OwnedMultiplicityAssignment_1 : ( ruleMultiplicityCS ) ;
+    // InternalEssentialOCL.g:11397:1: rule__TypeExpCS__OwnedMultiplicityAssignment_1 : ( ruleMultiplicityCS ) ;
     public final void rule__TypeExpCS__OwnedMultiplicityAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11374:1: ( ( ruleMultiplicityCS ) )
-            // InternalEssentialOCL.g:11375:2: ( ruleMultiplicityCS )
+            // InternalEssentialOCL.g:11401:1: ( ( ruleMultiplicityCS ) )
+            // InternalEssentialOCL.g:11402:2: ( ruleMultiplicityCS )
             {
-            // InternalEssentialOCL.g:11375:2: ( ruleMultiplicityCS )
-            // InternalEssentialOCL.g:11376:3: ruleMultiplicityCS
+            // InternalEssentialOCL.g:11402:2: ( ruleMultiplicityCS )
+            // InternalEssentialOCL.g:11403:3: ruleMultiplicityCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeExpCSAccess().getOwnedMultiplicityMultiplicityCSParserRuleCall_1_0());
@@ -37925,17 +38033,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ExpCS__NameAssignment_0_1_1"
-    // InternalEssentialOCL.g:11385:1: rule__ExpCS__NameAssignment_0_1_1 : ( ruleBinaryOperatorName ) ;
+    // InternalEssentialOCL.g:11412:1: rule__ExpCS__NameAssignment_0_1_1 : ( ruleBinaryOperatorName ) ;
     public final void rule__ExpCS__NameAssignment_0_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11389:1: ( ( ruleBinaryOperatorName ) )
-            // InternalEssentialOCL.g:11390:2: ( ruleBinaryOperatorName )
+            // InternalEssentialOCL.g:11416:1: ( ( ruleBinaryOperatorName ) )
+            // InternalEssentialOCL.g:11417:2: ( ruleBinaryOperatorName )
             {
-            // InternalEssentialOCL.g:11390:2: ( ruleBinaryOperatorName )
-            // InternalEssentialOCL.g:11391:3: ruleBinaryOperatorName
+            // InternalEssentialOCL.g:11417:2: ( ruleBinaryOperatorName )
+            // InternalEssentialOCL.g:11418:3: ruleBinaryOperatorName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getExpCSAccess().getNameBinaryOperatorNameParserRuleCall_0_1_1_0());
@@ -37970,17 +38078,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ExpCS__OwnedRightAssignment_0_1_2"
-    // InternalEssentialOCL.g:11400:1: rule__ExpCS__OwnedRightAssignment_0_1_2 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11427:1: rule__ExpCS__OwnedRightAssignment_0_1_2 : ( ruleExpCS ) ;
     public final void rule__ExpCS__OwnedRightAssignment_0_1_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11404:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11405:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11431:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11432:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11405:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11406:3: ruleExpCS
+            // InternalEssentialOCL.g:11432:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11433:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getExpCSAccess().getOwnedRightExpCSParserRuleCall_0_1_2_0());
@@ -38015,17 +38123,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedLetExpCS__NameAssignment_0_1"
-    // InternalEssentialOCL.g:11415:1: rule__PrefixedLetExpCS__NameAssignment_0_1 : ( ruleUnaryOperatorName ) ;
+    // InternalEssentialOCL.g:11442:1: rule__PrefixedLetExpCS__NameAssignment_0_1 : ( ruleUnaryOperatorName ) ;
     public final void rule__PrefixedLetExpCS__NameAssignment_0_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11419:1: ( ( ruleUnaryOperatorName ) )
-            // InternalEssentialOCL.g:11420:2: ( ruleUnaryOperatorName )
+            // InternalEssentialOCL.g:11446:1: ( ( ruleUnaryOperatorName ) )
+            // InternalEssentialOCL.g:11447:2: ( ruleUnaryOperatorName )
             {
-            // InternalEssentialOCL.g:11420:2: ( ruleUnaryOperatorName )
-            // InternalEssentialOCL.g:11421:3: ruleUnaryOperatorName
+            // InternalEssentialOCL.g:11447:2: ( ruleUnaryOperatorName )
+            // InternalEssentialOCL.g:11448:3: ruleUnaryOperatorName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPrefixedLetExpCSAccess().getNameUnaryOperatorNameParserRuleCall_0_1_0());
@@ -38060,17 +38168,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedLetExpCS__OwnedRightAssignment_0_2"
-    // InternalEssentialOCL.g:11430:1: rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 : ( rulePrefixedLetExpCS ) ;
+    // InternalEssentialOCL.g:11457:1: rule__PrefixedLetExpCS__OwnedRightAssignment_0_2 : ( rulePrefixedLetExpCS ) ;
     public final void rule__PrefixedLetExpCS__OwnedRightAssignment_0_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11434:1: ( ( rulePrefixedLetExpCS ) )
-            // InternalEssentialOCL.g:11435:2: ( rulePrefixedLetExpCS )
+            // InternalEssentialOCL.g:11461:1: ( ( rulePrefixedLetExpCS ) )
+            // InternalEssentialOCL.g:11462:2: ( rulePrefixedLetExpCS )
             {
-            // InternalEssentialOCL.g:11435:2: ( rulePrefixedLetExpCS )
-            // InternalEssentialOCL.g:11436:3: rulePrefixedLetExpCS
+            // InternalEssentialOCL.g:11462:2: ( rulePrefixedLetExpCS )
+            // InternalEssentialOCL.g:11463:3: rulePrefixedLetExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPrefixedLetExpCSAccess().getOwnedRightPrefixedLetExpCSParserRuleCall_0_2_0());
@@ -38105,17 +38213,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedPrimaryExpCS__NameAssignment_0_1"
-    // InternalEssentialOCL.g:11445:1: rule__PrefixedPrimaryExpCS__NameAssignment_0_1 : ( ruleUnaryOperatorName ) ;
+    // InternalEssentialOCL.g:11472:1: rule__PrefixedPrimaryExpCS__NameAssignment_0_1 : ( ruleUnaryOperatorName ) ;
     public final void rule__PrefixedPrimaryExpCS__NameAssignment_0_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11449:1: ( ( ruleUnaryOperatorName ) )
-            // InternalEssentialOCL.g:11450:2: ( ruleUnaryOperatorName )
+            // InternalEssentialOCL.g:11476:1: ( ( ruleUnaryOperatorName ) )
+            // InternalEssentialOCL.g:11477:2: ( ruleUnaryOperatorName )
             {
-            // InternalEssentialOCL.g:11450:2: ( ruleUnaryOperatorName )
-            // InternalEssentialOCL.g:11451:3: ruleUnaryOperatorName
+            // InternalEssentialOCL.g:11477:2: ( ruleUnaryOperatorName )
+            // InternalEssentialOCL.g:11478:3: ruleUnaryOperatorName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPrefixedPrimaryExpCSAccess().getNameUnaryOperatorNameParserRuleCall_0_1_0());
@@ -38150,17 +38258,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2"
-    // InternalEssentialOCL.g:11460:1: rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 : ( rulePrefixedPrimaryExpCS ) ;
+    // InternalEssentialOCL.g:11487:1: rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2 : ( rulePrefixedPrimaryExpCS ) ;
     public final void rule__PrefixedPrimaryExpCS__OwnedRightAssignment_0_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11464:1: ( ( rulePrefixedPrimaryExpCS ) )
-            // InternalEssentialOCL.g:11465:2: ( rulePrefixedPrimaryExpCS )
+            // InternalEssentialOCL.g:11491:1: ( ( rulePrefixedPrimaryExpCS ) )
+            // InternalEssentialOCL.g:11492:2: ( rulePrefixedPrimaryExpCS )
             {
-            // InternalEssentialOCL.g:11465:2: ( rulePrefixedPrimaryExpCS )
-            // InternalEssentialOCL.g:11466:3: rulePrefixedPrimaryExpCS
+            // InternalEssentialOCL.g:11492:2: ( rulePrefixedPrimaryExpCS )
+            // InternalEssentialOCL.g:11493:3: rulePrefixedPrimaryExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPrefixedPrimaryExpCSAccess().getOwnedRightPrefixedPrimaryExpCSParserRuleCall_0_2_0());
@@ -38195,17 +38303,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__OwnedPathNameAssignment_0"
-    // InternalEssentialOCL.g:11475:1: rule__NameExpCS__OwnedPathNameAssignment_0 : ( rulePathNameCS ) ;
+    // InternalEssentialOCL.g:11502:1: rule__NameExpCS__OwnedPathNameAssignment_0 : ( rulePathNameCS ) ;
     public final void rule__NameExpCS__OwnedPathNameAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11479:1: ( ( rulePathNameCS ) )
-            // InternalEssentialOCL.g:11480:2: ( rulePathNameCS )
+            // InternalEssentialOCL.g:11506:1: ( ( rulePathNameCS ) )
+            // InternalEssentialOCL.g:11507:2: ( rulePathNameCS )
             {
-            // InternalEssentialOCL.g:11480:2: ( rulePathNameCS )
-            // InternalEssentialOCL.g:11481:3: rulePathNameCS
+            // InternalEssentialOCL.g:11507:2: ( rulePathNameCS )
+            // InternalEssentialOCL.g:11508:3: rulePathNameCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getOwnedPathNamePathNameCSParserRuleCall_0_0());
@@ -38240,17 +38348,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1"
-    // InternalEssentialOCL.g:11490:1: rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 : ( ruleSquareBracketedClauseCS ) ;
+    // InternalEssentialOCL.g:11517:1: rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1 : ( ruleSquareBracketedClauseCS ) ;
     public final void rule__NameExpCS__OwnedSquareBracketedClausesAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11494:1: ( ( ruleSquareBracketedClauseCS ) )
-            // InternalEssentialOCL.g:11495:2: ( ruleSquareBracketedClauseCS )
+            // InternalEssentialOCL.g:11521:1: ( ( ruleSquareBracketedClauseCS ) )
+            // InternalEssentialOCL.g:11522:2: ( ruleSquareBracketedClauseCS )
             {
-            // InternalEssentialOCL.g:11495:2: ( ruleSquareBracketedClauseCS )
-            // InternalEssentialOCL.g:11496:3: ruleSquareBracketedClauseCS
+            // InternalEssentialOCL.g:11522:2: ( ruleSquareBracketedClauseCS )
+            // InternalEssentialOCL.g:11523:3: ruleSquareBracketedClauseCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getOwnedSquareBracketedClausesSquareBracketedClauseCSParserRuleCall_1_0());
@@ -38285,17 +38393,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2"
-    // InternalEssentialOCL.g:11505:1: rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 : ( ruleRoundBracketedClauseCS ) ;
+    // InternalEssentialOCL.g:11532:1: rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2 : ( ruleRoundBracketedClauseCS ) ;
     public final void rule__NameExpCS__OwnedRoundBracketedClauseAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11509:1: ( ( ruleRoundBracketedClauseCS ) )
-            // InternalEssentialOCL.g:11510:2: ( ruleRoundBracketedClauseCS )
+            // InternalEssentialOCL.g:11536:1: ( ( ruleRoundBracketedClauseCS ) )
+            // InternalEssentialOCL.g:11537:2: ( ruleRoundBracketedClauseCS )
             {
-            // InternalEssentialOCL.g:11510:2: ( ruleRoundBracketedClauseCS )
-            // InternalEssentialOCL.g:11511:3: ruleRoundBracketedClauseCS
+            // InternalEssentialOCL.g:11537:2: ( ruleRoundBracketedClauseCS )
+            // InternalEssentialOCL.g:11538:3: ruleRoundBracketedClauseCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getOwnedRoundBracketedClauseRoundBracketedClauseCSParserRuleCall_2_0());
@@ -38330,17 +38438,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3"
-    // InternalEssentialOCL.g:11520:1: rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 : ( ruleCurlyBracketedClauseCS ) ;
+    // InternalEssentialOCL.g:11547:1: rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3 : ( ruleCurlyBracketedClauseCS ) ;
     public final void rule__NameExpCS__OwnedCurlyBracketedClauseAssignment_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11524:1: ( ( ruleCurlyBracketedClauseCS ) )
-            // InternalEssentialOCL.g:11525:2: ( ruleCurlyBracketedClauseCS )
+            // InternalEssentialOCL.g:11551:1: ( ( ruleCurlyBracketedClauseCS ) )
+            // InternalEssentialOCL.g:11552:2: ( ruleCurlyBracketedClauseCS )
             {
-            // InternalEssentialOCL.g:11525:2: ( ruleCurlyBracketedClauseCS )
-            // InternalEssentialOCL.g:11526:3: ruleCurlyBracketedClauseCS
+            // InternalEssentialOCL.g:11552:2: ( ruleCurlyBracketedClauseCS )
+            // InternalEssentialOCL.g:11553:3: ruleCurlyBracketedClauseCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getOwnedCurlyBracketedClauseCurlyBracketedClauseCSParserRuleCall_3_0());
@@ -38375,23 +38483,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NameExpCS__IsPreAssignment_4_0"
-    // InternalEssentialOCL.g:11535:1: rule__NameExpCS__IsPreAssignment_4_0 : ( ( '@' ) ) ;
+    // InternalEssentialOCL.g:11562:1: rule__NameExpCS__IsPreAssignment_4_0 : ( ( '@' ) ) ;
     public final void rule__NameExpCS__IsPreAssignment_4_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11539:1: ( ( ( '@' ) ) )
-            // InternalEssentialOCL.g:11540:2: ( ( '@' ) )
+            // InternalEssentialOCL.g:11566:1: ( ( ( '@' ) ) )
+            // InternalEssentialOCL.g:11567:2: ( ( '@' ) )
             {
-            // InternalEssentialOCL.g:11540:2: ( ( '@' ) )
-            // InternalEssentialOCL.g:11541:3: ( '@' )
+            // InternalEssentialOCL.g:11567:2: ( ( '@' ) )
+            // InternalEssentialOCL.g:11568:3: ( '@' )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getIsPreCommercialAtKeyword_4_0_0());
             }
-            // InternalEssentialOCL.g:11542:3: ( '@' )
-            // InternalEssentialOCL.g:11543:4: '@'
+            // InternalEssentialOCL.g:11569:3: ( '@' )
+            // InternalEssentialOCL.g:11570:4: '@'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNameExpCSAccess().getIsPreCommercialAtKeyword_4_0_0());
@@ -38428,17 +38536,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0"
-    // InternalEssentialOCL.g:11554:1: rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 : ( ruleShadowPartCS ) ;
+    // InternalEssentialOCL.g:11581:1: rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0 : ( ruleShadowPartCS ) ;
     public final void rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11558:1: ( ( ruleShadowPartCS ) )
-            // InternalEssentialOCL.g:11559:2: ( ruleShadowPartCS )
+            // InternalEssentialOCL.g:11585:1: ( ( ruleShadowPartCS ) )
+            // InternalEssentialOCL.g:11586:2: ( ruleShadowPartCS )
             {
-            // InternalEssentialOCL.g:11559:2: ( ruleShadowPartCS )
-            // InternalEssentialOCL.g:11560:3: ruleShadowPartCS
+            // InternalEssentialOCL.g:11586:2: ( ruleShadowPartCS )
+            // InternalEssentialOCL.g:11587:3: ruleShadowPartCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCurlyBracketedClauseCSAccess().getOwnedPartsShadowPartCSParserRuleCall_2_0_0());
@@ -38473,17 +38581,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1"
-    // InternalEssentialOCL.g:11569:1: rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 : ( ruleShadowPartCS ) ;
+    // InternalEssentialOCL.g:11596:1: rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1 : ( ruleShadowPartCS ) ;
     public final void rule__CurlyBracketedClauseCS__OwnedPartsAssignment_2_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11573:1: ( ( ruleShadowPartCS ) )
-            // InternalEssentialOCL.g:11574:2: ( ruleShadowPartCS )
+            // InternalEssentialOCL.g:11600:1: ( ( ruleShadowPartCS ) )
+            // InternalEssentialOCL.g:11601:2: ( ruleShadowPartCS )
             {
-            // InternalEssentialOCL.g:11574:2: ( ruleShadowPartCS )
-            // InternalEssentialOCL.g:11575:3: ruleShadowPartCS
+            // InternalEssentialOCL.g:11601:2: ( ruleShadowPartCS )
+            // InternalEssentialOCL.g:11602:3: ruleShadowPartCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCurlyBracketedClauseCSAccess().getOwnedPartsShadowPartCSParserRuleCall_2_1_1_0());
@@ -38518,17 +38626,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0"
-    // InternalEssentialOCL.g:11584:1: rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 : ( ruleNavigatingArgCS ) ;
+    // InternalEssentialOCL.g:11611:1: rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0 : ( ruleNavigatingArgCS ) ;
     public final void rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11588:1: ( ( ruleNavigatingArgCS ) )
-            // InternalEssentialOCL.g:11589:2: ( ruleNavigatingArgCS )
+            // InternalEssentialOCL.g:11615:1: ( ( ruleNavigatingArgCS ) )
+            // InternalEssentialOCL.g:11616:2: ( ruleNavigatingArgCS )
             {
-            // InternalEssentialOCL.g:11589:2: ( ruleNavigatingArgCS )
-            // InternalEssentialOCL.g:11590:3: ruleNavigatingArgCS
+            // InternalEssentialOCL.g:11616:2: ( ruleNavigatingArgCS )
+            // InternalEssentialOCL.g:11617:3: ruleNavigatingArgCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getRoundBracketedClauseCSAccess().getOwnedArgumentsNavigatingArgCSParserRuleCall_2_0_0());
@@ -38563,23 +38671,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1"
-    // InternalEssentialOCL.g:11599:1: rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 : ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0 ) ) ;
+    // InternalEssentialOCL.g:11626:1: rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1 : ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0 ) ) ;
     public final void rule__RoundBracketedClauseCS__OwnedArgumentsAssignment_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11603:1: ( ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0 ) ) )
-            // InternalEssentialOCL.g:11604:2: ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0 ) )
+            // InternalEssentialOCL.g:11630:1: ( ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0 ) ) )
+            // InternalEssentialOCL.g:11631:2: ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0 ) )
             {
-            // InternalEssentialOCL.g:11604:2: ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0 ) )
-            // InternalEssentialOCL.g:11605:3: ( rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0 )
+            // InternalEssentialOCL.g:11631:2: ( ( rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0 ) )
+            // InternalEssentialOCL.g:11632:3: ( rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getRoundBracketedClauseCSAccess().getOwnedArgumentsAlternatives_2_1_0());
             }
-            // InternalEssentialOCL.g:11606:3: ( rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0 )
-            // InternalEssentialOCL.g:11606:4: rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0
+            // InternalEssentialOCL.g:11633:3: ( rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0 )
+            // InternalEssentialOCL.g:11633:4: rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__RoundBracketedClauseCS__OwnedArgumentsAlternatives_2_1_0();
@@ -38614,17 +38722,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__OwnedTermsAssignment_1"
-    // InternalEssentialOCL.g:11614:1: rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11641:1: rule__SquareBracketedClauseCS__OwnedTermsAssignment_1 : ( ruleExpCS ) ;
     public final void rule__SquareBracketedClauseCS__OwnedTermsAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11618:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11619:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11645:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11646:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11619:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11620:3: ruleExpCS
+            // InternalEssentialOCL.g:11646:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11647:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getSquareBracketedClauseCSAccess().getOwnedTermsExpCSParserRuleCall_1_0());
@@ -38659,17 +38767,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1"
-    // InternalEssentialOCL.g:11629:1: rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11656:1: rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1 : ( ruleExpCS ) ;
     public final void rule__SquareBracketedClauseCS__OwnedTermsAssignment_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11633:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11634:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11660:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11661:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11634:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11635:3: ruleExpCS
+            // InternalEssentialOCL.g:11661:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11662:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getSquareBracketedClauseCSAccess().getOwnedTermsExpCSParserRuleCall_2_1_0());
@@ -38704,17 +38812,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0"
-    // InternalEssentialOCL.g:11644:1: rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 : ( ruleNavigatingArgExpCS ) ;
+    // InternalEssentialOCL.g:11671:1: rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0 : ( ruleNavigatingArgExpCS ) ;
     public final void rule__NavigatingArgCS__OwnedNameExpressionAssignment_0_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11648:1: ( ( ruleNavigatingArgExpCS ) )
-            // InternalEssentialOCL.g:11649:2: ( ruleNavigatingArgExpCS )
+            // InternalEssentialOCL.g:11675:1: ( ( ruleNavigatingArgExpCS ) )
+            // InternalEssentialOCL.g:11676:2: ( ruleNavigatingArgExpCS )
             {
-            // InternalEssentialOCL.g:11649:2: ( ruleNavigatingArgExpCS )
-            // InternalEssentialOCL.g:11650:3: ruleNavigatingArgExpCS
+            // InternalEssentialOCL.g:11676:2: ( ruleNavigatingArgExpCS )
+            // InternalEssentialOCL.g:11677:3: ruleNavigatingArgExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedNameExpressionNavigatingArgExpCSParserRuleCall_0_0_0());
@@ -38749,17 +38857,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1"
-    // InternalEssentialOCL.g:11659:1: rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 : ( ruleCoIteratorVariableCS ) ;
+    // InternalEssentialOCL.g:11686:1: rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1 : ( ruleCoIteratorVariableCS ) ;
     public final void rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_0_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11663:1: ( ( ruleCoIteratorVariableCS ) )
-            // InternalEssentialOCL.g:11664:2: ( ruleCoIteratorVariableCS )
+            // InternalEssentialOCL.g:11690:1: ( ( ruleCoIteratorVariableCS ) )
+            // InternalEssentialOCL.g:11691:2: ( ruleCoIteratorVariableCS )
             {
-            // InternalEssentialOCL.g:11664:2: ( ruleCoIteratorVariableCS )
-            // InternalEssentialOCL.g:11665:3: ruleCoIteratorVariableCS
+            // InternalEssentialOCL.g:11691:2: ( ruleCoIteratorVariableCS )
+            // InternalEssentialOCL.g:11692:3: ruleCoIteratorVariableCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_0_1_0_1_0());
@@ -38794,17 +38902,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1"
-    // InternalEssentialOCL.g:11674:1: rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11701:1: rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1 : ( ruleExpCS ) ;
     public final void rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_0_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11678:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11679:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11705:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11706:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11679:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11680:3: ruleExpCS
+            // InternalEssentialOCL.g:11706:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11707:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedInitExpressionExpCSParserRuleCall_0_1_0_2_1_0());
@@ -38839,17 +38947,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1"
-    // InternalEssentialOCL.g:11689:1: rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:11716:1: rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1 : ( ruleTypeExpCS ) ;
     public final void rule__NavigatingArgCS__OwnedTypeAssignment_0_1_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11693:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:11694:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11720:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:11721:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:11694:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:11695:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:11721:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11722:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_0_1_1_1_0());
@@ -38884,17 +38992,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1"
-    // InternalEssentialOCL.g:11704:1: rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 : ( ruleCoIteratorVariableCS ) ;
+    // InternalEssentialOCL.g:11731:1: rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1 : ( ruleCoIteratorVariableCS ) ;
     public final void rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_1_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11708:1: ( ( ruleCoIteratorVariableCS ) )
-            // InternalEssentialOCL.g:11709:2: ( ruleCoIteratorVariableCS )
+            // InternalEssentialOCL.g:11735:1: ( ( ruleCoIteratorVariableCS ) )
+            // InternalEssentialOCL.g:11736:2: ( ruleCoIteratorVariableCS )
             {
-            // InternalEssentialOCL.g:11709:2: ( ruleCoIteratorVariableCS )
-            // InternalEssentialOCL.g:11710:3: ruleCoIteratorVariableCS
+            // InternalEssentialOCL.g:11736:2: ( ruleCoIteratorVariableCS )
+            // InternalEssentialOCL.g:11737:3: ruleCoIteratorVariableCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_0_1_1_2_1_0());
@@ -38929,17 +39037,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1"
-    // InternalEssentialOCL.g:11719:1: rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11746:1: rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1 : ( ruleExpCS ) ;
     public final void rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_1_3_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11723:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11724:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11750:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11751:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11724:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11725:3: ruleExpCS
+            // InternalEssentialOCL.g:11751:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11752:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedInitExpressionExpCSParserRuleCall_0_1_1_3_1_0());
@@ -38974,17 +39082,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1"
-    // InternalEssentialOCL.g:11734:1: rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:11761:1: rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1 : ( ruleTypeExpCS ) ;
     public final void rule__NavigatingArgCS__OwnedTypeAssignment_0_1_2_0_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11738:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:11739:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11765:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:11766:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:11739:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:11740:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:11766:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11767:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_0_1_2_0_1_0());
@@ -39019,17 +39127,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1"
-    // InternalEssentialOCL.g:11749:1: rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 : ( ruleCoIteratorVariableCS ) ;
+    // InternalEssentialOCL.g:11776:1: rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1 : ( ruleCoIteratorVariableCS ) ;
     public final void rule__NavigatingArgCS__OwnedCoIteratorAssignment_0_1_2_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11753:1: ( ( ruleCoIteratorVariableCS ) )
-            // InternalEssentialOCL.g:11754:2: ( ruleCoIteratorVariableCS )
+            // InternalEssentialOCL.g:11780:1: ( ( ruleCoIteratorVariableCS ) )
+            // InternalEssentialOCL.g:11781:2: ( ruleCoIteratorVariableCS )
             {
-            // InternalEssentialOCL.g:11754:2: ( ruleCoIteratorVariableCS )
-            // InternalEssentialOCL.g:11755:3: ruleCoIteratorVariableCS
+            // InternalEssentialOCL.g:11781:2: ( ruleCoIteratorVariableCS )
+            // InternalEssentialOCL.g:11782:3: ruleCoIteratorVariableCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_0_1_2_1_1_0());
@@ -39064,17 +39172,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3"
-    // InternalEssentialOCL.g:11764:1: rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11791:1: rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3 : ( ruleExpCS ) ;
     public final void rule__NavigatingArgCS__OwnedInitExpressionAssignment_0_1_2_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11768:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11769:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11795:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11796:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11769:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11770:3: ruleExpCS
+            // InternalEssentialOCL.g:11796:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11797:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedInitExpressionExpCSParserRuleCall_0_1_2_3_0());
@@ -39109,17 +39217,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingArgCS__OwnedTypeAssignment_1_1"
-    // InternalEssentialOCL.g:11779:1: rule__NavigatingArgCS__OwnedTypeAssignment_1_1 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:11806:1: rule__NavigatingArgCS__OwnedTypeAssignment_1_1 : ( ruleTypeExpCS ) ;
     public final void rule__NavigatingArgCS__OwnedTypeAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11783:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:11784:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11810:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:11811:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:11784:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:11785:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:11811:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11812:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_1_1_0());
@@ -39154,23 +39262,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__PrefixAssignment_0"
-    // InternalEssentialOCL.g:11794:1: rule__NavigatingBarArgCS__PrefixAssignment_0 : ( ( '|' ) ) ;
+    // InternalEssentialOCL.g:11821:1: rule__NavigatingBarArgCS__PrefixAssignment_0 : ( ( '|' ) ) ;
     public final void rule__NavigatingBarArgCS__PrefixAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11798:1: ( ( ( '|' ) ) )
-            // InternalEssentialOCL.g:11799:2: ( ( '|' ) )
+            // InternalEssentialOCL.g:11825:1: ( ( ( '|' ) ) )
+            // InternalEssentialOCL.g:11826:2: ( ( '|' ) )
             {
-            // InternalEssentialOCL.g:11799:2: ( ( '|' ) )
-            // InternalEssentialOCL.g:11800:3: ( '|' )
+            // InternalEssentialOCL.g:11826:2: ( ( '|' ) )
+            // InternalEssentialOCL.g:11827:3: ( '|' )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getPrefixVerticalLineKeyword_0_0());
             }
-            // InternalEssentialOCL.g:11801:3: ( '|' )
-            // InternalEssentialOCL.g:11802:4: '|'
+            // InternalEssentialOCL.g:11828:3: ( '|' )
+            // InternalEssentialOCL.g:11829:4: '|'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getPrefixVerticalLineKeyword_0_0());
@@ -39207,17 +39315,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1"
-    // InternalEssentialOCL.g:11813:1: rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 : ( ruleNavigatingArgExpCS ) ;
+    // InternalEssentialOCL.g:11840:1: rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1 : ( ruleNavigatingArgExpCS ) ;
     public final void rule__NavigatingBarArgCS__OwnedNameExpressionAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11817:1: ( ( ruleNavigatingArgExpCS ) )
-            // InternalEssentialOCL.g:11818:2: ( ruleNavigatingArgExpCS )
+            // InternalEssentialOCL.g:11844:1: ( ( ruleNavigatingArgExpCS ) )
+            // InternalEssentialOCL.g:11845:2: ( ruleNavigatingArgExpCS )
             {
-            // InternalEssentialOCL.g:11818:2: ( ruleNavigatingArgExpCS )
-            // InternalEssentialOCL.g:11819:3: ruleNavigatingArgExpCS
+            // InternalEssentialOCL.g:11845:2: ( ruleNavigatingArgExpCS )
+            // InternalEssentialOCL.g:11846:3: ruleNavigatingArgExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getOwnedNameExpressionNavigatingArgExpCSParserRuleCall_1_0());
@@ -39252,17 +39360,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1"
-    // InternalEssentialOCL.g:11828:1: rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:11855:1: rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1 : ( ruleTypeExpCS ) ;
     public final void rule__NavigatingBarArgCS__OwnedTypeAssignment_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11832:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:11833:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11859:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:11860:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:11833:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:11834:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:11860:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11861:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_2_1_0());
@@ -39297,17 +39405,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1"
-    // InternalEssentialOCL.g:11843:1: rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11870:1: rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1 : ( ruleExpCS ) ;
     public final void rule__NavigatingBarArgCS__OwnedInitExpressionAssignment_2_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11847:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11848:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11874:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11875:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11848:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11849:3: ruleExpCS
+            // InternalEssentialOCL.g:11875:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11876:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingBarArgCSAccess().getOwnedInitExpressionExpCSParserRuleCall_2_2_1_0());
@@ -39342,23 +39450,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__PrefixAssignment_0"
-    // InternalEssentialOCL.g:11858:1: rule__NavigatingCommaArgCS__PrefixAssignment_0 : ( ( ',' ) ) ;
+    // InternalEssentialOCL.g:11885:1: rule__NavigatingCommaArgCS__PrefixAssignment_0 : ( ( ',' ) ) ;
     public final void rule__NavigatingCommaArgCS__PrefixAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11862:1: ( ( ( ',' ) ) )
-            // InternalEssentialOCL.g:11863:2: ( ( ',' ) )
+            // InternalEssentialOCL.g:11889:1: ( ( ( ',' ) ) )
+            // InternalEssentialOCL.g:11890:2: ( ( ',' ) )
             {
-            // InternalEssentialOCL.g:11863:2: ( ( ',' ) )
-            // InternalEssentialOCL.g:11864:3: ( ',' )
+            // InternalEssentialOCL.g:11890:2: ( ( ',' ) )
+            // InternalEssentialOCL.g:11891:3: ( ',' )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getPrefixCommaKeyword_0_0());
             }
-            // InternalEssentialOCL.g:11865:3: ( ',' )
-            // InternalEssentialOCL.g:11866:4: ','
+            // InternalEssentialOCL.g:11892:3: ( ',' )
+            // InternalEssentialOCL.g:11893:4: ','
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getPrefixCommaKeyword_0_0());
@@ -39395,17 +39503,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1"
-    // InternalEssentialOCL.g:11877:1: rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 : ( ruleNavigatingArgExpCS ) ;
+    // InternalEssentialOCL.g:11904:1: rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1 : ( ruleNavigatingArgExpCS ) ;
     public final void rule__NavigatingCommaArgCS__OwnedNameExpressionAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11881:1: ( ( ruleNavigatingArgExpCS ) )
-            // InternalEssentialOCL.g:11882:2: ( ruleNavigatingArgExpCS )
+            // InternalEssentialOCL.g:11908:1: ( ( ruleNavigatingArgExpCS ) )
+            // InternalEssentialOCL.g:11909:2: ( ruleNavigatingArgExpCS )
             {
-            // InternalEssentialOCL.g:11882:2: ( ruleNavigatingArgExpCS )
-            // InternalEssentialOCL.g:11883:3: ruleNavigatingArgExpCS
+            // InternalEssentialOCL.g:11909:2: ( ruleNavigatingArgExpCS )
+            // InternalEssentialOCL.g:11910:3: ruleNavigatingArgExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedNameExpressionNavigatingArgExpCSParserRuleCall_1_0());
@@ -39440,17 +39548,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1"
-    // InternalEssentialOCL.g:11892:1: rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 : ( ruleCoIteratorVariableCS ) ;
+    // InternalEssentialOCL.g:11919:1: rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1 : ( ruleCoIteratorVariableCS ) ;
     public final void rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_0_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11896:1: ( ( ruleCoIteratorVariableCS ) )
-            // InternalEssentialOCL.g:11897:2: ( ruleCoIteratorVariableCS )
+            // InternalEssentialOCL.g:11923:1: ( ( ruleCoIteratorVariableCS ) )
+            // InternalEssentialOCL.g:11924:2: ( ruleCoIteratorVariableCS )
             {
-            // InternalEssentialOCL.g:11897:2: ( ruleCoIteratorVariableCS )
-            // InternalEssentialOCL.g:11898:3: ruleCoIteratorVariableCS
+            // InternalEssentialOCL.g:11924:2: ( ruleCoIteratorVariableCS )
+            // InternalEssentialOCL.g:11925:3: ruleCoIteratorVariableCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_2_0_1_0());
@@ -39485,17 +39593,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1"
-    // InternalEssentialOCL.g:11907:1: rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11934:1: rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1 : ( ruleExpCS ) ;
     public final void rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_0_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11911:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11912:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11938:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11939:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11912:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11913:3: ruleExpCS
+            // InternalEssentialOCL.g:11939:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11940:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedInitExpressionExpCSParserRuleCall_2_0_2_1_0());
@@ -39530,17 +39638,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1"
-    // InternalEssentialOCL.g:11922:1: rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:11949:1: rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1 : ( ruleTypeExpCS ) ;
     public final void rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11926:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:11927:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11953:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:11954:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:11927:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:11928:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:11954:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11955:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_2_1_1_0());
@@ -39575,17 +39683,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1"
-    // InternalEssentialOCL.g:11937:1: rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 : ( ruleCoIteratorVariableCS ) ;
+    // InternalEssentialOCL.g:11964:1: rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1 : ( ruleCoIteratorVariableCS ) ;
     public final void rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_1_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11941:1: ( ( ruleCoIteratorVariableCS ) )
-            // InternalEssentialOCL.g:11942:2: ( ruleCoIteratorVariableCS )
+            // InternalEssentialOCL.g:11968:1: ( ( ruleCoIteratorVariableCS ) )
+            // InternalEssentialOCL.g:11969:2: ( ruleCoIteratorVariableCS )
             {
-            // InternalEssentialOCL.g:11942:2: ( ruleCoIteratorVariableCS )
-            // InternalEssentialOCL.g:11943:3: ruleCoIteratorVariableCS
+            // InternalEssentialOCL.g:11969:2: ( ruleCoIteratorVariableCS )
+            // InternalEssentialOCL.g:11970:3: ruleCoIteratorVariableCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_2_1_2_1_0());
@@ -39620,17 +39728,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1"
-    // InternalEssentialOCL.g:11952:1: rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:11979:1: rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1 : ( ruleExpCS ) ;
     public final void rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_1_3_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11956:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:11957:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11983:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:11984:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:11957:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:11958:3: ruleExpCS
+            // InternalEssentialOCL.g:11984:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:11985:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedInitExpressionExpCSParserRuleCall_2_1_3_1_0());
@@ -39665,17 +39773,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1"
-    // InternalEssentialOCL.g:11967:1: rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:11994:1: rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1 : ( ruleTypeExpCS ) ;
     public final void rule__NavigatingCommaArgCS__OwnedTypeAssignment_2_2_0_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11971:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:11972:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:11998:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:11999:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:11972:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:11973:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:11999:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:12000:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_2_2_0_1_0());
@@ -39710,17 +39818,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1"
-    // InternalEssentialOCL.g:11982:1: rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 : ( ruleCoIteratorVariableCS ) ;
+    // InternalEssentialOCL.g:12009:1: rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1 : ( ruleCoIteratorVariableCS ) ;
     public final void rule__NavigatingCommaArgCS__OwnedCoIteratorAssignment_2_2_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:11986:1: ( ( ruleCoIteratorVariableCS ) )
-            // InternalEssentialOCL.g:11987:2: ( ruleCoIteratorVariableCS )
+            // InternalEssentialOCL.g:12013:1: ( ( ruleCoIteratorVariableCS ) )
+            // InternalEssentialOCL.g:12014:2: ( ruleCoIteratorVariableCS )
             {
-            // InternalEssentialOCL.g:11987:2: ( ruleCoIteratorVariableCS )
-            // InternalEssentialOCL.g:11988:3: ruleCoIteratorVariableCS
+            // InternalEssentialOCL.g:12014:2: ( ruleCoIteratorVariableCS )
+            // InternalEssentialOCL.g:12015:3: ruleCoIteratorVariableCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedCoIteratorCoIteratorVariableCSParserRuleCall_2_2_1_1_0());
@@ -39755,17 +39863,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3"
-    // InternalEssentialOCL.g:11997:1: rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:12024:1: rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3 : ( ruleExpCS ) ;
     public final void rule__NavigatingCommaArgCS__OwnedInitExpressionAssignment_2_2_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12001:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:12002:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12028:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:12029:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:12002:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:12003:3: ruleExpCS
+            // InternalEssentialOCL.g:12029:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12030:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingCommaArgCSAccess().getOwnedInitExpressionExpCSParserRuleCall_2_2_3_0());
@@ -39800,23 +39908,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__PrefixAssignment_0"
-    // InternalEssentialOCL.g:12012:1: rule__NavigatingSemiArgCS__PrefixAssignment_0 : ( ( ';' ) ) ;
+    // InternalEssentialOCL.g:12039:1: rule__NavigatingSemiArgCS__PrefixAssignment_0 : ( ( ';' ) ) ;
     public final void rule__NavigatingSemiArgCS__PrefixAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12016:1: ( ( ( ';' ) ) )
-            // InternalEssentialOCL.g:12017:2: ( ( ';' ) )
+            // InternalEssentialOCL.g:12043:1: ( ( ( ';' ) ) )
+            // InternalEssentialOCL.g:12044:2: ( ( ';' ) )
             {
-            // InternalEssentialOCL.g:12017:2: ( ( ';' ) )
-            // InternalEssentialOCL.g:12018:3: ( ';' )
+            // InternalEssentialOCL.g:12044:2: ( ( ';' ) )
+            // InternalEssentialOCL.g:12045:3: ( ';' )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getPrefixSemicolonKeyword_0_0());
             }
-            // InternalEssentialOCL.g:12019:3: ( ';' )
-            // InternalEssentialOCL.g:12020:4: ';'
+            // InternalEssentialOCL.g:12046:3: ( ';' )
+            // InternalEssentialOCL.g:12047:4: ';'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getPrefixSemicolonKeyword_0_0());
@@ -39853,17 +39961,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1"
-    // InternalEssentialOCL.g:12031:1: rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 : ( ruleNavigatingArgExpCS ) ;
+    // InternalEssentialOCL.g:12058:1: rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1 : ( ruleNavigatingArgExpCS ) ;
     public final void rule__NavigatingSemiArgCS__OwnedNameExpressionAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12035:1: ( ( ruleNavigatingArgExpCS ) )
-            // InternalEssentialOCL.g:12036:2: ( ruleNavigatingArgExpCS )
+            // InternalEssentialOCL.g:12062:1: ( ( ruleNavigatingArgExpCS ) )
+            // InternalEssentialOCL.g:12063:2: ( ruleNavigatingArgExpCS )
             {
-            // InternalEssentialOCL.g:12036:2: ( ruleNavigatingArgExpCS )
-            // InternalEssentialOCL.g:12037:3: ruleNavigatingArgExpCS
+            // InternalEssentialOCL.g:12063:2: ( ruleNavigatingArgExpCS )
+            // InternalEssentialOCL.g:12064:3: ruleNavigatingArgExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getOwnedNameExpressionNavigatingArgExpCSParserRuleCall_1_0());
@@ -39898,17 +40006,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1"
-    // InternalEssentialOCL.g:12046:1: rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:12073:1: rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1 : ( ruleTypeExpCS ) ;
     public final void rule__NavigatingSemiArgCS__OwnedTypeAssignment_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12050:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:12051:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:12077:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:12078:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:12051:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:12052:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:12078:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:12079:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getOwnedTypeTypeExpCSParserRuleCall_2_1_0());
@@ -39943,17 +40051,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1"
-    // InternalEssentialOCL.g:12061:1: rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:12088:1: rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1 : ( ruleExpCS ) ;
     public final void rule__NavigatingSemiArgCS__OwnedInitExpressionAssignment_2_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12065:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:12066:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12092:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:12093:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:12066:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:12067:3: ruleExpCS
+            // InternalEssentialOCL.g:12093:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12094:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNavigatingSemiArgCSAccess().getOwnedInitExpressionExpCSParserRuleCall_2_2_1_0());
@@ -39988,17 +40096,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CoIteratorVariableCS__NameAssignment_0"
-    // InternalEssentialOCL.g:12076:1: rule__CoIteratorVariableCS__NameAssignment_0 : ( ruleUnrestrictedName ) ;
+    // InternalEssentialOCL.g:12103:1: rule__CoIteratorVariableCS__NameAssignment_0 : ( ruleUnrestrictedName ) ;
     public final void rule__CoIteratorVariableCS__NameAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12080:1: ( ( ruleUnrestrictedName ) )
-            // InternalEssentialOCL.g:12081:2: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:12107:1: ( ( ruleUnrestrictedName ) )
+            // InternalEssentialOCL.g:12108:2: ( ruleUnrestrictedName )
             {
-            // InternalEssentialOCL.g:12081:2: ( ruleUnrestrictedName )
-            // InternalEssentialOCL.g:12082:3: ruleUnrestrictedName
+            // InternalEssentialOCL.g:12108:2: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:12109:3: ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCoIteratorVariableCSAccess().getNameUnrestrictedNameParserRuleCall_0_0());
@@ -40033,17 +40141,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1"
-    // InternalEssentialOCL.g:12091:1: rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:12118:1: rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1 : ( ruleTypeExpCS ) ;
     public final void rule__CoIteratorVariableCS__OwnedTypeAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12095:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:12096:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:12122:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:12123:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:12096:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:12097:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:12123:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:12124:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getCoIteratorVariableCSAccess().getOwnedTypeTypeExpCSParserRuleCall_1_1_0());
@@ -40078,23 +40186,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__OwnedConditionAssignment_1"
-    // InternalEssentialOCL.g:12106:1: rule__IfExpCS__OwnedConditionAssignment_1 : ( ( rule__IfExpCS__OwnedConditionAlternatives_1_0 ) ) ;
+    // InternalEssentialOCL.g:12133:1: rule__IfExpCS__OwnedConditionAssignment_1 : ( ( rule__IfExpCS__OwnedConditionAlternatives_1_0 ) ) ;
     public final void rule__IfExpCS__OwnedConditionAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12110:1: ( ( ( rule__IfExpCS__OwnedConditionAlternatives_1_0 ) ) )
-            // InternalEssentialOCL.g:12111:2: ( ( rule__IfExpCS__OwnedConditionAlternatives_1_0 ) )
+            // InternalEssentialOCL.g:12137:1: ( ( ( rule__IfExpCS__OwnedConditionAlternatives_1_0 ) ) )
+            // InternalEssentialOCL.g:12138:2: ( ( rule__IfExpCS__OwnedConditionAlternatives_1_0 ) )
             {
-            // InternalEssentialOCL.g:12111:2: ( ( rule__IfExpCS__OwnedConditionAlternatives_1_0 ) )
-            // InternalEssentialOCL.g:12112:3: ( rule__IfExpCS__OwnedConditionAlternatives_1_0 )
+            // InternalEssentialOCL.g:12138:2: ( ( rule__IfExpCS__OwnedConditionAlternatives_1_0 ) )
+            // InternalEssentialOCL.g:12139:3: ( rule__IfExpCS__OwnedConditionAlternatives_1_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getIfExpCSAccess().getOwnedConditionAlternatives_1_0());
             }
-            // InternalEssentialOCL.g:12113:3: ( rule__IfExpCS__OwnedConditionAlternatives_1_0 )
-            // InternalEssentialOCL.g:12113:4: rule__IfExpCS__OwnedConditionAlternatives_1_0
+            // InternalEssentialOCL.g:12140:3: ( rule__IfExpCS__OwnedConditionAlternatives_1_0 )
+            // InternalEssentialOCL.g:12140:4: rule__IfExpCS__OwnedConditionAlternatives_1_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__IfExpCS__OwnedConditionAlternatives_1_0();
@@ -40129,17 +40237,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__OwnedThenExpressionAssignment_3"
-    // InternalEssentialOCL.g:12121:1: rule__IfExpCS__OwnedThenExpressionAssignment_3 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:12148:1: rule__IfExpCS__OwnedThenExpressionAssignment_3 : ( ruleExpCS ) ;
     public final void rule__IfExpCS__OwnedThenExpressionAssignment_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12125:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:12126:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12152:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:12153:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:12126:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:12127:3: ruleExpCS
+            // InternalEssentialOCL.g:12153:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12154:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getIfExpCSAccess().getOwnedThenExpressionExpCSParserRuleCall_3_0());
@@ -40174,17 +40282,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__OwnedIfThenExpressionsAssignment_4"
-    // InternalEssentialOCL.g:12136:1: rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 : ( ruleElseIfThenExpCS ) ;
+    // InternalEssentialOCL.g:12163:1: rule__IfExpCS__OwnedIfThenExpressionsAssignment_4 : ( ruleElseIfThenExpCS ) ;
     public final void rule__IfExpCS__OwnedIfThenExpressionsAssignment_4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12140:1: ( ( ruleElseIfThenExpCS ) )
-            // InternalEssentialOCL.g:12141:2: ( ruleElseIfThenExpCS )
+            // InternalEssentialOCL.g:12167:1: ( ( ruleElseIfThenExpCS ) )
+            // InternalEssentialOCL.g:12168:2: ( ruleElseIfThenExpCS )
             {
-            // InternalEssentialOCL.g:12141:2: ( ruleElseIfThenExpCS )
-            // InternalEssentialOCL.g:12142:3: ruleElseIfThenExpCS
+            // InternalEssentialOCL.g:12168:2: ( ruleElseIfThenExpCS )
+            // InternalEssentialOCL.g:12169:3: ruleElseIfThenExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getIfExpCSAccess().getOwnedIfThenExpressionsElseIfThenExpCSParserRuleCall_4_0());
@@ -40219,17 +40327,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__IfExpCS__OwnedElseExpressionAssignment_6"
-    // InternalEssentialOCL.g:12151:1: rule__IfExpCS__OwnedElseExpressionAssignment_6 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:12178:1: rule__IfExpCS__OwnedElseExpressionAssignment_6 : ( ruleExpCS ) ;
     public final void rule__IfExpCS__OwnedElseExpressionAssignment_6() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12155:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:12156:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12182:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:12183:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:12156:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:12157:3: ruleExpCS
+            // InternalEssentialOCL.g:12183:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12184:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getIfExpCSAccess().getOwnedElseExpressionExpCSParserRuleCall_6_0());
@@ -40264,17 +40372,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ElseIfThenExpCS__OwnedConditionAssignment_1"
-    // InternalEssentialOCL.g:12166:1: rule__ElseIfThenExpCS__OwnedConditionAssignment_1 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:12193:1: rule__ElseIfThenExpCS__OwnedConditionAssignment_1 : ( ruleExpCS ) ;
     public final void rule__ElseIfThenExpCS__OwnedConditionAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12170:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:12171:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12197:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:12198:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:12171:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:12172:3: ruleExpCS
+            // InternalEssentialOCL.g:12198:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12199:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getElseIfThenExpCSAccess().getOwnedConditionExpCSParserRuleCall_1_0());
@@ -40309,17 +40417,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3"
-    // InternalEssentialOCL.g:12181:1: rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:12208:1: rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3 : ( ruleExpCS ) ;
     public final void rule__ElseIfThenExpCS__OwnedThenExpressionAssignment_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12185:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:12186:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12212:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:12213:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:12186:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:12187:3: ruleExpCS
+            // InternalEssentialOCL.g:12213:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12214:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getElseIfThenExpCSAccess().getOwnedThenExpressionExpCSParserRuleCall_3_0());
@@ -40354,17 +40462,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__OwnedVariablesAssignment_1"
-    // InternalEssentialOCL.g:12196:1: rule__LetExpCS__OwnedVariablesAssignment_1 : ( ruleLetVariableCS ) ;
+    // InternalEssentialOCL.g:12223:1: rule__LetExpCS__OwnedVariablesAssignment_1 : ( ruleLetVariableCS ) ;
     public final void rule__LetExpCS__OwnedVariablesAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12200:1: ( ( ruleLetVariableCS ) )
-            // InternalEssentialOCL.g:12201:2: ( ruleLetVariableCS )
+            // InternalEssentialOCL.g:12227:1: ( ( ruleLetVariableCS ) )
+            // InternalEssentialOCL.g:12228:2: ( ruleLetVariableCS )
             {
-            // InternalEssentialOCL.g:12201:2: ( ruleLetVariableCS )
-            // InternalEssentialOCL.g:12202:3: ruleLetVariableCS
+            // InternalEssentialOCL.g:12228:2: ( ruleLetVariableCS )
+            // InternalEssentialOCL.g:12229:3: ruleLetVariableCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetExpCSAccess().getOwnedVariablesLetVariableCSParserRuleCall_1_0());
@@ -40399,17 +40507,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__OwnedVariablesAssignment_2_1"
-    // InternalEssentialOCL.g:12211:1: rule__LetExpCS__OwnedVariablesAssignment_2_1 : ( ruleLetVariableCS ) ;
+    // InternalEssentialOCL.g:12238:1: rule__LetExpCS__OwnedVariablesAssignment_2_1 : ( ruleLetVariableCS ) ;
     public final void rule__LetExpCS__OwnedVariablesAssignment_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12215:1: ( ( ruleLetVariableCS ) )
-            // InternalEssentialOCL.g:12216:2: ( ruleLetVariableCS )
+            // InternalEssentialOCL.g:12242:1: ( ( ruleLetVariableCS ) )
+            // InternalEssentialOCL.g:12243:2: ( ruleLetVariableCS )
             {
-            // InternalEssentialOCL.g:12216:2: ( ruleLetVariableCS )
-            // InternalEssentialOCL.g:12217:3: ruleLetVariableCS
+            // InternalEssentialOCL.g:12243:2: ( ruleLetVariableCS )
+            // InternalEssentialOCL.g:12244:3: ruleLetVariableCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetExpCSAccess().getOwnedVariablesLetVariableCSParserRuleCall_2_1_0());
@@ -40444,17 +40552,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetExpCS__OwnedInExpressionAssignment_4"
-    // InternalEssentialOCL.g:12226:1: rule__LetExpCS__OwnedInExpressionAssignment_4 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:12253:1: rule__LetExpCS__OwnedInExpressionAssignment_4 : ( ruleExpCS ) ;
     public final void rule__LetExpCS__OwnedInExpressionAssignment_4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12230:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:12231:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12257:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:12258:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:12231:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:12232:3: ruleExpCS
+            // InternalEssentialOCL.g:12258:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12259:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetExpCSAccess().getOwnedInExpressionExpCSParserRuleCall_4_0());
@@ -40489,17 +40597,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__NameAssignment_0"
-    // InternalEssentialOCL.g:12241:1: rule__LetVariableCS__NameAssignment_0 : ( ruleUnrestrictedName ) ;
+    // InternalEssentialOCL.g:12268:1: rule__LetVariableCS__NameAssignment_0 : ( ruleUnrestrictedName ) ;
     public final void rule__LetVariableCS__NameAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12245:1: ( ( ruleUnrestrictedName ) )
-            // InternalEssentialOCL.g:12246:2: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:12272:1: ( ( ruleUnrestrictedName ) )
+            // InternalEssentialOCL.g:12273:2: ( ruleUnrestrictedName )
             {
-            // InternalEssentialOCL.g:12246:2: ( ruleUnrestrictedName )
-            // InternalEssentialOCL.g:12247:3: ruleUnrestrictedName
+            // InternalEssentialOCL.g:12273:2: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:12274:3: ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetVariableCSAccess().getNameUnrestrictedNameParserRuleCall_0_0());
@@ -40534,17 +40642,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1"
-    // InternalEssentialOCL.g:12256:1: rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 : ( ruleRoundBracketedClauseCS ) ;
+    // InternalEssentialOCL.g:12283:1: rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1 : ( ruleRoundBracketedClauseCS ) ;
     public final void rule__LetVariableCS__OwnedRoundBracketedClauseAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12260:1: ( ( ruleRoundBracketedClauseCS ) )
-            // InternalEssentialOCL.g:12261:2: ( ruleRoundBracketedClauseCS )
+            // InternalEssentialOCL.g:12287:1: ( ( ruleRoundBracketedClauseCS ) )
+            // InternalEssentialOCL.g:12288:2: ( ruleRoundBracketedClauseCS )
             {
-            // InternalEssentialOCL.g:12261:2: ( ruleRoundBracketedClauseCS )
-            // InternalEssentialOCL.g:12262:3: ruleRoundBracketedClauseCS
+            // InternalEssentialOCL.g:12288:2: ( ruleRoundBracketedClauseCS )
+            // InternalEssentialOCL.g:12289:3: ruleRoundBracketedClauseCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetVariableCSAccess().getOwnedRoundBracketedClauseRoundBracketedClauseCSParserRuleCall_1_0());
@@ -40579,17 +40687,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__OwnedTypeAssignment_2_1"
-    // InternalEssentialOCL.g:12271:1: rule__LetVariableCS__OwnedTypeAssignment_2_1 : ( ruleTypeExpCS ) ;
+    // InternalEssentialOCL.g:12298:1: rule__LetVariableCS__OwnedTypeAssignment_2_1 : ( ruleTypeExpCS ) ;
     public final void rule__LetVariableCS__OwnedTypeAssignment_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12275:1: ( ( ruleTypeExpCS ) )
-            // InternalEssentialOCL.g:12276:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:12302:1: ( ( ruleTypeExpCS ) )
+            // InternalEssentialOCL.g:12303:2: ( ruleTypeExpCS )
             {
-            // InternalEssentialOCL.g:12276:2: ( ruleTypeExpCS )
-            // InternalEssentialOCL.g:12277:3: ruleTypeExpCS
+            // InternalEssentialOCL.g:12303:2: ( ruleTypeExpCS )
+            // InternalEssentialOCL.g:12304:3: ruleTypeExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetVariableCSAccess().getOwnedTypeTypeExpCSParserRuleCall_2_1_0());
@@ -40624,17 +40732,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__LetVariableCS__OwnedInitExpressionAssignment_4"
-    // InternalEssentialOCL.g:12286:1: rule__LetVariableCS__OwnedInitExpressionAssignment_4 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:12313:1: rule__LetVariableCS__OwnedInitExpressionAssignment_4 : ( ruleExpCS ) ;
     public final void rule__LetVariableCS__OwnedInitExpressionAssignment_4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12290:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:12291:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12317:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:12318:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:12291:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:12292:3: ruleExpCS
+            // InternalEssentialOCL.g:12318:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12319:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getLetVariableCSAccess().getOwnedInitExpressionExpCSParserRuleCall_4_0());
@@ -40669,17 +40777,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NestedExpCS__OwnedExpressionAssignment_1"
-    // InternalEssentialOCL.g:12301:1: rule__NestedExpCS__OwnedExpressionAssignment_1 : ( ruleExpCS ) ;
+    // InternalEssentialOCL.g:12328:1: rule__NestedExpCS__OwnedExpressionAssignment_1 : ( ruleExpCS ) ;
     public final void rule__NestedExpCS__OwnedExpressionAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12305:1: ( ( ruleExpCS ) )
-            // InternalEssentialOCL.g:12306:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12332:1: ( ( ruleExpCS ) )
+            // InternalEssentialOCL.g:12333:2: ( ruleExpCS )
             {
-            // InternalEssentialOCL.g:12306:2: ( ruleExpCS )
-            // InternalEssentialOCL.g:12307:3: ruleExpCS
+            // InternalEssentialOCL.g:12333:2: ( ruleExpCS )
+            // InternalEssentialOCL.g:12334:3: ruleExpCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNestedExpCSAccess().getOwnedExpressionExpCSParserRuleCall_1_0());
@@ -40714,17 +40822,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityBoundsCS__LowerBoundAssignment_0"
-    // InternalEssentialOCL.g:12316:1: rule__MultiplicityBoundsCS__LowerBoundAssignment_0 : ( ruleLOWER ) ;
+    // InternalEssentialOCL.g:12343:1: rule__MultiplicityBoundsCS__LowerBoundAssignment_0 : ( ruleLOWER ) ;
     public final void rule__MultiplicityBoundsCS__LowerBoundAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12320:1: ( ( ruleLOWER ) )
-            // InternalEssentialOCL.g:12321:2: ( ruleLOWER )
+            // InternalEssentialOCL.g:12347:1: ( ( ruleLOWER ) )
+            // InternalEssentialOCL.g:12348:2: ( ruleLOWER )
             {
-            // InternalEssentialOCL.g:12321:2: ( ruleLOWER )
-            // InternalEssentialOCL.g:12322:3: ruleLOWER
+            // InternalEssentialOCL.g:12348:2: ( ruleLOWER )
+            // InternalEssentialOCL.g:12349:3: ruleLOWER
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityBoundsCSAccess().getLowerBoundLOWERParserRuleCall_0_0());
@@ -40759,17 +40867,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1"
-    // InternalEssentialOCL.g:12331:1: rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 : ( ruleUPPER ) ;
+    // InternalEssentialOCL.g:12358:1: rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1 : ( ruleUPPER ) ;
     public final void rule__MultiplicityBoundsCS__UpperBoundAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12335:1: ( ( ruleUPPER ) )
-            // InternalEssentialOCL.g:12336:2: ( ruleUPPER )
+            // InternalEssentialOCL.g:12362:1: ( ( ruleUPPER ) )
+            // InternalEssentialOCL.g:12363:2: ( ruleUPPER )
             {
-            // InternalEssentialOCL.g:12336:2: ( ruleUPPER )
-            // InternalEssentialOCL.g:12337:3: ruleUPPER
+            // InternalEssentialOCL.g:12363:2: ( ruleUPPER )
+            // InternalEssentialOCL.g:12364:3: ruleUPPER
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityBoundsCSAccess().getUpperBoundUPPERParserRuleCall_1_1_0());
@@ -40804,23 +40912,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityCS__IsNullFreeAssignment_2_1"
-    // InternalEssentialOCL.g:12346:1: rule__MultiplicityCS__IsNullFreeAssignment_2_1 : ( ( '|1' ) ) ;
+    // InternalEssentialOCL.g:12373:1: rule__MultiplicityCS__IsNullFreeAssignment_2_1 : ( ( '|1' ) ) ;
     public final void rule__MultiplicityCS__IsNullFreeAssignment_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12350:1: ( ( ( '|1' ) ) )
-            // InternalEssentialOCL.g:12351:2: ( ( '|1' ) )
+            // InternalEssentialOCL.g:12377:1: ( ( ( '|1' ) ) )
+            // InternalEssentialOCL.g:12378:2: ( ( '|1' ) )
             {
-            // InternalEssentialOCL.g:12351:2: ( ( '|1' ) )
-            // InternalEssentialOCL.g:12352:3: ( '|1' )
+            // InternalEssentialOCL.g:12378:2: ( ( '|1' ) )
+            // InternalEssentialOCL.g:12379:3: ( '|1' )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityCSAccess().getIsNullFree1Keyword_2_1_0());
             }
-            // InternalEssentialOCL.g:12353:3: ( '|1' )
-            // InternalEssentialOCL.g:12354:4: '|1'
+            // InternalEssentialOCL.g:12380:3: ( '|1' )
+            // InternalEssentialOCL.g:12381:4: '|1'
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityCSAccess().getIsNullFree1Keyword_2_1_0());
@@ -40857,23 +40965,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__MultiplicityStringCS__StringBoundsAssignment"
-    // InternalEssentialOCL.g:12365:1: rule__MultiplicityStringCS__StringBoundsAssignment : ( ( rule__MultiplicityStringCS__StringBoundsAlternatives_0 ) ) ;
+    // InternalEssentialOCL.g:12392:1: rule__MultiplicityStringCS__StringBoundsAssignment : ( ( rule__MultiplicityStringCS__StringBoundsAlternatives_0 ) ) ;
     public final void rule__MultiplicityStringCS__StringBoundsAssignment() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12369:1: ( ( ( rule__MultiplicityStringCS__StringBoundsAlternatives_0 ) ) )
-            // InternalEssentialOCL.g:12370:2: ( ( rule__MultiplicityStringCS__StringBoundsAlternatives_0 ) )
+            // InternalEssentialOCL.g:12396:1: ( ( ( rule__MultiplicityStringCS__StringBoundsAlternatives_0 ) ) )
+            // InternalEssentialOCL.g:12397:2: ( ( rule__MultiplicityStringCS__StringBoundsAlternatives_0 ) )
             {
-            // InternalEssentialOCL.g:12370:2: ( ( rule__MultiplicityStringCS__StringBoundsAlternatives_0 ) )
-            // InternalEssentialOCL.g:12371:3: ( rule__MultiplicityStringCS__StringBoundsAlternatives_0 )
+            // InternalEssentialOCL.g:12397:2: ( ( rule__MultiplicityStringCS__StringBoundsAlternatives_0 ) )
+            // InternalEssentialOCL.g:12398:3: ( rule__MultiplicityStringCS__StringBoundsAlternatives_0 )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getMultiplicityStringCSAccess().getStringBoundsAlternatives_0());
             }
-            // InternalEssentialOCL.g:12372:3: ( rule__MultiplicityStringCS__StringBoundsAlternatives_0 )
-            // InternalEssentialOCL.g:12372:4: rule__MultiplicityStringCS__StringBoundsAlternatives_0
+            // InternalEssentialOCL.g:12399:3: ( rule__MultiplicityStringCS__StringBoundsAlternatives_0 )
+            // InternalEssentialOCL.g:12399:4: rule__MultiplicityStringCS__StringBoundsAlternatives_0
             {
             pushFollow(FollowSets000.FOLLOW_2);
             rule__MultiplicityStringCS__StringBoundsAlternatives_0();
@@ -40908,17 +41016,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PathNameCS__OwnedPathElementsAssignment_0"
-    // InternalEssentialOCL.g:12380:1: rule__PathNameCS__OwnedPathElementsAssignment_0 : ( ruleFirstPathElementCS ) ;
+    // InternalEssentialOCL.g:12407:1: rule__PathNameCS__OwnedPathElementsAssignment_0 : ( ruleFirstPathElementCS ) ;
     public final void rule__PathNameCS__OwnedPathElementsAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12384:1: ( ( ruleFirstPathElementCS ) )
-            // InternalEssentialOCL.g:12385:2: ( ruleFirstPathElementCS )
+            // InternalEssentialOCL.g:12411:1: ( ( ruleFirstPathElementCS ) )
+            // InternalEssentialOCL.g:12412:2: ( ruleFirstPathElementCS )
             {
-            // InternalEssentialOCL.g:12385:2: ( ruleFirstPathElementCS )
-            // InternalEssentialOCL.g:12386:3: ruleFirstPathElementCS
+            // InternalEssentialOCL.g:12412:2: ( ruleFirstPathElementCS )
+            // InternalEssentialOCL.g:12413:3: ruleFirstPathElementCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPathNameCSAccess().getOwnedPathElementsFirstPathElementCSParserRuleCall_0_0());
@@ -40953,17 +41061,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__PathNameCS__OwnedPathElementsAssignment_1_1"
-    // InternalEssentialOCL.g:12395:1: rule__PathNameCS__OwnedPathElementsAssignment_1_1 : ( ruleNextPathElementCS ) ;
+    // InternalEssentialOCL.g:12422:1: rule__PathNameCS__OwnedPathElementsAssignment_1_1 : ( ruleNextPathElementCS ) ;
     public final void rule__PathNameCS__OwnedPathElementsAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12399:1: ( ( ruleNextPathElementCS ) )
-            // InternalEssentialOCL.g:12400:2: ( ruleNextPathElementCS )
+            // InternalEssentialOCL.g:12426:1: ( ( ruleNextPathElementCS ) )
+            // InternalEssentialOCL.g:12427:2: ( ruleNextPathElementCS )
             {
-            // InternalEssentialOCL.g:12400:2: ( ruleNextPathElementCS )
-            // InternalEssentialOCL.g:12401:3: ruleNextPathElementCS
+            // InternalEssentialOCL.g:12427:2: ( ruleNextPathElementCS )
+            // InternalEssentialOCL.g:12428:3: ruleNextPathElementCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getPathNameCSAccess().getOwnedPathElementsNextPathElementCSParserRuleCall_1_1_0());
@@ -40998,23 +41106,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__FirstPathElementCS__ReferredElementAssignment"
-    // InternalEssentialOCL.g:12410:1: rule__FirstPathElementCS__ReferredElementAssignment : ( ( ruleUnrestrictedName ) ) ;
+    // InternalEssentialOCL.g:12437:1: rule__FirstPathElementCS__ReferredElementAssignment : ( ( ruleUnrestrictedName ) ) ;
     public final void rule__FirstPathElementCS__ReferredElementAssignment() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12414:1: ( ( ( ruleUnrestrictedName ) ) )
-            // InternalEssentialOCL.g:12415:2: ( ( ruleUnrestrictedName ) )
+            // InternalEssentialOCL.g:12441:1: ( ( ( ruleUnrestrictedName ) ) )
+            // InternalEssentialOCL.g:12442:2: ( ( ruleUnrestrictedName ) )
             {
-            // InternalEssentialOCL.g:12415:2: ( ( ruleUnrestrictedName ) )
-            // InternalEssentialOCL.g:12416:3: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:12442:2: ( ( ruleUnrestrictedName ) )
+            // InternalEssentialOCL.g:12443:3: ( ruleUnrestrictedName )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getFirstPathElementCSAccess().getReferredElementNamedElementCrossReference_0());
             }
-            // InternalEssentialOCL.g:12417:3: ( ruleUnrestrictedName )
-            // InternalEssentialOCL.g:12418:4: ruleUnrestrictedName
+            // InternalEssentialOCL.g:12444:3: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:12445:4: ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getFirstPathElementCSAccess().getReferredElementNamedElementUnrestrictedNameParserRuleCall_0_1());
@@ -41055,23 +41163,23 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__NextPathElementCS__ReferredElementAssignment"
-    // InternalEssentialOCL.g:12429:1: rule__NextPathElementCS__ReferredElementAssignment : ( ( ruleUnreservedName ) ) ;
+    // InternalEssentialOCL.g:12456:1: rule__NextPathElementCS__ReferredElementAssignment : ( ( ruleUnreservedName ) ) ;
     public final void rule__NextPathElementCS__ReferredElementAssignment() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12433:1: ( ( ( ruleUnreservedName ) ) )
-            // InternalEssentialOCL.g:12434:2: ( ( ruleUnreservedName ) )
+            // InternalEssentialOCL.g:12460:1: ( ( ( ruleUnreservedName ) ) )
+            // InternalEssentialOCL.g:12461:2: ( ( ruleUnreservedName ) )
             {
-            // InternalEssentialOCL.g:12434:2: ( ( ruleUnreservedName ) )
-            // InternalEssentialOCL.g:12435:3: ( ruleUnreservedName )
+            // InternalEssentialOCL.g:12461:2: ( ( ruleUnreservedName ) )
+            // InternalEssentialOCL.g:12462:3: ( ruleUnreservedName )
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNextPathElementCSAccess().getReferredElementNamedElementCrossReference_0());
             }
-            // InternalEssentialOCL.g:12436:3: ( ruleUnreservedName )
-            // InternalEssentialOCL.g:12437:4: ruleUnreservedName
+            // InternalEssentialOCL.g:12463:3: ( ruleUnreservedName )
+            // InternalEssentialOCL.g:12464:4: ruleUnreservedName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getNextPathElementCSAccess().getReferredElementNamedElementUnreservedNameParserRuleCall_0_1());
@@ -41112,17 +41220,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0"
-    // InternalEssentialOCL.g:12448:1: rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 : ( ruleTemplateParameterSubstitutionCS ) ;
+    // InternalEssentialOCL.g:12475:1: rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0 : ( ruleTemplateParameterSubstitutionCS ) ;
     public final void rule__TemplateBindingCS__OwnedSubstitutionsAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12452:1: ( ( ruleTemplateParameterSubstitutionCS ) )
-            // InternalEssentialOCL.g:12453:2: ( ruleTemplateParameterSubstitutionCS )
+            // InternalEssentialOCL.g:12479:1: ( ( ruleTemplateParameterSubstitutionCS ) )
+            // InternalEssentialOCL.g:12480:2: ( ruleTemplateParameterSubstitutionCS )
             {
-            // InternalEssentialOCL.g:12453:2: ( ruleTemplateParameterSubstitutionCS )
-            // InternalEssentialOCL.g:12454:3: ruleTemplateParameterSubstitutionCS
+            // InternalEssentialOCL.g:12480:2: ( ruleTemplateParameterSubstitutionCS )
+            // InternalEssentialOCL.g:12481:3: ruleTemplateParameterSubstitutionCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTemplateBindingCSAccess().getOwnedSubstitutionsTemplateParameterSubstitutionCSParserRuleCall_0_0());
@@ -41157,17 +41265,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1"
-    // InternalEssentialOCL.g:12463:1: rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 : ( ruleTemplateParameterSubstitutionCS ) ;
+    // InternalEssentialOCL.g:12490:1: rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1 : ( ruleTemplateParameterSubstitutionCS ) ;
     public final void rule__TemplateBindingCS__OwnedSubstitutionsAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12467:1: ( ( ruleTemplateParameterSubstitutionCS ) )
-            // InternalEssentialOCL.g:12468:2: ( ruleTemplateParameterSubstitutionCS )
+            // InternalEssentialOCL.g:12494:1: ( ( ruleTemplateParameterSubstitutionCS ) )
+            // InternalEssentialOCL.g:12495:2: ( ruleTemplateParameterSubstitutionCS )
             {
-            // InternalEssentialOCL.g:12468:2: ( ruleTemplateParameterSubstitutionCS )
-            // InternalEssentialOCL.g:12469:3: ruleTemplateParameterSubstitutionCS
+            // InternalEssentialOCL.g:12495:2: ( ruleTemplateParameterSubstitutionCS )
+            // InternalEssentialOCL.g:12496:3: ruleTemplateParameterSubstitutionCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTemplateBindingCSAccess().getOwnedSubstitutionsTemplateParameterSubstitutionCSParserRuleCall_1_1_0());
@@ -41202,17 +41310,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateBindingCS__OwnedMultiplicityAssignment_2"
-    // InternalEssentialOCL.g:12478:1: rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 : ( ruleMultiplicityCS ) ;
+    // InternalEssentialOCL.g:12505:1: rule__TemplateBindingCS__OwnedMultiplicityAssignment_2 : ( ruleMultiplicityCS ) ;
     public final void rule__TemplateBindingCS__OwnedMultiplicityAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12482:1: ( ( ruleMultiplicityCS ) )
-            // InternalEssentialOCL.g:12483:2: ( ruleMultiplicityCS )
+            // InternalEssentialOCL.g:12509:1: ( ( ruleMultiplicityCS ) )
+            // InternalEssentialOCL.g:12510:2: ( ruleMultiplicityCS )
             {
-            // InternalEssentialOCL.g:12483:2: ( ruleMultiplicityCS )
-            // InternalEssentialOCL.g:12484:3: ruleMultiplicityCS
+            // InternalEssentialOCL.g:12510:2: ( ruleMultiplicityCS )
+            // InternalEssentialOCL.g:12511:3: ruleMultiplicityCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTemplateBindingCSAccess().getOwnedMultiplicityMultiplicityCSParserRuleCall_2_0());
@@ -41247,17 +41355,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TemplateParameterSubstitutionCS__OwnedActualParameterAssignment"
-    // InternalEssentialOCL.g:12493:1: rule__TemplateParameterSubstitutionCS__OwnedActualParameterAssignment : ( ruleTypeRefCS ) ;
+    // InternalEssentialOCL.g:12520:1: rule__TemplateParameterSubstitutionCS__OwnedActualParameterAssignment : ( ruleTypeRefCS ) ;
     public final void rule__TemplateParameterSubstitutionCS__OwnedActualParameterAssignment() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12497:1: ( ( ruleTypeRefCS ) )
-            // InternalEssentialOCL.g:12498:2: ( ruleTypeRefCS )
+            // InternalEssentialOCL.g:12524:1: ( ( ruleTypeRefCS ) )
+            // InternalEssentialOCL.g:12525:2: ( ruleTypeRefCS )
             {
-            // InternalEssentialOCL.g:12498:2: ( ruleTypeRefCS )
-            // InternalEssentialOCL.g:12499:3: ruleTypeRefCS
+            // InternalEssentialOCL.g:12525:2: ( ruleTypeRefCS )
+            // InternalEssentialOCL.g:12526:3: ruleTypeRefCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTemplateParameterSubstitutionCSAccess().getOwnedActualParameterTypeRefCSParserRuleCall_0());
@@ -41292,17 +41400,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__NameAssignment_0"
-    // InternalEssentialOCL.g:12508:1: rule__TypeParameterCS__NameAssignment_0 : ( ruleUnrestrictedName ) ;
+    // InternalEssentialOCL.g:12535:1: rule__TypeParameterCS__NameAssignment_0 : ( ruleUnrestrictedName ) ;
     public final void rule__TypeParameterCS__NameAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12512:1: ( ( ruleUnrestrictedName ) )
-            // InternalEssentialOCL.g:12513:2: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:12539:1: ( ( ruleUnrestrictedName ) )
+            // InternalEssentialOCL.g:12540:2: ( ruleUnrestrictedName )
             {
-            // InternalEssentialOCL.g:12513:2: ( ruleUnrestrictedName )
-            // InternalEssentialOCL.g:12514:3: ruleUnrestrictedName
+            // InternalEssentialOCL.g:12540:2: ( ruleUnrestrictedName )
+            // InternalEssentialOCL.g:12541:3: ruleUnrestrictedName
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeParameterCSAccess().getNameUnrestrictedNameParserRuleCall_0_0());
@@ -41337,17 +41445,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__OwnedExtendsAssignment_1_1"
-    // InternalEssentialOCL.g:12523:1: rule__TypeParameterCS__OwnedExtendsAssignment_1_1 : ( ruleTypedRefCS ) ;
+    // InternalEssentialOCL.g:12550:1: rule__TypeParameterCS__OwnedExtendsAssignment_1_1 : ( ruleTypedRefCS ) ;
     public final void rule__TypeParameterCS__OwnedExtendsAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12527:1: ( ( ruleTypedRefCS ) )
-            // InternalEssentialOCL.g:12528:2: ( ruleTypedRefCS )
+            // InternalEssentialOCL.g:12554:1: ( ( ruleTypedRefCS ) )
+            // InternalEssentialOCL.g:12555:2: ( ruleTypedRefCS )
             {
-            // InternalEssentialOCL.g:12528:2: ( ruleTypedRefCS )
-            // InternalEssentialOCL.g:12529:3: ruleTypedRefCS
+            // InternalEssentialOCL.g:12555:2: ( ruleTypedRefCS )
+            // InternalEssentialOCL.g:12556:3: ruleTypedRefCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeParameterCSAccess().getOwnedExtendsTypedRefCSParserRuleCall_1_1_0());
@@ -41382,17 +41490,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1"
-    // InternalEssentialOCL.g:12538:1: rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 : ( ruleTypedRefCS ) ;
+    // InternalEssentialOCL.g:12565:1: rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1 : ( ruleTypedRefCS ) ;
     public final void rule__TypeParameterCS__OwnedExtendsAssignment_1_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12542:1: ( ( ruleTypedRefCS ) )
-            // InternalEssentialOCL.g:12543:2: ( ruleTypedRefCS )
+            // InternalEssentialOCL.g:12569:1: ( ( ruleTypedRefCS ) )
+            // InternalEssentialOCL.g:12570:2: ( ruleTypedRefCS )
             {
-            // InternalEssentialOCL.g:12543:2: ( ruleTypedRefCS )
-            // InternalEssentialOCL.g:12544:3: ruleTypedRefCS
+            // InternalEssentialOCL.g:12570:2: ( ruleTypedRefCS )
+            // InternalEssentialOCL.g:12571:3: ruleTypedRefCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypeParameterCSAccess().getOwnedExtendsTypedRefCSParserRuleCall_1_2_1_0());
@@ -41427,17 +41535,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypedTypeRefCS__OwnedPathNameAssignment_0"
-    // InternalEssentialOCL.g:12553:1: rule__TypedTypeRefCS__OwnedPathNameAssignment_0 : ( rulePathNameCS ) ;
+    // InternalEssentialOCL.g:12580:1: rule__TypedTypeRefCS__OwnedPathNameAssignment_0 : ( rulePathNameCS ) ;
     public final void rule__TypedTypeRefCS__OwnedPathNameAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12557:1: ( ( rulePathNameCS ) )
-            // InternalEssentialOCL.g:12558:2: ( rulePathNameCS )
+            // InternalEssentialOCL.g:12584:1: ( ( rulePathNameCS ) )
+            // InternalEssentialOCL.g:12585:2: ( rulePathNameCS )
             {
-            // InternalEssentialOCL.g:12558:2: ( rulePathNameCS )
-            // InternalEssentialOCL.g:12559:3: rulePathNameCS
+            // InternalEssentialOCL.g:12585:2: ( rulePathNameCS )
+            // InternalEssentialOCL.g:12586:3: rulePathNameCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypedTypeRefCSAccess().getOwnedPathNamePathNameCSParserRuleCall_0_0());
@@ -41472,17 +41580,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__TypedTypeRefCS__OwnedBindingAssignment_1_1"
-    // InternalEssentialOCL.g:12568:1: rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 : ( ruleTemplateBindingCS ) ;
+    // InternalEssentialOCL.g:12595:1: rule__TypedTypeRefCS__OwnedBindingAssignment_1_1 : ( ruleTemplateBindingCS ) ;
     public final void rule__TypedTypeRefCS__OwnedBindingAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12572:1: ( ( ruleTemplateBindingCS ) )
-            // InternalEssentialOCL.g:12573:2: ( ruleTemplateBindingCS )
+            // InternalEssentialOCL.g:12599:1: ( ( ruleTemplateBindingCS ) )
+            // InternalEssentialOCL.g:12600:2: ( ruleTemplateBindingCS )
             {
-            // InternalEssentialOCL.g:12573:2: ( ruleTemplateBindingCS )
-            // InternalEssentialOCL.g:12574:3: ruleTemplateBindingCS
+            // InternalEssentialOCL.g:12600:2: ( ruleTemplateBindingCS )
+            // InternalEssentialOCL.g:12601:3: ruleTemplateBindingCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getTypedTypeRefCSAccess().getOwnedBindingTemplateBindingCSParserRuleCall_1_1_0());
@@ -41517,17 +41625,17 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
 
 
     // $ANTLR start "rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1"
-    // InternalEssentialOCL.g:12583:1: rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 : ( ruleTypedRefCS ) ;
+    // InternalEssentialOCL.g:12610:1: rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1 : ( ruleTypedRefCS ) ;
     public final void rule__WildcardTypeRefCS__OwnedExtendsAssignment_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
 
         try {
-            // InternalEssentialOCL.g:12587:1: ( ( ruleTypedRefCS ) )
-            // InternalEssentialOCL.g:12588:2: ( ruleTypedRefCS )
+            // InternalEssentialOCL.g:12614:1: ( ( ruleTypedRefCS ) )
+            // InternalEssentialOCL.g:12615:2: ( ruleTypedRefCS )
             {
-            // InternalEssentialOCL.g:12588:2: ( ruleTypedRefCS )
-            // InternalEssentialOCL.g:12589:3: ruleTypedRefCS
+            // InternalEssentialOCL.g:12615:2: ( ruleTypedRefCS )
+            // InternalEssentialOCL.g:12616:3: ruleTypedRefCS
             {
             if ( state.backtracking==0 ) {
                before(grammarAccess.getWildcardTypeRefCSAccess().getOwnedExtendsTypedRefCSParserRuleCall_2_1_0());
@@ -42426,9 +42534,9 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
         public static final BitSet FOLLOW_5 = new BitSet(new long[]{0x0800000000000000L});
         public static final BitSet FOLLOW_6 = new BitSet(new long[]{0x007FFF00000000C0L});
         public static final BitSet FOLLOW_7 = new BitSet(new long[]{0x1000000000000000L,0x0000000000000080L});
-        public static final BitSet FOLLOW_8 = new BitSet(new long[]{0x2000000000000000L});
-        public static final BitSet FOLLOW_9 = new BitSet(new long[]{0x1000000000000000L});
-        public static final BitSet FOLLOW_10 = new BitSet(new long[]{0x10000000000000C0L});
+        public static final BitSet FOLLOW_8 = new BitSet(new long[]{0x3000000000000000L});
+        public static final BitSet FOLLOW_9 = new BitSet(new long[]{0x10000000000000C0L});
+        public static final BitSet FOLLOW_10 = new BitSet(new long[]{0x2000000000000000L});
         public static final BitSet FOLLOW_11 = new BitSet(new long[]{0x2000000000000002L});
         public static final BitSet FOLLOW_12 = new BitSet(new long[]{0x00000000000000C0L});
         public static final BitSet FOLLOW_13 = new BitSet(new long[]{0x4000000000000000L});
@@ -42468,17 +42576,18 @@ public class InternalEssentialOCLParser extends AbstractInternalContentAssistPar
         public static final BitSet FOLLOW_47 = new BitSet(new long[]{0x0000000000000000L,0x0000000000002000L});
         public static final BitSet FOLLOW_48 = new BitSet(new long[]{0x2000000000000000L,0x0000000000000200L});
         public static final BitSet FOLLOW_49 = new BitSet(new long[]{0x4800000004000000L});
-        public static final BitSet FOLLOW_50 = new BitSet(new long[]{0x0000000000000000L,0x0000000000010000L});
-        public static final BitSet FOLLOW_51 = new BitSet(new long[]{0x0000000000080010L});
-        public static final BitSet FOLLOW_52 = new BitSet(new long[]{0x0400000000280010L});
-        public static final BitSet FOLLOW_53 = new BitSet(new long[]{0x0200000000000000L,0x0000000002000100L});
-        public static final BitSet FOLLOW_54 = new BitSet(new long[]{0x0000000000000000L,0x0000000000020000L});
-        public static final BitSet FOLLOW_55 = new BitSet(new long[]{0x0000000000000002L,0x0000000000020000L});
-        public static final BitSet FOLLOW_56 = new BitSet(new long[]{0x2000000000000000L,0x0000000000000080L});
-        public static final BitSet FOLLOW_57 = new BitSet(new long[]{0x04000000000000C0L});
-        public static final BitSet FOLLOW_58 = new BitSet(new long[]{0x0000000000000000L,0x0000000000040000L});
-        public static final BitSet FOLLOW_59 = new BitSet(new long[]{0x0000000000000000L,0x0000000000080000L});
-        public static final BitSet FOLLOW_60 = new BitSet(new long[]{0x0000000000000002L,0x0000000000080000L});
+        public static final BitSet FOLLOW_50 = new BitSet(new long[]{0x1000000000000000L});
+        public static final BitSet FOLLOW_51 = new BitSet(new long[]{0x0000000000000000L,0x0000000000010000L});
+        public static final BitSet FOLLOW_52 = new BitSet(new long[]{0x0000000000080010L});
+        public static final BitSet FOLLOW_53 = new BitSet(new long[]{0x0400000000280010L});
+        public static final BitSet FOLLOW_54 = new BitSet(new long[]{0x0200000000000000L,0x0000000002000100L});
+        public static final BitSet FOLLOW_55 = new BitSet(new long[]{0x0000000000000000L,0x0000000000020000L});
+        public static final BitSet FOLLOW_56 = new BitSet(new long[]{0x0000000000000002L,0x0000000000020000L});
+        public static final BitSet FOLLOW_57 = new BitSet(new long[]{0x2000000000000000L,0x0000000000000080L});
+        public static final BitSet FOLLOW_58 = new BitSet(new long[]{0x04000000000000C0L});
+        public static final BitSet FOLLOW_59 = new BitSet(new long[]{0x0000000000000000L,0x0000000000040000L});
+        public static final BitSet FOLLOW_60 = new BitSet(new long[]{0x0000000000000000L,0x0000000000080000L});
+        public static final BitSet FOLLOW_61 = new BitSet(new long[]{0x0000000000000002L,0x0000000000080000L});
     }
 
 

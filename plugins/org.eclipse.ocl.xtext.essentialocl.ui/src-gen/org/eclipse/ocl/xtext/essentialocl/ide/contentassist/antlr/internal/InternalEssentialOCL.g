@@ -3560,9 +3560,9 @@ rule__MapTypeCS__Group_1__2__Impl
 	}
 :
 (
-	{ before(grammarAccess.getMapTypeCSAccess().getCommaKeyword_1_2()); }
-	','
-	{ after(grammarAccess.getMapTypeCSAccess().getCommaKeyword_1_2()); }
+	{ before(grammarAccess.getMapTypeCSAccess().getGroup_1_2()); }
+	(rule__MapTypeCS__Group_1_2__0)?
+	{ after(grammarAccess.getMapTypeCSAccess().getGroup_1_2()); }
 )
 ;
 finally {
@@ -3575,7 +3575,6 @@ rule__MapTypeCS__Group_1__3
 	}
 :
 	rule__MapTypeCS__Group_1__3__Impl
-	rule__MapTypeCS__Group_1__4
 ;
 finally {
 	restoreStackSize(stackSize);
@@ -3587,35 +3586,63 @@ rule__MapTypeCS__Group_1__3__Impl
 	}
 :
 (
-	{ before(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeAssignment_1_3()); }
-	(rule__MapTypeCS__OwnedValueTypeAssignment_1_3)
-	{ after(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeAssignment_1_3()); }
+	{ before(grammarAccess.getMapTypeCSAccess().getRightParenthesisKeyword_1_3()); }
+	')'
+	{ after(grammarAccess.getMapTypeCSAccess().getRightParenthesisKeyword_1_3()); }
 )
 ;
 finally {
 	restoreStackSize(stackSize);
 }
 
-rule__MapTypeCS__Group_1__4
+
+rule__MapTypeCS__Group_1_2__0
 	@init {
 		int stackSize = keepStackSize();
 	}
 :
-	rule__MapTypeCS__Group_1__4__Impl
+	rule__MapTypeCS__Group_1_2__0__Impl
+	rule__MapTypeCS__Group_1_2__1
 ;
 finally {
 	restoreStackSize(stackSize);
 }
 
-rule__MapTypeCS__Group_1__4__Impl
+rule__MapTypeCS__Group_1_2__0__Impl
 	@init {
 		int stackSize = keepStackSize();
 	}
 :
 (
-	{ before(grammarAccess.getMapTypeCSAccess().getRightParenthesisKeyword_1_4()); }
-	')'
-	{ after(grammarAccess.getMapTypeCSAccess().getRightParenthesisKeyword_1_4()); }
+	{ before(grammarAccess.getMapTypeCSAccess().getCommaKeyword_1_2_0()); }
+	','
+	{ after(grammarAccess.getMapTypeCSAccess().getCommaKeyword_1_2_0()); }
+)
+;
+finally {
+	restoreStackSize(stackSize);
+}
+
+rule__MapTypeCS__Group_1_2__1
+	@init {
+		int stackSize = keepStackSize();
+	}
+:
+	rule__MapTypeCS__Group_1_2__1__Impl
+;
+finally {
+	restoreStackSize(stackSize);
+}
+
+rule__MapTypeCS__Group_1_2__1__Impl
+	@init {
+		int stackSize = keepStackSize();
+	}
+:
+(
+	{ before(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeAssignment_1_2_1()); }
+	(rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1)
+	{ after(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeAssignment_1_2_1()); }
 )
 ;
 finally {
@@ -10736,15 +10763,15 @@ finally {
 	restoreStackSize(stackSize);
 }
 
-rule__MapTypeCS__OwnedValueTypeAssignment_1_3
+rule__MapTypeCS__OwnedValueTypeAssignment_1_2_1
 	@init {
 		int stackSize = keepStackSize();
 	}
 :
 	(
-		{ before(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_3_0()); }
+		{ before(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_2_1_0()); }
 		ruleTypeExpCS
-		{ after(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_3_0()); }
+		{ after(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_2_1_0()); }
 	)
 ;
 finally {

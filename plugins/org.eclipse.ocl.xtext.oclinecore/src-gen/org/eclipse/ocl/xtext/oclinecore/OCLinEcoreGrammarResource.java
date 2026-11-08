@@ -1067,8 +1067,9 @@ public class OCLinEcoreGrammarResource extends AbstractGrammarResource
 					setCardinality("?", createGroup(
 						createKeyword("("),
 						createAssignment("ownedKeyType", "=", createRuleCall(PR_TypeExpCS)),
-						createKeyword(","),
-						createAssignment("ownedValueType", "=", createRuleCall(PR_TypeExpCS)),
+						setCardinality("?", createGroup(
+							createKeyword(","),
+							createAssignment("ownedValueType", "=", createRuleCall(PR_TypeExpCS)))),
 						createKeyword(")")))));
 			PR_Model.setAlternatives(
 				createAssignment("ownedExpression", "=", createRuleCall(PR_ExpCS)));

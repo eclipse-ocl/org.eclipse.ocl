@@ -697,16 +697,17 @@ public class EssentialOCLGrammarAccess extends AbstractElementFinder.AbstractGra
 		private final Keyword cLeftParenthesisKeyword_1_0 = (Keyword)cGroup_1.eContents().get(0);
 		private final Assignment cOwnedKeyTypeAssignment_1_1 = (Assignment)cGroup_1.eContents().get(1);
 		private final RuleCall cOwnedKeyTypeTypeExpCSParserRuleCall_1_1_0 = (RuleCall)cOwnedKeyTypeAssignment_1_1.eContents().get(0);
-		private final Keyword cCommaKeyword_1_2 = (Keyword)cGroup_1.eContents().get(2);
-		private final Assignment cOwnedValueTypeAssignment_1_3 = (Assignment)cGroup_1.eContents().get(3);
-		private final RuleCall cOwnedValueTypeTypeExpCSParserRuleCall_1_3_0 = (RuleCall)cOwnedValueTypeAssignment_1_3.eContents().get(0);
-		private final Keyword cRightParenthesisKeyword_1_4 = (Keyword)cGroup_1.eContents().get(4);
+		private final Group cGroup_1_2 = (Group)cGroup_1.eContents().get(2);
+		private final Keyword cCommaKeyword_1_2_0 = (Keyword)cGroup_1_2.eContents().get(0);
+		private final Assignment cOwnedValueTypeAssignment_1_2_1 = (Assignment)cGroup_1_2.eContents().get(1);
+		private final RuleCall cOwnedValueTypeTypeExpCSParserRuleCall_1_2_1_0 = (RuleCall)cOwnedValueTypeAssignment_1_2_1.eContents().get(0);
+		private final Keyword cRightParenthesisKeyword_1_3 = (Keyword)cGroup_1.eContents().get(3);
 
 		//MapTypeCS returns MapTypeCS:
-		//    name='Map' ('(' ownedKeyType=TypeExpCS ',' ownedValueType=TypeExpCS ')')?;
+		//    name='Map' ('(' ownedKeyType=TypeExpCS (',' ownedValueType=TypeExpCS)? ')')?;
 		@Override public ParserRule getRule() { return rule; }
 
-		//name='Map' ('(' ownedKeyType=TypeExpCS ',' ownedValueType=TypeExpCS ')')?
+		//name='Map' ('(' ownedKeyType=TypeExpCS (',' ownedValueType=TypeExpCS)? ')')?
 		public Group getGroup() { return cGroup; }
 
 		//name='Map'
@@ -715,7 +716,7 @@ public class EssentialOCLGrammarAccess extends AbstractElementFinder.AbstractGra
 		//'Map'
 		public Keyword getNameMapKeyword_0_0() { return cNameMapKeyword_0_0; }
 
-		//('(' ownedKeyType=TypeExpCS ',' ownedValueType=TypeExpCS ')')?
+		//('(' ownedKeyType=TypeExpCS (',' ownedValueType=TypeExpCS)? ')')?
 		public Group getGroup_1() { return cGroup_1; }
 
 		//'('
@@ -727,17 +728,20 @@ public class EssentialOCLGrammarAccess extends AbstractElementFinder.AbstractGra
 		//TypeExpCS
 		public RuleCall getOwnedKeyTypeTypeExpCSParserRuleCall_1_1_0() { return cOwnedKeyTypeTypeExpCSParserRuleCall_1_1_0; }
 
+		//(',' ownedValueType=TypeExpCS)?
+		public Group getGroup_1_2() { return cGroup_1_2; }
+
 		//','
-		public Keyword getCommaKeyword_1_2() { return cCommaKeyword_1_2; }
+		public Keyword getCommaKeyword_1_2_0() { return cCommaKeyword_1_2_0; }
 
 		//ownedValueType=TypeExpCS
-		public Assignment getOwnedValueTypeAssignment_1_3() { return cOwnedValueTypeAssignment_1_3; }
+		public Assignment getOwnedValueTypeAssignment_1_2_1() { return cOwnedValueTypeAssignment_1_2_1; }
 
 		//TypeExpCS
-		public RuleCall getOwnedValueTypeTypeExpCSParserRuleCall_1_3_0() { return cOwnedValueTypeTypeExpCSParserRuleCall_1_3_0; }
+		public RuleCall getOwnedValueTypeTypeExpCSParserRuleCall_1_2_1_0() { return cOwnedValueTypeTypeExpCSParserRuleCall_1_2_1_0; }
 
 		//')'
-		public Keyword getRightParenthesisKeyword_1_4() { return cRightParenthesisKeyword_1_4; }
+		public Keyword getRightParenthesisKeyword_1_3() { return cRightParenthesisKeyword_1_3; }
 	}
 	public class TupleTypeCSElements extends AbstractParserRuleElementFinder {
 		private final ParserRule rule = (ParserRule) GrammarUtil.findRuleForName(getGrammar(), "org.eclipse.ocl.xtext.essentialocl.EssentialOCL.TupleTypeCS");
@@ -755,6 +759,7 @@ public class EssentialOCLGrammarAccess extends AbstractElementFinder.AbstractGra
 		private final RuleCall cOwnedPartsTuplePartCSParserRuleCall_1_1_1_1_0 = (RuleCall)cOwnedPartsAssignment_1_1_1_1.eContents().get(0);
 		private final Keyword cRightParenthesisKeyword_1_2 = (Keyword)cGroup_1.eContents().get(2);
 
+		//    // Single argument is 'MapOfEntry'
 		//TupleTypeCS returns base::TupleTypeCS:
 		//    name='Tuple' ('(' (ownedParts+=TuplePartCS (',' ownedParts+=TuplePartCS)*)? ')')?;
 		@Override public ParserRule getRule() { return rule; }
@@ -3376,7 +3381,7 @@ public class EssentialOCLGrammarAccess extends AbstractElementFinder.AbstractGra
 	}
 
 	//MapTypeCS returns MapTypeCS:
-	//    name='Map' ('(' ownedKeyType=TypeExpCS ',' ownedValueType=TypeExpCS ')')?;
+	//    name='Map' ('(' ownedKeyType=TypeExpCS (',' ownedValueType=TypeExpCS)? ')')?;
 	public MapTypeCSElements getMapTypeCSAccess() {
 		return pMapTypeCS;
 	}
@@ -3385,6 +3390,7 @@ public class EssentialOCLGrammarAccess extends AbstractElementFinder.AbstractGra
 		return getMapTypeCSAccess().getRule();
 	}
 
+	//    // Single argument is 'MapOfEntry'
 	//TupleTypeCS returns base::TupleTypeCS:
 	//    name='Tuple' ('(' (ownedParts+=TuplePartCS (',' ownedParts+=TuplePartCS)*)? ')')?;
 	public TupleTypeCSElements getTupleTypeCSAccess() {

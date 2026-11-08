@@ -78,8 +78,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 	private final @NonNull EnumerationValue @NonNull [] enumerationValues = new @NonNull EnumerationValue[24];
 	private final @NonNull GrammarRuleValue @NonNull [] grammarRuleValues = new @NonNull GrammarRuleValue[131];
 	private final @NonNull GrammarRuleVector @NonNull [] grammarRuleVectors = new @NonNull GrammarRuleVector[74];
-	private final @NonNull SerializationMatchStep @NonNull [] serializationMatchSteps = new @NonNull SerializationMatchStep[355];
-	private final @NonNull SerializationMatchTerm @NonNull [] serializationMatchTerms = new @NonNull SerializationMatchTerm[241];
+	private final @NonNull SerializationMatchStep @NonNull [] serializationMatchSteps = new @NonNull SerializationMatchStep[354];
+	private final @NonNull SerializationMatchTerm @NonNull [] serializationMatchTerms = new @NonNull SerializationMatchTerm[239];
 	private final @NonNull SerializationRule @NonNull [] serializationRules = new @NonNull SerializationRule[150];
 	private final @NonNull SerializationSegment @NonNull [] @NonNull [] serializationSegments = new @NonNull SerializationSegment @NonNull [23] @NonNull [];
 	private final @NonNull SerializationStep @NonNull [] serializationSteps = new @NonNull SerializationStep[287];
@@ -502,10 +502,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		);
 		eClassValues[26] = new EClassValue(EssentialOCLCSPackage.Literals.MAP_TYPE_CS,
 			createSerializationRules(
-				33 /* MapTypeCS-0: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS ',' MapTypeCS::ownedValueType=TypeExpCS ')')[V0:?] */,
-				67 /* TypeExpCS-2: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS ',' MapTypeCS::ownedValueType=TypeExpCS ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V1:?] */,
-				74 /* TypeLiteralWithMultiplicityCS-2: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS ',' MapTypeCS::ownedValueType=TypeExpCS ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V1:?] */,
-				145 /* TypedMultiplicityRefCS-5: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS ',' MapTypeCS::ownedValueType=TypeExpCS ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V1:?] */
+				33 /* MapTypeCS-0: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS (',' MapTypeCS::ownedValueType=TypeExpCS)[V1:?] ')')[V0:?] */,
+				67 /* TypeExpCS-2: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS (',' MapTypeCS::ownedValueType=TypeExpCS)[V1:?] ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V2:?] */,
+				74 /* TypeLiteralWithMultiplicityCS-2: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS (',' MapTypeCS::ownedValueType=TypeExpCS)[V1:?] ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V2:?] */,
+				145 /* TypedMultiplicityRefCS-5: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS (',' MapTypeCS::ownedValueType=TypeExpCS)[V1:?] ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V2:?] */
 			),
 			new @NonNull EReference_TargetGrammarRuleVector [] {
 				createEReference_TargetGrammarRuleVector(EssentialOCLCSPackage.Literals.MAP_TYPE_CS__OWNED_KEY_TYPE,
@@ -1589,13 +1589,14 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		);
 		grammarRuleValues[51] = createParserRuleValue(51, "MapTypeCS", -1,
 			createSerializationRules(
-				33	/* MapTypeCS-0: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS ',' MapTypeCS::ownedValueType=TypeExpCS ')')[V0:?] */
+				33	/* MapTypeCS-0: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS (',' MapTypeCS::ownedValueType=TypeExpCS)[V1:?] ')')[V0:?] */
 			),
 			(0 << 16) | 0	/* Group : [value] | [value] */,
 			(0 << 16) | 11	/* name="Map" : [value] | [soft-space, value, soft-space] */,
 			(0 << 16) | 0	/* Group? : [value] | [value] */,
 			(0 << 16) | 6	/* "(" : [value] | [no-space, value, no-space] */,
 			(0 << 16) | 0	/* ownedKeyType=TypeExpCS : [value] | [value] */,
+			(0 << 16) | 0	/* Group? : [value] | [value] */,
 			(0 << 16) | 8	/* "," : [value] | [no-space, value, soft-space] */,
 			(0 << 16) | 0	/* ownedValueType=TypeExpCS : [value] | [value] */,
 			(0 << 16) | 1	/* ")" : [value] | [no-space, value] */
@@ -2470,7 +2471,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 			createSerializationRules(
 				65	/* TypeExpCS-0: PrimitiveTypeRefCS::name=PrimitiveTypeIdentifier (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V0:?] */,
 				66	/* TypeExpCS-1: CollectionTypeCS::name=CollectionTypeIdentifier ('(' CollectionTypeCS::ownedType=TypeExpWithoutMultiplicityCS (CollectionTypeCS::ownedCollectionMultiplicity=MultiplicityCS)[V1:?] ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V2:?] */,
-				67	/* TypeExpCS-2: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS ',' MapTypeCS::ownedValueType=TypeExpCS ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V1:?] */,
+				67	/* TypeExpCS-2: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS (',' MapTypeCS::ownedValueType=TypeExpCS)[V1:?] ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V2:?] */,
 				68	/* TypeExpCS-3: TypeNameExpCS::ownedPathName=PathNameCS (TypeNameExpCS::ownedCurlyBracketedClause=CurlyBracketedClauseCS ('{' TypeNameExpCS::ownedPatternGuard=ExpCS '}')[V1:?])[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V2:?] */,
 				69	/* TypeExpCS-4: CollectionPatternCS::ownedType=CollectionTypeCS '{' (CollectionPatternCS::ownedParts+=PatternExpCS (',' CollectionPatternCS::ownedParts+=PatternExpCS)[V1:*] '++' CollectionPatternCS::restVariableName=Identifier)[V0:?] '}' (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V2:?] */,
 				70	/* TypeExpCS-5: TupleTypeCS::name='Tuple' ('(' (TupleTypeCS::ownedParts+=TuplePartCS (',' TupleTypeCS::ownedParts+=TuplePartCS)[V2:*])[V1:?] ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V3:?] */
@@ -2483,7 +2484,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 			createSerializationRules(
 				21	/* CollectionPatternCS-0: CollectionPatternCS::ownedType=CollectionTypeCS '{' (CollectionPatternCS::ownedParts+=PatternExpCS (',' CollectionPatternCS::ownedParts+=PatternExpCS)[V1:*] '++' CollectionPatternCS::restVariableName=Identifier)[V0:?] '}' */,
 				22	/* CollectionTypeCS-0: CollectionTypeCS::name=CollectionTypeIdentifier ('(' CollectionTypeCS::ownedType=TypeExpWithoutMultiplicityCS (CollectionTypeCS::ownedCollectionMultiplicity=MultiplicityCS)[V1:?] ')')[V0:?] */,
-				33	/* MapTypeCS-0: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS ',' MapTypeCS::ownedValueType=TypeExpCS ')')[V0:?] */,
+				33	/* MapTypeCS-0: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS (',' MapTypeCS::ownedValueType=TypeExpCS)[V1:?] ')')[V0:?] */,
 				53	/* PrimitiveTypeCS-0: PrimitiveTypeRefCS::name=PrimitiveTypeIdentifier */,
 				64	/* TupleTypeCS-0: TupleTypeCS::name='Tuple' ('(' (TupleTypeCS::ownedParts+=TuplePartCS (',' TupleTypeCS::ownedParts+=TuplePartCS)[V2:*])[V1:?] ')')[V0:?] */,
 				76	/* TypeNameExpCS-0: TypeNameExpCS::ownedPathName=PathNameCS (TypeNameExpCS::ownedCurlyBracketedClause=CurlyBracketedClauseCS ('{' TypeNameExpCS::ownedPatternGuard=ExpCS '}')[V1:?])[V0:?] */
@@ -2497,7 +2498,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		grammarRuleValues[110] = createParserRuleValue(110, "TypeLiteralCS", 54 /* CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS */,
 			createSerializationRules(
 				22	/* CollectionTypeCS-0: CollectionTypeCS::name=CollectionTypeIdentifier ('(' CollectionTypeCS::ownedType=TypeExpWithoutMultiplicityCS (CollectionTypeCS::ownedCollectionMultiplicity=MultiplicityCS)[V1:?] ')')[V0:?] */,
-				33	/* MapTypeCS-0: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS ',' MapTypeCS::ownedValueType=TypeExpCS ')')[V0:?] */,
+				33	/* MapTypeCS-0: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS (',' MapTypeCS::ownedValueType=TypeExpCS)[V1:?] ')')[V0:?] */,
 				53	/* PrimitiveTypeCS-0: PrimitiveTypeRefCS::name=PrimitiveTypeIdentifier */,
 				64	/* TupleTypeCS-0: TupleTypeCS::name='Tuple' ('(' (TupleTypeCS::ownedParts+=TuplePartCS (',' TupleTypeCS::ownedParts+=TuplePartCS)[V2:*])[V1:?] ')')[V0:?] */
 			),
@@ -2517,7 +2518,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 			createSerializationRules(
 				72	/* TypeLiteralWithMultiplicityCS-0: PrimitiveTypeRefCS::name=PrimitiveTypeIdentifier (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V0:?] */,
 				73	/* TypeLiteralWithMultiplicityCS-1: CollectionTypeCS::name=CollectionTypeIdentifier ('(' CollectionTypeCS::ownedType=TypeExpWithoutMultiplicityCS (CollectionTypeCS::ownedCollectionMultiplicity=MultiplicityCS)[V1:?] ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V2:?] */,
-				74	/* TypeLiteralWithMultiplicityCS-2: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS ',' MapTypeCS::ownedValueType=TypeExpCS ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V1:?] */,
+				74	/* TypeLiteralWithMultiplicityCS-2: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS (',' MapTypeCS::ownedValueType=TypeExpCS)[V1:?] ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V2:?] */,
 				75	/* TypeLiteralWithMultiplicityCS-3: TupleTypeCS::name='Tuple' ('(' (TupleTypeCS::ownedParts+=TuplePartCS (',' TupleTypeCS::ownedParts+=TuplePartCS)[V2:*])[V1:?] ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V3:?] */
 			),
 			(0 << 16) | 0	/* Group : [value] | [value] */,
@@ -2553,7 +2554,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		grammarRuleValues[115] = createParserRuleValue(115, "TypeRefCS", 73 /* CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypeRefCS|TypedRefCS|TypedTypeRefCS|WildcardTypeRefCS */,
 			createSerializationRules(
 				22	/* CollectionTypeCS-0: CollectionTypeCS::name=CollectionTypeIdentifier ('(' CollectionTypeCS::ownedType=TypeExpWithoutMultiplicityCS (CollectionTypeCS::ownedCollectionMultiplicity=MultiplicityCS)[V1:?] ')')[V0:?] */,
-				33	/* MapTypeCS-0: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS ',' MapTypeCS::ownedValueType=TypeExpCS ')')[V0:?] */,
+				33	/* MapTypeCS-0: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS (',' MapTypeCS::ownedValueType=TypeExpCS)[V1:?] ')')[V0:?] */,
 				53	/* PrimitiveTypeCS-0: PrimitiveTypeRefCS::name=PrimitiveTypeIdentifier */,
 				64	/* TupleTypeCS-0: TupleTypeCS::name='Tuple' ('(' (TupleTypeCS::ownedParts+=TuplePartCS (',' TupleTypeCS::ownedParts+=TuplePartCS)[V2:*])[V1:?] ')')[V0:?] */,
 				147	/* TypedTypeRefCS-0: TypedTypeRefCS::ownedPathName=PathNameCS '(' TypedTypeRefCS::ownedBinding=TemplateBindingCS ')' */,
@@ -2572,7 +2573,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 				142	/* TypedMultiplicityRefCS-2: TypedTypeRefCS::ownedPathName=PathNameCS '(' TypedTypeRefCS::ownedBinding=TemplateBindingCS ')' (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V0:?] */,
 				143	/* TypedMultiplicityRefCS-3: TypedTypeRefCS::ownedPathName=PathNameCS '<' TypedTypeRefCS::ownedBinding=TemplateBindingCS '>' (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V0:?] */,
 				144	/* TypedMultiplicityRefCS-4: CollectionTypeCS::name=CollectionTypeIdentifier ('(' CollectionTypeCS::ownedType=TypeExpWithoutMultiplicityCS (CollectionTypeCS::ownedCollectionMultiplicity=MultiplicityCS)[V1:?] ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V2:?] */,
-				145	/* TypedMultiplicityRefCS-5: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS ',' MapTypeCS::ownedValueType=TypeExpCS ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V1:?] */,
+				145	/* TypedMultiplicityRefCS-5: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS (',' MapTypeCS::ownedValueType=TypeExpCS)[V1:?] ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V2:?] */,
 				146	/* TypedMultiplicityRefCS-6: TupleTypeCS::name='Tuple' ('(' (TupleTypeCS::ownedParts+=TuplePartCS (',' TupleTypeCS::ownedParts+=TuplePartCS)[V2:*])[V1:?] ')')[V0:?] (TypedRefCS::ownedMultiplicity=MultiplicityCS)[V3:?] */
 			),
 			(0 << 16) | 0	/* Group : [value] | [value] */,
@@ -2582,7 +2583,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		grammarRuleValues[117] = createParserRuleValue(117, "TypedRefCS", 61 /* CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
 			createSerializationRules(
 				22	/* CollectionTypeCS-0: CollectionTypeCS::name=CollectionTypeIdentifier ('(' CollectionTypeCS::ownedType=TypeExpWithoutMultiplicityCS (CollectionTypeCS::ownedCollectionMultiplicity=MultiplicityCS)[V1:?] ')')[V0:?] */,
-				33	/* MapTypeCS-0: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS ',' MapTypeCS::ownedValueType=TypeExpCS ')')[V0:?] */,
+				33	/* MapTypeCS-0: MapTypeCS::name='Map' ('(' MapTypeCS::ownedKeyType=TypeExpCS (',' MapTypeCS::ownedValueType=TypeExpCS)[V1:?] ')')[V0:?] */,
 				53	/* PrimitiveTypeCS-0: PrimitiveTypeRefCS::name=PrimitiveTypeIdentifier */,
 				64	/* TupleTypeCS-0: TupleTypeCS::name='Tuple' ('(' (TupleTypeCS::ownedParts+=TuplePartCS (',' TupleTypeCS::ownedParts+=TuplePartCS)[V2:*])[V1:?] ')')[V0:?] */,
 				147	/* TypedTypeRefCS-0: TypedTypeRefCS::ownedPathName=PathNameCS '(' TypedTypeRefCS::ownedBinding=TemplateBindingCS ')' */,
@@ -2829,715 +2830,713 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 	 */
 	private void initMatchSteps() {
 		// 0: assert (|AbstractNameExpCS::ownedPathName| - 1) == 0
-		serializationMatchSteps[0] = createMatchStep_Assert(150);
+		serializationMatchSteps[0] = createMatchStep_Assert(149);
 		// 1: assert (|AnnotationElementCS::ownedDetails| - 1) == 0
-		serializationMatchSteps[1] = createMatchStep_Assert(151);
+		serializationMatchSteps[1] = createMatchStep_Assert(150);
 		// 2: assert (|BooleanLiteralExpCS::symbol.'false|true'| - 1) == 0
-		serializationMatchSteps[2] = createMatchStep_Assert(153);
+		serializationMatchSteps[2] = createMatchStep_Assert(152);
 		// 3: assert (|CollectionLiteralExpCS::ownedType| - 1) == 0
-		serializationMatchSteps[3] = createMatchStep_Assert(156);
+		serializationMatchSteps[3] = createMatchStep_Assert(155);
 		// 4: assert (|CollectionLiteralPartCS::ownedExpression| - 1) == 0
-		serializationMatchSteps[4] = createMatchStep_Assert(157);
+		serializationMatchSteps[4] = createMatchStep_Assert(156);
 		// 5: assert (|CollectionPatternCS::ownedType| - 1) == 0
-		serializationMatchSteps[5] = createMatchStep_Assert(159);
+		serializationMatchSteps[5] = createMatchStep_Assert(158);
 		// 6: assert (|CollectionTypeCS::name| - 1) == 0
-		serializationMatchSteps[6] = createMatchStep_Assert(160);
+		serializationMatchSteps[6] = createMatchStep_Assert(159);
 		// 7: assert (|ConstraintCS::stereotype.'invariant'| - 1) == 0
-		serializationMatchSteps[7] = createMatchStep_Assert(161);
+		serializationMatchSteps[7] = createMatchStep_Assert(160);
 		// 8: assert (|ConstraintCS::stereotype.'postcondition'| - 1) == 0
-		serializationMatchSteps[8] = createMatchStep_Assert(162);
+		serializationMatchSteps[8] = createMatchStep_Assert(161);
 		// 9: assert (|ConstraintCS::stereotype.'precondition'| - 1) == 0
-		serializationMatchSteps[9] = createMatchStep_Assert(163);
+		serializationMatchSteps[9] = createMatchStep_Assert(162);
 		// 10: assert (|ContextCS::ownedExpression| - 1) == 0
-		serializationMatchSteps[10] = createMatchStep_Assert(164);
+		serializationMatchSteps[10] = createMatchStep_Assert(163);
 		// 11: assert (|ExpSpecificationCS::ownedExpression| - 1) == 0
-		serializationMatchSteps[11] = createMatchStep_Assert(167);
+		serializationMatchSteps[11] = createMatchStep_Assert(166);
 		// 12: assert (|IfExpCS::ownedCondition| - 1) == 0
-		serializationMatchSteps[12] = createMatchStep_Assert(168);
+		serializationMatchSteps[12] = createMatchStep_Assert(167);
 		// 13: assert (|IfExpCS::ownedElseExpression| - 1) == 0
-		serializationMatchSteps[13] = createMatchStep_Assert(169);
+		serializationMatchSteps[13] = createMatchStep_Assert(168);
 		// 14: assert (|IfExpCS::ownedThenExpression| - 1) == 0
-		serializationMatchSteps[14] = createMatchStep_Assert(170);
+		serializationMatchSteps[14] = createMatchStep_Assert(169);
 		// 15: assert (|IfThenExpCS::ownedCondition| - 1) == 0
-		serializationMatchSteps[15] = createMatchStep_Assert(171);
+		serializationMatchSteps[15] = createMatchStep_Assert(170);
 		// 16: assert (|IfThenExpCS::ownedThenExpression| - 1) == 0
-		serializationMatchSteps[16] = createMatchStep_Assert(172);
+		serializationMatchSteps[16] = createMatchStep_Assert(171);
 		// 17: assert (|ImportCS::ownedPathName| - 1) == 0
-		serializationMatchSteps[17] = createMatchStep_Assert(173);
+		serializationMatchSteps[17] = createMatchStep_Assert(172);
 		// 18: assert (|InfixExpCS::ownedLeft| - 1) == 0
-		serializationMatchSteps[18] = createMatchStep_Assert(174);
+		serializationMatchSteps[18] = createMatchStep_Assert(173);
 		// 19: assert (|LambdaLiteralExpCS::ownedExpressionCS| - 1) == 0
-		serializationMatchSteps[19] = createMatchStep_Assert(175);
+		serializationMatchSteps[19] = createMatchStep_Assert(174);
 		// 20: assert (|LetExpCS::ownedInExpression| - 1) == 0
-		serializationMatchSteps[20] = createMatchStep_Assert(176);
+		serializationMatchSteps[20] = createMatchStep_Assert(175);
 		// 21: assert (|MapLiteralExpCS::ownedType| - 1) == 0
-		serializationMatchSteps[21] = createMatchStep_Assert(180);
+		serializationMatchSteps[21] = createMatchStep_Assert(179);
 		// 22: assert (|MapLiteralPartCS::ownedKey| - 1) == 0
-		serializationMatchSteps[22] = createMatchStep_Assert(181);
+		serializationMatchSteps[22] = createMatchStep_Assert(180);
 		// 23: assert (|MapLiteralPartCS::ownedValue| - 1) == 0
-		serializationMatchSteps[23] = createMatchStep_Assert(182);
+		serializationMatchSteps[23] = createMatchStep_Assert(181);
 		// 24: assert (|MapTypeCS::name.'Map'| - 1) == 0
-		serializationMatchSteps[24] = createMatchStep_Assert(183);
-		// 25: assert (|MapTypeCS::ownedKeyType| - V0) == 0
+		serializationMatchSteps[24] = createMatchStep_Assert(182);
+		// 25: assert (|ModelElementRefCS::ownedPathName| - 1) == 0
 		serializationMatchSteps[25] = createMatchStep_Assert(184);
-		// 26: assert (|ModelElementRefCS::ownedPathName| - 1) == 0
-		serializationMatchSteps[26] = createMatchStep_Assert(186);
-		// 27: assert (|MultiplicityBoundsCS::lowerBound| - 1) == 0
-		serializationMatchSteps[27] = createMatchStep_Assert(187);
-		// 28: assert (|MultiplicityCS::isNullFree.'|1'| - 1) == 0
-		serializationMatchSteps[28] = createMatchStep_Assert(188);
-		// 29: assert (|MultiplicityStringCS::stringBounds.'*|+|?'| - 1) == 0
-		serializationMatchSteps[29] = createMatchStep_Assert(189);
-		// 30: assert (|NamedElementCS::name| - 1) == 0
-		serializationMatchSteps[30] = createMatchStep_Assert(190);
-		// 31: assert (|NavigatingArgCS::ownedCoIterator| - 1) == 0
-		serializationMatchSteps[31] = createMatchStep_Assert(191);
-		// 32: assert (|NavigatingArgCS::ownedInitExpression| - 1) == 0
-		serializationMatchSteps[32] = createMatchStep_Assert(192);
-		// 33: assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0
-		serializationMatchSteps[33] = createMatchStep_Assert(193);
-		// 34: assert (|NavigatingArgCS::ownedType| - 1) == 0
-		serializationMatchSteps[34] = createMatchStep_Assert(194);
-		// 35: assert (|NavigatingArgCS::prefix.','| - 1) == 0
-		serializationMatchSteps[35] = createMatchStep_Assert(195);
-		// 36: assert (|NavigatingArgCS::prefix.';'| - 1) == 0
-		serializationMatchSteps[36] = createMatchStep_Assert(196);
-		// 37: assert (|NavigatingArgCS::prefix.'|'| - 1) == 0
-		serializationMatchSteps[37] = createMatchStep_Assert(197);
-		// 38: assert (|NestedExpCS::ownedExpression| - 1) == 0
-		serializationMatchSteps[38] = createMatchStep_Assert(198);
-		// 39: assert (|NumberLiteralExpCS::symbol| - 1) == 0
-		serializationMatchSteps[39] = createMatchStep_Assert(199);
-		// 40: assert (|OperatorExpCS::ownedRight| - 1) == 0
-		serializationMatchSteps[40] = createMatchStep_Assert(205);
-		// 41: assert (|PathElementCS::referredElement| - 1) == 0
-		serializationMatchSteps[41] = createMatchStep_Assert(206);
-		// 42: assert (|PathNameCS::ownedPathElements| - 1) == 0
-		serializationMatchSteps[42] = createMatchStep_Assert(207);
-		// 43: assert (|PatternExpCS::ownedPatternType| - 1) == 0
-		serializationMatchSteps[43] = createMatchStep_Assert(208);
-		// 44: assert (|PrimitiveTypeRefCS::name| - 1) == 0
-		serializationMatchSteps[44] = createMatchStep_Assert(209);
-		// 45: assert (|ShadowPartCS::ownedInitExpression| - 1) == 0
-		serializationMatchSteps[45] = createMatchStep_Assert(212);
-		// 46: assert (|ShadowPartCS::referredProperty| - 1) == 0
-		serializationMatchSteps[46] = createMatchStep_Assert(213);
-		// 47: assert (|SpecificationCS::exprString| - 1) == 0
-		serializationMatchSteps[47] = createMatchStep_Assert(214);
-		// 48: assert (|TemplateParameterSubstitutionCS::ownedActualParameter| - 1) == 0
-		serializationMatchSteps[48] = createMatchStep_Assert(221);
-		// 49: assert (|TupleTypeCS::name.'Tuple'| - 1) == 0
-		serializationMatchSteps[49] = createMatchStep_Assert(224);
-		// 50: assert (|TypeLiteralExpCS::ownedType| - 1) == 0
-		serializationMatchSteps[50] = createMatchStep_Assert(227);
-		// 51: assert (|TypeNameExpCS::ownedPathName| - 1) == 0
-		serializationMatchSteps[51] = createMatchStep_Assert(228);
-		// 52: assert (|TypedElementCS::ownedType| - 1) == 0
-		serializationMatchSteps[52] = createMatchStep_Assert(231);
-		// 53: assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0
-		serializationMatchSteps[53] = createMatchStep_Assert(236);
-		// 54: assert (|TypedElementCS::qualifiers.'static'| - 1) == 0
-		serializationMatchSteps[54] = createMatchStep_Assert(237);
-		// 55: assert (|TypedTypeRefCS::ownedBinding| - 1) == 0
-		serializationMatchSteps[55] = createMatchStep_Assert(238);
-		// 56: assert (|TypedTypeRefCS::ownedPathName| - 1) == 0
-		serializationMatchSteps[56] = createMatchStep_Assert(239);
-		// 57: assert (|VariableCS::ownedInitExpression| - 1) == 0
-		serializationMatchSteps[57] = createMatchStep_Assert(240);
-		// 58: assert |AnnotationCS::ownedContents| == 0
+		// 26: assert (|MultiplicityBoundsCS::lowerBound| - 1) == 0
+		serializationMatchSteps[26] = createMatchStep_Assert(185);
+		// 27: assert (|MultiplicityCS::isNullFree.'|1'| - 1) == 0
+		serializationMatchSteps[27] = createMatchStep_Assert(186);
+		// 28: assert (|MultiplicityStringCS::stringBounds.'*|+|?'| - 1) == 0
+		serializationMatchSteps[28] = createMatchStep_Assert(187);
+		// 29: assert (|NamedElementCS::name| - 1) == 0
+		serializationMatchSteps[29] = createMatchStep_Assert(188);
+		// 30: assert (|NavigatingArgCS::ownedCoIterator| - 1) == 0
+		serializationMatchSteps[30] = createMatchStep_Assert(189);
+		// 31: assert (|NavigatingArgCS::ownedInitExpression| - 1) == 0
+		serializationMatchSteps[31] = createMatchStep_Assert(190);
+		// 32: assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0
+		serializationMatchSteps[32] = createMatchStep_Assert(191);
+		// 33: assert (|NavigatingArgCS::ownedType| - 1) == 0
+		serializationMatchSteps[33] = createMatchStep_Assert(192);
+		// 34: assert (|NavigatingArgCS::prefix.','| - 1) == 0
+		serializationMatchSteps[34] = createMatchStep_Assert(193);
+		// 35: assert (|NavigatingArgCS::prefix.';'| - 1) == 0
+		serializationMatchSteps[35] = createMatchStep_Assert(194);
+		// 36: assert (|NavigatingArgCS::prefix.'|'| - 1) == 0
+		serializationMatchSteps[36] = createMatchStep_Assert(195);
+		// 37: assert (|NestedExpCS::ownedExpression| - 1) == 0
+		serializationMatchSteps[37] = createMatchStep_Assert(196);
+		// 38: assert (|NumberLiteralExpCS::symbol| - 1) == 0
+		serializationMatchSteps[38] = createMatchStep_Assert(197);
+		// 39: assert (|OperatorExpCS::ownedRight| - 1) == 0
+		serializationMatchSteps[39] = createMatchStep_Assert(203);
+		// 40: assert (|PathElementCS::referredElement| - 1) == 0
+		serializationMatchSteps[40] = createMatchStep_Assert(204);
+		// 41: assert (|PathNameCS::ownedPathElements| - 1) == 0
+		serializationMatchSteps[41] = createMatchStep_Assert(205);
+		// 42: assert (|PatternExpCS::ownedPatternType| - 1) == 0
+		serializationMatchSteps[42] = createMatchStep_Assert(206);
+		// 43: assert (|PrimitiveTypeRefCS::name| - 1) == 0
+		serializationMatchSteps[43] = createMatchStep_Assert(207);
+		// 44: assert (|ShadowPartCS::ownedInitExpression| - 1) == 0
+		serializationMatchSteps[44] = createMatchStep_Assert(210);
+		// 45: assert (|ShadowPartCS::referredProperty| - 1) == 0
+		serializationMatchSteps[45] = createMatchStep_Assert(211);
+		// 46: assert (|SpecificationCS::exprString| - 1) == 0
+		serializationMatchSteps[46] = createMatchStep_Assert(212);
+		// 47: assert (|TemplateParameterSubstitutionCS::ownedActualParameter| - 1) == 0
+		serializationMatchSteps[47] = createMatchStep_Assert(219);
+		// 48: assert (|TupleTypeCS::name.'Tuple'| - 1) == 0
+		serializationMatchSteps[48] = createMatchStep_Assert(222);
+		// 49: assert (|TypeLiteralExpCS::ownedType| - 1) == 0
+		serializationMatchSteps[49] = createMatchStep_Assert(225);
+		// 50: assert (|TypeNameExpCS::ownedPathName| - 1) == 0
+		serializationMatchSteps[50] = createMatchStep_Assert(226);
+		// 51: assert (|TypedElementCS::ownedType| - 1) == 0
+		serializationMatchSteps[51] = createMatchStep_Assert(229);
+		// 52: assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0
+		serializationMatchSteps[52] = createMatchStep_Assert(234);
+		// 53: assert (|TypedElementCS::qualifiers.'static'| - 1) == 0
+		serializationMatchSteps[53] = createMatchStep_Assert(235);
+		// 54: assert (|TypedTypeRefCS::ownedBinding| - 1) == 0
+		serializationMatchSteps[54] = createMatchStep_Assert(236);
+		// 55: assert (|TypedTypeRefCS::ownedPathName| - 1) == 0
+		serializationMatchSteps[55] = createMatchStep_Assert(237);
+		// 56: assert (|VariableCS::ownedInitExpression| - 1) == 0
+		serializationMatchSteps[56] = createMatchStep_Assert(238);
+		// 57: assert |AnnotationCS::ownedContents| == 0
+		serializationMatchSteps[57] = createMatchStep_Assert(7);
+		// 58: assert |AnnotationCS::ownedReferences| == 0
 		serializationMatchSteps[58] = createMatchStep_Assert(8);
-		// 59: assert |AnnotationCS::ownedReferences| == 0
-		serializationMatchSteps[59] = createMatchStep_Assert(9);
-		// 60: assert |ClassCS::ownedConstraints| == 0
-		serializationMatchSteps[60] = createMatchStep_Assert(13);
-		// 61: assert |CollectionLiteralPartCS::ownedLastExpression| == 0
-		serializationMatchSteps[61] = createMatchStep_Assert(17);
-		// 62: assert |CollectionPatternCS::ownedPatternGuard| == 0
-		serializationMatchSteps[62] = createMatchStep_Assert(19);
-		// 63: assert |ConstraintCS::ownedSpecification| == 0
-		serializationMatchSteps[63] = createMatchStep_Assert(26);
-		// 64: assert |CurlyBracketedClauseCS::value| == 0
-		serializationMatchSteps[64] = createMatchStep_Assert(32);
-		// 65: assert |DataTypeCS::isSerializable| == 0
-		serializationMatchSteps[65] = createMatchStep_Assert(35);
-		// 66: assert |EnumerationCS::isSerializable| == 0
+		// 59: assert |ClassCS::ownedConstraints| == 0
+		serializationMatchSteps[59] = createMatchStep_Assert(12);
+		// 60: assert |CollectionLiteralPartCS::ownedLastExpression| == 0
+		serializationMatchSteps[60] = createMatchStep_Assert(16);
+		// 61: assert |CollectionPatternCS::ownedPatternGuard| == 0
+		serializationMatchSteps[61] = createMatchStep_Assert(18);
+		// 62: assert |ConstraintCS::ownedSpecification| == 0
+		serializationMatchSteps[62] = createMatchStep_Assert(25);
+		// 63: assert |CurlyBracketedClauseCS::value| == 0
+		serializationMatchSteps[63] = createMatchStep_Assert(31);
+		// 64: assert |DataTypeCS::isSerializable| == 0
+		serializationMatchSteps[64] = createMatchStep_Assert(34);
+		// 65: assert |EnumerationCS::isSerializable| == 0
+		serializationMatchSteps[65] = createMatchStep_Assert(38);
+		// 66: assert |EnumerationCS::ownedLiterals| == 0
 		serializationMatchSteps[66] = createMatchStep_Assert(39);
-		// 67: assert |EnumerationCS::ownedLiterals| == 0
-		serializationMatchSteps[67] = createMatchStep_Assert(40);
-		// 68: assert |ExpSpecificationCS::ownedExpression| == 0
+		// 67: assert |ExpSpecificationCS::ownedExpression| == 0
+		serializationMatchSteps[67] = createMatchStep_Assert(42);
+		// 68: assert |IfExpCS::isImplicit| == 0
 		serializationMatchSteps[68] = createMatchStep_Assert(43);
-		// 69: assert |IfExpCS::isImplicit| == 0
-		serializationMatchSteps[69] = createMatchStep_Assert(44);
-		// 70: assert |LetExpCS::isImplicit| == 0
-		serializationMatchSteps[70] = createMatchStep_Assert(55);
-		// 71: assert |ModelElementCS::ownedAnnotations| == 0
-		serializationMatchSteps[71] = createMatchStep_Assert(66);
-		// 72: assert |MultiplicityCS::isNullFree| == 0
-		serializationMatchSteps[72] = createMatchStep_Assert(71);
-		// 73: assert |NamedElementCS::name| == 0
+		// 69: assert |LetExpCS::isImplicit| == 0
+		serializationMatchSteps[69] = createMatchStep_Assert(54);
+		// 70: assert |ModelElementCS::ownedAnnotations| == 0
+		serializationMatchSteps[70] = createMatchStep_Assert(65);
+		// 71: assert |MultiplicityCS::isNullFree| == 0
+		serializationMatchSteps[71] = createMatchStep_Assert(70);
+		// 72: assert |NamedElementCS::name| == 0
+		serializationMatchSteps[72] = createMatchStep_Assert(72);
+		// 73: assert |NavigatingArgCS::ownedCoIterator| == 0
 		serializationMatchSteps[73] = createMatchStep_Assert(73);
-		// 74: assert |NavigatingArgCS::ownedCoIterator| == 0
+		// 74: assert |NavigatingArgCS::ownedInitExpression| == 0
 		serializationMatchSteps[74] = createMatchStep_Assert(74);
-		// 75: assert |NavigatingArgCS::ownedInitExpression| == 0
+		// 75: assert |NavigatingArgCS::ownedNameExpression| == 0
 		serializationMatchSteps[75] = createMatchStep_Assert(75);
-		// 76: assert |NavigatingArgCS::ownedNameExpression| == 0
+		// 76: assert |NavigatingArgCS::ownedType| == 0
 		serializationMatchSteps[76] = createMatchStep_Assert(76);
-		// 77: assert |NavigatingArgCS::ownedType| == 0
-		serializationMatchSteps[77] = createMatchStep_Assert(77);
-		// 78: assert |NavigatingArgCS::prefix| == 0
-		serializationMatchSteps[78] = createMatchStep_Assert(81);
-		// 79: assert |OCLinEcoreConstraintCS::isCallable| == 0
+		// 77: assert |NavigatingArgCS::prefix| == 0
+		serializationMatchSteps[77] = createMatchStep_Assert(80);
+		// 78: assert |OCLinEcoreConstraintCS::isCallable| == 0
+		serializationMatchSteps[78] = createMatchStep_Assert(84);
+		// 79: assert |OperationCS::ownedBodyExpressions| == 0
 		serializationMatchSteps[79] = createMatchStep_Assert(85);
-		// 80: assert |OperationCS::ownedBodyExpressions| == 0
-		serializationMatchSteps[80] = createMatchStep_Assert(86);
-		// 81: assert |OperationCS::ownedPostconditions| == 0
+		// 80: assert |OperationCS::ownedPostconditions| == 0
+		serializationMatchSteps[80] = createMatchStep_Assert(88);
+		// 81: assert |OperationCS::ownedPreconditions| == 0
 		serializationMatchSteps[81] = createMatchStep_Assert(89);
-		// 82: assert |OperationCS::ownedPreconditions| == 0
-		serializationMatchSteps[82] = createMatchStep_Assert(90);
-		// 83: assert |PackageCS::ownedClasses| == 0
+		// 82: assert |PackageCS::ownedClasses| == 0
+		serializationMatchSteps[82] = createMatchStep_Assert(93);
+		// 83: assert |PackageOwnerCS::ownedPackages| == 0
 		serializationMatchSteps[83] = createMatchStep_Assert(94);
-		// 84: assert |PackageOwnerCS::ownedPackages| == 0
-		serializationMatchSteps[84] = createMatchStep_Assert(95);
-		// 85: assert |ReferenceCS::ownedImplicitOpposites| == 0
+		// 84: assert |ReferenceCS::ownedImplicitOpposites| == 0
+		serializationMatchSteps[84] = createMatchStep_Assert(100);
+		// 85: assert |ReferenceCS::referredKeys| == 0
 		serializationMatchSteps[85] = createMatchStep_Assert(101);
-		// 86: assert |ReferenceCS::referredKeys| == 0
-		serializationMatchSteps[86] = createMatchStep_Assert(102);
-		// 87: assert |RootCS::ownedImports| == 0
+		// 86: assert |RootCS::ownedImports| == 0
+		serializationMatchSteps[86] = createMatchStep_Assert(103);
+		// 87: assert |SelfExpCS::name| == 0
 		serializationMatchSteps[87] = createMatchStep_Assert(104);
-		// 88: assert |SelfExpCS::name| == 0
-		serializationMatchSteps[88] = createMatchStep_Assert(105);
-		// 89: assert |ShadowPartCS::referredProperty| == 0
+		// 88: assert |ShadowPartCS::referredProperty| == 0
+		serializationMatchSteps[88] = createMatchStep_Assert(106);
+		// 89: assert |SpecificationCS::exprString| == 0
 		serializationMatchSteps[89] = createMatchStep_Assert(107);
-		// 90: assert |SpecificationCS::exprString| == 0
-		serializationMatchSteps[90] = createMatchStep_Assert(108);
-		// 91: assert |StructuralFeatureCS::ownedDefaultExpressions| == 0
-		serializationMatchSteps[91] = createMatchStep_Assert(112);
-		// 92: assert |StructuredClassCS::ownedMetaclass| == 0
+		// 90: assert |StructuralFeatureCS::ownedDefaultExpressions| == 0
+		serializationMatchSteps[90] = createMatchStep_Assert(111);
+		// 91: assert |StructuredClassCS::ownedMetaclass| == 0
+		serializationMatchSteps[91] = createMatchStep_Assert(114);
+		// 92: assert |StructuredClassCS::ownedOperations| == 0
 		serializationMatchSteps[92] = createMatchStep_Assert(115);
-		// 93: assert |StructuredClassCS::ownedOperations| == 0
+		// 93: assert |StructuredClassCS::ownedProperties| == 0
 		serializationMatchSteps[93] = createMatchStep_Assert(116);
-		// 94: assert |StructuredClassCS::ownedProperties| == 0
-		serializationMatchSteps[94] = createMatchStep_Assert(117);
-		// 95: assert |SysMLCS::value| == 0
-		serializationMatchSteps[95] = createMatchStep_Assert(119);
-		// 96: assert |TypeLiteralExpCS::ownedPathName| == 0
-		serializationMatchSteps[96] = createMatchStep_Assert(128);
-		// 97: assert |TypedElementCS::qualifiers| == 0
+		// 94: assert |SysMLCS::value| == 0
+		serializationMatchSteps[94] = createMatchStep_Assert(118);
+		// 95: assert |TypeLiteralExpCS::ownedPathName| == 0
+		serializationMatchSteps[95] = createMatchStep_Assert(127);
+		// 96: assert |TypedElementCS::qualifiers| == 0
+		serializationMatchSteps[96] = createMatchStep_Assert(140);
+		// 97: assert |TypedRefCS::ownedMultiplicity| == 0
 		serializationMatchSteps[97] = createMatchStep_Assert(141);
-		// 98: assert |TypedRefCS::ownedMultiplicity| == 0
+		// 98: assert |TypedTypeRefCS::isTypeof| == 0
 		serializationMatchSteps[98] = createMatchStep_Assert(142);
-		// 99: assert |TypedTypeRefCS::isTypeof| == 0
+		// 99: assert |TypedTypeRefCS::ownedBinding| == 0
 		serializationMatchSteps[99] = createMatchStep_Assert(143);
-		// 100: assert |TypedTypeRefCS::ownedBinding| == 0
-		serializationMatchSteps[100] = createMatchStep_Assert(144);
-		// 101: assert |VariableCS::ownedInitExpression| == 0
-		serializationMatchSteps[101] = createMatchStep_Assert(146);
-		// 102: assert |WildcardTypeRefCS::ownedSuper| == 0
-		serializationMatchSteps[102] = createMatchStep_Assert(149);
-		// 103: assign V0 = (|CollectionLiteralExpCS::ownedParts| > 0)
-		serializationMatchSteps[103] = createMatchStep_Assign(0, 155);
-		// 104: assign V0 = (|CurlyBracketedClauseCS::ownedParts| > 0)
-		serializationMatchSteps[104] = createMatchStep_Assign(0, 166);
-		// 105: assign V0 = (|LetExpCS::ownedVariables| - 1)
-		serializationMatchSteps[105] = createMatchStep_Assign(0, 177);
-		// 106: assign V0 = (|MapLiteralExpCS::ownedParts| > 0)
-		serializationMatchSteps[106] = createMatchStep_Assign(0, 179);
-		// 107: assign V0 = (|PathNameCS::ownedPathElements| - 1)
-		serializationMatchSteps[107] = createMatchStep_Assign(0, 207);
-		// 108: assign V0 = (|SquareBracketedClauseCS::ownedTerms| - 1)
-		serializationMatchSteps[108] = createMatchStep_Assign(0, 215);
-		// 109: assign V0 = (|TemplateBindingCS::ownedSubstitutions| - 1)
+		// 100: assert |VariableCS::ownedInitExpression| == 0
+		serializationMatchSteps[100] = createMatchStep_Assert(145);
+		// 101: assert |WildcardTypeRefCS::ownedSuper| == 0
+		serializationMatchSteps[101] = createMatchStep_Assert(148);
+		// 102: assign V0 = (|CollectionLiteralExpCS::ownedParts| > 0)
+		serializationMatchSteps[102] = createMatchStep_Assign(0, 154);
+		// 103: assign V0 = (|CurlyBracketedClauseCS::ownedParts| > 0)
+		serializationMatchSteps[103] = createMatchStep_Assign(0, 165);
+		// 104: assign V0 = (|LetExpCS::ownedVariables| - 1)
+		serializationMatchSteps[104] = createMatchStep_Assign(0, 176);
+		// 105: assign V0 = (|MapLiteralExpCS::ownedParts| > 0)
+		serializationMatchSteps[105] = createMatchStep_Assign(0, 178);
+		// 106: assign V0 = (|PathNameCS::ownedPathElements| - 1)
+		serializationMatchSteps[106] = createMatchStep_Assign(0, 205);
+		// 107: assign V0 = (|SquareBracketedClauseCS::ownedTerms| - 1)
+		serializationMatchSteps[107] = createMatchStep_Assign(0, 213);
+		// 108: assign V0 = (|TemplateBindingCS::ownedSubstitutions| - 1)
+		serializationMatchSteps[108] = createMatchStep_Assign(0, 218);
+		// 109: assign V0 = (|TemplateSignatureCS::ownedParameters| - 1)
 		serializationMatchSteps[109] = createMatchStep_Assign(0, 220);
-		// 110: assign V0 = (|TemplateSignatureCS::ownedParameters| - 1)
-		serializationMatchSteps[110] = createMatchStep_Assign(0, 222);
-		// 111: assign V0 = (|TupleLiteralExpCS::ownedParts| - 1)
-		serializationMatchSteps[111] = createMatchStep_Assign(0, 223);
-		// 112: assign V0 = (|TupleTypeCS::ownedParts| > 0)
-		serializationMatchSteps[112] = createMatchStep_Assign(0, 226);
-		// 113: assign V0 = (|TypeParameterCS::ownedExtends| > 0)
-		serializationMatchSteps[113] = createMatchStep_Assign(0, 230);
-		// 114: assign V0 = (|TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| > 0)
-		serializationMatchSteps[114] = createMatchStep_Assign(0, 235);
-		// 115: assign V0 = 0
-		serializationMatchSteps[115] = createMatchStep_Assign(0, 0);
-		// 116: assign V0 = |AbstractNameExpCS::ownedSquareBracketedClauses|
-		serializationMatchSteps[116] = createMatchStep_Assign(0, 7);
-		// 117: assign V0 = |AnnotationElementCS::ownedDetails|
-		serializationMatchSteps[117] = createMatchStep_Assign(0, 10);
-		// 118: assign V0 = |CollectionLiteralPartCS::ownedLastExpression|
-		serializationMatchSteps[118] = createMatchStep_Assign(0, 17);
-		// 119: assign V0 = |CollectionPatternCS::restVariableName|
-		serializationMatchSteps[119] = createMatchStep_Assign(0, 21);
-		// 120: assign V0 = |CollectionTypeCS::ownedType|
-		serializationMatchSteps[120] = createMatchStep_Assign(0, 24);
-		// 121: assign V0 = |DataTypeCS::isPrimitive.'primitive'|
-		serializationMatchSteps[121] = createMatchStep_Assign(0, 33);
-		// 122: assign V0 = |DetailCS::values|
+		// 110: assign V0 = (|TupleLiteralExpCS::ownedParts| - 1)
+		serializationMatchSteps[110] = createMatchStep_Assign(0, 221);
+		// 111: assign V0 = (|TupleTypeCS::ownedParts| > 0)
+		serializationMatchSteps[111] = createMatchStep_Assign(0, 224);
+		// 112: assign V0 = (|TypeParameterCS::ownedExtends| > 0)
+		serializationMatchSteps[112] = createMatchStep_Assign(0, 228);
+		// 113: assign V0 = (|TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| > 0)
+		serializationMatchSteps[113] = createMatchStep_Assign(0, 233);
+		// 114: assign V0 = 0
+		serializationMatchSteps[114] = createMatchStep_Assign(0, 0);
+		// 115: assign V0 = |AbstractNameExpCS::ownedSquareBracketedClauses|
+		serializationMatchSteps[115] = createMatchStep_Assign(0, 6);
+		// 116: assign V0 = |AnnotationElementCS::ownedDetails|
+		serializationMatchSteps[116] = createMatchStep_Assign(0, 9);
+		// 117: assign V0 = |CollectionLiteralPartCS::ownedLastExpression|
+		serializationMatchSteps[117] = createMatchStep_Assign(0, 16);
+		// 118: assign V0 = |CollectionPatternCS::restVariableName|
+		serializationMatchSteps[118] = createMatchStep_Assign(0, 20);
+		// 119: assign V0 = |CollectionTypeCS::ownedType|
+		serializationMatchSteps[119] = createMatchStep_Assign(0, 23);
+		// 120: assign V0 = |DataTypeCS::isPrimitive.'primitive'|
+		serializationMatchSteps[120] = createMatchStep_Assign(0, 32);
+		// 121: assign V0 = |DetailCS::values|
+		serializationMatchSteps[121] = createMatchStep_Assign(0, 35);
+		// 122: assign V0 = |DocumentationCS::value|
 		serializationMatchSteps[122] = createMatchStep_Assign(0, 36);
-		// 123: assign V0 = |DocumentationCS::value|
-		serializationMatchSteps[123] = createMatchStep_Assign(0, 37);
-		// 124: assign V0 = |EnumerationLiteralCS::literal|
-		serializationMatchSteps[124] = createMatchStep_Assign(0, 41);
-		// 125: assign V0 = |IfExpCS::ownedIfThenExpressions|
-		serializationMatchSteps[125] = createMatchStep_Assign(0, 47);
-		// 126: assign V0 = |LetVariableCS::ownedRoundBracketedClause|
-		serializationMatchSteps[126] = createMatchStep_Assign(0, 58);
-		// 127: assign V0 = |MapTypeCS::ownedValueType|
-		serializationMatchSteps[127] = createMatchStep_Assign(0, 65);
-		// 128: assign V0 = |MultiplicityBoundsCS::upperBound|
-		serializationMatchSteps[128] = createMatchStep_Assign(0, 69);
-		// 129: assign V0 = |NamedElementCS::name|
+		// 123: assign V0 = |EnumerationLiteralCS::literal|
+		serializationMatchSteps[123] = createMatchStep_Assign(0, 40);
+		// 124: assign V0 = |IfExpCS::ownedIfThenExpressions|
+		serializationMatchSteps[124] = createMatchStep_Assign(0, 46);
+		// 125: assign V0 = |LetVariableCS::ownedRoundBracketedClause|
+		serializationMatchSteps[125] = createMatchStep_Assign(0, 57);
+		// 126: assign V0 = |MapTypeCS::ownedKeyType|
+		serializationMatchSteps[126] = createMatchStep_Assign(0, 63);
+		// 127: assign V0 = |MultiplicityBoundsCS::upperBound|
+		serializationMatchSteps[127] = createMatchStep_Assign(0, 68);
+		// 128: assign V0 = |NamedElementCS::name|
+		serializationMatchSteps[128] = createMatchStep_Assign(0, 72);
+		// 129: assign V0 = |NavigatingArgCS::ownedCoIterator|
 		serializationMatchSteps[129] = createMatchStep_Assign(0, 73);
-		// 130: assign V0 = |NavigatingArgCS::ownedCoIterator|
+		// 130: assign V0 = |NavigatingArgCS::ownedInitExpression|
 		serializationMatchSteps[130] = createMatchStep_Assign(0, 74);
-		// 131: assign V0 = |NavigatingArgCS::ownedInitExpression|
-		serializationMatchSteps[131] = createMatchStep_Assign(0, 75);
-		// 132: assign V0 = |NavigatingArgCS::ownedType|
-		serializationMatchSteps[132] = createMatchStep_Assign(0, 77);
-		// 133: assign V0 = |OCLinEcoreConstraintCS::isCallable.'callable'|
-		serializationMatchSteps[133] = createMatchStep_Assign(0, 84);
-		// 134: assign V0 = |PackageCS::nsPrefix|
-		serializationMatchSteps[134] = createMatchStep_Assign(0, 92);
-		// 135: assign V0 = |PatternExpCS::patternVariableName|
-		serializationMatchSteps[135] = createMatchStep_Assign(0, 99);
-		// 136: assign V0 = |ReferenceCS::referredOpposite|
-		serializationMatchSteps[136] = createMatchStep_Assign(0, 103);
-		// 137: assign V0 = |StringLiteralExpCS::segments|
-		serializationMatchSteps[137] = createMatchStep_Assign(0, 110);
-		// 138: assign V0 = |StructuredClassCS::isAbstract.'abstract'|
-		serializationMatchSteps[138] = createMatchStep_Assign(0, 113);
-		// 139: assign V0 = |TemplateableElementCS::ownedSignature|
-		serializationMatchSteps[139] = createMatchStep_Assign(0, 124);
-		// 140: assign V0 = |TypeNameExpCS::ownedCurlyBracketedClause|
-		serializationMatchSteps[140] = createMatchStep_Assign(0, 130);
-		// 141: assign V0 = |TypedElementCS::ownedType|
-		serializationMatchSteps[141] = createMatchStep_Assign(0, 134);
-		// 142: assign V0 = |TypedElementCS::qualifiers.'definition'|
+		// 131: assign V0 = |NavigatingArgCS::ownedType|
+		serializationMatchSteps[131] = createMatchStep_Assign(0, 76);
+		// 132: assign V0 = |OCLinEcoreConstraintCS::isCallable.'callable'|
+		serializationMatchSteps[132] = createMatchStep_Assign(0, 83);
+		// 133: assign V0 = |PackageCS::nsPrefix|
+		serializationMatchSteps[133] = createMatchStep_Assign(0, 91);
+		// 134: assign V0 = |PatternExpCS::patternVariableName|
+		serializationMatchSteps[134] = createMatchStep_Assign(0, 98);
+		// 135: assign V0 = |ReferenceCS::referredOpposite|
+		serializationMatchSteps[135] = createMatchStep_Assign(0, 102);
+		// 136: assign V0 = |StringLiteralExpCS::segments|
+		serializationMatchSteps[136] = createMatchStep_Assign(0, 109);
+		// 137: assign V0 = |StructuredClassCS::isAbstract.'abstract'|
+		serializationMatchSteps[137] = createMatchStep_Assign(0, 112);
+		// 138: assign V0 = |TemplateableElementCS::ownedSignature|
+		serializationMatchSteps[138] = createMatchStep_Assign(0, 123);
+		// 139: assign V0 = |TypeNameExpCS::ownedCurlyBracketedClause|
+		serializationMatchSteps[139] = createMatchStep_Assign(0, 129);
+		// 140: assign V0 = |TypedElementCS::ownedType|
+		serializationMatchSteps[140] = createMatchStep_Assign(0, 133);
+		// 141: assign V0 = |TypedElementCS::qualifiers.'definition'|
+		serializationMatchSteps[141] = createMatchStep_Assign(0, 138);
+		// 142: assign V0 = |TypedElementCS::qualifiers.'static'|
 		serializationMatchSteps[142] = createMatchStep_Assign(0, 139);
-		// 143: assign V0 = |TypedElementCS::qualifiers.'static'|
-		serializationMatchSteps[143] = createMatchStep_Assign(0, 140);
-		// 144: assign V0 = |TypedRefCS::ownedMultiplicity|
-		serializationMatchSteps[144] = createMatchStep_Assign(0, 142);
-		// 145: assign V0 = |VariableCS::ownedType|
+		// 143: assign V0 = |TypedRefCS::ownedMultiplicity|
+		serializationMatchSteps[143] = createMatchStep_Assign(0, 141);
+		// 144: assign V0 = |VariableCS::ownedType|
+		serializationMatchSteps[144] = createMatchStep_Assign(0, 146);
+		// 145: assign V0 = |WildcardTypeRefCS::ownedExtends|
 		serializationMatchSteps[145] = createMatchStep_Assign(0, 147);
-		// 146: assign V0 = |WildcardTypeRefCS::ownedExtends|
-		serializationMatchSteps[146] = createMatchStep_Assign(0, 148);
-		// 147: assign V1 = (|AnnotationElementCS::ownedDetails| > 0)
-		serializationMatchSteps[147] = createMatchStep_Assign(1, 152);
-		// 148: assign V1 = (|CollectionLiteralExpCS::ownedParts| - 1)
-		serializationMatchSteps[148] = createMatchStep_Assign(1, 154);
-		// 149: assign V1 = (|CollectionPatternCS::ownedParts| - 1)
-		serializationMatchSteps[149] = createMatchStep_Assign(1, 158);
-		// 150: assign V1 = (|CurlyBracketedClauseCS::ownedParts| - 1)
-		serializationMatchSteps[150] = createMatchStep_Assign(1, 165);
-		// 151: assign V1 = (|MapLiteralExpCS::ownedParts| - 1)
-		serializationMatchSteps[151] = createMatchStep_Assign(1, 178);
-		// 152: assign V1 = (|OperationCS::ownedParameters| > 0)
-		serializationMatchSteps[152] = createMatchStep_Assign(1, 204);
-		// 153: assign V1 = (|TupleTypeCS::ownedParts| > 0)
-		serializationMatchSteps[153] = createMatchStep_Assign(1, 226);
-		// 154: assign V1 = (|TypeParameterCS::ownedExtends| - 1)
-		serializationMatchSteps[154] = createMatchStep_Assign(1, 229);
-		// 155: assign V1 = (|TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| > 0)
-		serializationMatchSteps[155] = createMatchStep_Assign(1, 235);
-		// 156: assign V1 = |AbstractNameExpCS::ownedRoundBracketedClause|
-		serializationMatchSteps[156] = createMatchStep_Assign(1, 6);
-		// 157: assign V1 = |ClassCS::instanceClassName|
-		serializationMatchSteps[157] = createMatchStep_Assign(1, 12);
-		// 158: assign V1 = |CollectionTypeCS::ownedCollectionMultiplicity|
-		serializationMatchSteps[158] = createMatchStep_Assign(1, 23);
-		// 159: assign V1 = |ConstraintCS::ownedMessageSpecification|
-		serializationMatchSteps[159] = createMatchStep_Assign(1, 25);
-		// 160: assign V1 = |EnumerationLiteralCS::value|
-		serializationMatchSteps[160] = createMatchStep_Assign(1, 42);
-		// 161: assign V1 = |ImportCS::isAll.'::*'|
-		serializationMatchSteps[161] = createMatchStep_Assign(1, 51);
+		// 146: assign V1 = (|AnnotationElementCS::ownedDetails| > 0)
+		serializationMatchSteps[146] = createMatchStep_Assign(1, 151);
+		// 147: assign V1 = (|CollectionLiteralExpCS::ownedParts| - 1)
+		serializationMatchSteps[147] = createMatchStep_Assign(1, 153);
+		// 148: assign V1 = (|CollectionPatternCS::ownedParts| - 1)
+		serializationMatchSteps[148] = createMatchStep_Assign(1, 157);
+		// 149: assign V1 = (|CurlyBracketedClauseCS::ownedParts| - 1)
+		serializationMatchSteps[149] = createMatchStep_Assign(1, 164);
+		// 150: assign V1 = (|MapLiteralExpCS::ownedParts| - 1)
+		serializationMatchSteps[150] = createMatchStep_Assign(1, 177);
+		// 151: assign V1 = (|OperationCS::ownedParameters| > 0)
+		serializationMatchSteps[151] = createMatchStep_Assign(1, 202);
+		// 152: assign V1 = (|TupleTypeCS::ownedParts| > 0)
+		serializationMatchSteps[152] = createMatchStep_Assign(1, 224);
+		// 153: assign V1 = (|TypeParameterCS::ownedExtends| - 1)
+		serializationMatchSteps[153] = createMatchStep_Assign(1, 227);
+		// 154: assign V1 = (|TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| > 0)
+		serializationMatchSteps[154] = createMatchStep_Assign(1, 233);
+		// 155: assign V1 = |AbstractNameExpCS::ownedRoundBracketedClause|
+		serializationMatchSteps[155] = createMatchStep_Assign(1, 5);
+		// 156: assign V1 = |ClassCS::instanceClassName|
+		serializationMatchSteps[156] = createMatchStep_Assign(1, 11);
+		// 157: assign V1 = |CollectionTypeCS::ownedCollectionMultiplicity|
+		serializationMatchSteps[157] = createMatchStep_Assign(1, 22);
+		// 158: assign V1 = |ConstraintCS::ownedMessageSpecification|
+		serializationMatchSteps[158] = createMatchStep_Assign(1, 24);
+		// 159: assign V1 = |EnumerationLiteralCS::value|
+		serializationMatchSteps[159] = createMatchStep_Assign(1, 41);
+		// 160: assign V1 = |ImportCS::isAll.'::*'|
+		serializationMatchSteps[160] = createMatchStep_Assign(1, 50);
+		// 161: assign V1 = |MapTypeCS::ownedValueType|
+		serializationMatchSteps[161] = createMatchStep_Assign(1, 64);
 		// 162: assign V1 = |NamedElementCS::name|
-		serializationMatchSteps[162] = createMatchStep_Assign(1, 73);
+		serializationMatchSteps[162] = createMatchStep_Assign(1, 72);
 		// 163: assign V1 = |NavigatingArgCS::ownedCoIterator|
-		serializationMatchSteps[163] = createMatchStep_Assign(1, 74);
+		serializationMatchSteps[163] = createMatchStep_Assign(1, 73);
 		// 164: assign V1 = |NavigatingArgCS::ownedInitExpression|
-		serializationMatchSteps[164] = createMatchStep_Assign(1, 75);
+		serializationMatchSteps[164] = createMatchStep_Assign(1, 74);
 		// 165: assign V1 = |PackageCS::nsURI|
-		serializationMatchSteps[165] = createMatchStep_Assign(1, 93);
+		serializationMatchSteps[165] = createMatchStep_Assign(1, 92);
 		// 166: assign V1 = |ReferenceCS::referredOpposite|
-		serializationMatchSteps[166] = createMatchStep_Assign(1, 103);
+		serializationMatchSteps[166] = createMatchStep_Assign(1, 102);
 		// 167: assign V1 = |RootCS::ownedImports|
-		serializationMatchSteps[167] = createMatchStep_Assign(1, 104);
+		serializationMatchSteps[167] = createMatchStep_Assign(1, 103);
 		// 168: assign V1 = |StructuralFeatureCS::default|
-		serializationMatchSteps[168] = createMatchStep_Assign(1, 111);
+		serializationMatchSteps[168] = createMatchStep_Assign(1, 110);
 		// 169: assign V1 = |TemplateBindingCS::ownedMultiplicity|
-		serializationMatchSteps[169] = createMatchStep_Assign(1, 120);
+		serializationMatchSteps[169] = createMatchStep_Assign(1, 119);
 		// 170: assign V1 = |TemplateableElementCS::ownedSignature|
-		serializationMatchSteps[170] = createMatchStep_Assign(1, 124);
+		serializationMatchSteps[170] = createMatchStep_Assign(1, 123);
 		// 171: assign V1 = |TypeNameExpCS::ownedPatternGuard|
-		serializationMatchSteps[171] = createMatchStep_Assign(1, 132);
+		serializationMatchSteps[171] = createMatchStep_Assign(1, 131);
 		// 172: assign V1 = |TypedElementCS::ownedType|
-		serializationMatchSteps[172] = createMatchStep_Assign(1, 134);
+		serializationMatchSteps[172] = createMatchStep_Assign(1, 133);
 		// 173: assign V1 = |TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'|
-		serializationMatchSteps[173] = createMatchStep_Assign(1, 138);
-		// 174: assign V1 = |TypedRefCS::ownedMultiplicity|
-		serializationMatchSteps[174] = createMatchStep_Assign(1, 142);
-		// 175: assign V1 = |VariableCS::ownedType|
-		serializationMatchSteps[175] = createMatchStep_Assign(1, 147);
-		// 176: assign V10 = (|ReferenceCS::referredKeys| - 1)
-		serializationMatchSteps[176] = createMatchStep_Assign(10, 210);
-		// 177: assign V10 = (|ReferenceCS::referredKeys| > 0)
-		serializationMatchSteps[177] = createMatchStep_Assign(10, 211);
-		// 178: assign V10 = |ClassCS::ownedConstraints|
-		serializationMatchSteps[178] = createMatchStep_Assign(10, 13);
-		// 179: assign V10 = |ModelElementCS::ownedAnnotations|
-		serializationMatchSteps[179] = createMatchStep_Assign(10, 66);
-		// 180: assign V10 = |OperationCS::ownedBodyExpressions|
-		serializationMatchSteps[180] = createMatchStep_Assign(10, 86);
-		// 181: assign V11 = (|ReferenceCS::referredKeys| - 1)
-		serializationMatchSteps[181] = createMatchStep_Assign(11, 210);
-		// 182: assign V11 = |ModelElementCS::ownedAnnotations|
-		serializationMatchSteps[182] = createMatchStep_Assign(11, 66);
-		// 183: assign V11 = |OperationCS::ownedPreconditions|
-		serializationMatchSteps[183] = createMatchStep_Assign(11, 90);
-		// 184: assign V11 = |ReferenceCS::ownedImplicitOpposites|
-		serializationMatchSteps[184] = createMatchStep_Assign(11, 101);
-		// 185: assign V12 = |ModelElementCS::ownedAnnotations|
-		serializationMatchSteps[185] = createMatchStep_Assign(12, 66);
-		// 186: assign V12 = |OperationCS::ownedPostconditions|
+		serializationMatchSteps[173] = createMatchStep_Assign(1, 137);
+		// 174: assign V1 = |VariableCS::ownedType|
+		serializationMatchSteps[174] = createMatchStep_Assign(1, 146);
+		// 175: assign V10 = (|ReferenceCS::referredKeys| - 1)
+		serializationMatchSteps[175] = createMatchStep_Assign(10, 208);
+		// 176: assign V10 = (|ReferenceCS::referredKeys| > 0)
+		serializationMatchSteps[176] = createMatchStep_Assign(10, 209);
+		// 177: assign V10 = |ClassCS::ownedConstraints|
+		serializationMatchSteps[177] = createMatchStep_Assign(10, 12);
+		// 178: assign V10 = |ModelElementCS::ownedAnnotations|
+		serializationMatchSteps[178] = createMatchStep_Assign(10, 65);
+		// 179: assign V10 = |OperationCS::ownedBodyExpressions|
+		serializationMatchSteps[179] = createMatchStep_Assign(10, 85);
+		// 180: assign V11 = (|ReferenceCS::referredKeys| - 1)
+		serializationMatchSteps[180] = createMatchStep_Assign(11, 208);
+		// 181: assign V11 = |ModelElementCS::ownedAnnotations|
+		serializationMatchSteps[181] = createMatchStep_Assign(11, 65);
+		// 182: assign V11 = |OperationCS::ownedPreconditions|
+		serializationMatchSteps[182] = createMatchStep_Assign(11, 89);
+		// 183: assign V11 = |ReferenceCS::ownedImplicitOpposites|
+		serializationMatchSteps[183] = createMatchStep_Assign(11, 100);
+		// 184: assign V12 = |ModelElementCS::ownedAnnotations|
+		serializationMatchSteps[184] = createMatchStep_Assign(12, 65);
+		// 185: assign V12 = |OperationCS::ownedPostconditions|
+		serializationMatchSteps[185] = createMatchStep_Assign(12, 88);
+		// 186: assign V12 = |OperationCS::ownedPreconditions|
 		serializationMatchSteps[186] = createMatchStep_Assign(12, 89);
-		// 187: assign V12 = |OperationCS::ownedPreconditions|
-		serializationMatchSteps[187] = createMatchStep_Assign(12, 90);
-		// 188: assign V12 = |ReferenceCS::ownedImplicitOpposites|
-		serializationMatchSteps[188] = createMatchStep_Assign(12, 101);
-		// 189: assign V13 = |ModelElementCS::ownedAnnotations|
-		serializationMatchSteps[189] = createMatchStep_Assign(13, 66);
-		// 190: assign V13 = |OperationCS::ownedPostconditions|
-		serializationMatchSteps[190] = createMatchStep_Assign(13, 89);
-		// 191: assign V2 = (|AnnotationElementCS::ownedDetails| - 1)
-		serializationMatchSteps[191] = createMatchStep_Assign(2, 151);
-		// 192: assign V2 = (|OperationCS::ownedParameters| - 1)
-		serializationMatchSteps[192] = createMatchStep_Assign(2, 203);
-		// 193: assign V2 = (|OperationCS::ownedParameters| > 0)
-		serializationMatchSteps[193] = createMatchStep_Assign(2, 204);
-		// 194: assign V2 = (|StructuredClassCS::ownedSuperTypes| > 0)
-		serializationMatchSteps[194] = createMatchStep_Assign(2, 219);
-		// 195: assign V2 = (|TupleTypeCS::ownedParts| - 1)
-		serializationMatchSteps[195] = createMatchStep_Assign(2, 225);
-		// 196: assign V2 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0)
-		serializationMatchSteps[196] = createMatchStep_Assign(2, 233);
-		// 197: assign V2 = 0
-		serializationMatchSteps[197] = createMatchStep_Assign(2, 0);
-		// 198: assign V2 = |AbstractNameExpCS::ownedCurlyBracketedClause|
-		serializationMatchSteps[198] = createMatchStep_Assign(2, 4);
-		// 199: assign V2 = |ClassCS::instanceClassName|
-		serializationMatchSteps[199] = createMatchStep_Assign(2, 12);
-		// 200: assign V2 = |ConstraintCS::ownedMessageSpecification|
+		// 187: assign V12 = |ReferenceCS::ownedImplicitOpposites|
+		serializationMatchSteps[187] = createMatchStep_Assign(12, 100);
+		// 188: assign V13 = |ModelElementCS::ownedAnnotations|
+		serializationMatchSteps[188] = createMatchStep_Assign(13, 65);
+		// 189: assign V13 = |OperationCS::ownedPostconditions|
+		serializationMatchSteps[189] = createMatchStep_Assign(13, 88);
+		// 190: assign V2 = (|AnnotationElementCS::ownedDetails| - 1)
+		serializationMatchSteps[190] = createMatchStep_Assign(2, 150);
+		// 191: assign V2 = (|OperationCS::ownedParameters| - 1)
+		serializationMatchSteps[191] = createMatchStep_Assign(2, 201);
+		// 192: assign V2 = (|OperationCS::ownedParameters| > 0)
+		serializationMatchSteps[192] = createMatchStep_Assign(2, 202);
+		// 193: assign V2 = (|StructuredClassCS::ownedSuperTypes| > 0)
+		serializationMatchSteps[193] = createMatchStep_Assign(2, 217);
+		// 194: assign V2 = (|TupleTypeCS::ownedParts| - 1)
+		serializationMatchSteps[194] = createMatchStep_Assign(2, 223);
+		// 195: assign V2 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0)
+		serializationMatchSteps[195] = createMatchStep_Assign(2, 231);
+		// 196: assign V2 = 0
+		serializationMatchSteps[196] = createMatchStep_Assign(2, 0);
+		// 197: assign V2 = |AbstractNameExpCS::ownedCurlyBracketedClause|
+		serializationMatchSteps[197] = createMatchStep_Assign(2, 3);
+		// 198: assign V2 = |ClassCS::instanceClassName|
+		serializationMatchSteps[198] = createMatchStep_Assign(2, 11);
+		// 199: assign V2 = |ConstraintCS::ownedMessageSpecification|
+		serializationMatchSteps[199] = createMatchStep_Assign(2, 24);
+		// 200: assign V2 = |ConstraintCS::ownedSpecification|
 		serializationMatchSteps[200] = createMatchStep_Assign(2, 25);
-		// 201: assign V2 = |ConstraintCS::ownedSpecification|
-		serializationMatchSteps[201] = createMatchStep_Assign(2, 26);
-		// 202: assign V2 = |EnumerationCS::isSerializable.'serializable'|
-		serializationMatchSteps[202] = createMatchStep_Assign(2, 38);
-		// 203: assign V2 = |ModelElementCS::ownedAnnotations|
-		serializationMatchSteps[203] = createMatchStep_Assign(2, 66);
-		// 204: assign V2 = |PackageOwnerCS::ownedPackages|
-		serializationMatchSteps[204] = createMatchStep_Assign(2, 95);
-		// 205: assign V2 = |StructuralFeatureCS::default|
-		serializationMatchSteps[205] = createMatchStep_Assign(2, 111);
-		// 206: assign V2 = |TypedElementCS::ownedType|
-		serializationMatchSteps[206] = createMatchStep_Assign(2, 134);
-		// 207: assign V2 = |TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'|
-		serializationMatchSteps[207] = createMatchStep_Assign(2, 138);
-		// 208: assign V2 = |TypedRefCS::ownedMultiplicity|
-		serializationMatchSteps[208] = createMatchStep_Assign(2, 142);
-		// 209: assign V3 = (|ModelElementCS::ownedAnnotations| > 0)
-		serializationMatchSteps[209] = createMatchStep_Assign(3, 185);
-		// 210: assign V3 = (|OperationCS::ownedParameters| - 1)
-		serializationMatchSteps[210] = createMatchStep_Assign(3, 203);
-		// 211: assign V3 = (|StructuredClassCS::ownedSuperTypes| - 1)
-		serializationMatchSteps[211] = createMatchStep_Assign(3, 218);
-		// 212: assign V3 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0)
-		serializationMatchSteps[212] = createMatchStep_Assign(3, 232);
-		// 213: assign V3 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0)
-		serializationMatchSteps[213] = createMatchStep_Assign(3, 233);
-		// 214: assign V3 = 0
-		serializationMatchSteps[214] = createMatchStep_Assign(3, 0);
-		// 215: assign V3 = |AbstractNameExpCS::isPre.'@'|
-		serializationMatchSteps[215] = createMatchStep_Assign(3, 3);
-		// 216: assign V3 = |ConstraintCS::ownedSpecification|
-		serializationMatchSteps[216] = createMatchStep_Assign(3, 26);
-		// 217: assign V3 = |DataTypeCS::isSerializable.'serializable'|
-		serializationMatchSteps[217] = createMatchStep_Assign(3, 34);
-		// 218: assign V3 = |ModelElementCS::ownedAnnotations|
-		serializationMatchSteps[218] = createMatchStep_Assign(3, 66);
-		// 219: assign V3 = |PackageOwnerCS::ownedPackages|
-		serializationMatchSteps[219] = createMatchStep_Assign(3, 95);
-		// 220: assign V3 = |StructuralFeatureCS::default|
-		serializationMatchSteps[220] = createMatchStep_Assign(3, 111);
-		// 221: assign V3 = |TypedElementCS::ownedType|
-		serializationMatchSteps[221] = createMatchStep_Assign(3, 134);
-		// 222: assign V3 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'|
-		serializationMatchSteps[222] = createMatchStep_Assign(3, 136);
-		// 223: assign V3 = |TypedRefCS::ownedMultiplicity|
-		serializationMatchSteps[223] = createMatchStep_Assign(3, 142);
-		// 224: assign V4 = (|OperationCS::ownedExceptions| > 0)
-		serializationMatchSteps[224] = createMatchStep_Assign(4, 202);
-		// 225: assign V4 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0)
-		serializationMatchSteps[225] = createMatchStep_Assign(4, 232);
-		// 226: assign V4 = |AnnotationCS::ownedContents|
-		serializationMatchSteps[226] = createMatchStep_Assign(4, 8);
-		// 227: assign V4 = |ClassCS::instanceClassName|
-		serializationMatchSteps[227] = createMatchStep_Assign(4, 12);
-		// 228: assign V4 = |EnumerationCS::ownedLiterals|
-		serializationMatchSteps[228] = createMatchStep_Assign(4, 40);
-		// 229: assign V4 = |ModelElementCS::ownedAnnotations|
-		serializationMatchSteps[229] = createMatchStep_Assign(4, 66);
-		// 230: assign V4 = |PackageCS::ownedClasses|
-		serializationMatchSteps[230] = createMatchStep_Assign(4, 94);
-		// 231: assign V4 = |StructuralFeatureCS::ownedDefaultExpressions|
-		serializationMatchSteps[231] = createMatchStep_Assign(4, 112);
-		// 232: assign V4 = |TypedElementCS::ownedType|
+		// 201: assign V2 = |EnumerationCS::isSerializable.'serializable'|
+		serializationMatchSteps[201] = createMatchStep_Assign(2, 37);
+		// 202: assign V2 = |ModelElementCS::ownedAnnotations|
+		serializationMatchSteps[202] = createMatchStep_Assign(2, 65);
+		// 203: assign V2 = |PackageOwnerCS::ownedPackages|
+		serializationMatchSteps[203] = createMatchStep_Assign(2, 94);
+		// 204: assign V2 = |StructuralFeatureCS::default|
+		serializationMatchSteps[204] = createMatchStep_Assign(2, 110);
+		// 205: assign V2 = |TypedElementCS::ownedType|
+		serializationMatchSteps[205] = createMatchStep_Assign(2, 133);
+		// 206: assign V2 = |TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'|
+		serializationMatchSteps[206] = createMatchStep_Assign(2, 137);
+		// 207: assign V2 = |TypedRefCS::ownedMultiplicity|
+		serializationMatchSteps[207] = createMatchStep_Assign(2, 141);
+		// 208: assign V3 = (|ModelElementCS::ownedAnnotations| > 0)
+		serializationMatchSteps[208] = createMatchStep_Assign(3, 183);
+		// 209: assign V3 = (|OperationCS::ownedParameters| - 1)
+		serializationMatchSteps[209] = createMatchStep_Assign(3, 201);
+		// 210: assign V3 = (|StructuredClassCS::ownedSuperTypes| - 1)
+		serializationMatchSteps[210] = createMatchStep_Assign(3, 216);
+		// 211: assign V3 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0)
+		serializationMatchSteps[211] = createMatchStep_Assign(3, 230);
+		// 212: assign V3 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0)
+		serializationMatchSteps[212] = createMatchStep_Assign(3, 231);
+		// 213: assign V3 = 0
+		serializationMatchSteps[213] = createMatchStep_Assign(3, 0);
+		// 214: assign V3 = |AbstractNameExpCS::isPre.'@'|
+		serializationMatchSteps[214] = createMatchStep_Assign(3, 2);
+		// 215: assign V3 = |ConstraintCS::ownedSpecification|
+		serializationMatchSteps[215] = createMatchStep_Assign(3, 25);
+		// 216: assign V3 = |DataTypeCS::isSerializable.'serializable'|
+		serializationMatchSteps[216] = createMatchStep_Assign(3, 33);
+		// 217: assign V3 = |ModelElementCS::ownedAnnotations|
+		serializationMatchSteps[217] = createMatchStep_Assign(3, 65);
+		// 218: assign V3 = |PackageOwnerCS::ownedPackages|
+		serializationMatchSteps[218] = createMatchStep_Assign(3, 94);
+		// 219: assign V3 = |StructuralFeatureCS::default|
+		serializationMatchSteps[219] = createMatchStep_Assign(3, 110);
+		// 220: assign V3 = |TypedElementCS::ownedType|
+		serializationMatchSteps[220] = createMatchStep_Assign(3, 133);
+		// 221: assign V3 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'|
+		serializationMatchSteps[221] = createMatchStep_Assign(3, 135);
+		// 222: assign V3 = |TypedRefCS::ownedMultiplicity|
+		serializationMatchSteps[222] = createMatchStep_Assign(3, 141);
+		// 223: assign V4 = (|OperationCS::ownedExceptions| > 0)
+		serializationMatchSteps[223] = createMatchStep_Assign(4, 200);
+		// 224: assign V4 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0)
+		serializationMatchSteps[224] = createMatchStep_Assign(4, 230);
+		// 225: assign V4 = |AnnotationCS::ownedContents|
+		serializationMatchSteps[225] = createMatchStep_Assign(4, 7);
+		// 226: assign V4 = |ClassCS::instanceClassName|
+		serializationMatchSteps[226] = createMatchStep_Assign(4, 11);
+		// 227: assign V4 = |EnumerationCS::ownedLiterals|
+		serializationMatchSteps[227] = createMatchStep_Assign(4, 39);
+		// 228: assign V4 = |ModelElementCS::ownedAnnotations|
+		serializationMatchSteps[228] = createMatchStep_Assign(4, 65);
+		// 229: assign V4 = |PackageCS::ownedClasses|
+		serializationMatchSteps[229] = createMatchStep_Assign(4, 93);
+		// 230: assign V4 = |StructuralFeatureCS::ownedDefaultExpressions|
+		serializationMatchSteps[230] = createMatchStep_Assign(4, 111);
+		// 231: assign V4 = |TypedElementCS::ownedType|
+		serializationMatchSteps[231] = createMatchStep_Assign(4, 133);
+		// 232: assign V4 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'|
 		serializationMatchSteps[232] = createMatchStep_Assign(4, 134);
-		// 233: assign V4 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'|
+		// 233: assign V4 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'|
 		serializationMatchSteps[233] = createMatchStep_Assign(4, 135);
-		// 234: assign V4 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'|
-		serializationMatchSteps[234] = createMatchStep_Assign(4, 136);
-		// 235: assign V5 = (|OperationCS::ownedExceptions| - 1)
-		serializationMatchSteps[235] = createMatchStep_Assign(5, 201);
-		// 236: assign V5 = (|OperationCS::ownedExceptions| > 0)
-		serializationMatchSteps[236] = createMatchStep_Assign(5, 202);
-		// 237: assign V5 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0)
-		serializationMatchSteps[237] = createMatchStep_Assign(5, 216);
-		// 238: assign V5 = (|StructuredClassCS::isInterface.'interface'| > 0)
-		serializationMatchSteps[238] = createMatchStep_Assign(5, 217);
-		// 239: assign V5 = |AnnotationCS::ownedReferences|
-		serializationMatchSteps[239] = createMatchStep_Assign(5, 9);
-		// 240: assign V5 = |ClassCS::ownedConstraints|
-		serializationMatchSteps[240] = createMatchStep_Assign(5, 13);
-		// 241: assign V5 = |StructuralFeatureCS::ownedDefaultExpressions|
-		serializationMatchSteps[241] = createMatchStep_Assign(5, 112);
-		// 242: assign V5 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'|
-		serializationMatchSteps[242] = createMatchStep_Assign(5, 135);
-		// 243: assign V6 = (|OperationCS::ownedExceptions| - 1)
-		serializationMatchSteps[243] = createMatchStep_Assign(6, 201);
-		// 244: assign V6 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0)
-		serializationMatchSteps[244] = createMatchStep_Assign(6, 216);
-		// 245: assign V6 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0)
-		serializationMatchSteps[245] = createMatchStep_Assign(6, 234);
-		// 246: assign V6 = 0
-		serializationMatchSteps[246] = createMatchStep_Assign(6, 0);
-		// 247: assign V6 = |StructuralFeatureCS::ownedDefaultExpressions|
-		serializationMatchSteps[247] = createMatchStep_Assign(6, 112);
-		// 248: assign V6 = |StructuredClassCS::isInterface.'interface'|
-		serializationMatchSteps[248] = createMatchStep_Assign(6, 114);
-		// 249: assign V7 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0)
-		serializationMatchSteps[249] = createMatchStep_Assign(7, 216);
-		// 250: assign V7 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0)
-		serializationMatchSteps[250] = createMatchStep_Assign(7, 234);
-		// 251: assign V7 = 0
-		serializationMatchSteps[251] = createMatchStep_Assign(7, 0);
-		// 252: assign V7 = |ModelElementCS::ownedAnnotations|
-		serializationMatchSteps[252] = createMatchStep_Assign(7, 66);
-		// 253: assign V7 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'|
-		serializationMatchSteps[253] = createMatchStep_Assign(7, 137);
-		// 254: assign V8 = (|OperationCS::ownedBodyExpressions| > 0)
-		serializationMatchSteps[254] = createMatchStep_Assign(8, 200);
-		// 255: assign V8 = 0
-		serializationMatchSteps[255] = createMatchStep_Assign(8, 0);
-		// 256: assign V8 = |ModelElementCS::ownedAnnotations|
-		serializationMatchSteps[256] = createMatchStep_Assign(8, 66);
-		// 257: assign V8 = |StructuredClassCS::ownedOperations|
-		serializationMatchSteps[257] = createMatchStep_Assign(8, 116);
-		// 258: assign V8 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'|
-		serializationMatchSteps[258] = createMatchStep_Assign(8, 137);
-		// 259: assign V9 = (|OperationCS::ownedBodyExpressions| > 0)
-		serializationMatchSteps[259] = createMatchStep_Assign(9, 200);
-		// 260: assign V9 = (|ReferenceCS::referredKeys| > 0)
-		serializationMatchSteps[260] = createMatchStep_Assign(9, 211);
-		// 261: assign V9 = 0
-		serializationMatchSteps[261] = createMatchStep_Assign(9, 0);
-		// 262: assign V9 = |ModelElementCS::ownedAnnotations|
-		serializationMatchSteps[262] = createMatchStep_Assign(9, 66);
-		// 263: assign V9 = |OperationCS::ownedBodyExpressions|
-		serializationMatchSteps[263] = createMatchStep_Assign(9, 86);
-		// 264: assign V9 = |StructuredClassCS::ownedProperties|
-		serializationMatchSteps[264] = createMatchStep_Assign(9, 117);
-		// 265: check-rule basecs::AnnotationCS.ownedContents : 3|6|15|21|22|53|70|71|83|96|97
-		serializationMatchSteps[265] = createMatchStep_RuleCheck(BaseCSPackage.Literals.ANNOTATION_CS__OWNED_CONTENTS, 45/*AttributeCS|ClassCS|DataTypeCS|EnumerationCS|EnumerationLiteralCS|ModelElementCS|OperationCS|PackageCS|ReferenceCS|StructuralFeatureCS|StructuredClassCS*/);
-		// 266: check-rule basecs::AnnotationCS.ownedReferences : 54
-		serializationMatchSteps[266] = createMatchStep_RuleCheck(BaseCSPackage.Literals.ANNOTATION_CS__OWNED_REFERENCES, 18/*ModelElementRefCS*/);
-		// 267: check-rule basecs::AnnotationElementCS.ownedDetails : 16
-		serializationMatchSteps[267] = createMatchStep_RuleCheck(BaseCSPackage.Literals.ANNOTATION_ELEMENT_CS__OWNED_DETAILS, 6/*DetailCS*/);
-		// 268: check-rule basecs::ClassCS.ownedConstraints : 41
-		serializationMatchSteps[268] = createMatchStep_RuleCheck(BaseCSPackage.Literals.CLASS_CS__OWNED_CONSTRAINTS, 13/*InvariantConstraintCS*/);
-		// 269: check-rule basecs::ConstraintCS.ownedMessageSpecification : 92
-		serializationMatchSteps[269] = createMatchStep_RuleCheck(BaseCSPackage.Literals.CONSTRAINT_CS__OWNED_MESSAGE_SPECIFICATION, 39/*SpecificationCS*/);
-		// 270: check-rule basecs::ConstraintCS.ownedSpecification : 92
-		serializationMatchSteps[270] = createMatchStep_RuleCheck(BaseCSPackage.Literals.CONSTRAINT_CS__OWNED_SPECIFICATION, 39/*SpecificationCS*/);
-		// 271: check-rule basecs::EnumerationCS.ownedLiterals : 22
-		serializationMatchSteps[271] = createMatchStep_RuleCheck(BaseCSPackage.Literals.ENUMERATION_CS__OWNED_LITERALS, 8/*EnumerationLiteralCS*/);
-		// 272: check-rule basecs::ImportCS.ownedPathName : 123
-		serializationMatchSteps[272] = createMatchStep_RuleCheck(BaseCSPackage.Literals.IMPORT_CS__OWNED_PATH_NAME, 64/*URIPathNameCS*/);
-		// 273: check-rule basecs::ModelElementCS.ownedAnnotations : 1|2|17|98
-		serializationMatchSteps[273] = createMatchStep_RuleCheck(BaseCSPackage.Literals.MODEL_ELEMENT_CS__OWNED_ANNOTATIONS, 46/*AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS*/);
-		// 274: check-rule basecs::ModelElementRefCS.ownedPathName : 73
-		serializationMatchSteps[274] = createMatchStep_RuleCheck(BaseCSPackage.Literals.MODEL_ELEMENT_REF_CS__OWNED_PATH_NAME, 28/*PathNameCS*/);
-		// 275: check-rule basecs::OperationCS.ownedBodyExpressions : 92
-		serializationMatchSteps[275] = createMatchStep_RuleCheck(BaseCSPackage.Literals.OPERATION_CS__OWNED_BODY_EXPRESSIONS, 39/*SpecificationCS*/);
-		// 276: check-rule basecs::OperationCS.ownedExceptions : 11|51|81|106|110|117|118
-		serializationMatchSteps[276] = createMatchStep_RuleCheck(BaseCSPackage.Literals.OPERATION_CS__OWNED_EXCEPTIONS, 61/*CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS*/);
-		// 277: check-rule basecs::OperationCS.ownedParameters : 72
-		serializationMatchSteps[277] = createMatchStep_RuleCheck(BaseCSPackage.Literals.OPERATION_CS__OWNED_PARAMETERS, 27/*ParameterCS*/);
-		// 278: check-rule basecs::OperationCS.ownedPostconditions : 75
-		serializationMatchSteps[278] = createMatchStep_RuleCheck(BaseCSPackage.Literals.OPERATION_CS__OWNED_POSTCONDITIONS, 31/*PostconditionConstraintCS*/);
-		// 279: check-rule basecs::OperationCS.ownedPreconditions : 76
-		serializationMatchSteps[279] = createMatchStep_RuleCheck(BaseCSPackage.Literals.OPERATION_CS__OWNED_PRECONDITIONS, 32/*PreconditionConstraintCS*/);
-		// 280: check-rule basecs::PackageCS.ownedClasses : 6|15|21|97
-		serializationMatchSteps[280] = createMatchStep_RuleCheck(BaseCSPackage.Literals.PACKAGE_CS__OWNED_CLASSES, 44/*ClassCS|DataTypeCS|EnumerationCS|StructuredClassCS*/);
-		// 281: check-rule basecs::PackageOwnerCS.ownedPackages : 71
-		serializationMatchSteps[281] = createMatchStep_RuleCheck(BaseCSPackage.Literals.PACKAGE_OWNER_CS__OWNED_PACKAGES, 26/*PackageCS*/);
-		// 282: check-rule basecs::PathNameCS.ownedPathElements : 31
-		serializationMatchSteps[282] = createMatchStep_RuleCheck(BaseCSPackage.Literals.PATH_NAME_CS__OWNED_PATH_ELEMENTS, 10/*FirstPathElementCS*/);
-		// 283: check-rule basecs::PathNameCS.ownedPathElements : 67
-		serializationMatchSteps[283] = createMatchStep_RuleCheck(BaseCSPackage.Literals.PATH_NAME_CS__OWNED_PATH_ELEMENTS, 23/*NextPathElementCS*/);
-		// 284: check-rule basecs::ReferenceCS.ownedImplicitOpposites : 37
-		serializationMatchSteps[284] = createMatchStep_RuleCheck(BaseCSPackage.Literals.REFERENCE_CS__OWNED_IMPLICIT_OPPOSITES, 11/*ImplicitOppositeCS*/);
-		// 285: check-rule basecs::RootCS.ownedImports : 38
-		serializationMatchSteps[285] = createMatchStep_RuleCheck(BaseCSPackage.Literals.ROOT_CS__OWNED_IMPORTS, 12/*ImportCS*/);
-		// 286: check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : 92
-		serializationMatchSteps[286] = createMatchStep_RuleCheck(BaseCSPackage.Literals.STRUCTURAL_FEATURE_CS__OWNED_DEFAULT_EXPRESSIONS, 39/*SpecificationCS*/);
-		// 287: check-rule basecs::StructuredClassCS.ownedOperations : 70
-		serializationMatchSteps[287] = createMatchStep_RuleCheck(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_OPERATIONS, 25/*OperationCS*/);
-		// 288: check-rule basecs::StructuredClassCS.ownedProperties : 3|83|96
-		serializationMatchSteps[288] = createMatchStep_RuleCheck(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_PROPERTIES, 43/*AttributeCS|ReferenceCS|StructuralFeatureCS*/);
-		// 289: check-rule basecs::StructuredClassCS.ownedSuperTypes : 11|51|81|106|110|117|118
-		serializationMatchSteps[289] = createMatchStep_RuleCheck(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_SUPER_TYPES, 61/*CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS*/);
-		// 290: check-rule basecs::TemplateBindingCS.ownedMultiplicity : 56
-		serializationMatchSteps[290] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TEMPLATE_BINDING_CS__OWNED_MULTIPLICITY, 19/*MultiplicityCS*/);
-		// 291: check-rule basecs::TemplateBindingCS.ownedSubstitutions : 100
-		serializationMatchSteps[291] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TEMPLATE_BINDING_CS__OWNED_SUBSTITUTIONS, 48/*TemplateParameterSubstitutionCS*/);
-		// 292: check-rule basecs::TemplateParameterSubstitutionCS.ownedActualParameter : 11|51|81|106|110|115|117|118|130
-		serializationMatchSteps[292] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TEMPLATE_PARAMETER_SUBSTITUTION_CS__OWNED_ACTUAL_PARAMETER, 73/*CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypeRefCS|TypedRefCS|TypedTypeRefCS|WildcardTypeRefCS*/);
-		// 293: check-rule basecs::TemplateSignatureCS.ownedParameters : 114
-		serializationMatchSteps[293] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TEMPLATE_SIGNATURE_CS__OWNED_PARAMETERS, 57/*TypeParameterCS*/);
-		// 294: check-rule basecs::TemplateableElementCS.ownedSignature : 101
-		serializationMatchSteps[294] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TEMPLATEABLE_ELEMENT_CS__OWNED_SIGNATURE, 49/*TemplateSignatureCS*/);
-		// 295: check-rule basecs::TupleTypeCS.ownedParts : 105
-		serializationMatchSteps[295] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TUPLE_TYPE_CS__OWNED_PARTS, 51/*TuplePartCS*/);
-		// 296: check-rule basecs::TypeParameterCS.ownedExtends : 11|51|81|106|110|117|118
-		serializationMatchSteps[296] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TYPE_PARAMETER_CS__OWNED_EXTENDS, 61/*CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS*/);
-		// 297: check-rule basecs::TypedElementCS.ownedType : 107
-		serializationMatchSteps[297] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TYPED_ELEMENT_CS__OWNED_TYPE, 52/*TypeExpCS*/);
-		// 298: check-rule basecs::TypedElementCS.ownedType : 116
-		serializationMatchSteps[298] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TYPED_ELEMENT_CS__OWNED_TYPE, 59/*TypedMultiplicityRefCS*/);
-		// 299: check-rule basecs::TypedRefCS.ownedMultiplicity : 56
-		serializationMatchSteps[299] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TYPED_REF_CS__OWNED_MULTIPLICITY, 19/*MultiplicityCS*/);
-		// 300: check-rule basecs::TypedTypeRefCS.ownedBinding : 99
-		serializationMatchSteps[300] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TYPED_TYPE_REF_CS__OWNED_BINDING, 47/*TemplateBindingCS*/);
-		// 301: check-rule basecs::TypedTypeRefCS.ownedPathName : 73
-		serializationMatchSteps[301] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TYPED_TYPE_REF_CS__OWNED_PATH_NAME, 28/*PathNameCS*/);
-		// 302: check-rule basecs::WildcardTypeRefCS.ownedExtends : 11|51|81|106|110|117|118
-		serializationMatchSteps[302] = createMatchStep_RuleCheck(BaseCSPackage.Literals.WILDCARD_TYPE_REF_CS__OWNED_EXTENDS, 61/*CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS*/);
-		// 303: check-rule essentialoclcs::AbstractNameExpCS.ownedCurlyBracketedClause : 13
-		serializationMatchSteps[303] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_CURLY_BRACKETED_CLAUSE, 5/*CurlyBracketedClauseCS*/);
-		// 304: check-rule essentialoclcs::AbstractNameExpCS.ownedPathName : 73
-		serializationMatchSteps[304] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_PATH_NAME, 28/*PathNameCS*/);
-		// 305: check-rule essentialoclcs::AbstractNameExpCS.ownedRoundBracketedClause : 84
-		serializationMatchSteps[305] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_ROUND_BRACKETED_CLAUSE, 36/*RoundBracketedClauseCS*/);
-		// 306: check-rule essentialoclcs::AbstractNameExpCS.ownedSquareBracketedClauses : 93
-		serializationMatchSteps[306] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_SQUARE_BRACKETED_CLAUSES, 40/*SquareBracketedClauseCS*/);
-		// 307: check-rule essentialoclcs::CollectionLiteralExpCS.ownedParts : 9
-		serializationMatchSteps[307] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_EXP_CS__OWNED_PARTS, 3/*CollectionLiteralPartCS*/);
-		// 308: check-rule essentialoclcs::CollectionLiteralExpCS.ownedType : 11
-		serializationMatchSteps[308] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_EXP_CS__OWNED_TYPE, 4/*CollectionTypeCS*/);
-		// 309: check-rule essentialoclcs::CollectionLiteralPartCS.ownedExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[309] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_PART_CS__OWNED_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 310: check-rule essentialoclcs::CollectionLiteralPartCS.ownedExpression : 74
-		serializationMatchSteps[310] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_PART_CS__OWNED_EXPRESSION, 29/*PatternExpCS*/);
-		// 311: check-rule essentialoclcs::CollectionLiteralPartCS.ownedLastExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[311] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_PART_CS__OWNED_LAST_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 312: check-rule essentialoclcs::CollectionPatternCS.ownedParts : 74
-		serializationMatchSteps[312] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_PATTERN_CS__OWNED_PARTS, 29/*PatternExpCS*/);
-		// 313: check-rule essentialoclcs::CollectionPatternCS.ownedType : 11
-		serializationMatchSteps[313] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_PATTERN_CS__OWNED_TYPE, 4/*CollectionTypeCS*/);
-		// 314: check-rule essentialoclcs::CollectionTypeCS.ownedCollectionMultiplicity : 56
-		serializationMatchSteps[314] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_TYPE_CS__OWNED_COLLECTION_MULTIPLICITY, 19/*MultiplicityCS*/);
-		// 315: check-rule essentialoclcs::CollectionTypeCS.ownedType : 10|11|51|81|106|108|110|113
-		serializationMatchSteps[315] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_TYPE_CS__OWNED_TYPE, 56/*CollectionPatternCS|CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeExpWithoutMultiplicityCS|TypeLiteralCS|TypeNameExpCS*/);
-		// 316: check-rule essentialoclcs::ContextCS.ownedExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[316] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.CONTEXT_CS__OWNED_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 317: check-rule essentialoclcs::CurlyBracketedClauseCS.ownedParts : 90
-		serializationMatchSteps[317] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.CURLY_BRACKETED_CLAUSE_CS__OWNED_PARTS, 38/*ShadowPartCS*/);
-		// 318: check-rule essentialoclcs::ExpSpecificationCS.ownedExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[318] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.EXP_SPECIFICATION_CS__OWNED_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 319: check-rule essentialoclcs::IfExpCS.ownedCondition : 5|8|30|36|40|44|45|49|59|66|68|69|74|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[319] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_CONDITION, 71/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PatternExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 320: check-rule essentialoclcs::IfExpCS.ownedElseExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[320] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_ELSE_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 321: check-rule essentialoclcs::IfExpCS.ownedIfThenExpressions : 20
-		serializationMatchSteps[321] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_IF_THEN_EXPRESSIONS, 7/*ElseIfThenExpCS*/);
-		// 322: check-rule essentialoclcs::IfExpCS.ownedThenExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[322] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_THEN_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 323: check-rule essentialoclcs::IfThenExpCS.ownedCondition : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[323] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.IF_THEN_EXP_CS__OWNED_CONDITION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 324: check-rule essentialoclcs::IfThenExpCS.ownedThenExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[324] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.IF_THEN_EXP_CS__OWNED_THEN_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 325: check-rule essentialoclcs::InfixExpCS.ownedLeft : 5|8|36|40|44|49|59|66|68|69|78|79|80|89|95|103|111|125
-		serializationMatchSteps[325] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.INFIX_EXP_CS__OWNED_LEFT, 67/*BooleanLiteralExpCS|CollectionLiteralExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 326: check-rule essentialoclcs::LambdaLiteralExpCS.ownedExpressionCS : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[326] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.LAMBDA_LITERAL_EXP_CS__OWNED_EXPRESSION_CS, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 327: check-rule essentialoclcs::LetExpCS.ownedInExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[327] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.LET_EXP_CS__OWNED_IN_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 328: check-rule essentialoclcs::LetExpCS.ownedVariables : 46
-		serializationMatchSteps[328] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.LET_EXP_CS__OWNED_VARIABLES, 14/*LetVariableCS*/);
-		// 329: check-rule essentialoclcs::LetVariableCS.ownedRoundBracketedClause : 84
-		serializationMatchSteps[329] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.LET_VARIABLE_CS__OWNED_ROUND_BRACKETED_CLAUSE, 36/*RoundBracketedClauseCS*/);
-		// 330: check-rule essentialoclcs::MapLiteralExpCS.ownedParts : 50
-		serializationMatchSteps[330] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.MAP_LITERAL_EXP_CS__OWNED_PARTS, 15/*MapLiteralPartCS*/);
-		// 331: check-rule essentialoclcs::MapLiteralExpCS.ownedType : 51
-		serializationMatchSteps[331] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.MAP_LITERAL_EXP_CS__OWNED_TYPE, 16/*MapTypeCS*/);
-		// 332: check-rule essentialoclcs::MapLiteralPartCS.ownedKey : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[332] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.MAP_LITERAL_PART_CS__OWNED_KEY, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 333: check-rule essentialoclcs::MapLiteralPartCS.ownedValue : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[333] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.MAP_LITERAL_PART_CS__OWNED_VALUE, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 334: check-rule essentialoclcs::MapTypeCS.ownedKeyType : 107
-		serializationMatchSteps[334] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.MAP_TYPE_CS__OWNED_KEY_TYPE, 52/*TypeExpCS*/);
-		// 335: check-rule essentialoclcs::MapTypeCS.ownedValueType : 107
-		serializationMatchSteps[335] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.MAP_TYPE_CS__OWNED_VALUE_TYPE, 52/*TypeExpCS*/);
-		// 336: check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : 7
-		serializationMatchSteps[336] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_CO_ITERATOR, 2/*CoIteratorVariableCS*/);
-		// 337: check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[337] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_INIT_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 338: check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : 5|8|30|36|40|44|45|49|59|61|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[338] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_NAME_EXPRESSION, 70/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 339: check-rule essentialoclcs::NavigatingArgCS.ownedType : 107
-		serializationMatchSteps[339] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_TYPE, 52/*TypeExpCS*/);
-		// 340: check-rule essentialoclcs::NestedExpCS.ownedExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[340] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.NESTED_EXP_CS__OWNED_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 341: check-rule essentialoclcs::OperatorExpCS.ownedRight : 45|77
-		serializationMatchSteps[341] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.OPERATOR_EXP_CS__OWNED_RIGHT, 34/*LetExpCS|PrefixedLetExpCS*/);
-		// 342: check-rule essentialoclcs::OperatorExpCS.ownedRight : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[342] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.OPERATOR_EXP_CS__OWNED_RIGHT, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 343: check-rule essentialoclcs::OperatorExpCS.ownedRight : 5|8|36|40|44|49|59|66|68|69|78|79|80|89|95|103|111|125
-		serializationMatchSteps[343] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.OPERATOR_EXP_CS__OWNED_RIGHT, 67/*BooleanLiteralExpCS|CollectionLiteralExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 344: check-rule essentialoclcs::PatternExpCS.ownedPatternType : 107
-		serializationMatchSteps[344] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.PATTERN_EXP_CS__OWNED_PATTERN_TYPE, 52/*TypeExpCS*/);
-		// 345: check-rule essentialoclcs::ShadowPartCS.ownedInitExpression : 5|8|30|36|40|44|45|49|59|66|68|69|74|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[345] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.SHADOW_PART_CS__OWNED_INIT_EXPRESSION, 71/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PatternExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 346: check-rule essentialoclcs::ShadowPartCS.ownedInitExpression : 95
-		serializationMatchSteps[346] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.SHADOW_PART_CS__OWNED_INIT_EXPRESSION, 41/*StringLiteralExpCS*/);
-		// 347: check-rule essentialoclcs::SquareBracketedClauseCS.ownedTerms : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[347] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.SQUARE_BRACKETED_CLAUSE_CS__OWNED_TERMS, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 348: check-rule essentialoclcs::TupleLiteralExpCS.ownedParts : 104
-		serializationMatchSteps[348] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.TUPLE_LITERAL_EXP_CS__OWNED_PARTS, 50/*TupleLiteralPartCS*/);
-		// 349: check-rule essentialoclcs::TypeLiteralExpCS.ownedType : 112
-		serializationMatchSteps[349] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.TYPE_LITERAL_EXP_CS__OWNED_TYPE, 55/*TypeLiteralWithMultiplicityCS*/);
-		// 350: check-rule essentialoclcs::TypeNameExpCS.ownedCurlyBracketedClause : 13
-		serializationMatchSteps[350] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.TYPE_NAME_EXP_CS__OWNED_CURLY_BRACKETED_CLAUSE, 5/*CurlyBracketedClauseCS*/);
-		// 351: check-rule essentialoclcs::TypeNameExpCS.ownedPathName : 73
-		serializationMatchSteps[351] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.TYPE_NAME_EXP_CS__OWNED_PATH_NAME, 28/*PathNameCS*/);
-		// 352: check-rule essentialoclcs::TypeNameExpCS.ownedPatternGuard : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[352] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.TYPE_NAME_EXP_CS__OWNED_PATTERN_GUARD, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 353: check-rule essentialoclcs::VariableCS.ownedInitExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
-		serializationMatchSteps[353] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.VARIABLE_CS__OWNED_INIT_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
-		// 354: check-rule essentialoclcs::VariableCS.ownedType : 107
-		serializationMatchSteps[354] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.VARIABLE_CS__OWNED_TYPE, 52/*TypeExpCS*/);
+		// 234: assign V5 = (|OperationCS::ownedExceptions| - 1)
+		serializationMatchSteps[234] = createMatchStep_Assign(5, 199);
+		// 235: assign V5 = (|OperationCS::ownedExceptions| > 0)
+		serializationMatchSteps[235] = createMatchStep_Assign(5, 200);
+		// 236: assign V5 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0)
+		serializationMatchSteps[236] = createMatchStep_Assign(5, 214);
+		// 237: assign V5 = (|StructuredClassCS::isInterface.'interface'| > 0)
+		serializationMatchSteps[237] = createMatchStep_Assign(5, 215);
+		// 238: assign V5 = |AnnotationCS::ownedReferences|
+		serializationMatchSteps[238] = createMatchStep_Assign(5, 8);
+		// 239: assign V5 = |ClassCS::ownedConstraints|
+		serializationMatchSteps[239] = createMatchStep_Assign(5, 12);
+		// 240: assign V5 = |StructuralFeatureCS::ownedDefaultExpressions|
+		serializationMatchSteps[240] = createMatchStep_Assign(5, 111);
+		// 241: assign V5 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'|
+		serializationMatchSteps[241] = createMatchStep_Assign(5, 134);
+		// 242: assign V6 = (|OperationCS::ownedExceptions| - 1)
+		serializationMatchSteps[242] = createMatchStep_Assign(6, 199);
+		// 243: assign V6 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0)
+		serializationMatchSteps[243] = createMatchStep_Assign(6, 214);
+		// 244: assign V6 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0)
+		serializationMatchSteps[244] = createMatchStep_Assign(6, 232);
+		// 245: assign V6 = 0
+		serializationMatchSteps[245] = createMatchStep_Assign(6, 0);
+		// 246: assign V6 = |StructuralFeatureCS::ownedDefaultExpressions|
+		serializationMatchSteps[246] = createMatchStep_Assign(6, 111);
+		// 247: assign V6 = |StructuredClassCS::isInterface.'interface'|
+		serializationMatchSteps[247] = createMatchStep_Assign(6, 113);
+		// 248: assign V7 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0)
+		serializationMatchSteps[248] = createMatchStep_Assign(7, 214);
+		// 249: assign V7 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0)
+		serializationMatchSteps[249] = createMatchStep_Assign(7, 232);
+		// 250: assign V7 = 0
+		serializationMatchSteps[250] = createMatchStep_Assign(7, 0);
+		// 251: assign V7 = |ModelElementCS::ownedAnnotations|
+		serializationMatchSteps[251] = createMatchStep_Assign(7, 65);
+		// 252: assign V7 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'|
+		serializationMatchSteps[252] = createMatchStep_Assign(7, 136);
+		// 253: assign V8 = (|OperationCS::ownedBodyExpressions| > 0)
+		serializationMatchSteps[253] = createMatchStep_Assign(8, 198);
+		// 254: assign V8 = 0
+		serializationMatchSteps[254] = createMatchStep_Assign(8, 0);
+		// 255: assign V8 = |ModelElementCS::ownedAnnotations|
+		serializationMatchSteps[255] = createMatchStep_Assign(8, 65);
+		// 256: assign V8 = |StructuredClassCS::ownedOperations|
+		serializationMatchSteps[256] = createMatchStep_Assign(8, 115);
+		// 257: assign V8 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'|
+		serializationMatchSteps[257] = createMatchStep_Assign(8, 136);
+		// 258: assign V9 = (|OperationCS::ownedBodyExpressions| > 0)
+		serializationMatchSteps[258] = createMatchStep_Assign(9, 198);
+		// 259: assign V9 = (|ReferenceCS::referredKeys| > 0)
+		serializationMatchSteps[259] = createMatchStep_Assign(9, 209);
+		// 260: assign V9 = 0
+		serializationMatchSteps[260] = createMatchStep_Assign(9, 0);
+		// 261: assign V9 = |ModelElementCS::ownedAnnotations|
+		serializationMatchSteps[261] = createMatchStep_Assign(9, 65);
+		// 262: assign V9 = |OperationCS::ownedBodyExpressions|
+		serializationMatchSteps[262] = createMatchStep_Assign(9, 85);
+		// 263: assign V9 = |StructuredClassCS::ownedProperties|
+		serializationMatchSteps[263] = createMatchStep_Assign(9, 116);
+		// 264: check-rule basecs::AnnotationCS.ownedContents : 3|6|15|21|22|53|70|71|83|96|97
+		serializationMatchSteps[264] = createMatchStep_RuleCheck(BaseCSPackage.Literals.ANNOTATION_CS__OWNED_CONTENTS, 45/*AttributeCS|ClassCS|DataTypeCS|EnumerationCS|EnumerationLiteralCS|ModelElementCS|OperationCS|PackageCS|ReferenceCS|StructuralFeatureCS|StructuredClassCS*/);
+		// 265: check-rule basecs::AnnotationCS.ownedReferences : 54
+		serializationMatchSteps[265] = createMatchStep_RuleCheck(BaseCSPackage.Literals.ANNOTATION_CS__OWNED_REFERENCES, 18/*ModelElementRefCS*/);
+		// 266: check-rule basecs::AnnotationElementCS.ownedDetails : 16
+		serializationMatchSteps[266] = createMatchStep_RuleCheck(BaseCSPackage.Literals.ANNOTATION_ELEMENT_CS__OWNED_DETAILS, 6/*DetailCS*/);
+		// 267: check-rule basecs::ClassCS.ownedConstraints : 41
+		serializationMatchSteps[267] = createMatchStep_RuleCheck(BaseCSPackage.Literals.CLASS_CS__OWNED_CONSTRAINTS, 13/*InvariantConstraintCS*/);
+		// 268: check-rule basecs::ConstraintCS.ownedMessageSpecification : 92
+		serializationMatchSteps[268] = createMatchStep_RuleCheck(BaseCSPackage.Literals.CONSTRAINT_CS__OWNED_MESSAGE_SPECIFICATION, 39/*SpecificationCS*/);
+		// 269: check-rule basecs::ConstraintCS.ownedSpecification : 92
+		serializationMatchSteps[269] = createMatchStep_RuleCheck(BaseCSPackage.Literals.CONSTRAINT_CS__OWNED_SPECIFICATION, 39/*SpecificationCS*/);
+		// 270: check-rule basecs::EnumerationCS.ownedLiterals : 22
+		serializationMatchSteps[270] = createMatchStep_RuleCheck(BaseCSPackage.Literals.ENUMERATION_CS__OWNED_LITERALS, 8/*EnumerationLiteralCS*/);
+		// 271: check-rule basecs::ImportCS.ownedPathName : 123
+		serializationMatchSteps[271] = createMatchStep_RuleCheck(BaseCSPackage.Literals.IMPORT_CS__OWNED_PATH_NAME, 64/*URIPathNameCS*/);
+		// 272: check-rule basecs::ModelElementCS.ownedAnnotations : 1|2|17|98
+		serializationMatchSteps[272] = createMatchStep_RuleCheck(BaseCSPackage.Literals.MODEL_ELEMENT_CS__OWNED_ANNOTATIONS, 46/*AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS*/);
+		// 273: check-rule basecs::ModelElementRefCS.ownedPathName : 73
+		serializationMatchSteps[273] = createMatchStep_RuleCheck(BaseCSPackage.Literals.MODEL_ELEMENT_REF_CS__OWNED_PATH_NAME, 28/*PathNameCS*/);
+		// 274: check-rule basecs::OperationCS.ownedBodyExpressions : 92
+		serializationMatchSteps[274] = createMatchStep_RuleCheck(BaseCSPackage.Literals.OPERATION_CS__OWNED_BODY_EXPRESSIONS, 39/*SpecificationCS*/);
+		// 275: check-rule basecs::OperationCS.ownedExceptions : 11|51|81|106|110|117|118
+		serializationMatchSteps[275] = createMatchStep_RuleCheck(BaseCSPackage.Literals.OPERATION_CS__OWNED_EXCEPTIONS, 61/*CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS*/);
+		// 276: check-rule basecs::OperationCS.ownedParameters : 72
+		serializationMatchSteps[276] = createMatchStep_RuleCheck(BaseCSPackage.Literals.OPERATION_CS__OWNED_PARAMETERS, 27/*ParameterCS*/);
+		// 277: check-rule basecs::OperationCS.ownedPostconditions : 75
+		serializationMatchSteps[277] = createMatchStep_RuleCheck(BaseCSPackage.Literals.OPERATION_CS__OWNED_POSTCONDITIONS, 31/*PostconditionConstraintCS*/);
+		// 278: check-rule basecs::OperationCS.ownedPreconditions : 76
+		serializationMatchSteps[278] = createMatchStep_RuleCheck(BaseCSPackage.Literals.OPERATION_CS__OWNED_PRECONDITIONS, 32/*PreconditionConstraintCS*/);
+		// 279: check-rule basecs::PackageCS.ownedClasses : 6|15|21|97
+		serializationMatchSteps[279] = createMatchStep_RuleCheck(BaseCSPackage.Literals.PACKAGE_CS__OWNED_CLASSES, 44/*ClassCS|DataTypeCS|EnumerationCS|StructuredClassCS*/);
+		// 280: check-rule basecs::PackageOwnerCS.ownedPackages : 71
+		serializationMatchSteps[280] = createMatchStep_RuleCheck(BaseCSPackage.Literals.PACKAGE_OWNER_CS__OWNED_PACKAGES, 26/*PackageCS*/);
+		// 281: check-rule basecs::PathNameCS.ownedPathElements : 31
+		serializationMatchSteps[281] = createMatchStep_RuleCheck(BaseCSPackage.Literals.PATH_NAME_CS__OWNED_PATH_ELEMENTS, 10/*FirstPathElementCS*/);
+		// 282: check-rule basecs::PathNameCS.ownedPathElements : 67
+		serializationMatchSteps[282] = createMatchStep_RuleCheck(BaseCSPackage.Literals.PATH_NAME_CS__OWNED_PATH_ELEMENTS, 23/*NextPathElementCS*/);
+		// 283: check-rule basecs::ReferenceCS.ownedImplicitOpposites : 37
+		serializationMatchSteps[283] = createMatchStep_RuleCheck(BaseCSPackage.Literals.REFERENCE_CS__OWNED_IMPLICIT_OPPOSITES, 11/*ImplicitOppositeCS*/);
+		// 284: check-rule basecs::RootCS.ownedImports : 38
+		serializationMatchSteps[284] = createMatchStep_RuleCheck(BaseCSPackage.Literals.ROOT_CS__OWNED_IMPORTS, 12/*ImportCS*/);
+		// 285: check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : 92
+		serializationMatchSteps[285] = createMatchStep_RuleCheck(BaseCSPackage.Literals.STRUCTURAL_FEATURE_CS__OWNED_DEFAULT_EXPRESSIONS, 39/*SpecificationCS*/);
+		// 286: check-rule basecs::StructuredClassCS.ownedOperations : 70
+		serializationMatchSteps[286] = createMatchStep_RuleCheck(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_OPERATIONS, 25/*OperationCS*/);
+		// 287: check-rule basecs::StructuredClassCS.ownedProperties : 3|83|96
+		serializationMatchSteps[287] = createMatchStep_RuleCheck(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_PROPERTIES, 43/*AttributeCS|ReferenceCS|StructuralFeatureCS*/);
+		// 288: check-rule basecs::StructuredClassCS.ownedSuperTypes : 11|51|81|106|110|117|118
+		serializationMatchSteps[288] = createMatchStep_RuleCheck(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_SUPER_TYPES, 61/*CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS*/);
+		// 289: check-rule basecs::TemplateBindingCS.ownedMultiplicity : 56
+		serializationMatchSteps[289] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TEMPLATE_BINDING_CS__OWNED_MULTIPLICITY, 19/*MultiplicityCS*/);
+		// 290: check-rule basecs::TemplateBindingCS.ownedSubstitutions : 100
+		serializationMatchSteps[290] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TEMPLATE_BINDING_CS__OWNED_SUBSTITUTIONS, 48/*TemplateParameterSubstitutionCS*/);
+		// 291: check-rule basecs::TemplateParameterSubstitutionCS.ownedActualParameter : 11|51|81|106|110|115|117|118|130
+		serializationMatchSteps[291] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TEMPLATE_PARAMETER_SUBSTITUTION_CS__OWNED_ACTUAL_PARAMETER, 73/*CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypeRefCS|TypedRefCS|TypedTypeRefCS|WildcardTypeRefCS*/);
+		// 292: check-rule basecs::TemplateSignatureCS.ownedParameters : 114
+		serializationMatchSteps[292] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TEMPLATE_SIGNATURE_CS__OWNED_PARAMETERS, 57/*TypeParameterCS*/);
+		// 293: check-rule basecs::TemplateableElementCS.ownedSignature : 101
+		serializationMatchSteps[293] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TEMPLATEABLE_ELEMENT_CS__OWNED_SIGNATURE, 49/*TemplateSignatureCS*/);
+		// 294: check-rule basecs::TupleTypeCS.ownedParts : 105
+		serializationMatchSteps[294] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TUPLE_TYPE_CS__OWNED_PARTS, 51/*TuplePartCS*/);
+		// 295: check-rule basecs::TypeParameterCS.ownedExtends : 11|51|81|106|110|117|118
+		serializationMatchSteps[295] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TYPE_PARAMETER_CS__OWNED_EXTENDS, 61/*CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS*/);
+		// 296: check-rule basecs::TypedElementCS.ownedType : 107
+		serializationMatchSteps[296] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TYPED_ELEMENT_CS__OWNED_TYPE, 52/*TypeExpCS*/);
+		// 297: check-rule basecs::TypedElementCS.ownedType : 116
+		serializationMatchSteps[297] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TYPED_ELEMENT_CS__OWNED_TYPE, 59/*TypedMultiplicityRefCS*/);
+		// 298: check-rule basecs::TypedRefCS.ownedMultiplicity : 56
+		serializationMatchSteps[298] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TYPED_REF_CS__OWNED_MULTIPLICITY, 19/*MultiplicityCS*/);
+		// 299: check-rule basecs::TypedTypeRefCS.ownedBinding : 99
+		serializationMatchSteps[299] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TYPED_TYPE_REF_CS__OWNED_BINDING, 47/*TemplateBindingCS*/);
+		// 300: check-rule basecs::TypedTypeRefCS.ownedPathName : 73
+		serializationMatchSteps[300] = createMatchStep_RuleCheck(BaseCSPackage.Literals.TYPED_TYPE_REF_CS__OWNED_PATH_NAME, 28/*PathNameCS*/);
+		// 301: check-rule basecs::WildcardTypeRefCS.ownedExtends : 11|51|81|106|110|117|118
+		serializationMatchSteps[301] = createMatchStep_RuleCheck(BaseCSPackage.Literals.WILDCARD_TYPE_REF_CS__OWNED_EXTENDS, 61/*CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS*/);
+		// 302: check-rule essentialoclcs::AbstractNameExpCS.ownedCurlyBracketedClause : 13
+		serializationMatchSteps[302] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_CURLY_BRACKETED_CLAUSE, 5/*CurlyBracketedClauseCS*/);
+		// 303: check-rule essentialoclcs::AbstractNameExpCS.ownedPathName : 73
+		serializationMatchSteps[303] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_PATH_NAME, 28/*PathNameCS*/);
+		// 304: check-rule essentialoclcs::AbstractNameExpCS.ownedRoundBracketedClause : 84
+		serializationMatchSteps[304] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_ROUND_BRACKETED_CLAUSE, 36/*RoundBracketedClauseCS*/);
+		// 305: check-rule essentialoclcs::AbstractNameExpCS.ownedSquareBracketedClauses : 93
+		serializationMatchSteps[305] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_SQUARE_BRACKETED_CLAUSES, 40/*SquareBracketedClauseCS*/);
+		// 306: check-rule essentialoclcs::CollectionLiteralExpCS.ownedParts : 9
+		serializationMatchSteps[306] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_EXP_CS__OWNED_PARTS, 3/*CollectionLiteralPartCS*/);
+		// 307: check-rule essentialoclcs::CollectionLiteralExpCS.ownedType : 11
+		serializationMatchSteps[307] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_EXP_CS__OWNED_TYPE, 4/*CollectionTypeCS*/);
+		// 308: check-rule essentialoclcs::CollectionLiteralPartCS.ownedExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[308] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_PART_CS__OWNED_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 309: check-rule essentialoclcs::CollectionLiteralPartCS.ownedExpression : 74
+		serializationMatchSteps[309] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_PART_CS__OWNED_EXPRESSION, 29/*PatternExpCS*/);
+		// 310: check-rule essentialoclcs::CollectionLiteralPartCS.ownedLastExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[310] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_PART_CS__OWNED_LAST_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 311: check-rule essentialoclcs::CollectionPatternCS.ownedParts : 74
+		serializationMatchSteps[311] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_PATTERN_CS__OWNED_PARTS, 29/*PatternExpCS*/);
+		// 312: check-rule essentialoclcs::CollectionPatternCS.ownedType : 11
+		serializationMatchSteps[312] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_PATTERN_CS__OWNED_TYPE, 4/*CollectionTypeCS*/);
+		// 313: check-rule essentialoclcs::CollectionTypeCS.ownedCollectionMultiplicity : 56
+		serializationMatchSteps[313] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_TYPE_CS__OWNED_COLLECTION_MULTIPLICITY, 19/*MultiplicityCS*/);
+		// 314: check-rule essentialoclcs::CollectionTypeCS.ownedType : 10|11|51|81|106|108|110|113
+		serializationMatchSteps[314] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.COLLECTION_TYPE_CS__OWNED_TYPE, 56/*CollectionPatternCS|CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeExpWithoutMultiplicityCS|TypeLiteralCS|TypeNameExpCS*/);
+		// 315: check-rule essentialoclcs::ContextCS.ownedExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[315] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.CONTEXT_CS__OWNED_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 316: check-rule essentialoclcs::CurlyBracketedClauseCS.ownedParts : 90
+		serializationMatchSteps[316] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.CURLY_BRACKETED_CLAUSE_CS__OWNED_PARTS, 38/*ShadowPartCS*/);
+		// 317: check-rule essentialoclcs::ExpSpecificationCS.ownedExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[317] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.EXP_SPECIFICATION_CS__OWNED_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 318: check-rule essentialoclcs::IfExpCS.ownedCondition : 5|8|30|36|40|44|45|49|59|66|68|69|74|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[318] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_CONDITION, 71/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PatternExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 319: check-rule essentialoclcs::IfExpCS.ownedElseExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[319] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_ELSE_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 320: check-rule essentialoclcs::IfExpCS.ownedIfThenExpressions : 20
+		serializationMatchSteps[320] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_IF_THEN_EXPRESSIONS, 7/*ElseIfThenExpCS*/);
+		// 321: check-rule essentialoclcs::IfExpCS.ownedThenExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[321] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_THEN_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 322: check-rule essentialoclcs::IfThenExpCS.ownedCondition : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[322] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.IF_THEN_EXP_CS__OWNED_CONDITION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 323: check-rule essentialoclcs::IfThenExpCS.ownedThenExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[323] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.IF_THEN_EXP_CS__OWNED_THEN_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 324: check-rule essentialoclcs::InfixExpCS.ownedLeft : 5|8|36|40|44|49|59|66|68|69|78|79|80|89|95|103|111|125
+		serializationMatchSteps[324] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.INFIX_EXP_CS__OWNED_LEFT, 67/*BooleanLiteralExpCS|CollectionLiteralExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 325: check-rule essentialoclcs::LambdaLiteralExpCS.ownedExpressionCS : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[325] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.LAMBDA_LITERAL_EXP_CS__OWNED_EXPRESSION_CS, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 326: check-rule essentialoclcs::LetExpCS.ownedInExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[326] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.LET_EXP_CS__OWNED_IN_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 327: check-rule essentialoclcs::LetExpCS.ownedVariables : 46
+		serializationMatchSteps[327] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.LET_EXP_CS__OWNED_VARIABLES, 14/*LetVariableCS*/);
+		// 328: check-rule essentialoclcs::LetVariableCS.ownedRoundBracketedClause : 84
+		serializationMatchSteps[328] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.LET_VARIABLE_CS__OWNED_ROUND_BRACKETED_CLAUSE, 36/*RoundBracketedClauseCS*/);
+		// 329: check-rule essentialoclcs::MapLiteralExpCS.ownedParts : 50
+		serializationMatchSteps[329] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.MAP_LITERAL_EXP_CS__OWNED_PARTS, 15/*MapLiteralPartCS*/);
+		// 330: check-rule essentialoclcs::MapLiteralExpCS.ownedType : 51
+		serializationMatchSteps[330] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.MAP_LITERAL_EXP_CS__OWNED_TYPE, 16/*MapTypeCS*/);
+		// 331: check-rule essentialoclcs::MapLiteralPartCS.ownedKey : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[331] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.MAP_LITERAL_PART_CS__OWNED_KEY, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 332: check-rule essentialoclcs::MapLiteralPartCS.ownedValue : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[332] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.MAP_LITERAL_PART_CS__OWNED_VALUE, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 333: check-rule essentialoclcs::MapTypeCS.ownedKeyType : 107
+		serializationMatchSteps[333] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.MAP_TYPE_CS__OWNED_KEY_TYPE, 52/*TypeExpCS*/);
+		// 334: check-rule essentialoclcs::MapTypeCS.ownedValueType : 107
+		serializationMatchSteps[334] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.MAP_TYPE_CS__OWNED_VALUE_TYPE, 52/*TypeExpCS*/);
+		// 335: check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : 7
+		serializationMatchSteps[335] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_CO_ITERATOR, 2/*CoIteratorVariableCS*/);
+		// 336: check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[336] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_INIT_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 337: check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : 5|8|30|36|40|44|45|49|59|61|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[337] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_NAME_EXPRESSION, 70/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 338: check-rule essentialoclcs::NavigatingArgCS.ownedType : 107
+		serializationMatchSteps[338] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_TYPE, 52/*TypeExpCS*/);
+		// 339: check-rule essentialoclcs::NestedExpCS.ownedExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[339] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.NESTED_EXP_CS__OWNED_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 340: check-rule essentialoclcs::OperatorExpCS.ownedRight : 45|77
+		serializationMatchSteps[340] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.OPERATOR_EXP_CS__OWNED_RIGHT, 34/*LetExpCS|PrefixedLetExpCS*/);
+		// 341: check-rule essentialoclcs::OperatorExpCS.ownedRight : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[341] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.OPERATOR_EXP_CS__OWNED_RIGHT, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 342: check-rule essentialoclcs::OperatorExpCS.ownedRight : 5|8|36|40|44|49|59|66|68|69|78|79|80|89|95|103|111|125
+		serializationMatchSteps[342] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.OPERATOR_EXP_CS__OWNED_RIGHT, 67/*BooleanLiteralExpCS|CollectionLiteralExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 343: check-rule essentialoclcs::PatternExpCS.ownedPatternType : 107
+		serializationMatchSteps[343] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.PATTERN_EXP_CS__OWNED_PATTERN_TYPE, 52/*TypeExpCS*/);
+		// 344: check-rule essentialoclcs::ShadowPartCS.ownedInitExpression : 5|8|30|36|40|44|45|49|59|66|68|69|74|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[344] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.SHADOW_PART_CS__OWNED_INIT_EXPRESSION, 71/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PatternExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 345: check-rule essentialoclcs::ShadowPartCS.ownedInitExpression : 95
+		serializationMatchSteps[345] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.SHADOW_PART_CS__OWNED_INIT_EXPRESSION, 41/*StringLiteralExpCS*/);
+		// 346: check-rule essentialoclcs::SquareBracketedClauseCS.ownedTerms : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[346] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.SQUARE_BRACKETED_CLAUSE_CS__OWNED_TERMS, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 347: check-rule essentialoclcs::TupleLiteralExpCS.ownedParts : 104
+		serializationMatchSteps[347] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.TUPLE_LITERAL_EXP_CS__OWNED_PARTS, 50/*TupleLiteralPartCS*/);
+		// 348: check-rule essentialoclcs::TypeLiteralExpCS.ownedType : 112
+		serializationMatchSteps[348] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.TYPE_LITERAL_EXP_CS__OWNED_TYPE, 55/*TypeLiteralWithMultiplicityCS*/);
+		// 349: check-rule essentialoclcs::TypeNameExpCS.ownedCurlyBracketedClause : 13
+		serializationMatchSteps[349] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.TYPE_NAME_EXP_CS__OWNED_CURLY_BRACKETED_CLAUSE, 5/*CurlyBracketedClauseCS*/);
+		// 350: check-rule essentialoclcs::TypeNameExpCS.ownedPathName : 73
+		serializationMatchSteps[350] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.TYPE_NAME_EXP_CS__OWNED_PATH_NAME, 28/*PathNameCS*/);
+		// 351: check-rule essentialoclcs::TypeNameExpCS.ownedPatternGuard : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[351] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.TYPE_NAME_EXP_CS__OWNED_PATTERN_GUARD, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 352: check-rule essentialoclcs::VariableCS.ownedInitExpression : 5|8|30|36|40|44|45|49|59|66|68|69|77|78|79|80|89|95|103|111|125
+		serializationMatchSteps[352] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.VARIABLE_CS__OWNED_INIT_EXPRESSION, 69/*BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS*/);
+		// 353: check-rule essentialoclcs::VariableCS.ownedType : 107
+		serializationMatchSteps[353] = createMatchStep_RuleCheck(EssentialOCLCSPackage.Literals.VARIABLE_CS__OWNED_TYPE, 52/*TypeExpCS*/);
 	}
 
 	/**
@@ -3548,484 +3547,480 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		serializationMatchTerms[0] = createSerializationMatchTermInteger(0);
 		// 1: 1
 		serializationMatchTerms[1] = createSerializationMatchTermInteger(1);
-		// 2: V0
-		serializationMatchTerms[2] = createSerializationMatchTermVariable(0);
-		// 3: |AbstractNameExpCS::isPre.'@'|
-		serializationMatchTerms[3] = createSerializationMatchTermEAttributeSize(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__IS_PRE, 8 /* '@' */);
-		// 4: |AbstractNameExpCS::ownedCurlyBracketedClause|
-		serializationMatchTerms[4] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_CURLY_BRACKETED_CLAUSE);
-		// 5: |AbstractNameExpCS::ownedPathName|
-		serializationMatchTerms[5] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_PATH_NAME);
-		// 6: |AbstractNameExpCS::ownedRoundBracketedClause|
-		serializationMatchTerms[6] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_ROUND_BRACKETED_CLAUSE);
-		// 7: |AbstractNameExpCS::ownedSquareBracketedClauses|
-		serializationMatchTerms[7] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_SQUARE_BRACKETED_CLAUSES);
-		// 8: |AnnotationCS::ownedContents|
-		serializationMatchTerms[8] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ANNOTATION_CS__OWNED_CONTENTS);
-		// 9: |AnnotationCS::ownedReferences|
-		serializationMatchTerms[9] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ANNOTATION_CS__OWNED_REFERENCES);
-		// 10: |AnnotationElementCS::ownedDetails|
-		serializationMatchTerms[10] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ANNOTATION_ELEMENT_CS__OWNED_DETAILS);
-		// 11: |BooleanLiteralExpCS::symbol.'false|true'|
-		serializationMatchTerms[11] = createSerializationMatchTermEAttributeSize(EssentialOCLCSPackage.Literals.BOOLEAN_LITERAL_EXP_CS__SYMBOL, 14 /* 'false|true' */);
-		// 12: |ClassCS::instanceClassName|
-		serializationMatchTerms[12] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.CLASS_CS__INSTANCE_CLASS_NAME);
-		// 13: |ClassCS::ownedConstraints|
-		serializationMatchTerms[13] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.CLASS_CS__OWNED_CONSTRAINTS);
-		// 14: |CollectionLiteralExpCS::ownedParts|
-		serializationMatchTerms[14] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_EXP_CS__OWNED_PARTS);
-		// 15: |CollectionLiteralExpCS::ownedType|
-		serializationMatchTerms[15] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_EXP_CS__OWNED_TYPE);
-		// 16: |CollectionLiteralPartCS::ownedExpression|
-		serializationMatchTerms[16] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_PART_CS__OWNED_EXPRESSION);
-		// 17: |CollectionLiteralPartCS::ownedLastExpression|
-		serializationMatchTerms[17] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_PART_CS__OWNED_LAST_EXPRESSION);
-		// 18: |CollectionPatternCS::ownedParts|
-		serializationMatchTerms[18] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_PATTERN_CS__OWNED_PARTS);
-		// 19: |CollectionPatternCS::ownedPatternGuard|
-		serializationMatchTerms[19] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_PATTERN_CS__OWNED_PATTERN_GUARD);
-		// 20: |CollectionPatternCS::ownedType|
-		serializationMatchTerms[20] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_PATTERN_CS__OWNED_TYPE);
-		// 21: |CollectionPatternCS::restVariableName|
-		serializationMatchTerms[21] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_PATTERN_CS__REST_VARIABLE_NAME);
-		// 22: |CollectionTypeCS::name|
-		serializationMatchTerms[22] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_TYPE_CS__NAME);
-		// 23: |CollectionTypeCS::ownedCollectionMultiplicity|
-		serializationMatchTerms[23] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_TYPE_CS__OWNED_COLLECTION_MULTIPLICITY);
-		// 24: |CollectionTypeCS::ownedType|
-		serializationMatchTerms[24] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_TYPE_CS__OWNED_TYPE);
-		// 25: |ConstraintCS::ownedMessageSpecification|
-		serializationMatchTerms[25] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.CONSTRAINT_CS__OWNED_MESSAGE_SPECIFICATION);
-		// 26: |ConstraintCS::ownedSpecification|
-		serializationMatchTerms[26] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.CONSTRAINT_CS__OWNED_SPECIFICATION);
-		// 27: |ConstraintCS::stereotype.'invariant'|
-		serializationMatchTerms[27] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.CONSTRAINT_CS__STEREOTYPE, 16 /* 'invariant' */);
-		// 28: |ConstraintCS::stereotype.'postcondition'|
-		serializationMatchTerms[28] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.CONSTRAINT_CS__STEREOTYPE, 17 /* 'postcondition' */);
-		// 29: |ConstraintCS::stereotype.'precondition'|
-		serializationMatchTerms[29] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.CONSTRAINT_CS__STEREOTYPE, 18 /* 'precondition' */);
-		// 30: |ContextCS::ownedExpression|
-		serializationMatchTerms[30] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.CONTEXT_CS__OWNED_EXPRESSION);
-		// 31: |CurlyBracketedClauseCS::ownedParts|
-		serializationMatchTerms[31] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.CURLY_BRACKETED_CLAUSE_CS__OWNED_PARTS);
-		// 32: |CurlyBracketedClauseCS::value|
-		serializationMatchTerms[32] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.CURLY_BRACKETED_CLAUSE_CS__VALUE);
-		// 33: |DataTypeCS::isPrimitive.'primitive'|
-		serializationMatchTerms[33] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.DATA_TYPE_CS__IS_PRIMITIVE, 19 /* 'primitive' */);
-		// 34: |DataTypeCS::isSerializable.'serializable'|
-		serializationMatchTerms[34] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.DATA_TYPE_CS__IS_SERIALIZABLE, 20 /* 'serializable' */);
-		// 35: |DataTypeCS::isSerializable|
-		serializationMatchTerms[35] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.DATA_TYPE_CS__IS_SERIALIZABLE);
-		// 36: |DetailCS::values|
-		serializationMatchTerms[36] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.DETAIL_CS__VALUES);
-		// 37: |DocumentationCS::value|
-		serializationMatchTerms[37] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.DOCUMENTATION_CS__VALUE);
-		// 38: |EnumerationCS::isSerializable.'serializable'|
-		serializationMatchTerms[38] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.ENUMERATION_CS__IS_SERIALIZABLE, 20 /* 'serializable' */);
-		// 39: |EnumerationCS::isSerializable|
-		serializationMatchTerms[39] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ENUMERATION_CS__IS_SERIALIZABLE);
-		// 40: |EnumerationCS::ownedLiterals|
-		serializationMatchTerms[40] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ENUMERATION_CS__OWNED_LITERALS);
-		// 41: |EnumerationLiteralCS::literal|
-		serializationMatchTerms[41] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ENUMERATION_LITERAL_CS__LITERAL);
-		// 42: |EnumerationLiteralCS::value|
-		serializationMatchTerms[42] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ENUMERATION_LITERAL_CS__VALUE);
-		// 43: |ExpSpecificationCS::ownedExpression|
-		serializationMatchTerms[43] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.EXP_SPECIFICATION_CS__OWNED_EXPRESSION);
-		// 44: |IfExpCS::isImplicit|
-		serializationMatchTerms[44] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_EXP_CS__IS_IMPLICIT);
-		// 45: |IfExpCS::ownedCondition|
-		serializationMatchTerms[45] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_CONDITION);
-		// 46: |IfExpCS::ownedElseExpression|
-		serializationMatchTerms[46] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_ELSE_EXPRESSION);
-		// 47: |IfExpCS::ownedIfThenExpressions|
-		serializationMatchTerms[47] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_IF_THEN_EXPRESSIONS);
-		// 48: |IfExpCS::ownedThenExpression|
-		serializationMatchTerms[48] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_THEN_EXPRESSION);
-		// 49: |IfThenExpCS::ownedCondition|
-		serializationMatchTerms[49] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_THEN_EXP_CS__OWNED_CONDITION);
-		// 50: |IfThenExpCS::ownedThenExpression|
-		serializationMatchTerms[50] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_THEN_EXP_CS__OWNED_THEN_EXPRESSION);
-		// 51: |ImportCS::isAll.'::*'|
-		serializationMatchTerms[51] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.IMPORT_CS__IS_ALL, 6 /* '::*' */);
-		// 52: |ImportCS::ownedPathName|
-		serializationMatchTerms[52] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.IMPORT_CS__OWNED_PATH_NAME);
-		// 53: |InfixExpCS::ownedLeft|
-		serializationMatchTerms[53] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.INFIX_EXP_CS__OWNED_LEFT);
-		// 54: |LambdaLiteralExpCS::ownedExpressionCS|
-		serializationMatchTerms[54] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.LAMBDA_LITERAL_EXP_CS__OWNED_EXPRESSION_CS);
-		// 55: |LetExpCS::isImplicit|
-		serializationMatchTerms[55] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.LET_EXP_CS__IS_IMPLICIT);
-		// 56: |LetExpCS::ownedInExpression|
-		serializationMatchTerms[56] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.LET_EXP_CS__OWNED_IN_EXPRESSION);
-		// 57: |LetExpCS::ownedVariables|
-		serializationMatchTerms[57] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.LET_EXP_CS__OWNED_VARIABLES);
-		// 58: |LetVariableCS::ownedRoundBracketedClause|
-		serializationMatchTerms[58] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.LET_VARIABLE_CS__OWNED_ROUND_BRACKETED_CLAUSE);
-		// 59: |MapLiteralExpCS::ownedParts|
-		serializationMatchTerms[59] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.MAP_LITERAL_EXP_CS__OWNED_PARTS);
-		// 60: |MapLiteralExpCS::ownedType|
-		serializationMatchTerms[60] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.MAP_LITERAL_EXP_CS__OWNED_TYPE);
-		// 61: |MapLiteralPartCS::ownedKey|
-		serializationMatchTerms[61] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.MAP_LITERAL_PART_CS__OWNED_KEY);
-		// 62: |MapLiteralPartCS::ownedValue|
-		serializationMatchTerms[62] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.MAP_LITERAL_PART_CS__OWNED_VALUE);
-		// 63: |MapTypeCS::name.'Map'|
-		serializationMatchTerms[63] = createSerializationMatchTermEAttributeSize(EssentialOCLCSPackage.Literals.MAP_TYPE_CS__NAME, 9 /* 'Map' */);
-		// 64: |MapTypeCS::ownedKeyType|
-		serializationMatchTerms[64] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.MAP_TYPE_CS__OWNED_KEY_TYPE);
-		// 65: |MapTypeCS::ownedValueType|
-		serializationMatchTerms[65] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.MAP_TYPE_CS__OWNED_VALUE_TYPE);
-		// 66: |ModelElementCS::ownedAnnotations|
-		serializationMatchTerms[66] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.MODEL_ELEMENT_CS__OWNED_ANNOTATIONS);
-		// 67: |ModelElementRefCS::ownedPathName|
-		serializationMatchTerms[67] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.MODEL_ELEMENT_REF_CS__OWNED_PATH_NAME);
-		// 68: |MultiplicityBoundsCS::lowerBound|
-		serializationMatchTerms[68] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.MULTIPLICITY_BOUNDS_CS__LOWER_BOUND);
-		// 69: |MultiplicityBoundsCS::upperBound|
-		serializationMatchTerms[69] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.MULTIPLICITY_BOUNDS_CS__UPPER_BOUND);
-		// 70: |MultiplicityCS::isNullFree.'|1'|
-		serializationMatchTerms[70] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.MULTIPLICITY_CS__IS_NULL_FREE, 23 /* '|1' */);
-		// 71: |MultiplicityCS::isNullFree|
-		serializationMatchTerms[71] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.MULTIPLICITY_CS__IS_NULL_FREE);
-		// 72: |MultiplicityStringCS::stringBounds.'*|+|?'|
-		serializationMatchTerms[72] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.MULTIPLICITY_STRING_CS__STRING_BOUNDS, 4 /* '*|+|?' */);
-		// 73: |NamedElementCS::name|
-		serializationMatchTerms[73] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.NAMED_ELEMENT_CS__NAME);
-		// 74: |NavigatingArgCS::ownedCoIterator|
-		serializationMatchTerms[74] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_CO_ITERATOR);
-		// 75: |NavigatingArgCS::ownedInitExpression|
-		serializationMatchTerms[75] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_INIT_EXPRESSION);
-		// 76: |NavigatingArgCS::ownedNameExpression|
-		serializationMatchTerms[76] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_NAME_EXPRESSION);
-		// 77: |NavigatingArgCS::ownedType|
-		serializationMatchTerms[77] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_TYPE);
-		// 78: |NavigatingArgCS::prefix.','|
-		serializationMatchTerms[78] = createSerializationMatchTermEAttributeSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__PREFIX, 5 /* ',' */);
-		// 79: |NavigatingArgCS::prefix.';'|
-		serializationMatchTerms[79] = createSerializationMatchTermEAttributeSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__PREFIX, 7 /* ';' */);
-		// 80: |NavigatingArgCS::prefix.'|'|
-		serializationMatchTerms[80] = createSerializationMatchTermEAttributeSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__PREFIX, 22 /* '|' */);
-		// 81: |NavigatingArgCS::prefix|
-		serializationMatchTerms[81] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__PREFIX);
-		// 82: |NestedExpCS::ownedExpression|
-		serializationMatchTerms[82] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NESTED_EXP_CS__OWNED_EXPRESSION);
-		// 83: |NumberLiteralExpCS::symbol|
-		serializationMatchTerms[83] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NUMBER_LITERAL_EXP_CS__SYMBOL);
-		// 84: |OCLinEcoreConstraintCS::isCallable.'callable'|
-		serializationMatchTerms[84] = createSerializationMatchTermEAttributeSize(OCLinEcoreCSPackage.Literals.OC_LIN_ECORE_CONSTRAINT_CS__IS_CALLABLE, 12 /* 'callable' */);
-		// 85: |OCLinEcoreConstraintCS::isCallable|
-		serializationMatchTerms[85] = createSerializationMatchTermEStructuralFeatureSize(OCLinEcoreCSPackage.Literals.OC_LIN_ECORE_CONSTRAINT_CS__IS_CALLABLE);
-		// 86: |OperationCS::ownedBodyExpressions|
-		serializationMatchTerms[86] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.OPERATION_CS__OWNED_BODY_EXPRESSIONS);
-		// 87: |OperationCS::ownedExceptions|
-		serializationMatchTerms[87] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.OPERATION_CS__OWNED_EXCEPTIONS);
-		// 88: |OperationCS::ownedParameters|
-		serializationMatchTerms[88] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.OPERATION_CS__OWNED_PARAMETERS);
-		// 89: |OperationCS::ownedPostconditions|
-		serializationMatchTerms[89] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.OPERATION_CS__OWNED_POSTCONDITIONS);
-		// 90: |OperationCS::ownedPreconditions|
-		serializationMatchTerms[90] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.OPERATION_CS__OWNED_PRECONDITIONS);
-		// 91: |OperatorExpCS::ownedRight|
-		serializationMatchTerms[91] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.OPERATOR_EXP_CS__OWNED_RIGHT);
-		// 92: |PackageCS::nsPrefix|
-		serializationMatchTerms[92] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PACKAGE_CS__NS_PREFIX);
-		// 93: |PackageCS::nsURI|
-		serializationMatchTerms[93] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PACKAGE_CS__NS_URI);
-		// 94: |PackageCS::ownedClasses|
-		serializationMatchTerms[94] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PACKAGE_CS__OWNED_CLASSES);
-		// 95: |PackageOwnerCS::ownedPackages|
-		serializationMatchTerms[95] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PACKAGE_OWNER_CS__OWNED_PACKAGES);
-		// 96: |PathElementCS::referredElement|
-		serializationMatchTerms[96] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PATH_ELEMENT_CS__REFERRED_ELEMENT);
-		// 97: |PathNameCS::ownedPathElements|
-		serializationMatchTerms[97] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PATH_NAME_CS__OWNED_PATH_ELEMENTS);
-		// 98: |PatternExpCS::ownedPatternType|
-		serializationMatchTerms[98] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.PATTERN_EXP_CS__OWNED_PATTERN_TYPE);
-		// 99: |PatternExpCS::patternVariableName|
-		serializationMatchTerms[99] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.PATTERN_EXP_CS__PATTERN_VARIABLE_NAME);
-		// 100: |PrimitiveTypeRefCS::name|
-		serializationMatchTerms[100] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PRIMITIVE_TYPE_REF_CS__NAME);
-		// 101: |ReferenceCS::ownedImplicitOpposites|
-		serializationMatchTerms[101] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.REFERENCE_CS__OWNED_IMPLICIT_OPPOSITES);
-		// 102: |ReferenceCS::referredKeys|
-		serializationMatchTerms[102] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.REFERENCE_CS__REFERRED_KEYS);
-		// 103: |ReferenceCS::referredOpposite|
-		serializationMatchTerms[103] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.REFERENCE_CS__REFERRED_OPPOSITE);
-		// 104: |RootCS::ownedImports|
-		serializationMatchTerms[104] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ROOT_CS__OWNED_IMPORTS);
-		// 105: |SelfExpCS::name|
-		serializationMatchTerms[105] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.SELF_EXP_CS__NAME);
-		// 106: |ShadowPartCS::ownedInitExpression|
-		serializationMatchTerms[106] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.SHADOW_PART_CS__OWNED_INIT_EXPRESSION);
-		// 107: |ShadowPartCS::referredProperty|
-		serializationMatchTerms[107] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.SHADOW_PART_CS__REFERRED_PROPERTY);
-		// 108: |SpecificationCS::exprString|
-		serializationMatchTerms[108] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.SPECIFICATION_CS__EXPR_STRING);
-		// 109: |SquareBracketedClauseCS::ownedTerms|
-		serializationMatchTerms[109] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.SQUARE_BRACKETED_CLAUSE_CS__OWNED_TERMS);
-		// 110: |StringLiteralExpCS::segments|
-		serializationMatchTerms[110] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.STRING_LITERAL_EXP_CS__SEGMENTS);
-		// 111: |StructuralFeatureCS::default|
-		serializationMatchTerms[111] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.STRUCTURAL_FEATURE_CS__DEFAULT);
-		// 112: |StructuralFeatureCS::ownedDefaultExpressions|
-		serializationMatchTerms[112] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.STRUCTURAL_FEATURE_CS__OWNED_DEFAULT_EXPRESSIONS);
-		// 113: |StructuredClassCS::isAbstract.'abstract'|
-		serializationMatchTerms[113] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__IS_ABSTRACT, 11 /* 'abstract' */);
-		// 114: |StructuredClassCS::isInterface.'interface'|
-		serializationMatchTerms[114] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__IS_INTERFACE, 15 /* 'interface' */);
-		// 115: |StructuredClassCS::ownedMetaclass|
-		serializationMatchTerms[115] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_METACLASS);
-		// 116: |StructuredClassCS::ownedOperations|
-		serializationMatchTerms[116] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_OPERATIONS);
-		// 117: |StructuredClassCS::ownedProperties|
-		serializationMatchTerms[117] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_PROPERTIES);
-		// 118: |StructuredClassCS::ownedSuperTypes|
-		serializationMatchTerms[118] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_SUPER_TYPES);
-		// 119: |SysMLCS::value|
-		serializationMatchTerms[119] = createSerializationMatchTermEStructuralFeatureSize(OCLinEcoreCSPackage.Literals.SYS_MLCS__VALUE);
-		// 120: |TemplateBindingCS::ownedMultiplicity|
-		serializationMatchTerms[120] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TEMPLATE_BINDING_CS__OWNED_MULTIPLICITY);
-		// 121: |TemplateBindingCS::ownedSubstitutions|
-		serializationMatchTerms[121] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TEMPLATE_BINDING_CS__OWNED_SUBSTITUTIONS);
-		// 122: |TemplateParameterSubstitutionCS::ownedActualParameter|
-		serializationMatchTerms[122] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TEMPLATE_PARAMETER_SUBSTITUTION_CS__OWNED_ACTUAL_PARAMETER);
-		// 123: |TemplateSignatureCS::ownedParameters|
-		serializationMatchTerms[123] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TEMPLATE_SIGNATURE_CS__OWNED_PARAMETERS);
-		// 124: |TemplateableElementCS::ownedSignature|
-		serializationMatchTerms[124] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TEMPLATEABLE_ELEMENT_CS__OWNED_SIGNATURE);
-		// 125: |TupleLiteralExpCS::ownedParts|
-		serializationMatchTerms[125] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.TUPLE_LITERAL_EXP_CS__OWNED_PARTS);
-		// 126: |TupleTypeCS::name.'Tuple'|
-		serializationMatchTerms[126] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TUPLE_TYPE_CS__NAME, 10 /* 'Tuple' */);
-		// 127: |TupleTypeCS::ownedParts|
-		serializationMatchTerms[127] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TUPLE_TYPE_CS__OWNED_PARTS);
-		// 128: |TypeLiteralExpCS::ownedPathName|
-		serializationMatchTerms[128] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.TYPE_LITERAL_EXP_CS__OWNED_PATH_NAME);
-		// 129: |TypeLiteralExpCS::ownedType|
-		serializationMatchTerms[129] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.TYPE_LITERAL_EXP_CS__OWNED_TYPE);
-		// 130: |TypeNameExpCS::ownedCurlyBracketedClause|
-		serializationMatchTerms[130] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.TYPE_NAME_EXP_CS__OWNED_CURLY_BRACKETED_CLAUSE);
-		// 131: |TypeNameExpCS::ownedPathName|
-		serializationMatchTerms[131] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.TYPE_NAME_EXP_CS__OWNED_PATH_NAME);
-		// 132: |TypeNameExpCS::ownedPatternGuard|
-		serializationMatchTerms[132] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.TYPE_NAME_EXP_CS__OWNED_PATTERN_GUARD);
-		// 133: |TypeParameterCS::ownedExtends|
-		serializationMatchTerms[133] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPE_PARAMETER_CS__OWNED_EXTENDS);
-		// 134: |TypedElementCS::ownedType|
-		serializationMatchTerms[134] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__OWNED_TYPE);
-		// 135: |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'|
-		serializationMatchTerms[135] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS, 0 /* '!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile' */);
-		// 136: |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'|
-		serializationMatchTerms[136] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS, 1 /* '!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile' */);
-		// 137: |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'|
-		serializationMatchTerms[137] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS, 2 /* '!derived|!ordered|!transient|!unique|derived|ordered|transient|unique' */);
-		// 138: |TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'|
-		serializationMatchTerms[138] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS, 3 /* '!ordered|!unique|ordered|unique' */);
-		// 139: |TypedElementCS::qualifiers.'definition'|
-		serializationMatchTerms[139] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS, 13 /* 'definition' */);
-		// 140: |TypedElementCS::qualifiers.'static'|
-		serializationMatchTerms[140] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS, 21 /* 'static' */);
-		// 141: |TypedElementCS::qualifiers|
-		serializationMatchTerms[141] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS);
-		// 142: |TypedRefCS::ownedMultiplicity|
-		serializationMatchTerms[142] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPED_REF_CS__OWNED_MULTIPLICITY);
-		// 143: |TypedTypeRefCS::isTypeof|
-		serializationMatchTerms[143] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPED_TYPE_REF_CS__IS_TYPEOF);
-		// 144: |TypedTypeRefCS::ownedBinding|
-		serializationMatchTerms[144] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPED_TYPE_REF_CS__OWNED_BINDING);
-		// 145: |TypedTypeRefCS::ownedPathName|
-		serializationMatchTerms[145] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPED_TYPE_REF_CS__OWNED_PATH_NAME);
-		// 146: |VariableCS::ownedInitExpression|
-		serializationMatchTerms[146] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.VARIABLE_CS__OWNED_INIT_EXPRESSION);
-		// 147: |VariableCS::ownedType|
-		serializationMatchTerms[147] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.VARIABLE_CS__OWNED_TYPE);
-		// 148: |WildcardTypeRefCS::ownedExtends|
-		serializationMatchTerms[148] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.WILDCARD_TYPE_REF_CS__OWNED_EXTENDS);
-		// 149: |WildcardTypeRefCS::ownedSuper|
-		serializationMatchTerms[149] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.WILDCARD_TYPE_REF_CS__OWNED_SUPER);
-		// 150: (|AbstractNameExpCS::ownedPathName| - 1)
-		serializationMatchTerms[150] = createSerializationMatchTermSubtract(5, 1);
-		// 151: (|AnnotationElementCS::ownedDetails| - 1)
-		serializationMatchTerms[151] = createSerializationMatchTermSubtract(10, 1);
-		// 152: (|AnnotationElementCS::ownedDetails| > 0)
-		serializationMatchTerms[152] = createSerializationMatchTermGreaterThan(10, 0);
-		// 153: (|BooleanLiteralExpCS::symbol.'false|true'| - 1)
-		serializationMatchTerms[153] = createSerializationMatchTermSubtract(11, 1);
-		// 154: (|CollectionLiteralExpCS::ownedParts| - 1)
-		serializationMatchTerms[154] = createSerializationMatchTermSubtract(14, 1);
-		// 155: (|CollectionLiteralExpCS::ownedParts| > 0)
-		serializationMatchTerms[155] = createSerializationMatchTermGreaterThan(14, 0);
-		// 156: (|CollectionLiteralExpCS::ownedType| - 1)
+		// 2: |AbstractNameExpCS::isPre.'@'|
+		serializationMatchTerms[2] = createSerializationMatchTermEAttributeSize(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__IS_PRE, 8 /* '@' */);
+		// 3: |AbstractNameExpCS::ownedCurlyBracketedClause|
+		serializationMatchTerms[3] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_CURLY_BRACKETED_CLAUSE);
+		// 4: |AbstractNameExpCS::ownedPathName|
+		serializationMatchTerms[4] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_PATH_NAME);
+		// 5: |AbstractNameExpCS::ownedRoundBracketedClause|
+		serializationMatchTerms[5] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_ROUND_BRACKETED_CLAUSE);
+		// 6: |AbstractNameExpCS::ownedSquareBracketedClauses|
+		serializationMatchTerms[6] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.ABSTRACT_NAME_EXP_CS__OWNED_SQUARE_BRACKETED_CLAUSES);
+		// 7: |AnnotationCS::ownedContents|
+		serializationMatchTerms[7] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ANNOTATION_CS__OWNED_CONTENTS);
+		// 8: |AnnotationCS::ownedReferences|
+		serializationMatchTerms[8] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ANNOTATION_CS__OWNED_REFERENCES);
+		// 9: |AnnotationElementCS::ownedDetails|
+		serializationMatchTerms[9] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ANNOTATION_ELEMENT_CS__OWNED_DETAILS);
+		// 10: |BooleanLiteralExpCS::symbol.'false|true'|
+		serializationMatchTerms[10] = createSerializationMatchTermEAttributeSize(EssentialOCLCSPackage.Literals.BOOLEAN_LITERAL_EXP_CS__SYMBOL, 14 /* 'false|true' */);
+		// 11: |ClassCS::instanceClassName|
+		serializationMatchTerms[11] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.CLASS_CS__INSTANCE_CLASS_NAME);
+		// 12: |ClassCS::ownedConstraints|
+		serializationMatchTerms[12] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.CLASS_CS__OWNED_CONSTRAINTS);
+		// 13: |CollectionLiteralExpCS::ownedParts|
+		serializationMatchTerms[13] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_EXP_CS__OWNED_PARTS);
+		// 14: |CollectionLiteralExpCS::ownedType|
+		serializationMatchTerms[14] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_EXP_CS__OWNED_TYPE);
+		// 15: |CollectionLiteralPartCS::ownedExpression|
+		serializationMatchTerms[15] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_PART_CS__OWNED_EXPRESSION);
+		// 16: |CollectionLiteralPartCS::ownedLastExpression|
+		serializationMatchTerms[16] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_LITERAL_PART_CS__OWNED_LAST_EXPRESSION);
+		// 17: |CollectionPatternCS::ownedParts|
+		serializationMatchTerms[17] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_PATTERN_CS__OWNED_PARTS);
+		// 18: |CollectionPatternCS::ownedPatternGuard|
+		serializationMatchTerms[18] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_PATTERN_CS__OWNED_PATTERN_GUARD);
+		// 19: |CollectionPatternCS::ownedType|
+		serializationMatchTerms[19] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_PATTERN_CS__OWNED_TYPE);
+		// 20: |CollectionPatternCS::restVariableName|
+		serializationMatchTerms[20] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_PATTERN_CS__REST_VARIABLE_NAME);
+		// 21: |CollectionTypeCS::name|
+		serializationMatchTerms[21] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_TYPE_CS__NAME);
+		// 22: |CollectionTypeCS::ownedCollectionMultiplicity|
+		serializationMatchTerms[22] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_TYPE_CS__OWNED_COLLECTION_MULTIPLICITY);
+		// 23: |CollectionTypeCS::ownedType|
+		serializationMatchTerms[23] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.COLLECTION_TYPE_CS__OWNED_TYPE);
+		// 24: |ConstraintCS::ownedMessageSpecification|
+		serializationMatchTerms[24] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.CONSTRAINT_CS__OWNED_MESSAGE_SPECIFICATION);
+		// 25: |ConstraintCS::ownedSpecification|
+		serializationMatchTerms[25] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.CONSTRAINT_CS__OWNED_SPECIFICATION);
+		// 26: |ConstraintCS::stereotype.'invariant'|
+		serializationMatchTerms[26] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.CONSTRAINT_CS__STEREOTYPE, 16 /* 'invariant' */);
+		// 27: |ConstraintCS::stereotype.'postcondition'|
+		serializationMatchTerms[27] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.CONSTRAINT_CS__STEREOTYPE, 17 /* 'postcondition' */);
+		// 28: |ConstraintCS::stereotype.'precondition'|
+		serializationMatchTerms[28] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.CONSTRAINT_CS__STEREOTYPE, 18 /* 'precondition' */);
+		// 29: |ContextCS::ownedExpression|
+		serializationMatchTerms[29] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.CONTEXT_CS__OWNED_EXPRESSION);
+		// 30: |CurlyBracketedClauseCS::ownedParts|
+		serializationMatchTerms[30] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.CURLY_BRACKETED_CLAUSE_CS__OWNED_PARTS);
+		// 31: |CurlyBracketedClauseCS::value|
+		serializationMatchTerms[31] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.CURLY_BRACKETED_CLAUSE_CS__VALUE);
+		// 32: |DataTypeCS::isPrimitive.'primitive'|
+		serializationMatchTerms[32] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.DATA_TYPE_CS__IS_PRIMITIVE, 19 /* 'primitive' */);
+		// 33: |DataTypeCS::isSerializable.'serializable'|
+		serializationMatchTerms[33] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.DATA_TYPE_CS__IS_SERIALIZABLE, 20 /* 'serializable' */);
+		// 34: |DataTypeCS::isSerializable|
+		serializationMatchTerms[34] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.DATA_TYPE_CS__IS_SERIALIZABLE);
+		// 35: |DetailCS::values|
+		serializationMatchTerms[35] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.DETAIL_CS__VALUES);
+		// 36: |DocumentationCS::value|
+		serializationMatchTerms[36] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.DOCUMENTATION_CS__VALUE);
+		// 37: |EnumerationCS::isSerializable.'serializable'|
+		serializationMatchTerms[37] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.ENUMERATION_CS__IS_SERIALIZABLE, 20 /* 'serializable' */);
+		// 38: |EnumerationCS::isSerializable|
+		serializationMatchTerms[38] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ENUMERATION_CS__IS_SERIALIZABLE);
+		// 39: |EnumerationCS::ownedLiterals|
+		serializationMatchTerms[39] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ENUMERATION_CS__OWNED_LITERALS);
+		// 40: |EnumerationLiteralCS::literal|
+		serializationMatchTerms[40] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ENUMERATION_LITERAL_CS__LITERAL);
+		// 41: |EnumerationLiteralCS::value|
+		serializationMatchTerms[41] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ENUMERATION_LITERAL_CS__VALUE);
+		// 42: |ExpSpecificationCS::ownedExpression|
+		serializationMatchTerms[42] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.EXP_SPECIFICATION_CS__OWNED_EXPRESSION);
+		// 43: |IfExpCS::isImplicit|
+		serializationMatchTerms[43] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_EXP_CS__IS_IMPLICIT);
+		// 44: |IfExpCS::ownedCondition|
+		serializationMatchTerms[44] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_CONDITION);
+		// 45: |IfExpCS::ownedElseExpression|
+		serializationMatchTerms[45] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_ELSE_EXPRESSION);
+		// 46: |IfExpCS::ownedIfThenExpressions|
+		serializationMatchTerms[46] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_IF_THEN_EXPRESSIONS);
+		// 47: |IfExpCS::ownedThenExpression|
+		serializationMatchTerms[47] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_EXP_CS__OWNED_THEN_EXPRESSION);
+		// 48: |IfThenExpCS::ownedCondition|
+		serializationMatchTerms[48] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_THEN_EXP_CS__OWNED_CONDITION);
+		// 49: |IfThenExpCS::ownedThenExpression|
+		serializationMatchTerms[49] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.IF_THEN_EXP_CS__OWNED_THEN_EXPRESSION);
+		// 50: |ImportCS::isAll.'::*'|
+		serializationMatchTerms[50] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.IMPORT_CS__IS_ALL, 6 /* '::*' */);
+		// 51: |ImportCS::ownedPathName|
+		serializationMatchTerms[51] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.IMPORT_CS__OWNED_PATH_NAME);
+		// 52: |InfixExpCS::ownedLeft|
+		serializationMatchTerms[52] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.INFIX_EXP_CS__OWNED_LEFT);
+		// 53: |LambdaLiteralExpCS::ownedExpressionCS|
+		serializationMatchTerms[53] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.LAMBDA_LITERAL_EXP_CS__OWNED_EXPRESSION_CS);
+		// 54: |LetExpCS::isImplicit|
+		serializationMatchTerms[54] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.LET_EXP_CS__IS_IMPLICIT);
+		// 55: |LetExpCS::ownedInExpression|
+		serializationMatchTerms[55] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.LET_EXP_CS__OWNED_IN_EXPRESSION);
+		// 56: |LetExpCS::ownedVariables|
+		serializationMatchTerms[56] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.LET_EXP_CS__OWNED_VARIABLES);
+		// 57: |LetVariableCS::ownedRoundBracketedClause|
+		serializationMatchTerms[57] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.LET_VARIABLE_CS__OWNED_ROUND_BRACKETED_CLAUSE);
+		// 58: |MapLiteralExpCS::ownedParts|
+		serializationMatchTerms[58] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.MAP_LITERAL_EXP_CS__OWNED_PARTS);
+		// 59: |MapLiteralExpCS::ownedType|
+		serializationMatchTerms[59] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.MAP_LITERAL_EXP_CS__OWNED_TYPE);
+		// 60: |MapLiteralPartCS::ownedKey|
+		serializationMatchTerms[60] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.MAP_LITERAL_PART_CS__OWNED_KEY);
+		// 61: |MapLiteralPartCS::ownedValue|
+		serializationMatchTerms[61] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.MAP_LITERAL_PART_CS__OWNED_VALUE);
+		// 62: |MapTypeCS::name.'Map'|
+		serializationMatchTerms[62] = createSerializationMatchTermEAttributeSize(EssentialOCLCSPackage.Literals.MAP_TYPE_CS__NAME, 9 /* 'Map' */);
+		// 63: |MapTypeCS::ownedKeyType|
+		serializationMatchTerms[63] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.MAP_TYPE_CS__OWNED_KEY_TYPE);
+		// 64: |MapTypeCS::ownedValueType|
+		serializationMatchTerms[64] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.MAP_TYPE_CS__OWNED_VALUE_TYPE);
+		// 65: |ModelElementCS::ownedAnnotations|
+		serializationMatchTerms[65] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.MODEL_ELEMENT_CS__OWNED_ANNOTATIONS);
+		// 66: |ModelElementRefCS::ownedPathName|
+		serializationMatchTerms[66] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.MODEL_ELEMENT_REF_CS__OWNED_PATH_NAME);
+		// 67: |MultiplicityBoundsCS::lowerBound|
+		serializationMatchTerms[67] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.MULTIPLICITY_BOUNDS_CS__LOWER_BOUND);
+		// 68: |MultiplicityBoundsCS::upperBound|
+		serializationMatchTerms[68] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.MULTIPLICITY_BOUNDS_CS__UPPER_BOUND);
+		// 69: |MultiplicityCS::isNullFree.'|1'|
+		serializationMatchTerms[69] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.MULTIPLICITY_CS__IS_NULL_FREE, 23 /* '|1' */);
+		// 70: |MultiplicityCS::isNullFree|
+		serializationMatchTerms[70] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.MULTIPLICITY_CS__IS_NULL_FREE);
+		// 71: |MultiplicityStringCS::stringBounds.'*|+|?'|
+		serializationMatchTerms[71] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.MULTIPLICITY_STRING_CS__STRING_BOUNDS, 4 /* '*|+|?' */);
+		// 72: |NamedElementCS::name|
+		serializationMatchTerms[72] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.NAMED_ELEMENT_CS__NAME);
+		// 73: |NavigatingArgCS::ownedCoIterator|
+		serializationMatchTerms[73] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_CO_ITERATOR);
+		// 74: |NavigatingArgCS::ownedInitExpression|
+		serializationMatchTerms[74] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_INIT_EXPRESSION);
+		// 75: |NavigatingArgCS::ownedNameExpression|
+		serializationMatchTerms[75] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_NAME_EXPRESSION);
+		// 76: |NavigatingArgCS::ownedType|
+		serializationMatchTerms[76] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__OWNED_TYPE);
+		// 77: |NavigatingArgCS::prefix.','|
+		serializationMatchTerms[77] = createSerializationMatchTermEAttributeSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__PREFIX, 5 /* ',' */);
+		// 78: |NavigatingArgCS::prefix.';'|
+		serializationMatchTerms[78] = createSerializationMatchTermEAttributeSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__PREFIX, 7 /* ';' */);
+		// 79: |NavigatingArgCS::prefix.'|'|
+		serializationMatchTerms[79] = createSerializationMatchTermEAttributeSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__PREFIX, 22 /* '|' */);
+		// 80: |NavigatingArgCS::prefix|
+		serializationMatchTerms[80] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NAVIGATING_ARG_CS__PREFIX);
+		// 81: |NestedExpCS::ownedExpression|
+		serializationMatchTerms[81] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NESTED_EXP_CS__OWNED_EXPRESSION);
+		// 82: |NumberLiteralExpCS::symbol|
+		serializationMatchTerms[82] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.NUMBER_LITERAL_EXP_CS__SYMBOL);
+		// 83: |OCLinEcoreConstraintCS::isCallable.'callable'|
+		serializationMatchTerms[83] = createSerializationMatchTermEAttributeSize(OCLinEcoreCSPackage.Literals.OC_LIN_ECORE_CONSTRAINT_CS__IS_CALLABLE, 12 /* 'callable' */);
+		// 84: |OCLinEcoreConstraintCS::isCallable|
+		serializationMatchTerms[84] = createSerializationMatchTermEStructuralFeatureSize(OCLinEcoreCSPackage.Literals.OC_LIN_ECORE_CONSTRAINT_CS__IS_CALLABLE);
+		// 85: |OperationCS::ownedBodyExpressions|
+		serializationMatchTerms[85] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.OPERATION_CS__OWNED_BODY_EXPRESSIONS);
+		// 86: |OperationCS::ownedExceptions|
+		serializationMatchTerms[86] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.OPERATION_CS__OWNED_EXCEPTIONS);
+		// 87: |OperationCS::ownedParameters|
+		serializationMatchTerms[87] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.OPERATION_CS__OWNED_PARAMETERS);
+		// 88: |OperationCS::ownedPostconditions|
+		serializationMatchTerms[88] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.OPERATION_CS__OWNED_POSTCONDITIONS);
+		// 89: |OperationCS::ownedPreconditions|
+		serializationMatchTerms[89] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.OPERATION_CS__OWNED_PRECONDITIONS);
+		// 90: |OperatorExpCS::ownedRight|
+		serializationMatchTerms[90] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.OPERATOR_EXP_CS__OWNED_RIGHT);
+		// 91: |PackageCS::nsPrefix|
+		serializationMatchTerms[91] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PACKAGE_CS__NS_PREFIX);
+		// 92: |PackageCS::nsURI|
+		serializationMatchTerms[92] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PACKAGE_CS__NS_URI);
+		// 93: |PackageCS::ownedClasses|
+		serializationMatchTerms[93] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PACKAGE_CS__OWNED_CLASSES);
+		// 94: |PackageOwnerCS::ownedPackages|
+		serializationMatchTerms[94] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PACKAGE_OWNER_CS__OWNED_PACKAGES);
+		// 95: |PathElementCS::referredElement|
+		serializationMatchTerms[95] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PATH_ELEMENT_CS__REFERRED_ELEMENT);
+		// 96: |PathNameCS::ownedPathElements|
+		serializationMatchTerms[96] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PATH_NAME_CS__OWNED_PATH_ELEMENTS);
+		// 97: |PatternExpCS::ownedPatternType|
+		serializationMatchTerms[97] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.PATTERN_EXP_CS__OWNED_PATTERN_TYPE);
+		// 98: |PatternExpCS::patternVariableName|
+		serializationMatchTerms[98] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.PATTERN_EXP_CS__PATTERN_VARIABLE_NAME);
+		// 99: |PrimitiveTypeRefCS::name|
+		serializationMatchTerms[99] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.PRIMITIVE_TYPE_REF_CS__NAME);
+		// 100: |ReferenceCS::ownedImplicitOpposites|
+		serializationMatchTerms[100] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.REFERENCE_CS__OWNED_IMPLICIT_OPPOSITES);
+		// 101: |ReferenceCS::referredKeys|
+		serializationMatchTerms[101] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.REFERENCE_CS__REFERRED_KEYS);
+		// 102: |ReferenceCS::referredOpposite|
+		serializationMatchTerms[102] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.REFERENCE_CS__REFERRED_OPPOSITE);
+		// 103: |RootCS::ownedImports|
+		serializationMatchTerms[103] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.ROOT_CS__OWNED_IMPORTS);
+		// 104: |SelfExpCS::name|
+		serializationMatchTerms[104] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.SELF_EXP_CS__NAME);
+		// 105: |ShadowPartCS::ownedInitExpression|
+		serializationMatchTerms[105] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.SHADOW_PART_CS__OWNED_INIT_EXPRESSION);
+		// 106: |ShadowPartCS::referredProperty|
+		serializationMatchTerms[106] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.SHADOW_PART_CS__REFERRED_PROPERTY);
+		// 107: |SpecificationCS::exprString|
+		serializationMatchTerms[107] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.SPECIFICATION_CS__EXPR_STRING);
+		// 108: |SquareBracketedClauseCS::ownedTerms|
+		serializationMatchTerms[108] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.SQUARE_BRACKETED_CLAUSE_CS__OWNED_TERMS);
+		// 109: |StringLiteralExpCS::segments|
+		serializationMatchTerms[109] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.STRING_LITERAL_EXP_CS__SEGMENTS);
+		// 110: |StructuralFeatureCS::default|
+		serializationMatchTerms[110] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.STRUCTURAL_FEATURE_CS__DEFAULT);
+		// 111: |StructuralFeatureCS::ownedDefaultExpressions|
+		serializationMatchTerms[111] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.STRUCTURAL_FEATURE_CS__OWNED_DEFAULT_EXPRESSIONS);
+		// 112: |StructuredClassCS::isAbstract.'abstract'|
+		serializationMatchTerms[112] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__IS_ABSTRACT, 11 /* 'abstract' */);
+		// 113: |StructuredClassCS::isInterface.'interface'|
+		serializationMatchTerms[113] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__IS_INTERFACE, 15 /* 'interface' */);
+		// 114: |StructuredClassCS::ownedMetaclass|
+		serializationMatchTerms[114] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_METACLASS);
+		// 115: |StructuredClassCS::ownedOperations|
+		serializationMatchTerms[115] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_OPERATIONS);
+		// 116: |StructuredClassCS::ownedProperties|
+		serializationMatchTerms[116] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_PROPERTIES);
+		// 117: |StructuredClassCS::ownedSuperTypes|
+		serializationMatchTerms[117] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.STRUCTURED_CLASS_CS__OWNED_SUPER_TYPES);
+		// 118: |SysMLCS::value|
+		serializationMatchTerms[118] = createSerializationMatchTermEStructuralFeatureSize(OCLinEcoreCSPackage.Literals.SYS_MLCS__VALUE);
+		// 119: |TemplateBindingCS::ownedMultiplicity|
+		serializationMatchTerms[119] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TEMPLATE_BINDING_CS__OWNED_MULTIPLICITY);
+		// 120: |TemplateBindingCS::ownedSubstitutions|
+		serializationMatchTerms[120] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TEMPLATE_BINDING_CS__OWNED_SUBSTITUTIONS);
+		// 121: |TemplateParameterSubstitutionCS::ownedActualParameter|
+		serializationMatchTerms[121] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TEMPLATE_PARAMETER_SUBSTITUTION_CS__OWNED_ACTUAL_PARAMETER);
+		// 122: |TemplateSignatureCS::ownedParameters|
+		serializationMatchTerms[122] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TEMPLATE_SIGNATURE_CS__OWNED_PARAMETERS);
+		// 123: |TemplateableElementCS::ownedSignature|
+		serializationMatchTerms[123] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TEMPLATEABLE_ELEMENT_CS__OWNED_SIGNATURE);
+		// 124: |TupleLiteralExpCS::ownedParts|
+		serializationMatchTerms[124] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.TUPLE_LITERAL_EXP_CS__OWNED_PARTS);
+		// 125: |TupleTypeCS::name.'Tuple'|
+		serializationMatchTerms[125] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TUPLE_TYPE_CS__NAME, 10 /* 'Tuple' */);
+		// 126: |TupleTypeCS::ownedParts|
+		serializationMatchTerms[126] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TUPLE_TYPE_CS__OWNED_PARTS);
+		// 127: |TypeLiteralExpCS::ownedPathName|
+		serializationMatchTerms[127] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.TYPE_LITERAL_EXP_CS__OWNED_PATH_NAME);
+		// 128: |TypeLiteralExpCS::ownedType|
+		serializationMatchTerms[128] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.TYPE_LITERAL_EXP_CS__OWNED_TYPE);
+		// 129: |TypeNameExpCS::ownedCurlyBracketedClause|
+		serializationMatchTerms[129] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.TYPE_NAME_EXP_CS__OWNED_CURLY_BRACKETED_CLAUSE);
+		// 130: |TypeNameExpCS::ownedPathName|
+		serializationMatchTerms[130] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.TYPE_NAME_EXP_CS__OWNED_PATH_NAME);
+		// 131: |TypeNameExpCS::ownedPatternGuard|
+		serializationMatchTerms[131] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.TYPE_NAME_EXP_CS__OWNED_PATTERN_GUARD);
+		// 132: |TypeParameterCS::ownedExtends|
+		serializationMatchTerms[132] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPE_PARAMETER_CS__OWNED_EXTENDS);
+		// 133: |TypedElementCS::ownedType|
+		serializationMatchTerms[133] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__OWNED_TYPE);
+		// 134: |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'|
+		serializationMatchTerms[134] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS, 0 /* '!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile' */);
+		// 135: |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'|
+		serializationMatchTerms[135] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS, 1 /* '!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile' */);
+		// 136: |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'|
+		serializationMatchTerms[136] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS, 2 /* '!derived|!ordered|!transient|!unique|derived|ordered|transient|unique' */);
+		// 137: |TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'|
+		serializationMatchTerms[137] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS, 3 /* '!ordered|!unique|ordered|unique' */);
+		// 138: |TypedElementCS::qualifiers.'definition'|
+		serializationMatchTerms[138] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS, 13 /* 'definition' */);
+		// 139: |TypedElementCS::qualifiers.'static'|
+		serializationMatchTerms[139] = createSerializationMatchTermEAttributeSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS, 21 /* 'static' */);
+		// 140: |TypedElementCS::qualifiers|
+		serializationMatchTerms[140] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPED_ELEMENT_CS__QUALIFIERS);
+		// 141: |TypedRefCS::ownedMultiplicity|
+		serializationMatchTerms[141] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPED_REF_CS__OWNED_MULTIPLICITY);
+		// 142: |TypedTypeRefCS::isTypeof|
+		serializationMatchTerms[142] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPED_TYPE_REF_CS__IS_TYPEOF);
+		// 143: |TypedTypeRefCS::ownedBinding|
+		serializationMatchTerms[143] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPED_TYPE_REF_CS__OWNED_BINDING);
+		// 144: |TypedTypeRefCS::ownedPathName|
+		serializationMatchTerms[144] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.TYPED_TYPE_REF_CS__OWNED_PATH_NAME);
+		// 145: |VariableCS::ownedInitExpression|
+		serializationMatchTerms[145] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.VARIABLE_CS__OWNED_INIT_EXPRESSION);
+		// 146: |VariableCS::ownedType|
+		serializationMatchTerms[146] = createSerializationMatchTermEStructuralFeatureSize(EssentialOCLCSPackage.Literals.VARIABLE_CS__OWNED_TYPE);
+		// 147: |WildcardTypeRefCS::ownedExtends|
+		serializationMatchTerms[147] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.WILDCARD_TYPE_REF_CS__OWNED_EXTENDS);
+		// 148: |WildcardTypeRefCS::ownedSuper|
+		serializationMatchTerms[148] = createSerializationMatchTermEStructuralFeatureSize(BaseCSPackage.Literals.WILDCARD_TYPE_REF_CS__OWNED_SUPER);
+		// 149: (|AbstractNameExpCS::ownedPathName| - 1)
+		serializationMatchTerms[149] = createSerializationMatchTermSubtract(4, 1);
+		// 150: (|AnnotationElementCS::ownedDetails| - 1)
+		serializationMatchTerms[150] = createSerializationMatchTermSubtract(9, 1);
+		// 151: (|AnnotationElementCS::ownedDetails| > 0)
+		serializationMatchTerms[151] = createSerializationMatchTermGreaterThan(9, 0);
+		// 152: (|BooleanLiteralExpCS::symbol.'false|true'| - 1)
+		serializationMatchTerms[152] = createSerializationMatchTermSubtract(10, 1);
+		// 153: (|CollectionLiteralExpCS::ownedParts| - 1)
+		serializationMatchTerms[153] = createSerializationMatchTermSubtract(13, 1);
+		// 154: (|CollectionLiteralExpCS::ownedParts| > 0)
+		serializationMatchTerms[154] = createSerializationMatchTermGreaterThan(13, 0);
+		// 155: (|CollectionLiteralExpCS::ownedType| - 1)
+		serializationMatchTerms[155] = createSerializationMatchTermSubtract(14, 1);
+		// 156: (|CollectionLiteralPartCS::ownedExpression| - 1)
 		serializationMatchTerms[156] = createSerializationMatchTermSubtract(15, 1);
-		// 157: (|CollectionLiteralPartCS::ownedExpression| - 1)
-		serializationMatchTerms[157] = createSerializationMatchTermSubtract(16, 1);
-		// 158: (|CollectionPatternCS::ownedParts| - 1)
-		serializationMatchTerms[158] = createSerializationMatchTermSubtract(18, 1);
-		// 159: (|CollectionPatternCS::ownedType| - 1)
-		serializationMatchTerms[159] = createSerializationMatchTermSubtract(20, 1);
-		// 160: (|CollectionTypeCS::name| - 1)
-		serializationMatchTerms[160] = createSerializationMatchTermSubtract(22, 1);
-		// 161: (|ConstraintCS::stereotype.'invariant'| - 1)
+		// 157: (|CollectionPatternCS::ownedParts| - 1)
+		serializationMatchTerms[157] = createSerializationMatchTermSubtract(17, 1);
+		// 158: (|CollectionPatternCS::ownedType| - 1)
+		serializationMatchTerms[158] = createSerializationMatchTermSubtract(19, 1);
+		// 159: (|CollectionTypeCS::name| - 1)
+		serializationMatchTerms[159] = createSerializationMatchTermSubtract(21, 1);
+		// 160: (|ConstraintCS::stereotype.'invariant'| - 1)
+		serializationMatchTerms[160] = createSerializationMatchTermSubtract(26, 1);
+		// 161: (|ConstraintCS::stereotype.'postcondition'| - 1)
 		serializationMatchTerms[161] = createSerializationMatchTermSubtract(27, 1);
-		// 162: (|ConstraintCS::stereotype.'postcondition'| - 1)
+		// 162: (|ConstraintCS::stereotype.'precondition'| - 1)
 		serializationMatchTerms[162] = createSerializationMatchTermSubtract(28, 1);
-		// 163: (|ConstraintCS::stereotype.'precondition'| - 1)
+		// 163: (|ContextCS::ownedExpression| - 1)
 		serializationMatchTerms[163] = createSerializationMatchTermSubtract(29, 1);
-		// 164: (|ContextCS::ownedExpression| - 1)
+		// 164: (|CurlyBracketedClauseCS::ownedParts| - 1)
 		serializationMatchTerms[164] = createSerializationMatchTermSubtract(30, 1);
-		// 165: (|CurlyBracketedClauseCS::ownedParts| - 1)
-		serializationMatchTerms[165] = createSerializationMatchTermSubtract(31, 1);
-		// 166: (|CurlyBracketedClauseCS::ownedParts| > 0)
-		serializationMatchTerms[166] = createSerializationMatchTermGreaterThan(31, 0);
-		// 167: (|ExpSpecificationCS::ownedExpression| - 1)
-		serializationMatchTerms[167] = createSerializationMatchTermSubtract(43, 1);
-		// 168: (|IfExpCS::ownedCondition| - 1)
+		// 165: (|CurlyBracketedClauseCS::ownedParts| > 0)
+		serializationMatchTerms[165] = createSerializationMatchTermGreaterThan(30, 0);
+		// 166: (|ExpSpecificationCS::ownedExpression| - 1)
+		serializationMatchTerms[166] = createSerializationMatchTermSubtract(42, 1);
+		// 167: (|IfExpCS::ownedCondition| - 1)
+		serializationMatchTerms[167] = createSerializationMatchTermSubtract(44, 1);
+		// 168: (|IfExpCS::ownedElseExpression| - 1)
 		serializationMatchTerms[168] = createSerializationMatchTermSubtract(45, 1);
-		// 169: (|IfExpCS::ownedElseExpression| - 1)
-		serializationMatchTerms[169] = createSerializationMatchTermSubtract(46, 1);
-		// 170: (|IfExpCS::ownedThenExpression| - 1)
+		// 169: (|IfExpCS::ownedThenExpression| - 1)
+		serializationMatchTerms[169] = createSerializationMatchTermSubtract(47, 1);
+		// 170: (|IfThenExpCS::ownedCondition| - 1)
 		serializationMatchTerms[170] = createSerializationMatchTermSubtract(48, 1);
-		// 171: (|IfThenExpCS::ownedCondition| - 1)
+		// 171: (|IfThenExpCS::ownedThenExpression| - 1)
 		serializationMatchTerms[171] = createSerializationMatchTermSubtract(49, 1);
-		// 172: (|IfThenExpCS::ownedThenExpression| - 1)
-		serializationMatchTerms[172] = createSerializationMatchTermSubtract(50, 1);
-		// 173: (|ImportCS::ownedPathName| - 1)
+		// 172: (|ImportCS::ownedPathName| - 1)
+		serializationMatchTerms[172] = createSerializationMatchTermSubtract(51, 1);
+		// 173: (|InfixExpCS::ownedLeft| - 1)
 		serializationMatchTerms[173] = createSerializationMatchTermSubtract(52, 1);
-		// 174: (|InfixExpCS::ownedLeft| - 1)
+		// 174: (|LambdaLiteralExpCS::ownedExpressionCS| - 1)
 		serializationMatchTerms[174] = createSerializationMatchTermSubtract(53, 1);
-		// 175: (|LambdaLiteralExpCS::ownedExpressionCS| - 1)
-		serializationMatchTerms[175] = createSerializationMatchTermSubtract(54, 1);
-		// 176: (|LetExpCS::ownedInExpression| - 1)
+		// 175: (|LetExpCS::ownedInExpression| - 1)
+		serializationMatchTerms[175] = createSerializationMatchTermSubtract(55, 1);
+		// 176: (|LetExpCS::ownedVariables| - 1)
 		serializationMatchTerms[176] = createSerializationMatchTermSubtract(56, 1);
-		// 177: (|LetExpCS::ownedVariables| - 1)
-		serializationMatchTerms[177] = createSerializationMatchTermSubtract(57, 1);
-		// 178: (|MapLiteralExpCS::ownedParts| - 1)
-		serializationMatchTerms[178] = createSerializationMatchTermSubtract(59, 1);
-		// 179: (|MapLiteralExpCS::ownedParts| > 0)
-		serializationMatchTerms[179] = createSerializationMatchTermGreaterThan(59, 0);
-		// 180: (|MapLiteralExpCS::ownedType| - 1)
+		// 177: (|MapLiteralExpCS::ownedParts| - 1)
+		serializationMatchTerms[177] = createSerializationMatchTermSubtract(58, 1);
+		// 178: (|MapLiteralExpCS::ownedParts| > 0)
+		serializationMatchTerms[178] = createSerializationMatchTermGreaterThan(58, 0);
+		// 179: (|MapLiteralExpCS::ownedType| - 1)
+		serializationMatchTerms[179] = createSerializationMatchTermSubtract(59, 1);
+		// 180: (|MapLiteralPartCS::ownedKey| - 1)
 		serializationMatchTerms[180] = createSerializationMatchTermSubtract(60, 1);
-		// 181: (|MapLiteralPartCS::ownedKey| - 1)
+		// 181: (|MapLiteralPartCS::ownedValue| - 1)
 		serializationMatchTerms[181] = createSerializationMatchTermSubtract(61, 1);
-		// 182: (|MapLiteralPartCS::ownedValue| - 1)
+		// 182: (|MapTypeCS::name.'Map'| - 1)
 		serializationMatchTerms[182] = createSerializationMatchTermSubtract(62, 1);
-		// 183: (|MapTypeCS::name.'Map'| - 1)
-		serializationMatchTerms[183] = createSerializationMatchTermSubtract(63, 1);
-		// 184: (|MapTypeCS::ownedKeyType| - V0)
-		serializationMatchTerms[184] = createSerializationMatchTermSubtract(64, 2);
-		// 185: (|ModelElementCS::ownedAnnotations| > 0)
-		serializationMatchTerms[185] = createSerializationMatchTermGreaterThan(66, 0);
-		// 186: (|ModelElementRefCS::ownedPathName| - 1)
-		serializationMatchTerms[186] = createSerializationMatchTermSubtract(67, 1);
-		// 187: (|MultiplicityBoundsCS::lowerBound| - 1)
-		serializationMatchTerms[187] = createSerializationMatchTermSubtract(68, 1);
-		// 188: (|MultiplicityCS::isNullFree.'|1'| - 1)
-		serializationMatchTerms[188] = createSerializationMatchTermSubtract(70, 1);
-		// 189: (|MultiplicityStringCS::stringBounds.'*|+|?'| - 1)
-		serializationMatchTerms[189] = createSerializationMatchTermSubtract(72, 1);
-		// 190: (|NamedElementCS::name| - 1)
-		serializationMatchTerms[190] = createSerializationMatchTermSubtract(73, 1);
-		// 191: (|NavigatingArgCS::ownedCoIterator| - 1)
-		serializationMatchTerms[191] = createSerializationMatchTermSubtract(74, 1);
-		// 192: (|NavigatingArgCS::ownedInitExpression| - 1)
-		serializationMatchTerms[192] = createSerializationMatchTermSubtract(75, 1);
-		// 193: (|NavigatingArgCS::ownedNameExpression| - 1)
-		serializationMatchTerms[193] = createSerializationMatchTermSubtract(76, 1);
-		// 194: (|NavigatingArgCS::ownedType| - 1)
-		serializationMatchTerms[194] = createSerializationMatchTermSubtract(77, 1);
-		// 195: (|NavigatingArgCS::prefix.','| - 1)
-		serializationMatchTerms[195] = createSerializationMatchTermSubtract(78, 1);
-		// 196: (|NavigatingArgCS::prefix.';'| - 1)
-		serializationMatchTerms[196] = createSerializationMatchTermSubtract(79, 1);
-		// 197: (|NavigatingArgCS::prefix.'|'| - 1)
-		serializationMatchTerms[197] = createSerializationMatchTermSubtract(80, 1);
-		// 198: (|NestedExpCS::ownedExpression| - 1)
-		serializationMatchTerms[198] = createSerializationMatchTermSubtract(82, 1);
-		// 199: (|NumberLiteralExpCS::symbol| - 1)
-		serializationMatchTerms[199] = createSerializationMatchTermSubtract(83, 1);
-		// 200: (|OperationCS::ownedBodyExpressions| > 0)
+		// 183: (|ModelElementCS::ownedAnnotations| > 0)
+		serializationMatchTerms[183] = createSerializationMatchTermGreaterThan(65, 0);
+		// 184: (|ModelElementRefCS::ownedPathName| - 1)
+		serializationMatchTerms[184] = createSerializationMatchTermSubtract(66, 1);
+		// 185: (|MultiplicityBoundsCS::lowerBound| - 1)
+		serializationMatchTerms[185] = createSerializationMatchTermSubtract(67, 1);
+		// 186: (|MultiplicityCS::isNullFree.'|1'| - 1)
+		serializationMatchTerms[186] = createSerializationMatchTermSubtract(69, 1);
+		// 187: (|MultiplicityStringCS::stringBounds.'*|+|?'| - 1)
+		serializationMatchTerms[187] = createSerializationMatchTermSubtract(71, 1);
+		// 188: (|NamedElementCS::name| - 1)
+		serializationMatchTerms[188] = createSerializationMatchTermSubtract(72, 1);
+		// 189: (|NavigatingArgCS::ownedCoIterator| - 1)
+		serializationMatchTerms[189] = createSerializationMatchTermSubtract(73, 1);
+		// 190: (|NavigatingArgCS::ownedInitExpression| - 1)
+		serializationMatchTerms[190] = createSerializationMatchTermSubtract(74, 1);
+		// 191: (|NavigatingArgCS::ownedNameExpression| - 1)
+		serializationMatchTerms[191] = createSerializationMatchTermSubtract(75, 1);
+		// 192: (|NavigatingArgCS::ownedType| - 1)
+		serializationMatchTerms[192] = createSerializationMatchTermSubtract(76, 1);
+		// 193: (|NavigatingArgCS::prefix.','| - 1)
+		serializationMatchTerms[193] = createSerializationMatchTermSubtract(77, 1);
+		// 194: (|NavigatingArgCS::prefix.';'| - 1)
+		serializationMatchTerms[194] = createSerializationMatchTermSubtract(78, 1);
+		// 195: (|NavigatingArgCS::prefix.'|'| - 1)
+		serializationMatchTerms[195] = createSerializationMatchTermSubtract(79, 1);
+		// 196: (|NestedExpCS::ownedExpression| - 1)
+		serializationMatchTerms[196] = createSerializationMatchTermSubtract(81, 1);
+		// 197: (|NumberLiteralExpCS::symbol| - 1)
+		serializationMatchTerms[197] = createSerializationMatchTermSubtract(82, 1);
+		// 198: (|OperationCS::ownedBodyExpressions| > 0)
+		serializationMatchTerms[198] = createSerializationMatchTermGreaterThan(85, 0);
+		// 199: (|OperationCS::ownedExceptions| - 1)
+		serializationMatchTerms[199] = createSerializationMatchTermSubtract(86, 1);
+		// 200: (|OperationCS::ownedExceptions| > 0)
 		serializationMatchTerms[200] = createSerializationMatchTermGreaterThan(86, 0);
-		// 201: (|OperationCS::ownedExceptions| - 1)
+		// 201: (|OperationCS::ownedParameters| - 1)
 		serializationMatchTerms[201] = createSerializationMatchTermSubtract(87, 1);
-		// 202: (|OperationCS::ownedExceptions| > 0)
+		// 202: (|OperationCS::ownedParameters| > 0)
 		serializationMatchTerms[202] = createSerializationMatchTermGreaterThan(87, 0);
-		// 203: (|OperationCS::ownedParameters| - 1)
-		serializationMatchTerms[203] = createSerializationMatchTermSubtract(88, 1);
-		// 204: (|OperationCS::ownedParameters| > 0)
-		serializationMatchTerms[204] = createSerializationMatchTermGreaterThan(88, 0);
-		// 205: (|OperatorExpCS::ownedRight| - 1)
-		serializationMatchTerms[205] = createSerializationMatchTermSubtract(91, 1);
-		// 206: (|PathElementCS::referredElement| - 1)
-		serializationMatchTerms[206] = createSerializationMatchTermSubtract(96, 1);
-		// 207: (|PathNameCS::ownedPathElements| - 1)
-		serializationMatchTerms[207] = createSerializationMatchTermSubtract(97, 1);
-		// 208: (|PatternExpCS::ownedPatternType| - 1)
-		serializationMatchTerms[208] = createSerializationMatchTermSubtract(98, 1);
-		// 209: (|PrimitiveTypeRefCS::name| - 1)
-		serializationMatchTerms[209] = createSerializationMatchTermSubtract(100, 1);
-		// 210: (|ReferenceCS::referredKeys| - 1)
-		serializationMatchTerms[210] = createSerializationMatchTermSubtract(102, 1);
-		// 211: (|ReferenceCS::referredKeys| > 0)
-		serializationMatchTerms[211] = createSerializationMatchTermGreaterThan(102, 0);
-		// 212: (|ShadowPartCS::ownedInitExpression| - 1)
-		serializationMatchTerms[212] = createSerializationMatchTermSubtract(106, 1);
-		// 213: (|ShadowPartCS::referredProperty| - 1)
-		serializationMatchTerms[213] = createSerializationMatchTermSubtract(107, 1);
-		// 214: (|SpecificationCS::exprString| - 1)
-		serializationMatchTerms[214] = createSerializationMatchTermSubtract(108, 1);
-		// 215: (|SquareBracketedClauseCS::ownedTerms| - 1)
-		serializationMatchTerms[215] = createSerializationMatchTermSubtract(109, 1);
-		// 216: (|StructuralFeatureCS::ownedDefaultExpressions| > 0)
-		serializationMatchTerms[216] = createSerializationMatchTermGreaterThan(112, 0);
-		// 217: (|StructuredClassCS::isInterface.'interface'| > 0)
-		serializationMatchTerms[217] = createSerializationMatchTermGreaterThan(114, 0);
-		// 218: (|StructuredClassCS::ownedSuperTypes| - 1)
-		serializationMatchTerms[218] = createSerializationMatchTermSubtract(118, 1);
-		// 219: (|StructuredClassCS::ownedSuperTypes| > 0)
-		serializationMatchTerms[219] = createSerializationMatchTermGreaterThan(118, 0);
-		// 220: (|TemplateBindingCS::ownedSubstitutions| - 1)
-		serializationMatchTerms[220] = createSerializationMatchTermSubtract(121, 1);
-		// 221: (|TemplateParameterSubstitutionCS::ownedActualParameter| - 1)
-		serializationMatchTerms[221] = createSerializationMatchTermSubtract(122, 1);
-		// 222: (|TemplateSignatureCS::ownedParameters| - 1)
-		serializationMatchTerms[222] = createSerializationMatchTermSubtract(123, 1);
-		// 223: (|TupleLiteralExpCS::ownedParts| - 1)
-		serializationMatchTerms[223] = createSerializationMatchTermSubtract(125, 1);
-		// 224: (|TupleTypeCS::name.'Tuple'| - 1)
-		serializationMatchTerms[224] = createSerializationMatchTermSubtract(126, 1);
-		// 225: (|TupleTypeCS::ownedParts| - 1)
-		serializationMatchTerms[225] = createSerializationMatchTermSubtract(127, 1);
-		// 226: (|TupleTypeCS::ownedParts| > 0)
-		serializationMatchTerms[226] = createSerializationMatchTermGreaterThan(127, 0);
-		// 227: (|TypeLiteralExpCS::ownedType| - 1)
-		serializationMatchTerms[227] = createSerializationMatchTermSubtract(129, 1);
-		// 228: (|TypeNameExpCS::ownedPathName| - 1)
-		serializationMatchTerms[228] = createSerializationMatchTermSubtract(131, 1);
-		// 229: (|TypeParameterCS::ownedExtends| - 1)
+		// 203: (|OperatorExpCS::ownedRight| - 1)
+		serializationMatchTerms[203] = createSerializationMatchTermSubtract(90, 1);
+		// 204: (|PathElementCS::referredElement| - 1)
+		serializationMatchTerms[204] = createSerializationMatchTermSubtract(95, 1);
+		// 205: (|PathNameCS::ownedPathElements| - 1)
+		serializationMatchTerms[205] = createSerializationMatchTermSubtract(96, 1);
+		// 206: (|PatternExpCS::ownedPatternType| - 1)
+		serializationMatchTerms[206] = createSerializationMatchTermSubtract(97, 1);
+		// 207: (|PrimitiveTypeRefCS::name| - 1)
+		serializationMatchTerms[207] = createSerializationMatchTermSubtract(99, 1);
+		// 208: (|ReferenceCS::referredKeys| - 1)
+		serializationMatchTerms[208] = createSerializationMatchTermSubtract(101, 1);
+		// 209: (|ReferenceCS::referredKeys| > 0)
+		serializationMatchTerms[209] = createSerializationMatchTermGreaterThan(101, 0);
+		// 210: (|ShadowPartCS::ownedInitExpression| - 1)
+		serializationMatchTerms[210] = createSerializationMatchTermSubtract(105, 1);
+		// 211: (|ShadowPartCS::referredProperty| - 1)
+		serializationMatchTerms[211] = createSerializationMatchTermSubtract(106, 1);
+		// 212: (|SpecificationCS::exprString| - 1)
+		serializationMatchTerms[212] = createSerializationMatchTermSubtract(107, 1);
+		// 213: (|SquareBracketedClauseCS::ownedTerms| - 1)
+		serializationMatchTerms[213] = createSerializationMatchTermSubtract(108, 1);
+		// 214: (|StructuralFeatureCS::ownedDefaultExpressions| > 0)
+		serializationMatchTerms[214] = createSerializationMatchTermGreaterThan(111, 0);
+		// 215: (|StructuredClassCS::isInterface.'interface'| > 0)
+		serializationMatchTerms[215] = createSerializationMatchTermGreaterThan(113, 0);
+		// 216: (|StructuredClassCS::ownedSuperTypes| - 1)
+		serializationMatchTerms[216] = createSerializationMatchTermSubtract(117, 1);
+		// 217: (|StructuredClassCS::ownedSuperTypes| > 0)
+		serializationMatchTerms[217] = createSerializationMatchTermGreaterThan(117, 0);
+		// 218: (|TemplateBindingCS::ownedSubstitutions| - 1)
+		serializationMatchTerms[218] = createSerializationMatchTermSubtract(120, 1);
+		// 219: (|TemplateParameterSubstitutionCS::ownedActualParameter| - 1)
+		serializationMatchTerms[219] = createSerializationMatchTermSubtract(121, 1);
+		// 220: (|TemplateSignatureCS::ownedParameters| - 1)
+		serializationMatchTerms[220] = createSerializationMatchTermSubtract(122, 1);
+		// 221: (|TupleLiteralExpCS::ownedParts| - 1)
+		serializationMatchTerms[221] = createSerializationMatchTermSubtract(124, 1);
+		// 222: (|TupleTypeCS::name.'Tuple'| - 1)
+		serializationMatchTerms[222] = createSerializationMatchTermSubtract(125, 1);
+		// 223: (|TupleTypeCS::ownedParts| - 1)
+		serializationMatchTerms[223] = createSerializationMatchTermSubtract(126, 1);
+		// 224: (|TupleTypeCS::ownedParts| > 0)
+		serializationMatchTerms[224] = createSerializationMatchTermGreaterThan(126, 0);
+		// 225: (|TypeLiteralExpCS::ownedType| - 1)
+		serializationMatchTerms[225] = createSerializationMatchTermSubtract(128, 1);
+		// 226: (|TypeNameExpCS::ownedPathName| - 1)
+		serializationMatchTerms[226] = createSerializationMatchTermSubtract(130, 1);
+		// 227: (|TypeParameterCS::ownedExtends| - 1)
+		serializationMatchTerms[227] = createSerializationMatchTermSubtract(132, 1);
+		// 228: (|TypeParameterCS::ownedExtends| > 0)
+		serializationMatchTerms[228] = createSerializationMatchTermGreaterThan(132, 0);
+		// 229: (|TypedElementCS::ownedType| - 1)
 		serializationMatchTerms[229] = createSerializationMatchTermSubtract(133, 1);
-		// 230: (|TypeParameterCS::ownedExtends| > 0)
-		serializationMatchTerms[230] = createSerializationMatchTermGreaterThan(133, 0);
-		// 231: (|TypedElementCS::ownedType| - 1)
-		serializationMatchTerms[231] = createSerializationMatchTermSubtract(134, 1);
-		// 232: (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0)
-		serializationMatchTerms[232] = createSerializationMatchTermGreaterThan(135, 0);
-		// 233: (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0)
-		serializationMatchTerms[233] = createSerializationMatchTermGreaterThan(136, 0);
-		// 234: (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0)
-		serializationMatchTerms[234] = createSerializationMatchTermGreaterThan(137, 0);
-		// 235: (|TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| > 0)
-		serializationMatchTerms[235] = createSerializationMatchTermGreaterThan(138, 0);
-		// 236: (|TypedElementCS::qualifiers.'definition'| - 1)
-		serializationMatchTerms[236] = createSerializationMatchTermSubtract(139, 1);
-		// 237: (|TypedElementCS::qualifiers.'static'| - 1)
-		serializationMatchTerms[237] = createSerializationMatchTermSubtract(140, 1);
-		// 238: (|TypedTypeRefCS::ownedBinding| - 1)
-		serializationMatchTerms[238] = createSerializationMatchTermSubtract(144, 1);
-		// 239: (|TypedTypeRefCS::ownedPathName| - 1)
-		serializationMatchTerms[239] = createSerializationMatchTermSubtract(145, 1);
-		// 240: (|VariableCS::ownedInitExpression| - 1)
-		serializationMatchTerms[240] = createSerializationMatchTermSubtract(146, 1);
+		// 230: (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0)
+		serializationMatchTerms[230] = createSerializationMatchTermGreaterThan(134, 0);
+		// 231: (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0)
+		serializationMatchTerms[231] = createSerializationMatchTermGreaterThan(135, 0);
+		// 232: (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0)
+		serializationMatchTerms[232] = createSerializationMatchTermGreaterThan(136, 0);
+		// 233: (|TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| > 0)
+		serializationMatchTerms[233] = createSerializationMatchTermGreaterThan(137, 0);
+		// 234: (|TypedElementCS::qualifiers.'definition'| - 1)
+		serializationMatchTerms[234] = createSerializationMatchTermSubtract(138, 1);
+		// 235: (|TypedElementCS::qualifiers.'static'| - 1)
+		serializationMatchTerms[235] = createSerializationMatchTermSubtract(139, 1);
+		// 236: (|TypedTypeRefCS::ownedBinding| - 1)
+		serializationMatchTerms[236] = createSerializationMatchTermSubtract(143, 1);
+		// 237: (|TypedTypeRefCS::ownedPathName| - 1)
+		serializationMatchTerms[237] = createSerializationMatchTermSubtract(144, 1);
+		// 238: (|VariableCS::ownedInitExpression| - 1)
+		serializationMatchTerms[238] = createSerializationMatchTermSubtract(145, 1);
 	}
 
 	/**
@@ -4035,7 +4030,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::FirstPathElementCS-0(basecs::PathElementCS): referredElement=UnrestrictedName
 		serializationRules[0] = createSerializationRule("FirstPathElementCS-0", 31,
 			createSerializationMatchSteps(
-				41		/* assert (|PathElementCS::referredElement| - 1) == 0 */
+				40		/* assert (|PathElementCS::referredElement| - 1) == 0 */
 			),
 			createSerializationSteps(
 				283		/* PathElementCS::referredElement=UnrestrictedName || soft-space value soft-space */
@@ -4047,9 +4042,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::MultiplicityBoundsCS-0(basecs::MultiplicityBoundsCS): { lowerBound=LOWER { ".." upperBound=UPPER }[?] }
 		serializationRules[1] = createSerializationRule("MultiplicityBoundsCS-0", 55,
 			createSerializationMatchSteps(
-				72		/* assert |MultiplicityCS::isNullFree| == 0 */,
-				128		/* assign V0 = |MultiplicityBoundsCS::upperBound| */,
-				27		/* assert (|MultiplicityBoundsCS::lowerBound| - 1) == 0 */
+				71		/* assert |MultiplicityCS::isNullFree| == 0 */,
+				127		/* assign V0 = |MultiplicityBoundsCS::upperBound| */,
+				26		/* assert (|MultiplicityBoundsCS::lowerBound| - 1) == 0 */
 			),
 			createSerializationSteps(
 				13		/* MultiplicityBoundsCS::lowerBound=LOWER || soft-space value soft-space */,
@@ -4064,9 +4059,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::MultiplicityCS-0(basecs::MultiplicityBoundsCS): { "[" { lowerBound=LOWER { ".." upperBound=UPPER }[?] } "|?" "]" }
 		serializationRules[2] = createSerializationRule("MultiplicityCS-0", 56,
 			createSerializationMatchSteps(
-				72		/* assert |MultiplicityCS::isNullFree| == 0 */,
-				128		/* assign V0 = |MultiplicityBoundsCS::upperBound| */,
-				27		/* assert (|MultiplicityBoundsCS::lowerBound| - 1) == 0 */
+				71		/* assert |MultiplicityCS::isNullFree| == 0 */,
+				127		/* assign V0 = |MultiplicityBoundsCS::upperBound| */,
+				26		/* assert (|MultiplicityBoundsCS::lowerBound| - 1) == 0 */
 			),
 			createSerializationSteps(
 				141		/* '[' || no-space value no-space */,
@@ -4084,9 +4079,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::MultiplicityCS-1(basecs::MultiplicityBoundsCS): { "[" { lowerBound=LOWER { ".." upperBound=UPPER }[?] } isNullFree?="|1" "]" }
 		serializationRules[3] = createSerializationRule("MultiplicityCS-1", 56,
 			createSerializationMatchSteps(
-				28		/* assert (|MultiplicityCS::isNullFree.'|1'| - 1) == 0 */,
-				128		/* assign V0 = |MultiplicityBoundsCS::upperBound| */,
-				27		/* assert (|MultiplicityBoundsCS::lowerBound| - 1) == 0 */
+				27		/* assert (|MultiplicityCS::isNullFree.'|1'| - 1) == 0 */,
+				127		/* assign V0 = |MultiplicityBoundsCS::upperBound| */,
+				26		/* assert (|MultiplicityBoundsCS::lowerBound| - 1) == 0 */
 			),
 			createSerializationSteps(
 				141		/* '[' || no-space value no-space */,
@@ -4107,9 +4102,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::MultiplicityCS-2(basecs::MultiplicityBoundsCS): { "[" { lowerBound=LOWER { ".." upperBound=UPPER }[?] } "]" }
 		serializationRules[4] = createSerializationRule("MultiplicityCS-2", 56,
 			createSerializationMatchSteps(
-				72		/* assert |MultiplicityCS::isNullFree| == 0 */,
-				128		/* assign V0 = |MultiplicityBoundsCS::upperBound| */,
-				27		/* assert (|MultiplicityBoundsCS::lowerBound| - 1) == 0 */
+				71		/* assert |MultiplicityCS::isNullFree| == 0 */,
+				127		/* assign V0 = |MultiplicityBoundsCS::upperBound| */,
+				26		/* assert (|MultiplicityBoundsCS::lowerBound| - 1) == 0 */
 			),
 			createSerializationSteps(
 				141		/* '[' || no-space value no-space */,
@@ -4126,8 +4121,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::MultiplicityCS-3(basecs::MultiplicityStringCS): { "[" stringBounds={'*|+|?'} "|?" "]" }
 		serializationRules[5] = createSerializationRule("MultiplicityCS-3", 56,
 			createSerializationMatchSteps(
-				72		/* assert |MultiplicityCS::isNullFree| == 0 */,
-				29		/* assert (|MultiplicityStringCS::stringBounds.'*|+|?'| - 1) == 0 */
+				71		/* assert |MultiplicityCS::isNullFree| == 0 */,
+				28		/* assert (|MultiplicityStringCS::stringBounds.'*|+|?'| - 1) == 0 */
 			),
 			createSerializationSteps(
 				141		/* '[' || no-space value no-space */,
@@ -4143,8 +4138,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::MultiplicityCS-4(basecs::MultiplicityStringCS): { "[" stringBounds={'*|+|?'} isNullFree?="|1" "]" }
 		serializationRules[6] = createSerializationRule("MultiplicityCS-4", 56,
 			createSerializationMatchSteps(
-				28		/* assert (|MultiplicityCS::isNullFree.'|1'| - 1) == 0 */,
-				29		/* assert (|MultiplicityStringCS::stringBounds.'*|+|?'| - 1) == 0 */
+				27		/* assert (|MultiplicityCS::isNullFree.'|1'| - 1) == 0 */,
+				28		/* assert (|MultiplicityStringCS::stringBounds.'*|+|?'| - 1) == 0 */
 			),
 			createSerializationSteps(
 				141		/* '[' || no-space value no-space */,
@@ -4163,8 +4158,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::MultiplicityCS-5(basecs::MultiplicityStringCS): { "[" stringBounds={'*|+|?'} "]" }
 		serializationRules[7] = createSerializationRule("MultiplicityCS-5", 56,
 			createSerializationMatchSteps(
-				72		/* assert |MultiplicityCS::isNullFree| == 0 */,
-				29		/* assert (|MultiplicityStringCS::stringBounds.'*|+|?'| - 1) == 0 */
+				71		/* assert |MultiplicityCS::isNullFree| == 0 */,
+				28		/* assert (|MultiplicityStringCS::stringBounds.'*|+|?'| - 1) == 0 */
 			),
 			createSerializationSteps(
 				141		/* '[' || no-space value no-space */,
@@ -4179,8 +4174,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::MultiplicityStringCS-0(basecs::MultiplicityStringCS): stringBounds={'*|+|?'}
 		serializationRules[8] = createSerializationRule("MultiplicityStringCS-0", 57,
 			createSerializationMatchSteps(
-				72		/* assert |MultiplicityCS::isNullFree| == 0 */,
-				29		/* assert (|MultiplicityStringCS::stringBounds.'*|+|?'| - 1) == 0 */
+				71		/* assert |MultiplicityCS::isNullFree| == 0 */,
+				28		/* assert (|MultiplicityStringCS::stringBounds.'*|+|?'| - 1) == 0 */
 			),
 			createSerializationSteps(
 				113		/* MultiplicityStringCS::stringBounds='*|+|?' || soft-space value soft-space */
@@ -4193,7 +4188,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::NextPathElementCS-0(basecs::PathElementCS): referredElement=UnreservedName
 		serializationRules[9] = createSerializationRule("NextPathElementCS-0", 67,
 			createSerializationMatchSteps(
-				41		/* assert (|PathElementCS::referredElement| - 1) == 0 */
+				40		/* assert (|PathElementCS::referredElement| - 1) == 0 */
 			),
 			createSerializationSteps(
 				282		/* PathElementCS::referredElement=UnreservedName || soft-space value soft-space */
@@ -4220,10 +4215,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::TemplateBindingCS-0(basecs::TemplateBindingCS): { ownedSubstitutions+=TemplateParameterSubstitutionCS { "," ownedSubstitutions+=TemplateParameterSubstitutionCS }[*] ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[11] = createSerializationRule("TemplateBindingCS-0", 99,
 			createSerializationMatchSteps(
-				290		/* check-rule basecs::TemplateBindingCS.ownedMultiplicity : MultiplicityCS */,
-				291		/* check-rule basecs::TemplateBindingCS.ownedSubstitutions : TemplateParameterSubstitutionCS */,
+				289		/* check-rule basecs::TemplateBindingCS.ownedMultiplicity : MultiplicityCS */,
+				290		/* check-rule basecs::TemplateBindingCS.ownedSubstitutions : TemplateParameterSubstitutionCS */,
 				169		/* assign V1 = |TemplateBindingCS::ownedMultiplicity| */,
-				109		/* assign V0 = (|TemplateBindingCS::ownedSubstitutions| - 1) */
+				108		/* assign V0 = (|TemplateBindingCS::ownedSubstitutions| - 1) */
 			),
 			createSerializationSteps(
 				89		/* TemplateBindingCS::ownedSubstitutions+=TemplateParameterSubstitutionCS || value */,
@@ -4244,9 +4239,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::TemplateParameterSubstitutionCS-0(basecs::TemplateParameterSubstitutionCS): ownedActualParameter=TypeRefCS
 		serializationRules[12] = createSerializationRule("TemplateParameterSubstitutionCS-0", 100,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				292		/* check-rule basecs::TemplateParameterSubstitutionCS.ownedActualParameter : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypeRefCS|TypedRefCS|TypedTypeRefCS|WildcardTypeRefCS */,
-				48		/* assert (|TemplateParameterSubstitutionCS::ownedActualParameter| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				291		/* check-rule basecs::TemplateParameterSubstitutionCS.ownedActualParameter : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypeRefCS|TypedRefCS|TypedTypeRefCS|WildcardTypeRefCS */,
+				47		/* assert (|TemplateParameterSubstitutionCS::ownedActualParameter| - 1) == 0 */
 			),
 			createSerializationSteps(
 				20		/* TemplateParameterSubstitutionCS::ownedActualParameter=TypeRefCS || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */
@@ -4259,11 +4254,11 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::TypeParameterCS-0(basecs::TypeParameterCS): { name=UnrestrictedName { "extends" ownedExtends+=TypedRefCS { "&&" ownedExtends+=TypedRefCS }[*] }[?] }
 		serializationRules[13] = createSerializationRule("TypeParameterCS-0", 114,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				296		/* check-rule basecs::TypeParameterCS.ownedExtends : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				113		/* assign V0 = (|TypeParameterCS::ownedExtends| > 0) */,
-				154		/* assign V1 = (|TypeParameterCS::ownedExtends| - 1) */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				295		/* check-rule basecs::TypeParameterCS.ownedExtends : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				112		/* assign V0 = (|TypeParameterCS::ownedExtends| > 0) */,
+				153		/* assign V1 = (|TypeParameterCS::ownedExtends| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -4284,8 +4279,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::UnreservedPathNameCS-0(basecs::PathNameCS): { ownedPathElements+=NextPathElementCS { "::" ownedPathElements+=NextPathElementCS }[*] }
 		serializationRules[14] = createSerializationRule("UnreservedPathNameCS-0", 127,
 			createSerializationMatchSteps(
-				283		/* check-rule basecs::PathNameCS.ownedPathElements : NextPathElementCS */,
-				107		/* assign V0 = (|PathNameCS::ownedPathElements| - 1) */
+				282		/* check-rule basecs::PathNameCS.ownedPathElements : NextPathElementCS */,
+				106		/* assign V0 = (|PathNameCS::ownedPathElements| - 1) */
 			),
 			createSerializationSteps(
 				269		/* PathNameCS::ownedPathElements+=NextPathElementCS || value */,
@@ -4301,9 +4296,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// Base::WildcardTypeRefCS-0(basecs::WildcardTypeRefCS): { "?" { "extends" ownedExtends=TypedRefCS }[?] }
 		serializationRules[15] = createSerializationRule("WildcardTypeRefCS-0", 130,
 			createSerializationMatchSteps(
-				102		/* assert |WildcardTypeRefCS::ownedSuper| == 0 */,
-				302		/* check-rule basecs::WildcardTypeRefCS.ownedExtends : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
-				146		/* assign V0 = |WildcardTypeRefCS::ownedExtends| */
+				101		/* assert |WildcardTypeRefCS::ownedSuper| == 0 */,
+				301		/* check-rule basecs::WildcardTypeRefCS.ownedExtends : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
+				145		/* assign V0 = |WildcardTypeRefCS::ownedExtends| */
 			),
 			createSerializationSteps(
 				138		/* '?' || soft-space value soft-space */,
@@ -4319,7 +4314,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::BooleanLiteralExpCS-0(essentialoclcs::BooleanLiteralExpCS): symbol={'false|true'}
 		serializationRules[16] = createSerializationRule("BooleanLiteralExpCS-0", 5,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
 				2		/* assert (|BooleanLiteralExpCS::symbol.'false|true'| - 1) == 0 */
 			),
 			createSerializationSteps(
@@ -4333,11 +4328,11 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::CoIteratorVariableCS-0(essentialoclcs::VariableCS): { name=UnrestrictedName { ":" ownedType=TypeExpCS }[?] }
 		serializationRules[17] = createSerializationRule("CoIteratorVariableCS-0", 7,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				101		/* assert |VariableCS::ownedInitExpression| == 0 */,
-				354		/* check-rule essentialoclcs::VariableCS.ownedType : TypeExpCS */,
-				145		/* assign V0 = |VariableCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				100		/* assert |VariableCS::ownedInitExpression| == 0 */,
+				353		/* check-rule essentialoclcs::VariableCS.ownedType : TypeExpCS */,
+				144		/* assign V0 = |VariableCS::ownedType| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -4355,12 +4350,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::CollectionLiteralExpCS-0(essentialoclcs::CollectionLiteralExpCS): { ownedType=CollectionTypeCS "{" { ownedParts+=CollectionLiteralPartCS { "," ownedParts+=CollectionLiteralPartCS }[*] }[?] "}" }
 		serializationRules[18] = createSerializationRule("CollectionLiteralExpCS-0", 8,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				307		/* check-rule essentialoclcs::CollectionLiteralExpCS.ownedParts : CollectionLiteralPartCS */,
-				308		/* check-rule essentialoclcs::CollectionLiteralExpCS.ownedType : CollectionTypeCS */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				306		/* check-rule essentialoclcs::CollectionLiteralExpCS.ownedParts : CollectionLiteralPartCS */,
+				307		/* check-rule essentialoclcs::CollectionLiteralExpCS.ownedType : CollectionTypeCS */,
 				3		/* assert (|CollectionLiteralExpCS::ownedType| - 1) == 0 */,
-				103		/* assign V0 = (|CollectionLiteralExpCS::ownedParts| > 0) */,
-				148		/* assign V1 = (|CollectionLiteralExpCS::ownedParts| - 1) */
+				102		/* assign V0 = (|CollectionLiteralExpCS::ownedParts| > 0) */,
+				147		/* assign V1 = (|CollectionLiteralExpCS::ownedParts| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -4384,10 +4379,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::CollectionLiteralPartCS-0(essentialoclcs::CollectionLiteralPartCS): { ownedExpression=ExpCS { ".." ownedLastExpression=ExpCS }[?] }
 		serializationRules[19] = createSerializationRule("CollectionLiteralPartCS-0", 9,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				309		/* check-rule essentialoclcs::CollectionLiteralPartCS.ownedExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				311		/* check-rule essentialoclcs::CollectionLiteralPartCS.ownedLastExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				118		/* assign V0 = |CollectionLiteralPartCS::ownedLastExpression| */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				308		/* check-rule essentialoclcs::CollectionLiteralPartCS.ownedExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				310		/* check-rule essentialoclcs::CollectionLiteralPartCS.ownedLastExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				117		/* assign V0 = |CollectionLiteralPartCS::ownedLastExpression| */,
 				4		/* assert (|CollectionLiteralPartCS::ownedExpression| - 1) == 0 */
 			),
 			createSerializationSteps(
@@ -4408,9 +4403,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::CollectionLiteralPartCS-1(essentialoclcs::CollectionLiteralPartCS): ownedExpression=PatternExpCS
 		serializationRules[20] = createSerializationRule("CollectionLiteralPartCS-1", 9,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				61		/* assert |CollectionLiteralPartCS::ownedLastExpression| == 0 */,
-				310		/* check-rule essentialoclcs::CollectionLiteralPartCS.ownedExpression : PatternExpCS */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				60		/* assert |CollectionLiteralPartCS::ownedLastExpression| == 0 */,
+				309		/* check-rule essentialoclcs::CollectionLiteralPartCS.ownedExpression : PatternExpCS */,
 				4		/* assert (|CollectionLiteralPartCS::ownedExpression| - 1) == 0 */
 			),
 			createSerializationSteps(
@@ -4424,12 +4419,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::CollectionPatternCS-0(essentialoclcs::CollectionPatternCS): { ownedType=CollectionTypeCS "{" { ownedParts+=PatternExpCS { "," ownedParts+=PatternExpCS }[*] { "++" restVariableName=Identifier } }[?] "}" }
 		serializationRules[21] = createSerializationRule("CollectionPatternCS-0", 10,
 			createSerializationMatchSteps(
-				98		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
-				62		/* assert |CollectionPatternCS::ownedPatternGuard| == 0 */,
-				312		/* check-rule essentialoclcs::CollectionPatternCS.ownedParts : PatternExpCS */,
-				313		/* check-rule essentialoclcs::CollectionPatternCS.ownedType : CollectionTypeCS */,
-				119		/* assign V0 = |CollectionPatternCS::restVariableName| */,
-				149		/* assign V1 = (|CollectionPatternCS::ownedParts| - 1) */,
+				97		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
+				61		/* assert |CollectionPatternCS::ownedPatternGuard| == 0 */,
+				311		/* check-rule essentialoclcs::CollectionPatternCS.ownedParts : PatternExpCS */,
+				312		/* check-rule essentialoclcs::CollectionPatternCS.ownedType : CollectionTypeCS */,
+				118		/* assign V0 = |CollectionPatternCS::restVariableName| */,
+				148		/* assign V1 = (|CollectionPatternCS::ownedParts| - 1) */,
 				5		/* assert (|CollectionPatternCS::ownedType| - 1) == 0 */
 			),
 			createSerializationSteps(
@@ -4456,12 +4451,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::CollectionTypeCS-0(essentialoclcs::CollectionTypeCS): { name=CollectionTypeIdentifier { "(" ownedType=TypeExpWithoutMultiplicityCS ownedCollectionMultiplicity=MultiplicityCS[?] ")" }[?] }
 		serializationRules[22] = createSerializationRule("CollectionTypeCS-0", 11,
 			createSerializationMatchSteps(
-				98		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
-				314		/* check-rule essentialoclcs::CollectionTypeCS.ownedCollectionMultiplicity : MultiplicityCS */,
-				315		/* check-rule essentialoclcs::CollectionTypeCS.ownedType : CollectionPatternCS|CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeExpWithoutMultiplicityCS|TypeLiteralCS|TypeNameExpCS */,
-				120		/* assign V0 = |CollectionTypeCS::ownedType| */,
+				97		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
+				313		/* check-rule essentialoclcs::CollectionTypeCS.ownedCollectionMultiplicity : MultiplicityCS */,
+				314		/* check-rule essentialoclcs::CollectionTypeCS.ownedType : CollectionPatternCS|CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeExpWithoutMultiplicityCS|TypeLiteralCS|TypeNameExpCS */,
+				119		/* assign V0 = |CollectionTypeCS::ownedType| */,
 				6		/* assert (|CollectionTypeCS::name| - 1) == 0 */,
-				158		/* assign V1 = |CollectionTypeCS::ownedCollectionMultiplicity| */
+				157		/* assign V1 = |CollectionTypeCS::ownedCollectionMultiplicity| */
 			),
 			createSerializationSteps(
 				14		/* CollectionTypeCS::name=CollectionTypeIdentifier || soft-space value soft-space */,
@@ -4484,10 +4479,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::CurlyBracketedClauseCS-0(essentialoclcs::CurlyBracketedClauseCS): { "{" { ownedParts+=ShadowPartCS { "," ownedParts+=ShadowPartCS }[*] }[?] "}" }
 		serializationRules[23] = createSerializationRule("CurlyBracketedClauseCS-0", 13,
 			createSerializationMatchSteps(
-				64		/* assert |CurlyBracketedClauseCS::value| == 0 */,
-				317		/* check-rule essentialoclcs::CurlyBracketedClauseCS.ownedParts : ShadowPartCS */,
-				104		/* assign V0 = (|CurlyBracketedClauseCS::ownedParts| > 0) */,
-				150		/* assign V1 = (|CurlyBracketedClauseCS::ownedParts| - 1) */
+				63		/* assert |CurlyBracketedClauseCS::value| == 0 */,
+				316		/* check-rule essentialoclcs::CurlyBracketedClauseCS.ownedParts : ShadowPartCS */,
+				103		/* assign V0 = (|CurlyBracketedClauseCS::ownedParts| > 0) */,
+				149		/* assign V1 = (|CurlyBracketedClauseCS::ownedParts| - 1) */
 			),
 			createSerializationSteps(
 				181		/* '{' || soft-space value push soft-new-line */,
@@ -4506,9 +4501,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::ElseIfThenExpCS-0(essentialoclcs::IfThenExpCS): { "elseif" ownedCondition=ExpCS "then" ownedThenExpression=ExpCS }
 		serializationRules[24] = createSerializationRule("ElseIfThenExpCS-0", 20,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				323		/* check-rule essentialoclcs::IfThenExpCS.ownedCondition : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				324		/* check-rule essentialoclcs::IfThenExpCS.ownedThenExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				322		/* check-rule essentialoclcs::IfThenExpCS.ownedCondition : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				323		/* check-rule essentialoclcs::IfThenExpCS.ownedThenExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
 				16		/* assert (|IfThenExpCS::ownedThenExpression| - 1) == 0 */,
 				15		/* assert (|IfThenExpCS::ownedCondition| - 1) == 0 */
 			),
@@ -4530,11 +4525,11 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::ExpCS-18(essentialoclcs::InfixExpCS): { ownedLeft=PrefixedPrimaryExpCS { name=BinaryOperatorName ownedRight=ExpCS } }
 		serializationRules[25] = createSerializationRule("ExpCS-18", 30,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				325		/* check-rule essentialoclcs::InfixExpCS.ownedLeft : BooleanLiteralExpCS|CollectionLiteralExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				342		/* check-rule essentialoclcs::OperatorExpCS.ownedRight : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				40		/* assert (|OperatorExpCS::ownedRight| - 1) == 0 */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				324		/* check-rule essentialoclcs::InfixExpCS.ownedLeft : BooleanLiteralExpCS|CollectionLiteralExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				341		/* check-rule essentialoclcs::OperatorExpCS.ownedRight : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				39		/* assert (|OperatorExpCS::ownedRight| - 1) == 0 */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
 				18		/* assert (|InfixExpCS::ownedLeft| - 1) == 0 */
 			),
 			createSerializationSteps(
@@ -4555,14 +4550,14 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::IfExpCS-0(essentialoclcs::IfExpCS): { "if" ownedCondition=(ExpCS|PatternExpCS) "then" ownedThenExpression=ExpCS ownedIfThenExpressions+=ElseIfThenExpCS[*] "else" ownedElseExpression=ExpCS "endif" }
 		serializationRules[26] = createSerializationRule("IfExpCS-0", 36,
 			createSerializationMatchSteps(
-				69		/* assert |IfExpCS::isImplicit| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				319		/* check-rule essentialoclcs::IfExpCS.ownedCondition : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PatternExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				320		/* check-rule essentialoclcs::IfExpCS.ownedElseExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				321		/* check-rule essentialoclcs::IfExpCS.ownedIfThenExpressions : ElseIfThenExpCS */,
-				322		/* check-rule essentialoclcs::IfExpCS.ownedThenExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				68		/* assert |IfExpCS::isImplicit| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				318		/* check-rule essentialoclcs::IfExpCS.ownedCondition : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PatternExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				319		/* check-rule essentialoclcs::IfExpCS.ownedElseExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				320		/* check-rule essentialoclcs::IfExpCS.ownedIfThenExpressions : ElseIfThenExpCS */,
+				321		/* check-rule essentialoclcs::IfExpCS.ownedThenExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
 				13		/* assert (|IfExpCS::ownedElseExpression| - 1) == 0 */,
-				125		/* assign V0 = |IfExpCS::ownedIfThenExpressions| */,
+				124		/* assign V0 = |IfExpCS::ownedIfThenExpressions| */,
 				14		/* assert (|IfExpCS::ownedThenExpression| - 1) == 0 */,
 				12		/* assert (|IfExpCS::ownedCondition| - 1) == 0 */
 			),
@@ -4596,7 +4591,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::InvalidLiteralExpCS-0(essentialoclcs::InvalidLiteralExpCS): "invalid"
 		serializationRules[27] = createSerializationRule("InvalidLiteralExpCS-0", 40,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */
 			),
 			createSerializationSteps(
 				160		/* 'invalid' || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */
@@ -4605,8 +4600,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::LambdaLiteralExpCS-0(essentialoclcs::LambdaLiteralExpCS): { "Lambda" "{" ownedExpressionCS=ExpCS "}" }
 		serializationRules[28] = createSerializationRule("LambdaLiteralExpCS-0", 44,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				326		/* check-rule essentialoclcs::LambdaLiteralExpCS.ownedExpressionCS : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				325		/* check-rule essentialoclcs::LambdaLiteralExpCS.ownedExpressionCS : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
 				19		/* assert (|LambdaLiteralExpCS::ownedExpressionCS| - 1) == 0 */
 			),
 			createSerializationSteps(
@@ -4624,12 +4619,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::LetExpCS-0(essentialoclcs::LetExpCS): { "let" ownedVariables+=LetVariableCS { "," ownedVariables+=LetVariableCS }[*] "in" ownedInExpression=ExpCS }
 		serializationRules[29] = createSerializationRule("LetExpCS-0", 45,
 			createSerializationMatchSteps(
-				70		/* assert |LetExpCS::isImplicit| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				327		/* check-rule essentialoclcs::LetExpCS.ownedInExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				328		/* check-rule essentialoclcs::LetExpCS.ownedVariables : LetVariableCS */,
+				69		/* assert |LetExpCS::isImplicit| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				326		/* check-rule essentialoclcs::LetExpCS.ownedInExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				327		/* check-rule essentialoclcs::LetExpCS.ownedVariables : LetVariableCS */,
 				20		/* assert (|LetExpCS::ownedInExpression| - 1) == 0 */,
-				105		/* assign V0 = (|LetExpCS::ownedVariables| - 1) */
+				104		/* assign V0 = (|LetExpCS::ownedVariables| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -4652,14 +4647,14 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::LetVariableCS-0(essentialoclcs::LetVariableCS): { name=UnrestrictedName ownedRoundBracketedClause=RoundBracketedClauseCS[?] { ":" ownedType=TypeExpCS }[?] "=" ownedInitExpression=ExpCS }
 		serializationRules[30] = createSerializationRule("LetVariableCS-0", 46,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				353		/* check-rule essentialoclcs::VariableCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				329		/* check-rule essentialoclcs::LetVariableCS.ownedRoundBracketedClause : RoundBracketedClauseCS */,
-				354		/* check-rule essentialoclcs::VariableCS.ownedType : TypeExpCS */,
-				57		/* assert (|VariableCS::ownedInitExpression| - 1) == 0 */,
-				175		/* assign V1 = |VariableCS::ownedType| */,
-				126		/* assign V0 = |LetVariableCS::ownedRoundBracketedClause| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				352		/* check-rule essentialoclcs::VariableCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				328		/* check-rule essentialoclcs::LetVariableCS.ownedRoundBracketedClause : RoundBracketedClauseCS */,
+				353		/* check-rule essentialoclcs::VariableCS.ownedType : TypeExpCS */,
+				56		/* assert (|VariableCS::ownedInitExpression| - 1) == 0 */,
+				174		/* assign V1 = |VariableCS::ownedType| */,
+				125		/* assign V0 = |LetVariableCS::ownedRoundBracketedClause| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -4687,12 +4682,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::MapLiteralExpCS-0(essentialoclcs::MapLiteralExpCS): { ownedType=MapTypeCS "{" { ownedParts+=MapLiteralPartCS { "," ownedParts+=MapLiteralPartCS }[*] }[?] "}" }
 		serializationRules[31] = createSerializationRule("MapLiteralExpCS-0", 49,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				330		/* check-rule essentialoclcs::MapLiteralExpCS.ownedParts : MapLiteralPartCS */,
-				331		/* check-rule essentialoclcs::MapLiteralExpCS.ownedType : MapTypeCS */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				329		/* check-rule essentialoclcs::MapLiteralExpCS.ownedParts : MapLiteralPartCS */,
+				330		/* check-rule essentialoclcs::MapLiteralExpCS.ownedType : MapTypeCS */,
 				21		/* assert (|MapLiteralExpCS::ownedType| - 1) == 0 */,
-				106		/* assign V0 = (|MapLiteralExpCS::ownedParts| > 0) */,
-				151		/* assign V1 = (|MapLiteralExpCS::ownedParts| - 1) */
+				105		/* assign V0 = (|MapLiteralExpCS::ownedParts| > 0) */,
+				150		/* assign V1 = (|MapLiteralExpCS::ownedParts| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -4716,9 +4711,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::MapLiteralPartCS-0(essentialoclcs::MapLiteralPartCS): { ownedKey=ExpCS {"with"|"<-"} ownedValue=ExpCS }
 		serializationRules[32] = createSerializationRule("MapLiteralPartCS-0", 50,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				332		/* check-rule essentialoclcs::MapLiteralPartCS.ownedKey : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				333		/* check-rule essentialoclcs::MapLiteralPartCS.ownedValue : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				331		/* check-rule essentialoclcs::MapLiteralPartCS.ownedKey : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				332		/* check-rule essentialoclcs::MapLiteralPartCS.ownedValue : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
 				23		/* assert (|MapLiteralPartCS::ownedValue| - 1) == 0 */,
 				22		/* assert (|MapLiteralPartCS::ownedKey| - 1) == 0 */
 			),
@@ -4736,21 +4731,22 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 					(30/*ExpCS*/ << 4) | 0 /*[1]*/
 				)
 			});
-		// EssentialOCL::MapTypeCS-0(essentialoclcs::MapTypeCS): { name="Map" { "(" ownedKeyType=TypeExpCS "," ownedValueType=TypeExpCS ")" }[?] }
+		// EssentialOCL::MapTypeCS-0(essentialoclcs::MapTypeCS): { name="Map" { "(" ownedKeyType=TypeExpCS { "," ownedValueType=TypeExpCS }[?] ")" }[?] }
 		serializationRules[33] = createSerializationRule("MapTypeCS-0", 51,
 			createSerializationMatchSteps(
-				98		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
-				334		/* check-rule essentialoclcs::MapTypeCS.ownedKeyType : TypeExpCS */,
-				335		/* check-rule essentialoclcs::MapTypeCS.ownedValueType : TypeExpCS */,
-				127		/* assign V0 = |MapTypeCS::ownedValueType| */,
-				25		/* assert (|MapTypeCS::ownedKeyType| - V0) == 0 */,
-				24		/* assert (|MapTypeCS::name.'Map'| - 1) == 0 */
+				97		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
+				333		/* check-rule essentialoclcs::MapTypeCS.ownedKeyType : TypeExpCS */,
+				334		/* check-rule essentialoclcs::MapTypeCS.ownedValueType : TypeExpCS */,
+				126		/* assign V0 = |MapTypeCS::ownedKeyType| */,
+				24		/* assert (|MapTypeCS::name.'Map'| - 1) == 0 */,
+				161		/* assign V1 = |MapTypeCS::ownedValueType| */
 			),
 			createSerializationSteps(
 				15		/* MapTypeCS::name='Map' || soft-space value soft-space */,
-				193		/* V00*5-steps || value */,
+				194		/* V00*6-steps || value */,
 				124		/* '(' || no-space value no-space */,
 				54		/* MapTypeCS::ownedKeyType=TypeExpCS || value */,
+				199		/* V01*2-steps || value */,
 				129		/* ',' || no-space value soft-space */,
 				102		/* MapTypeCS::ownedValueType=TypeExpCS || value */,
 				125		/* ')' || no-space value */
@@ -4769,10 +4765,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::Model-0(essentialoclcs::ContextCS): ownedExpression=ExpCS
 		serializationRules[34] = createSerializationRule("Model-0", 52,
 			createSerializationMatchSteps(
-				73		/* assert |NamedElementCS::name| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				87		/* assert |RootCS::ownedImports| == 0 */,
-				316		/* check-rule essentialoclcs::ContextCS.ownedExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				72		/* assert |NamedElementCS::name| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				86		/* assert |RootCS::ownedImports| == 0 */,
+				315		/* check-rule essentialoclcs::ContextCS.ownedExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
 				10		/* assert (|ContextCS::ownedExpression| - 1) == 0 */
 			),
 			createSerializationSteps(
@@ -4786,15 +4782,15 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NameExpCS-0(essentialoclcs::NameExpCS): { ownedPathName=PathNameCS ownedSquareBracketedClauses+=SquareBracketedClauseCS[*] ownedRoundBracketedClause=RoundBracketedClauseCS[?] ownedCurlyBracketedClause=CurlyBracketedClauseCS[?] { isPre?="@" "pre" }[?] }
 		serializationRules[35] = createSerializationRule("NameExpCS-0", 59,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				303		/* check-rule essentialoclcs::AbstractNameExpCS.ownedCurlyBracketedClause : CurlyBracketedClauseCS */,
-				304		/* check-rule essentialoclcs::AbstractNameExpCS.ownedPathName : PathNameCS */,
-				305		/* check-rule essentialoclcs::AbstractNameExpCS.ownedRoundBracketedClause : RoundBracketedClauseCS */,
-				306		/* check-rule essentialoclcs::AbstractNameExpCS.ownedSquareBracketedClauses : SquareBracketedClauseCS */,
-				215		/* assign V3 = |AbstractNameExpCS::isPre.'@'| */,
-				198		/* assign V2 = |AbstractNameExpCS::ownedCurlyBracketedClause| */,
-				156		/* assign V1 = |AbstractNameExpCS::ownedRoundBracketedClause| */,
-				116		/* assign V0 = |AbstractNameExpCS::ownedSquareBracketedClauses| */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				302		/* check-rule essentialoclcs::AbstractNameExpCS.ownedCurlyBracketedClause : CurlyBracketedClauseCS */,
+				303		/* check-rule essentialoclcs::AbstractNameExpCS.ownedPathName : PathNameCS */,
+				304		/* check-rule essentialoclcs::AbstractNameExpCS.ownedRoundBracketedClause : RoundBracketedClauseCS */,
+				305		/* check-rule essentialoclcs::AbstractNameExpCS.ownedSquareBracketedClauses : SquareBracketedClauseCS */,
+				214		/* assign V3 = |AbstractNameExpCS::isPre.'@'| */,
+				197		/* assign V2 = |AbstractNameExpCS::ownedCurlyBracketedClause| */,
+				155		/* assign V1 = |AbstractNameExpCS::ownedRoundBracketedClause| */,
+				115		/* assign V0 = |AbstractNameExpCS::ownedSquareBracketedClauses| */,
 				0		/* assert (|AbstractNameExpCS::ownedPathName| - 1) == 0 */
 			),
 			createSerializationSteps(
@@ -4830,13 +4826,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NavigatingArgCS-0(essentialoclcs::NavigatingArgCS): { ":" ownedType=TypeExpCS }
 		serializationRules[36] = createSerializationRule("NavigatingArgCS-0", 60,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				74		/* assert |NavigatingArgCS::ownedCoIterator| == 0 */,
-				75		/* assert |NavigatingArgCS::ownedInitExpression| == 0 */,
-				76		/* assert |NavigatingArgCS::ownedNameExpression| == 0 */,
-				78		/* assert |NavigatingArgCS::prefix| == 0 */,
-				339		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
-				34		/* assert (|NavigatingArgCS::ownedType| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				73		/* assert |NavigatingArgCS::ownedCoIterator| == 0 */,
+				74		/* assert |NavigatingArgCS::ownedInitExpression| == 0 */,
+				75		/* assert |NavigatingArgCS::ownedNameExpression| == 0 */,
+				77		/* assert |NavigatingArgCS::prefix| == 0 */,
+				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
+				33		/* assert (|NavigatingArgCS::ownedType| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -4851,16 +4847,16 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NavigatingArgCS-1(essentialoclcs::NavigatingArgCS): { ownedNameExpression=NavigatingArgExpCS { ":" ownedType=TypeExpCS { {"with"|"<-"} ownedCoIterator=CoIteratorVariableCS }[?] { "=" ownedInitExpression=ExpCS }[?] } }
 		serializationRules[37] = createSerializationRule("NavigatingArgCS-1", 60,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				78		/* assert |NavigatingArgCS::prefix| == 0 */,
-				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : CoIteratorVariableCS */,
-				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				339		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				77		/* assert |NavigatingArgCS::prefix| == 0 */,
+				335		/* check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : CoIteratorVariableCS */,
+				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
 				164		/* assign V1 = |NavigatingArgCS::ownedInitExpression| */,
-				130		/* assign V0 = |NavigatingArgCS::ownedCoIterator| */,
-				34		/* assert (|NavigatingArgCS::ownedType| - 1) == 0 */,
-				33		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */
+				129		/* assign V0 = |NavigatingArgCS::ownedCoIterator| */,
+				33		/* assert (|NavigatingArgCS::ownedType| - 1) == 0 */,
+				32		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -4891,16 +4887,16 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NavigatingArgCS-2(essentialoclcs::NavigatingArgCS): { ownedNameExpression=NavigatingArgExpCS { { ":" ownedType=TypeExpCS }[?] { {"with"|"<-"} ownedCoIterator=CoIteratorVariableCS }[?] "in" ownedInitExpression=ExpCS } }
 		serializationRules[38] = createSerializationRule("NavigatingArgCS-2", 60,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				78		/* assert |NavigatingArgCS::prefix| == 0 */,
-				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : CoIteratorVariableCS */,
-				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				339		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
-				32		/* assert (|NavigatingArgCS::ownedInitExpression| - 1) == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				77		/* assert |NavigatingArgCS::prefix| == 0 */,
+				335		/* check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : CoIteratorVariableCS */,
+				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
+				31		/* assert (|NavigatingArgCS::ownedInitExpression| - 1) == 0 */,
 				163		/* assign V1 = |NavigatingArgCS::ownedCoIterator| */,
-				132		/* assign V0 = |NavigatingArgCS::ownedType| */,
-				33		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */
+				131		/* assign V0 = |NavigatingArgCS::ownedType| */,
+				32		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -4931,15 +4927,15 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NavigatingArgCS-3(essentialoclcs::NavigatingArgCS): { ownedNameExpression=NavigatingArgExpCS { {"with"|"<-"} ownedCoIterator=CoIteratorVariableCS { "=" ownedInitExpression=ExpCS }[?] } }
 		serializationRules[39] = createSerializationRule("NavigatingArgCS-3", 60,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				77		/* assert |NavigatingArgCS::ownedType| == 0 */,
-				78		/* assert |NavigatingArgCS::prefix| == 0 */,
-				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : CoIteratorVariableCS */,
-				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				131		/* assign V0 = |NavigatingArgCS::ownedInitExpression| */,
-				31		/* assert (|NavigatingArgCS::ownedCoIterator| - 1) == 0 */,
-				33		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				76		/* assert |NavigatingArgCS::ownedType| == 0 */,
+				77		/* assert |NavigatingArgCS::prefix| == 0 */,
+				335		/* check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : CoIteratorVariableCS */,
+				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				130		/* assign V0 = |NavigatingArgCS::ownedInitExpression| */,
+				30		/* assert (|NavigatingArgCS::ownedCoIterator| - 1) == 0 */,
+				32		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -4964,13 +4960,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NavigatingArgCS-4(essentialoclcs::NavigatingArgCS): ownedNameExpression=NavigatingArgExpCS
 		serializationRules[40] = createSerializationRule("NavigatingArgCS-4", 60,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				74		/* assert |NavigatingArgCS::ownedCoIterator| == 0 */,
-				75		/* assert |NavigatingArgCS::ownedInitExpression| == 0 */,
-				77		/* assert |NavigatingArgCS::ownedType| == 0 */,
-				78		/* assert |NavigatingArgCS::prefix| == 0 */,
-				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				33		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				73		/* assert |NavigatingArgCS::ownedCoIterator| == 0 */,
+				74		/* assert |NavigatingArgCS::ownedInitExpression| == 0 */,
+				76		/* assert |NavigatingArgCS::ownedType| == 0 */,
+				77		/* assert |NavigatingArgCS::prefix| == 0 */,
+				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				32		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */
 			),
 			createSerializationSteps(
 				62		/* NavigatingArgCS::ownedNameExpression=NavigatingArgExpCS || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */
@@ -4983,14 +4979,14 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NavigatingBarArgCS-0(essentialoclcs::NavigatingArgCS): { prefix="|" ownedNameExpression=NavigatingArgExpCS { ":" ownedType=TypeExpCS { "=" ownedInitExpression=ExpCS }[?] }[?] }
 		serializationRules[41] = createSerializationRule("NavigatingBarArgCS-0", 62,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				74		/* assert |NavigatingArgCS::ownedCoIterator| == 0 */,
-				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				339		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
-				132		/* assign V0 = |NavigatingArgCS::ownedType| */,
-				33		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */,
-				37		/* assert (|NavigatingArgCS::prefix.'|'| - 1) == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				73		/* assert |NavigatingArgCS::ownedCoIterator| == 0 */,
+				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
+				131		/* assign V0 = |NavigatingArgCS::ownedType| */,
+				32		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */,
+				36		/* assert (|NavigatingArgCS::prefix.'|'| - 1) == 0 */,
 				164		/* assign V1 = |NavigatingArgCS::ownedInitExpression| */
 			),
 			createSerializationSteps(
@@ -5021,16 +5017,16 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NavigatingCommaArgCS-0(essentialoclcs::NavigatingArgCS): { prefix="," ownedNameExpression=NavigatingArgExpCS { ":" ownedType=TypeExpCS { {"with"|"<-"} ownedCoIterator=CoIteratorVariableCS }[?] { "=" ownedInitExpression=ExpCS }[?] } }
 		serializationRules[42] = createSerializationRule("NavigatingCommaArgCS-0", 63,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : CoIteratorVariableCS */,
-				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				339		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				335		/* check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : CoIteratorVariableCS */,
+				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
 				164		/* assign V1 = |NavigatingArgCS::ownedInitExpression| */,
-				130		/* assign V0 = |NavigatingArgCS::ownedCoIterator| */,
-				34		/* assert (|NavigatingArgCS::ownedType| - 1) == 0 */,
-				33		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */,
-				35		/* assert (|NavigatingArgCS::prefix.','| - 1) == 0 */
+				129		/* assign V0 = |NavigatingArgCS::ownedCoIterator| */,
+				33		/* assert (|NavigatingArgCS::ownedType| - 1) == 0 */,
+				32		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */,
+				34		/* assert (|NavigatingArgCS::prefix.','| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5065,16 +5061,16 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NavigatingCommaArgCS-1(essentialoclcs::NavigatingArgCS): { prefix="," ownedNameExpression=NavigatingArgExpCS { { ":" ownedType=TypeExpCS }[?] { {"with"|"<-"} ownedCoIterator=CoIteratorVariableCS }[?] "in" ownedInitExpression=ExpCS } }
 		serializationRules[43] = createSerializationRule("NavigatingCommaArgCS-1", 63,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : CoIteratorVariableCS */,
-				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				339		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
-				32		/* assert (|NavigatingArgCS::ownedInitExpression| - 1) == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				335		/* check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : CoIteratorVariableCS */,
+				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
+				31		/* assert (|NavigatingArgCS::ownedInitExpression| - 1) == 0 */,
 				163		/* assign V1 = |NavigatingArgCS::ownedCoIterator| */,
-				132		/* assign V0 = |NavigatingArgCS::ownedType| */,
-				33		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */,
-				35		/* assert (|NavigatingArgCS::prefix.','| - 1) == 0 */
+				131		/* assign V0 = |NavigatingArgCS::ownedType| */,
+				32		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */,
+				34		/* assert (|NavigatingArgCS::prefix.','| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5109,15 +5105,15 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NavigatingCommaArgCS-2(essentialoclcs::NavigatingArgCS): { prefix="," ownedNameExpression=NavigatingArgExpCS { {"with"|"<-"} ownedCoIterator=CoIteratorVariableCS { "=" ownedInitExpression=ExpCS }[?] } }
 		serializationRules[44] = createSerializationRule("NavigatingCommaArgCS-2", 63,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				77		/* assert |NavigatingArgCS::ownedType| == 0 */,
-				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : CoIteratorVariableCS */,
-				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				131		/* assign V0 = |NavigatingArgCS::ownedInitExpression| */,
-				31		/* assert (|NavigatingArgCS::ownedCoIterator| - 1) == 0 */,
-				33		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */,
-				35		/* assert (|NavigatingArgCS::prefix.','| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				76		/* assert |NavigatingArgCS::ownedType| == 0 */,
+				335		/* check-rule essentialoclcs::NavigatingArgCS.ownedCoIterator : CoIteratorVariableCS */,
+				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				130		/* assign V0 = |NavigatingArgCS::ownedInitExpression| */,
+				30		/* assert (|NavigatingArgCS::ownedCoIterator| - 1) == 0 */,
+				32		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */,
+				34		/* assert (|NavigatingArgCS::prefix.','| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5146,13 +5142,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NavigatingCommaArgCS-3(essentialoclcs::NavigatingArgCS): { prefix="," ownedNameExpression=NavigatingArgExpCS }
 		serializationRules[45] = createSerializationRule("NavigatingCommaArgCS-3", 63,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				74		/* assert |NavigatingArgCS::ownedCoIterator| == 0 */,
-				75		/* assert |NavigatingArgCS::ownedInitExpression| == 0 */,
-				77		/* assert |NavigatingArgCS::ownedType| == 0 */,
-				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				33		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */,
-				35		/* assert (|NavigatingArgCS::prefix.','| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				73		/* assert |NavigatingArgCS::ownedCoIterator| == 0 */,
+				74		/* assert |NavigatingArgCS::ownedInitExpression| == 0 */,
+				76		/* assert |NavigatingArgCS::ownedType| == 0 */,
+				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				32		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */,
+				34		/* assert (|NavigatingArgCS::prefix.','| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5170,14 +5166,14 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NavigatingSemiArgCS-0(essentialoclcs::NavigatingArgCS): { prefix=";" ownedNameExpression=NavigatingArgExpCS { ":" ownedType=TypeExpCS { "=" ownedInitExpression=ExpCS }[?] }[?] }
 		serializationRules[46] = createSerializationRule("NavigatingSemiArgCS-0", 64,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				74		/* assert |NavigatingArgCS::ownedCoIterator| == 0 */,
-				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				339		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
-				132		/* assign V0 = |NavigatingArgCS::ownedType| */,
-				33		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */,
-				36		/* assert (|NavigatingArgCS::prefix.';'| - 1) == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				73		/* assert |NavigatingArgCS::ownedCoIterator| == 0 */,
+				336		/* check-rule essentialoclcs::NavigatingArgCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				337		/* check-rule essentialoclcs::NavigatingArgCS.ownedNameExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NavigatingArgExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				338		/* check-rule essentialoclcs::NavigatingArgCS.ownedType : TypeExpCS */,
+				131		/* assign V0 = |NavigatingArgCS::ownedType| */,
+				32		/* assert (|NavigatingArgCS::ownedNameExpression| - 1) == 0 */,
+				35		/* assert (|NavigatingArgCS::prefix.';'| - 1) == 0 */,
 				164		/* assign V1 = |NavigatingArgCS::ownedInitExpression| */
 			),
 			createSerializationSteps(
@@ -5208,9 +5204,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NestedExpCS-0(essentialoclcs::NestedExpCS): { "(" ownedExpression=ExpCS ")" }
 		serializationRules[47] = createSerializationRule("NestedExpCS-0", 66,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				340		/* check-rule essentialoclcs::NestedExpCS.ownedExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				38		/* assert (|NestedExpCS::ownedExpression| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				339		/* check-rule essentialoclcs::NestedExpCS.ownedExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				37		/* assert (|NestedExpCS::ownedExpression| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5226,7 +5222,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NullLiteralExpCS-0(essentialoclcs::NullLiteralExpCS): "null"
 		serializationRules[48] = createSerializationRule("NullLiteralExpCS-0", 68,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */
 			),
 			createSerializationSteps(
 				165		/* 'null' || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */
@@ -5235,8 +5231,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::NumberLiteralExpCS-0(essentialoclcs::NumberLiteralExpCS): symbol=NUMBER_LITERAL
 		serializationRules[49] = createSerializationRule("NumberLiteralExpCS-0", 69,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				39		/* assert (|NumberLiteralExpCS::symbol| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				38		/* assert (|NumberLiteralExpCS::symbol| - 1) == 0 */
 			),
 			createSerializationSteps(
 				115		/* NumberLiteralExpCS::symbol=NUMBER_LITERAL || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */
@@ -5247,10 +5243,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::PatternExpCS-0(essentialoclcs::PatternExpCS): { patternVariableName=UnrestrictedName[?] ":" ownedPatternType=TypeExpCS }
 		serializationRules[50] = createSerializationRule("PatternExpCS-0", 74,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				344		/* check-rule essentialoclcs::PatternExpCS.ownedPatternType : TypeExpCS */,
-				43		/* assert (|PatternExpCS::ownedPatternType| - 1) == 0 */,
-				135		/* assign V0 = |PatternExpCS::patternVariableName| */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				343		/* check-rule essentialoclcs::PatternExpCS.ownedPatternType : TypeExpCS */,
+				42		/* assert (|PatternExpCS::ownedPatternType| - 1) == 0 */,
+				134		/* assign V0 = |PatternExpCS::patternVariableName| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5268,10 +5264,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::PrefixedLetExpCS-1(essentialoclcs::PrefixExpCS): { name=UnaryOperatorName ownedRight=PrefixedLetExpCS }
 		serializationRules[51] = createSerializationRule("PrefixedLetExpCS-1", 77,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				341		/* check-rule essentialoclcs::OperatorExpCS.ownedRight : LetExpCS|PrefixedLetExpCS */,
-				40		/* assert (|OperatorExpCS::ownedRight| - 1) == 0 */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				340		/* check-rule essentialoclcs::OperatorExpCS.ownedRight : LetExpCS|PrefixedLetExpCS */,
+				39		/* assert (|OperatorExpCS::ownedRight| - 1) == 0 */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5287,10 +5283,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::PrefixedPrimaryExpCS-15(essentialoclcs::PrefixExpCS): { name=UnaryOperatorName ownedRight=PrefixedPrimaryExpCS }
 		serializationRules[52] = createSerializationRule("PrefixedPrimaryExpCS-15", 78,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				343		/* check-rule essentialoclcs::OperatorExpCS.ownedRight : BooleanLiteralExpCS|CollectionLiteralExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				40		/* assert (|OperatorExpCS::ownedRight| - 1) == 0 */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				342		/* check-rule essentialoclcs::OperatorExpCS.ownedRight : BooleanLiteralExpCS|CollectionLiteralExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				39		/* assert (|OperatorExpCS::ownedRight| - 1) == 0 */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5306,8 +5302,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::PrimitiveTypeCS-0(basecs::PrimitiveTypeRefCS): name=PrimitiveTypeIdentifier
 		serializationRules[53] = createSerializationRule("PrimitiveTypeCS-0", 81,
 			createSerializationMatchSteps(
-				98		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
-				44		/* assert (|PrimitiveTypeRefCS::name| - 1) == 0 */
+				97		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
+				43		/* assert (|PrimitiveTypeRefCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				16		/* PrimitiveTypeRefCS::name=PrimitiveTypeIdentifier || soft-space value soft-space */
@@ -5337,8 +5333,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::SelfExpCS-0(essentialoclcs::SelfExpCS): "self"
 		serializationRules[55] = createSerializationRule("SelfExpCS-0", 89,
 			createSerializationMatchSteps(
-				88		/* assert |SelfExpCS::name| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */
+				87		/* assert |SelfExpCS::name| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */
 			),
 			createSerializationSteps(
 				172		/* 'self' || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */
@@ -5347,10 +5343,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::ShadowPartCS-0(essentialoclcs::ShadowPartCS): { referredProperty=UnrestrictedName "=" ownedInitExpression=(ExpCS|PatternExpCS) }
 		serializationRules[56] = createSerializationRule("ShadowPartCS-0", 90,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				345		/* check-rule essentialoclcs::ShadowPartCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PatternExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				45		/* assert (|ShadowPartCS::ownedInitExpression| - 1) == 0 */,
-				46		/* assert (|ShadowPartCS::referredProperty| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				344		/* check-rule essentialoclcs::ShadowPartCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PatternExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				44		/* assert (|ShadowPartCS::ownedInitExpression| - 1) == 0 */,
+				45		/* assert (|ShadowPartCS::referredProperty| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5369,10 +5365,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::ShadowPartCS-1(essentialoclcs::ShadowPartCS): ownedInitExpression=StringLiteralExpCS
 		serializationRules[57] = createSerializationRule("ShadowPartCS-1", 90,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				89		/* assert |ShadowPartCS::referredProperty| == 0 */,
-				346		/* check-rule essentialoclcs::ShadowPartCS.ownedInitExpression : StringLiteralExpCS */,
-				45		/* assert (|ShadowPartCS::ownedInitExpression| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				88		/* assert |ShadowPartCS::referredProperty| == 0 */,
+				345		/* check-rule essentialoclcs::ShadowPartCS.ownedInitExpression : StringLiteralExpCS */,
+				44		/* assert (|ShadowPartCS::ownedInitExpression| - 1) == 0 */
 			),
 			createSerializationSteps(
 				51		/* ShadowPartCS::ownedInitExpression=StringLiteralExpCS || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */
@@ -5385,8 +5381,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::SimplePathNameCS-0(basecs::PathNameCS): ownedPathElements+=FirstPathElementCS
 		serializationRules[58] = createSerializationRule("SimplePathNameCS-0", 91,
 			createSerializationMatchSteps(
-				282		/* check-rule basecs::PathNameCS.ownedPathElements : FirstPathElementCS */,
-				42		/* assert (|PathNameCS::ownedPathElements| - 1) == 0 */
+				281		/* check-rule basecs::PathNameCS.ownedPathElements : FirstPathElementCS */,
+				41		/* assert (|PathNameCS::ownedPathElements| - 1) == 0 */
 			),
 			createSerializationSteps(
 				268		/* PathNameCS::ownedPathElements+=FirstPathElementCS || value */
@@ -5399,8 +5395,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::SquareBracketedClauseCS-0(essentialoclcs::SquareBracketedClauseCS): { "[" ownedTerms+=ExpCS { "," ownedTerms+=ExpCS }[*] "]" }
 		serializationRules[59] = createSerializationRule("SquareBracketedClauseCS-0", 93,
 			createSerializationMatchSteps(
-				347		/* check-rule essentialoclcs::SquareBracketedClauseCS.ownedTerms : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				108		/* assign V0 = (|SquareBracketedClauseCS::ownedTerms| - 1) */
+				346		/* check-rule essentialoclcs::SquareBracketedClauseCS.ownedTerms : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				107		/* assign V0 = (|SquareBracketedClauseCS::ownedTerms| - 1) */
 			),
 			createSerializationSteps(
 				141		/* '[' || no-space value no-space */,
@@ -5418,8 +5414,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::StringLiteralExpCS-0(essentialoclcs::StringLiteralExpCS): segments+=StringLiteral[+]
 		serializationRules[60] = createSerializationRule("StringLiteralExpCS-0", 95,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				137		/* assign V0 = |StringLiteralExpCS::segments| */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				136		/* assign V0 = |StringLiteralExpCS::segments| */
 			),
 			createSerializationSteps(
 				188		/* V00*1-steps || value */,
@@ -5431,9 +5427,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TupleLiteralExpCS-0(essentialoclcs::TupleLiteralExpCS): { "Tuple" "{" ownedParts+=TupleLiteralPartCS { "," ownedParts+=TupleLiteralPartCS }[*] "}" }
 		serializationRules[61] = createSerializationRule("TupleLiteralExpCS-0", 103,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				348		/* check-rule essentialoclcs::TupleLiteralExpCS.ownedParts : TupleLiteralPartCS */,
-				111		/* assign V0 = (|TupleLiteralExpCS::ownedParts| - 1) */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				347		/* check-rule essentialoclcs::TupleLiteralExpCS.ownedParts : TupleLiteralPartCS */,
+				110		/* assign V0 = (|TupleLiteralExpCS::ownedParts| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5453,12 +5449,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TupleLiteralPartCS-0(essentialoclcs::TupleLiteralPartCS): { name=UnrestrictedName { ":" ownedType=TypeExpCS }[?] "=" ownedInitExpression=ExpCS }
 		serializationRules[62] = createSerializationRule("TupleLiteralPartCS-0", 104,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				353		/* check-rule essentialoclcs::VariableCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				354		/* check-rule essentialoclcs::VariableCS.ownedType : TypeExpCS */,
-				57		/* assert (|VariableCS::ownedInitExpression| - 1) == 0 */,
-				145		/* assign V0 = |VariableCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				352		/* check-rule essentialoclcs::VariableCS.ownedInitExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				353		/* check-rule essentialoclcs::VariableCS.ownedType : TypeExpCS */,
+				56		/* assert (|VariableCS::ownedInitExpression| - 1) == 0 */,
+				144		/* assign V0 = |VariableCS::ownedType| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5481,11 +5477,11 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TuplePartCS-0(basecs::TuplePartCS): { name=UnrestrictedName ":" ownedType=TypeExpCS }
 		serializationRules[63] = createSerializationRule("TuplePartCS-0", 105,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				97		/* assert |TypedElementCS::qualifiers| == 0 */,
-				297		/* check-rule basecs::TypedElementCS.ownedType : TypeExpCS */,
-				52		/* assert (|TypedElementCS::ownedType| - 1) == 0 */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				96		/* assert |TypedElementCS::qualifiers| == 0 */,
+				296		/* check-rule basecs::TypedElementCS.ownedType : TypeExpCS */,
+				51		/* assert (|TypedElementCS::ownedType| - 1) == 0 */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5504,12 +5500,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TupleTypeCS-0(basecs::TupleTypeCS): { name="Tuple" { "(" { ownedParts+=TuplePartCS { "," ownedParts+=TuplePartCS }[*] }[?] ")" }[?] }
 		serializationRules[64] = createSerializationRule("TupleTypeCS-0", 106,
 			createSerializationMatchSteps(
-				98		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
-				295		/* check-rule basecs::TupleTypeCS.ownedParts : TuplePartCS */,
-				49		/* assert (|TupleTypeCS::name.'Tuple'| - 1) == 0 */,
-				112		/* assign V0 = (|TupleTypeCS::ownedParts| > 0) */,
-				153		/* assign V1 = (|TupleTypeCS::ownedParts| > 0) */,
-				195		/* assign V2 = (|TupleTypeCS::ownedParts| - 1) */
+				97		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
+				294		/* check-rule basecs::TupleTypeCS.ownedParts : TuplePartCS */,
+				48		/* assert (|TupleTypeCS::name.'Tuple'| - 1) == 0 */,
+				111		/* assign V0 = (|TupleTypeCS::ownedParts| > 0) */,
+				152		/* assign V1 = (|TupleTypeCS::ownedParts| > 0) */,
+				194		/* assign V2 = (|TupleTypeCS::ownedParts| - 1) */
 			),
 			createSerializationSteps(
 				17		/* TupleTypeCS::name='Tuple' || soft-space value soft-space */,
@@ -5533,9 +5529,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TypeExpCS-0(basecs::PrimitiveTypeRefCS): { name=PrimitiveTypeIdentifier ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[65] = createSerializationRule("TypeExpCS-0", 107,
 			createSerializationMatchSteps(
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				144		/* assign V0 = |TypedRefCS::ownedMultiplicity| */,
-				44		/* assert (|PrimitiveTypeRefCS::name| - 1) == 0 */
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				143		/* assign V0 = |TypedRefCS::ownedMultiplicity| */,
+				43		/* assert (|PrimitiveTypeRefCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				16		/* PrimitiveTypeRefCS::name=PrimitiveTypeIdentifier || soft-space value soft-space */,
@@ -5551,13 +5547,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TypeExpCS-1(essentialoclcs::CollectionTypeCS): { { name=CollectionTypeIdentifier { "(" ownedType=TypeExpWithoutMultiplicityCS ownedCollectionMultiplicity=MultiplicityCS[?] ")" }[?] } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[66] = createSerializationRule("TypeExpCS-1", 107,
 			createSerializationMatchSteps(
-				314		/* check-rule essentialoclcs::CollectionTypeCS.ownedCollectionMultiplicity : MultiplicityCS */,
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				315		/* check-rule essentialoclcs::CollectionTypeCS.ownedType : CollectionPatternCS|CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeExpWithoutMultiplicityCS|TypeLiteralCS|TypeNameExpCS */,
-				208		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
-				120		/* assign V0 = |CollectionTypeCS::ownedType| */,
+				313		/* check-rule essentialoclcs::CollectionTypeCS.ownedCollectionMultiplicity : MultiplicityCS */,
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				314		/* check-rule essentialoclcs::CollectionTypeCS.ownedType : CollectionPatternCS|CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeExpWithoutMultiplicityCS|TypeLiteralCS|TypeNameExpCS */,
+				207		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
+				119		/* assign V0 = |CollectionTypeCS::ownedType| */,
 				6		/* assert (|CollectionTypeCS::name| - 1) == 0 */,
-				158		/* assign V1 = |CollectionTypeCS::ownedCollectionMultiplicity| */
+				157		/* assign V1 = |CollectionTypeCS::ownedCollectionMultiplicity| */
 			),
 			createSerializationSteps(
 				14		/* CollectionTypeCS::name=CollectionTypeIdentifier || soft-space value soft-space */,
@@ -5582,26 +5578,27 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 					(108/*TypeExpWithoutMultiplicityCS*/ << 4) | 1 /*[?]*/
 				)
 			});
-		// EssentialOCL::TypeExpCS-2(essentialoclcs::MapTypeCS): { { name="Map" { "(" ownedKeyType=TypeExpCS "," ownedValueType=TypeExpCS ")" }[?] } ownedMultiplicity=MultiplicityCS[?] }
+		// EssentialOCL::TypeExpCS-2(essentialoclcs::MapTypeCS): { { name="Map" { "(" ownedKeyType=TypeExpCS { "," ownedValueType=TypeExpCS }[?] ")" }[?] } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[67] = createSerializationRule("TypeExpCS-2", 107,
 			createSerializationMatchSteps(
-				334		/* check-rule essentialoclcs::MapTypeCS.ownedKeyType : TypeExpCS */,
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				335		/* check-rule essentialoclcs::MapTypeCS.ownedValueType : TypeExpCS */,
-				174		/* assign V1 = |TypedRefCS::ownedMultiplicity| */,
-				127		/* assign V0 = |MapTypeCS::ownedValueType| */,
-				25		/* assert (|MapTypeCS::ownedKeyType| - V0) == 0 */,
-				24		/* assert (|MapTypeCS::name.'Map'| - 1) == 0 */
+				333		/* check-rule essentialoclcs::MapTypeCS.ownedKeyType : TypeExpCS */,
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				334		/* check-rule essentialoclcs::MapTypeCS.ownedValueType : TypeExpCS */,
+				207		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
+				126		/* assign V0 = |MapTypeCS::ownedKeyType| */,
+				24		/* assert (|MapTypeCS::name.'Map'| - 1) == 0 */,
+				161		/* assign V1 = |MapTypeCS::ownedValueType| */
 			),
 			createSerializationSteps(
 				15		/* MapTypeCS::name='Map' || soft-space value soft-space */,
-				193		/* V00*5-steps || value */,
+				194		/* V00*6-steps || value */,
 				124		/* '(' || no-space value no-space */,
 				54		/* MapTypeCS::ownedKeyType=TypeExpCS || value */,
+				199		/* V01*2-steps || value */,
 				129		/* ',' || no-space value soft-space */,
 				102		/* MapTypeCS::ownedValueType=TypeExpCS || value */,
 				125		/* ')' || no-space value */,
-				196		/* V01*1-steps || value */,
+				214		/* V02*1-steps || value */,
 				60		/* TypedRefCS::ownedMultiplicity=MultiplicityCS || value */
 			),
 			new @NonNull SerializationFeature [] {
@@ -5621,13 +5618,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TypeExpCS-3(essentialoclcs::TypeNameExpCS): { { ownedPathName=PathNameCS { ownedCurlyBracketedClause=CurlyBracketedClauseCS { "{" ownedPatternGuard=ExpCS "}" }[?] }[?] } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[68] = createSerializationRule("TypeExpCS-3", 107,
 			createSerializationMatchSteps(
-				350		/* check-rule essentialoclcs::TypeNameExpCS.ownedCurlyBracketedClause : CurlyBracketedClauseCS */,
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				351		/* check-rule essentialoclcs::TypeNameExpCS.ownedPathName : PathNameCS */,
-				352		/* check-rule essentialoclcs::TypeNameExpCS.ownedPatternGuard : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				208		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
-				140		/* assign V0 = |TypeNameExpCS::ownedCurlyBracketedClause| */,
-				51		/* assert (|TypeNameExpCS::ownedPathName| - 1) == 0 */,
+				349		/* check-rule essentialoclcs::TypeNameExpCS.ownedCurlyBracketedClause : CurlyBracketedClauseCS */,
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				350		/* check-rule essentialoclcs::TypeNameExpCS.ownedPathName : PathNameCS */,
+				351		/* check-rule essentialoclcs::TypeNameExpCS.ownedPatternGuard : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				207		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
+				139		/* assign V0 = |TypeNameExpCS::ownedCurlyBracketedClause| */,
+				50		/* assert (|TypeNameExpCS::ownedPathName| - 1) == 0 */,
 				171		/* assign V1 = |TypeNameExpCS::ownedPatternGuard| */
 			),
 			createSerializationSteps(
@@ -5658,13 +5655,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TypeExpCS-4(essentialoclcs::CollectionPatternCS): { { ownedType=CollectionTypeCS "{" { ownedParts+=PatternExpCS { "," ownedParts+=PatternExpCS }[*] { "++" restVariableName=Identifier } }[?] "}" } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[69] = createSerializationRule("TypeExpCS-4", 107,
 			createSerializationMatchSteps(
-				62		/* assert |CollectionPatternCS::ownedPatternGuard| == 0 */,
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				312		/* check-rule essentialoclcs::CollectionPatternCS.ownedParts : PatternExpCS */,
-				313		/* check-rule essentialoclcs::CollectionPatternCS.ownedType : CollectionTypeCS */,
-				208		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
-				119		/* assign V0 = |CollectionPatternCS::restVariableName| */,
-				149		/* assign V1 = (|CollectionPatternCS::ownedParts| - 1) */,
+				61		/* assert |CollectionPatternCS::ownedPatternGuard| == 0 */,
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				311		/* check-rule essentialoclcs::CollectionPatternCS.ownedParts : PatternExpCS */,
+				312		/* check-rule essentialoclcs::CollectionPatternCS.ownedType : CollectionTypeCS */,
+				207		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
+				118		/* assign V0 = |CollectionPatternCS::restVariableName| */,
+				148		/* assign V1 = (|CollectionPatternCS::ownedParts| - 1) */,
 				5		/* assert (|CollectionPatternCS::ownedType| - 1) == 0 */
 			),
 			createSerializationSteps(
@@ -5696,13 +5693,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TypeExpCS-5(basecs::TupleTypeCS): { { name="Tuple" { "(" { ownedParts+=TuplePartCS { "," ownedParts+=TuplePartCS }[*] }[?] ")" }[?] } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[70] = createSerializationRule("TypeExpCS-5", 107,
 			createSerializationMatchSteps(
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				295		/* check-rule basecs::TupleTypeCS.ownedParts : TuplePartCS */,
-				223		/* assign V3 = |TypedRefCS::ownedMultiplicity| */,
-				49		/* assert (|TupleTypeCS::name.'Tuple'| - 1) == 0 */,
-				112		/* assign V0 = (|TupleTypeCS::ownedParts| > 0) */,
-				153		/* assign V1 = (|TupleTypeCS::ownedParts| > 0) */,
-				195		/* assign V2 = (|TupleTypeCS::ownedParts| - 1) */
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				294		/* check-rule basecs::TupleTypeCS.ownedParts : TuplePartCS */,
+				222		/* assign V3 = |TypedRefCS::ownedMultiplicity| */,
+				48		/* assert (|TupleTypeCS::name.'Tuple'| - 1) == 0 */,
+				111		/* assign V0 = (|TupleTypeCS::ownedParts| > 0) */,
+				152		/* assign V1 = (|TupleTypeCS::ownedParts| > 0) */,
+				194		/* assign V2 = (|TupleTypeCS::ownedParts| - 1) */
 			),
 			createSerializationSteps(
 				17		/* TupleTypeCS::name='Tuple' || soft-space value soft-space */,
@@ -5731,10 +5728,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TypeLiteralExpCS-0(essentialoclcs::TypeLiteralExpCS): ownedType=TypeLiteralWithMultiplicityCS
 		serializationRules[71] = createSerializationRule("TypeLiteralExpCS-0", 111,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				96		/* assert |TypeLiteralExpCS::ownedPathName| == 0 */,
-				349		/* check-rule essentialoclcs::TypeLiteralExpCS.ownedType : TypeLiteralWithMultiplicityCS */,
-				50		/* assert (|TypeLiteralExpCS::ownedType| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				95		/* assert |TypeLiteralExpCS::ownedPathName| == 0 */,
+				348		/* check-rule essentialoclcs::TypeLiteralExpCS.ownedType : TypeLiteralWithMultiplicityCS */,
+				49		/* assert (|TypeLiteralExpCS::ownedType| - 1) == 0 */
 			),
 			createSerializationSteps(
 				99		/* TypeLiteralExpCS::ownedType=TypeLiteralWithMultiplicityCS || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */
@@ -5747,9 +5744,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TypeLiteralWithMultiplicityCS-0(basecs::PrimitiveTypeRefCS): { name=PrimitiveTypeIdentifier ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[72] = createSerializationRule("TypeLiteralWithMultiplicityCS-0", 112,
 			createSerializationMatchSteps(
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				144		/* assign V0 = |TypedRefCS::ownedMultiplicity| */,
-				44		/* assert (|PrimitiveTypeRefCS::name| - 1) == 0 */
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				143		/* assign V0 = |TypedRefCS::ownedMultiplicity| */,
+				43		/* assert (|PrimitiveTypeRefCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				16		/* PrimitiveTypeRefCS::name=PrimitiveTypeIdentifier || soft-space value soft-space */,
@@ -5765,13 +5762,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TypeLiteralWithMultiplicityCS-1(essentialoclcs::CollectionTypeCS): { { name=CollectionTypeIdentifier { "(" ownedType=TypeExpWithoutMultiplicityCS ownedCollectionMultiplicity=MultiplicityCS[?] ")" }[?] } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[73] = createSerializationRule("TypeLiteralWithMultiplicityCS-1", 112,
 			createSerializationMatchSteps(
-				314		/* check-rule essentialoclcs::CollectionTypeCS.ownedCollectionMultiplicity : MultiplicityCS */,
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				315		/* check-rule essentialoclcs::CollectionTypeCS.ownedType : CollectionPatternCS|CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeExpWithoutMultiplicityCS|TypeLiteralCS|TypeNameExpCS */,
-				208		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
-				120		/* assign V0 = |CollectionTypeCS::ownedType| */,
+				313		/* check-rule essentialoclcs::CollectionTypeCS.ownedCollectionMultiplicity : MultiplicityCS */,
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				314		/* check-rule essentialoclcs::CollectionTypeCS.ownedType : CollectionPatternCS|CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeExpWithoutMultiplicityCS|TypeLiteralCS|TypeNameExpCS */,
+				207		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
+				119		/* assign V0 = |CollectionTypeCS::ownedType| */,
 				6		/* assert (|CollectionTypeCS::name| - 1) == 0 */,
-				158		/* assign V1 = |CollectionTypeCS::ownedCollectionMultiplicity| */
+				157		/* assign V1 = |CollectionTypeCS::ownedCollectionMultiplicity| */
 			),
 			createSerializationSteps(
 				14		/* CollectionTypeCS::name=CollectionTypeIdentifier || soft-space value soft-space */,
@@ -5796,26 +5793,27 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 					(108/*TypeExpWithoutMultiplicityCS*/ << 4) | 1 /*[?]*/
 				)
 			});
-		// EssentialOCL::TypeLiteralWithMultiplicityCS-2(essentialoclcs::MapTypeCS): { { name="Map" { "(" ownedKeyType=TypeExpCS "," ownedValueType=TypeExpCS ")" }[?] } ownedMultiplicity=MultiplicityCS[?] }
+		// EssentialOCL::TypeLiteralWithMultiplicityCS-2(essentialoclcs::MapTypeCS): { { name="Map" { "(" ownedKeyType=TypeExpCS { "," ownedValueType=TypeExpCS }[?] ")" }[?] } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[74] = createSerializationRule("TypeLiteralWithMultiplicityCS-2", 112,
 			createSerializationMatchSteps(
-				334		/* check-rule essentialoclcs::MapTypeCS.ownedKeyType : TypeExpCS */,
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				335		/* check-rule essentialoclcs::MapTypeCS.ownedValueType : TypeExpCS */,
-				174		/* assign V1 = |TypedRefCS::ownedMultiplicity| */,
-				127		/* assign V0 = |MapTypeCS::ownedValueType| */,
-				25		/* assert (|MapTypeCS::ownedKeyType| - V0) == 0 */,
-				24		/* assert (|MapTypeCS::name.'Map'| - 1) == 0 */
+				333		/* check-rule essentialoclcs::MapTypeCS.ownedKeyType : TypeExpCS */,
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				334		/* check-rule essentialoclcs::MapTypeCS.ownedValueType : TypeExpCS */,
+				207		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
+				126		/* assign V0 = |MapTypeCS::ownedKeyType| */,
+				24		/* assert (|MapTypeCS::name.'Map'| - 1) == 0 */,
+				161		/* assign V1 = |MapTypeCS::ownedValueType| */
 			),
 			createSerializationSteps(
 				15		/* MapTypeCS::name='Map' || soft-space value soft-space */,
-				193		/* V00*5-steps || value */,
+				194		/* V00*6-steps || value */,
 				124		/* '(' || no-space value no-space */,
 				54		/* MapTypeCS::ownedKeyType=TypeExpCS || value */,
+				199		/* V01*2-steps || value */,
 				129		/* ',' || no-space value soft-space */,
 				102		/* MapTypeCS::ownedValueType=TypeExpCS || value */,
 				125		/* ')' || no-space value */,
-				196		/* V01*1-steps || value */,
+				214		/* V02*1-steps || value */,
 				60		/* TypedRefCS::ownedMultiplicity=MultiplicityCS || value */
 			),
 			new @NonNull SerializationFeature [] {
@@ -5835,13 +5833,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TypeLiteralWithMultiplicityCS-3(basecs::TupleTypeCS): { { name="Tuple" { "(" { ownedParts+=TuplePartCS { "," ownedParts+=TuplePartCS }[*] }[?] ")" }[?] } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[75] = createSerializationRule("TypeLiteralWithMultiplicityCS-3", 112,
 			createSerializationMatchSteps(
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				295		/* check-rule basecs::TupleTypeCS.ownedParts : TuplePartCS */,
-				223		/* assign V3 = |TypedRefCS::ownedMultiplicity| */,
-				49		/* assert (|TupleTypeCS::name.'Tuple'| - 1) == 0 */,
-				112		/* assign V0 = (|TupleTypeCS::ownedParts| > 0) */,
-				153		/* assign V1 = (|TupleTypeCS::ownedParts| > 0) */,
-				195		/* assign V2 = (|TupleTypeCS::ownedParts| - 1) */
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				294		/* check-rule basecs::TupleTypeCS.ownedParts : TuplePartCS */,
+				222		/* assign V3 = |TypedRefCS::ownedMultiplicity| */,
+				48		/* assert (|TupleTypeCS::name.'Tuple'| - 1) == 0 */,
+				111		/* assign V0 = (|TupleTypeCS::ownedParts| > 0) */,
+				152		/* assign V1 = (|TupleTypeCS::ownedParts| > 0) */,
+				194		/* assign V2 = (|TupleTypeCS::ownedParts| - 1) */
 			),
 			createSerializationSteps(
 				17		/* TupleTypeCS::name='Tuple' || soft-space value soft-space */,
@@ -5870,12 +5868,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::TypeNameExpCS-0(essentialoclcs::TypeNameExpCS): { ownedPathName=PathNameCS { ownedCurlyBracketedClause=CurlyBracketedClauseCS { "{" ownedPatternGuard=ExpCS "}" }[?] }[?] }
 		serializationRules[76] = createSerializationRule("TypeNameExpCS-0", 113,
 			createSerializationMatchSteps(
-				98		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
-				350		/* check-rule essentialoclcs::TypeNameExpCS.ownedCurlyBracketedClause : CurlyBracketedClauseCS */,
-				351		/* check-rule essentialoclcs::TypeNameExpCS.ownedPathName : PathNameCS */,
-				352		/* check-rule essentialoclcs::TypeNameExpCS.ownedPatternGuard : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
-				140		/* assign V0 = |TypeNameExpCS::ownedCurlyBracketedClause| */,
-				51		/* assert (|TypeNameExpCS::ownedPathName| - 1) == 0 */,
+				97		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
+				349		/* check-rule essentialoclcs::TypeNameExpCS.ownedCurlyBracketedClause : CurlyBracketedClauseCS */,
+				350		/* check-rule essentialoclcs::TypeNameExpCS.ownedPathName : PathNameCS */,
+				351		/* check-rule essentialoclcs::TypeNameExpCS.ownedPatternGuard : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				139		/* assign V0 = |TypeNameExpCS::ownedCurlyBracketedClause| */,
+				50		/* assert (|TypeNameExpCS::ownedPathName| - 1) == 0 */,
 				171		/* assign V1 = |TypeNameExpCS::ownedPatternGuard| */
 			),
 			createSerializationSteps(
@@ -5901,7 +5899,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::URIFirstPathElementCS-0(basecs::PathElementWithURICS): referredElement=URI
 		serializationRules[77] = createSerializationRule("URIFirstPathElementCS-0", 122,
 			createSerializationMatchSteps(
-				41		/* assert (|PathElementCS::referredElement| - 1) == 0 */
+				40		/* assert (|PathElementCS::referredElement| - 1) == 0 */
 			),
 			createSerializationSteps(
 				281		/* PathElementCS::referredElement=URI || soft-space value soft-space */
@@ -5913,7 +5911,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::URIFirstPathElementCS-1(basecs::PathElementCS): referredElement=UnrestrictedName
 		serializationRules[78] = createSerializationRule("URIFirstPathElementCS-1", 122,
 			createSerializationMatchSteps(
-				41		/* assert (|PathElementCS::referredElement| - 1) == 0 */
+				40		/* assert (|PathElementCS::referredElement| - 1) == 0 */
 			),
 			createSerializationSteps(
 				283		/* PathElementCS::referredElement=UnrestrictedName || soft-space value soft-space */
@@ -5940,7 +5938,7 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// EssentialOCL::UnlimitedNaturalLiteralExpCS-0(essentialoclcs::UnlimitedNaturalLiteralExpCS): "*"
 		serializationRules[80] = createSerializationRule("UnlimitedNaturalLiteralExpCS-0", 125,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */
 			),
 			createSerializationSteps(
 				126		/* '*' || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */
@@ -5949,13 +5947,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::AnnotationCS-0(basecs::AnnotationCS): { "annotation" name=(UnrestrictedName|SINGLE_QUOTED_STRING)[?] { "(" ownedDetails+=DetailCS { "," ownedDetails+=DetailCS }[*] ")" }[?] ";" }
 		serializationRules[81] = createSerializationRule("AnnotationCS-0", 1,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				58		/* assert |AnnotationCS::ownedContents| == 0 */,
-				59		/* assert |AnnotationCS::ownedReferences| == 0 */,
-				267		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
-				129		/* assign V0 = |NamedElementCS::name| */,
-				147		/* assign V1 = (|AnnotationElementCS::ownedDetails| > 0) */,
-				191		/* assign V2 = (|AnnotationElementCS::ownedDetails| - 1) */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				57		/* assert |AnnotationCS::ownedContents| == 0 */,
+				58		/* assert |AnnotationCS::ownedReferences| == 0 */,
+				266		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
+				128		/* assign V0 = |NamedElementCS::name| */,
+				146		/* assign V1 = (|AnnotationElementCS::ownedDetails| > 0) */,
+				190		/* assign V2 = (|AnnotationElementCS::ownedDetails| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -5980,16 +5978,16 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::AnnotationCS-1(basecs::AnnotationCS): { "annotation" name=(UnrestrictedName|SINGLE_QUOTED_STRING)[?] { "(" ownedDetails+=DetailCS { "," ownedDetails+=DetailCS }[*] ")" }[?] { "{" { ownedAnnotations+=AnnotationElementCS[+] ownedContents+=ModelElementCS[*] ownedReferences+=ModelElementRefCS[*] } "}" } }
 		serializationRules[82] = createSerializationRule("AnnotationCS-1", 1,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				265		/* check-rule basecs::AnnotationCS.ownedContents : AttributeCS|ClassCS|DataTypeCS|EnumerationCS|EnumerationLiteralCS|ModelElementCS|OperationCS|PackageCS|ReferenceCS|StructuralFeatureCS|StructuredClassCS */,
-				267		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
-				266		/* check-rule basecs::AnnotationCS.ownedReferences : ModelElementRefCS */,
-				239		/* assign V5 = |AnnotationCS::ownedReferences| */,
-				226		/* assign V4 = |AnnotationCS::ownedContents| */,
-				218		/* assign V3 = |ModelElementCS::ownedAnnotations| */,
-				129		/* assign V0 = |NamedElementCS::name| */,
-				147		/* assign V1 = (|AnnotationElementCS::ownedDetails| > 0) */,
-				191		/* assign V2 = (|AnnotationElementCS::ownedDetails| - 1) */
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				264		/* check-rule basecs::AnnotationCS.ownedContents : AttributeCS|ClassCS|DataTypeCS|EnumerationCS|EnumerationLiteralCS|ModelElementCS|OperationCS|PackageCS|ReferenceCS|StructuralFeatureCS|StructuredClassCS */,
+				266		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
+				265		/* check-rule basecs::AnnotationCS.ownedReferences : ModelElementRefCS */,
+				238		/* assign V5 = |AnnotationCS::ownedReferences| */,
+				225		/* assign V4 = |AnnotationCS::ownedContents| */,
+				217		/* assign V3 = |ModelElementCS::ownedAnnotations| */,
+				128		/* assign V0 = |NamedElementCS::name| */,
+				146		/* assign V1 = (|AnnotationElementCS::ownedDetails| > 0) */,
+				190		/* assign V2 = (|AnnotationElementCS::ownedDetails| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6030,16 +6028,16 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::AnnotationCS-2(basecs::AnnotationCS): { "annotation" name=(UnrestrictedName|SINGLE_QUOTED_STRING)[?] { "(" ownedDetails+=DetailCS { "," ownedDetails+=DetailCS }[*] ")" }[?] { "{" { ownedAnnotations+=AnnotationElementCS[*] ownedContents+=ModelElementCS[+] ownedReferences+=ModelElementRefCS[*] } "}" } }
 		serializationRules[83] = createSerializationRule("AnnotationCS-2", 1,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				265		/* check-rule basecs::AnnotationCS.ownedContents : AttributeCS|ClassCS|DataTypeCS|EnumerationCS|EnumerationLiteralCS|ModelElementCS|OperationCS|PackageCS|ReferenceCS|StructuralFeatureCS|StructuredClassCS */,
-				267		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
-				266		/* check-rule basecs::AnnotationCS.ownedReferences : ModelElementRefCS */,
-				239		/* assign V5 = |AnnotationCS::ownedReferences| */,
-				226		/* assign V4 = |AnnotationCS::ownedContents| */,
-				218		/* assign V3 = |ModelElementCS::ownedAnnotations| */,
-				129		/* assign V0 = |NamedElementCS::name| */,
-				147		/* assign V1 = (|AnnotationElementCS::ownedDetails| > 0) */,
-				191		/* assign V2 = (|AnnotationElementCS::ownedDetails| - 1) */
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				264		/* check-rule basecs::AnnotationCS.ownedContents : AttributeCS|ClassCS|DataTypeCS|EnumerationCS|EnumerationLiteralCS|ModelElementCS|OperationCS|PackageCS|ReferenceCS|StructuralFeatureCS|StructuredClassCS */,
+				266		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
+				265		/* check-rule basecs::AnnotationCS.ownedReferences : ModelElementRefCS */,
+				238		/* assign V5 = |AnnotationCS::ownedReferences| */,
+				225		/* assign V4 = |AnnotationCS::ownedContents| */,
+				217		/* assign V3 = |ModelElementCS::ownedAnnotations| */,
+				128		/* assign V0 = |NamedElementCS::name| */,
+				146		/* assign V1 = (|AnnotationElementCS::ownedDetails| > 0) */,
+				190		/* assign V2 = (|AnnotationElementCS::ownedDetails| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6080,16 +6078,16 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::AnnotationCS-3(basecs::AnnotationCS): { "annotation" name=(UnrestrictedName|SINGLE_QUOTED_STRING)[?] { "(" ownedDetails+=DetailCS { "," ownedDetails+=DetailCS }[*] ")" }[?] { "{" { ownedAnnotations+=AnnotationElementCS[*] ownedContents+=ModelElementCS[*] ownedReferences+=ModelElementRefCS[+] } "}" } }
 		serializationRules[84] = createSerializationRule("AnnotationCS-3", 1,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				265		/* check-rule basecs::AnnotationCS.ownedContents : AttributeCS|ClassCS|DataTypeCS|EnumerationCS|EnumerationLiteralCS|ModelElementCS|OperationCS|PackageCS|ReferenceCS|StructuralFeatureCS|StructuredClassCS */,
-				267		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
-				266		/* check-rule basecs::AnnotationCS.ownedReferences : ModelElementRefCS */,
-				239		/* assign V5 = |AnnotationCS::ownedReferences| */,
-				226		/* assign V4 = |AnnotationCS::ownedContents| */,
-				218		/* assign V3 = |ModelElementCS::ownedAnnotations| */,
-				129		/* assign V0 = |NamedElementCS::name| */,
-				147		/* assign V1 = (|AnnotationElementCS::ownedDetails| > 0) */,
-				191		/* assign V2 = (|AnnotationElementCS::ownedDetails| - 1) */
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				264		/* check-rule basecs::AnnotationCS.ownedContents : AttributeCS|ClassCS|DataTypeCS|EnumerationCS|EnumerationLiteralCS|ModelElementCS|OperationCS|PackageCS|ReferenceCS|StructuralFeatureCS|StructuredClassCS */,
+				266		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
+				265		/* check-rule basecs::AnnotationCS.ownedReferences : ModelElementRefCS */,
+				238		/* assign V5 = |AnnotationCS::ownedReferences| */,
+				225		/* assign V4 = |AnnotationCS::ownedContents| */,
+				217		/* assign V3 = |ModelElementCS::ownedAnnotations| */,
+				128		/* assign V0 = |NamedElementCS::name| */,
+				146		/* assign V1 = (|AnnotationElementCS::ownedDetails| > 0) */,
+				190		/* assign V2 = (|AnnotationElementCS::ownedDetails| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6130,16 +6128,16 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::AttributeCS-0(basecs::AttributeCS): { { qualifiers+="definition" qualifiers+="static"[?] } "attribute" name=UnrestrictedName { ":" ownedType=TypedMultiplicityRefCS }[?] { "=" default=SINGLE_QUOTED_STRING }[?] { "{" { qualifiers+={'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'} }[+] "}" }[?] ";" }
 		serializationRules[85] = createSerializationRule("AttributeCS-0", 3,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				91		/* assert |StructuralFeatureCS::ownedDefaultExpressions| == 0 */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				205		/* assign V2 = |StructuralFeatureCS::default| */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				90		/* assert |StructuralFeatureCS::ownedDefaultExpressions| == 0 */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				204		/* assign V2 = |StructuralFeatureCS::default| */,
 				172		/* assign V1 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				143		/* assign V0 = |TypedElementCS::qualifiers.'static'| */,
-				53		/* assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0 */,
-				213		/* assign V3 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0) */,
-				234		/* assign V4 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				142		/* assign V0 = |TypedElementCS::qualifiers.'static'| */,
+				52		/* assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0 */,
+				212		/* assign V3 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0) */,
+				233		/* assign V4 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6176,21 +6174,21 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::AttributeCS-1(basecs::AttributeCS): { { qualifiers+="definition" qualifiers+="static"[?] } "attribute" name=UnrestrictedName { ":" ownedType=TypedMultiplicityRefCS }[?] { "=" default=SINGLE_QUOTED_STRING }[?] { "{" { qualifiers+={'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'} }[+] "}" }[?] { "{" { { "derivation" ":" ownedDefaultExpressions+=SpecificationCS[?] ";" }[*] { "initial" ":" ownedDefaultExpressions+=SpecificationCS[?] ";" }[*] ownedAnnotations+=AnnotationElementCS[*] } "}" } }
 		serializationRules[86] = createSerializationRule("AttributeCS-1", 3,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				286		/* check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : SpecificationCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				262		/* assign V9 = |ModelElementCS::ownedAnnotations| */,
-				205		/* assign V2 = |StructuralFeatureCS::default| */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				285		/* check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : SpecificationCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				261		/* assign V9 = |ModelElementCS::ownedAnnotations| */,
+				204		/* assign V2 = |StructuralFeatureCS::default| */,
 				172		/* assign V1 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				143		/* assign V0 = |TypedElementCS::qualifiers.'static'| */,
-				53		/* assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0 */,
-				213		/* assign V3 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0) */,
-				234		/* assign V4 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| */,
-				241		/* assign V5 = |StructuralFeatureCS::ownedDefaultExpressions| */,
-				244		/* assign V6 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0) */,
-				251		/* assign V7 = 0 */,
-				255		/* assign V8 = 0 */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				142		/* assign V0 = |TypedElementCS::qualifiers.'static'| */,
+				52		/* assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0 */,
+				212		/* assign V3 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0) */,
+				233		/* assign V4 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| */,
+				240		/* assign V5 = |StructuralFeatureCS::ownedDefaultExpressions| */,
+				243		/* assign V6 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0) */,
+				250		/* assign V7 = 0 */,
+				254		/* assign V8 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6248,16 +6246,16 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::AttributeCS-2(basecs::AttributeCS): { { qualifiers+="static" qualifiers+="definition"[?] } "attribute" name=UnrestrictedName { ":" ownedType=TypedMultiplicityRefCS }[?] { "=" default=SINGLE_QUOTED_STRING }[?] { "{" { qualifiers+={'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'} }[+] "}" }[?] ";" }
 		serializationRules[87] = createSerializationRule("AttributeCS-2", 3,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				91		/* assert |StructuralFeatureCS::ownedDefaultExpressions| == 0 */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				205		/* assign V2 = |StructuralFeatureCS::default| */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				90		/* assert |StructuralFeatureCS::ownedDefaultExpressions| == 0 */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				204		/* assign V2 = |StructuralFeatureCS::default| */,
 				172		/* assign V1 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				142		/* assign V0 = |TypedElementCS::qualifiers.'definition'| */,
-				54		/* assert (|TypedElementCS::qualifiers.'static'| - 1) == 0 */,
-				213		/* assign V3 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0) */,
-				234		/* assign V4 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				141		/* assign V0 = |TypedElementCS::qualifiers.'definition'| */,
+				53		/* assert (|TypedElementCS::qualifiers.'static'| - 1) == 0 */,
+				212		/* assign V3 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0) */,
+				233		/* assign V4 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6294,21 +6292,21 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::AttributeCS-3(basecs::AttributeCS): { { qualifiers+="static" qualifiers+="definition"[?] } "attribute" name=UnrestrictedName { ":" ownedType=TypedMultiplicityRefCS }[?] { "=" default=SINGLE_QUOTED_STRING }[?] { "{" { qualifiers+={'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'} }[+] "}" }[?] { "{" { { "derivation" ":" ownedDefaultExpressions+=SpecificationCS[?] ";" }[*] { "initial" ":" ownedDefaultExpressions+=SpecificationCS[?] ";" }[*] ownedAnnotations+=AnnotationElementCS[*] } "}" } }
 		serializationRules[88] = createSerializationRule("AttributeCS-3", 3,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				286		/* check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : SpecificationCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				262		/* assign V9 = |ModelElementCS::ownedAnnotations| */,
-				205		/* assign V2 = |StructuralFeatureCS::default| */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				285		/* check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : SpecificationCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				261		/* assign V9 = |ModelElementCS::ownedAnnotations| */,
+				204		/* assign V2 = |StructuralFeatureCS::default| */,
 				172		/* assign V1 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				142		/* assign V0 = |TypedElementCS::qualifiers.'definition'| */,
-				54		/* assert (|TypedElementCS::qualifiers.'static'| - 1) == 0 */,
-				213		/* assign V3 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0) */,
-				234		/* assign V4 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| */,
-				241		/* assign V5 = |StructuralFeatureCS::ownedDefaultExpressions| */,
-				244		/* assign V6 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0) */,
-				251		/* assign V7 = 0 */,
-				255		/* assign V8 = 0 */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				141		/* assign V0 = |TypedElementCS::qualifiers.'definition'| */,
+				53		/* assert (|TypedElementCS::qualifiers.'static'| - 1) == 0 */,
+				212		/* assign V3 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0) */,
+				233		/* assign V4 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| */,
+				240		/* assign V5 = |StructuralFeatureCS::ownedDefaultExpressions| */,
+				243		/* assign V6 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0) */,
+				250		/* assign V7 = 0 */,
+				254		/* assign V8 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6366,14 +6364,14 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::AttributeCS-4(basecs::AttributeCS): { "attribute" name=UnrestrictedName { ":" ownedType=TypedMultiplicityRefCS }[?] { "=" default=SINGLE_QUOTED_STRING }[?] { "{" { qualifiers+={'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'} }[+] "}" }[?] ";" }
 		serializationRules[89] = createSerializationRule("AttributeCS-4", 3,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				91		/* assert |StructuralFeatureCS::ownedDefaultExpressions| == 0 */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				90		/* assert |StructuralFeatureCS::ownedDefaultExpressions| == 0 */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
 				168		/* assign V1 = |StructuralFeatureCS::default| */,
-				141		/* assign V0 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				196		/* assign V2 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0) */,
-				222		/* assign V3 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| */
+				140		/* assign V0 = |TypedElementCS::ownedType| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				195		/* assign V2 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0) */,
+				221		/* assign V3 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6405,19 +6403,19 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::AttributeCS-5(basecs::AttributeCS): { "attribute" name=UnrestrictedName { ":" ownedType=TypedMultiplicityRefCS }[?] { "=" default=SINGLE_QUOTED_STRING }[?] { "{" { qualifiers+={'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'} }[+] "}" }[?] { "{" { { "derivation" ":" ownedDefaultExpressions+=SpecificationCS[?] ";" }[*] { "initial" ":" ownedDefaultExpressions+=SpecificationCS[?] ";" }[*] ownedAnnotations+=AnnotationElementCS[*] } "}" } }
 		serializationRules[90] = createSerializationRule("AttributeCS-5", 3,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				286		/* check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : SpecificationCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				256		/* assign V8 = |ModelElementCS::ownedAnnotations| */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				285		/* check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : SpecificationCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				255		/* assign V8 = |ModelElementCS::ownedAnnotations| */,
 				168		/* assign V1 = |StructuralFeatureCS::default| */,
-				141		/* assign V0 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				196		/* assign V2 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0) */,
-				222		/* assign V3 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| */,
-				231		/* assign V4 = |StructuralFeatureCS::ownedDefaultExpressions| */,
-				237		/* assign V5 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0) */,
-				246		/* assign V6 = 0 */,
-				251		/* assign V7 = 0 */
+				140		/* assign V0 = |TypedElementCS::ownedType| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				195		/* assign V2 = (|TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| > 0) */,
+				221		/* assign V3 = |TypedElementCS::qualifiers.'!derived|!id|!ordered|!readonly|!transient|!unique|!unsettable|!volatile|derived|id|ordered|readonly|transient|unique|unsettable|volatile'| */,
+				230		/* assign V4 = |StructuralFeatureCS::ownedDefaultExpressions| */,
+				236		/* assign V5 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0) */,
+				245		/* assign V6 = 0 */,
+				250		/* assign V7 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6470,15 +6468,15 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::DataTypeCS-0(basecs::DataTypeCS): { isPrimitive?="primitive"[?] "datatype" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" "!serializable" "}" }[?] ";" }
 		serializationRules[91] = createSerializationRule("DataTypeCS-0", 15,
 			createSerializationMatchSteps(
-				65		/* assert |DataTypeCS::isSerializable| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				60		/* assert |ClassCS::ownedConstraints| == 0 */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				199		/* assign V2 = |ClassCS::instanceClassName| */,
+				64		/* assert |DataTypeCS::isSerializable| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				59		/* assert |ClassCS::ownedConstraints| == 0 */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				198		/* assign V2 = |ClassCS::instanceClassName| */,
 				170		/* assign V1 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				121		/* assign V0 = |DataTypeCS::isPrimitive.'primitive'| */,
-				214		/* assign V3 = 0 */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				120		/* assign V0 = |DataTypeCS::isPrimitive.'primitive'| */,
+				213		/* assign V3 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6510,17 +6508,17 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::DataTypeCS-1(basecs::DataTypeCS): { isPrimitive?="primitive"[?] "datatype" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" "!serializable" "}" }[?] { "{" { ownedAnnotations+=AnnotationElementCS[*] ownedConstraints+=InvariantConstraintCS[*] } "}" } }
 		serializationRules[92] = createSerializationRule("DataTypeCS-1", 15,
 			createSerializationMatchSteps(
-				65		/* assert |DataTypeCS::isSerializable| == 0 */,
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				268		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				240		/* assign V5 = |ClassCS::ownedConstraints| */,
-				229		/* assign V4 = |ModelElementCS::ownedAnnotations| */,
-				199		/* assign V2 = |ClassCS::instanceClassName| */,
+				64		/* assert |DataTypeCS::isSerializable| == 0 */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				267		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				239		/* assign V5 = |ClassCS::ownedConstraints| */,
+				228		/* assign V4 = |ModelElementCS::ownedAnnotations| */,
+				198		/* assign V2 = |ClassCS::instanceClassName| */,
 				170		/* assign V1 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				121		/* assign V0 = |DataTypeCS::isPrimitive.'primitive'| */,
-				214		/* assign V3 = 0 */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				120		/* assign V0 = |DataTypeCS::isPrimitive.'primitive'| */,
+				213		/* assign V3 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6563,14 +6561,14 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::DataTypeCS-2(basecs::DataTypeCS): { isPrimitive?="primitive"[?] "datatype" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" isSerializable?="serializable" "}" }[?] ";" }
 		serializationRules[93] = createSerializationRule("DataTypeCS-2", 15,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				60		/* assert |ClassCS::ownedConstraints| == 0 */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				217		/* assign V3 = |DataTypeCS::isSerializable.'serializable'| */,
-				199		/* assign V2 = |ClassCS::instanceClassName| */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				59		/* assert |ClassCS::ownedConstraints| == 0 */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				216		/* assign V3 = |DataTypeCS::isSerializable.'serializable'| */,
+				198		/* assign V2 = |ClassCS::instanceClassName| */,
 				170		/* assign V1 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				121		/* assign V0 = |DataTypeCS::isPrimitive.'primitive'| */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				120		/* assign V0 = |DataTypeCS::isPrimitive.'primitive'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6605,16 +6603,16 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::DataTypeCS-3(basecs::DataTypeCS): { isPrimitive?="primitive"[?] "datatype" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" isSerializable?="serializable" "}" }[?] { "{" { ownedAnnotations+=AnnotationElementCS[*] ownedConstraints+=InvariantConstraintCS[*] } "}" } }
 		serializationRules[94] = createSerializationRule("DataTypeCS-3", 15,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				268		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				240		/* assign V5 = |ClassCS::ownedConstraints| */,
-				229		/* assign V4 = |ModelElementCS::ownedAnnotations| */,
-				217		/* assign V3 = |DataTypeCS::isSerializable.'serializable'| */,
-				199		/* assign V2 = |ClassCS::instanceClassName| */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				267		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				239		/* assign V5 = |ClassCS::ownedConstraints| */,
+				228		/* assign V4 = |ModelElementCS::ownedAnnotations| */,
+				216		/* assign V3 = |DataTypeCS::isSerializable.'serializable'| */,
+				198		/* assign V2 = |ClassCS::instanceClassName| */,
 				170		/* assign V1 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				121		/* assign V0 = |DataTypeCS::isPrimitive.'primitive'| */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				120		/* assign V0 = |DataTypeCS::isPrimitive.'primitive'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6660,15 +6658,15 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::DataTypeCS-4(basecs::DataTypeCS): { isPrimitive?="primitive"[?] "datatype" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" "}" }[?] ";" }
 		serializationRules[95] = createSerializationRule("DataTypeCS-4", 15,
 			createSerializationMatchSteps(
-				65		/* assert |DataTypeCS::isSerializable| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				60		/* assert |ClassCS::ownedConstraints| == 0 */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				199		/* assign V2 = |ClassCS::instanceClassName| */,
+				64		/* assert |DataTypeCS::isSerializable| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				59		/* assert |ClassCS::ownedConstraints| == 0 */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				198		/* assign V2 = |ClassCS::instanceClassName| */,
 				170		/* assign V1 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				121		/* assign V0 = |DataTypeCS::isPrimitive.'primitive'| */,
-				214		/* assign V3 = 0 */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				120		/* assign V0 = |DataTypeCS::isPrimitive.'primitive'| */,
+				213		/* assign V3 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6699,17 +6697,17 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::DataTypeCS-5(basecs::DataTypeCS): { isPrimitive?="primitive"[?] "datatype" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" "}" }[?] { "{" { ownedAnnotations+=AnnotationElementCS[*] ownedConstraints+=InvariantConstraintCS[*] } "}" } }
 		serializationRules[96] = createSerializationRule("DataTypeCS-5", 15,
 			createSerializationMatchSteps(
-				65		/* assert |DataTypeCS::isSerializable| == 0 */,
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				268		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				240		/* assign V5 = |ClassCS::ownedConstraints| */,
-				229		/* assign V4 = |ModelElementCS::ownedAnnotations| */,
-				199		/* assign V2 = |ClassCS::instanceClassName| */,
+				64		/* assert |DataTypeCS::isSerializable| == 0 */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				267		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				239		/* assign V5 = |ClassCS::ownedConstraints| */,
+				228		/* assign V4 = |ModelElementCS::ownedAnnotations| */,
+				198		/* assign V2 = |ClassCS::instanceClassName| */,
 				170		/* assign V1 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				121		/* assign V0 = |DataTypeCS::isPrimitive.'primitive'| */,
-				214		/* assign V3 = 0 */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				120		/* assign V0 = |DataTypeCS::isPrimitive.'primitive'| */,
+				213		/* assign V3 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6751,9 +6749,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::DetailCS-0(basecs::DetailCS): { name=(UnrestrictedName|SINGLE_QUOTED_STRING) "=" values+=(SINGLE_QUOTED_STRING|ML_SINGLE_QUOTED_STRING)[*] }
 		serializationRules[97] = createSerializationRule("DetailCS-0", 16,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				122		/* assign V0 = |DetailCS::values| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				121		/* assign V0 = |DetailCS::values| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6769,12 +6767,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::DocumentationCS-0(basecs::DocumentationCS): { "documentation" value=SINGLE_QUOTED_STRING[?] { "(" ownedDetails+=DetailCS { "," ownedDetails+=DetailCS }[*] ")" }[?] ";" }
 		serializationRules[98] = createSerializationRule("DocumentationCS-0", 17,
 			createSerializationMatchSteps(
-				73		/* assert |NamedElementCS::name| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				267		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
-				123		/* assign V0 = |DocumentationCS::value| */,
-				147		/* assign V1 = (|AnnotationElementCS::ownedDetails| > 0) */,
-				191		/* assign V2 = (|AnnotationElementCS::ownedDetails| - 1) */
+				72		/* assert |NamedElementCS::name| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				266		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
+				122		/* assign V0 = |DocumentationCS::value| */,
+				146		/* assign V1 = (|AnnotationElementCS::ownedDetails| > 0) */,
+				190		/* assign V2 = (|AnnotationElementCS::ownedDetails| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6799,15 +6797,15 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::EnumerationCS-0(basecs::EnumerationCS): { "enum" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" "!serializable" "}" }[?] ";" }
 		serializationRules[99] = createSerializationRule("EnumerationCS-0", 21,
 			createSerializationMatchSteps(
-				66		/* assert |EnumerationCS::isSerializable| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				60		/* assert |ClassCS::ownedConstraints| == 0 */,
-				67		/* assert |EnumerationCS::ownedLiterals| == 0 */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				157		/* assign V1 = |ClassCS::instanceClassName| */,
-				139		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				197		/* assign V2 = 0 */
+				65		/* assert |EnumerationCS::isSerializable| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				59		/* assert |ClassCS::ownedConstraints| == 0 */,
+				66		/* assert |EnumerationCS::ownedLiterals| == 0 */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				156		/* assign V1 = |ClassCS::instanceClassName| */,
+				138		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				196		/* assign V2 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6834,18 +6832,18 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::EnumerationCS-1(basecs::EnumerationCS): { "enum" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" "!serializable" "}" }[?] { "{" { ownedAnnotations+=AnnotationElementCS[*] ownedLiterals+=EnumerationLiteralCS[*] ownedConstraints+=InvariantConstraintCS[*] } "}" } }
 		serializationRules[100] = createSerializationRule("EnumerationCS-1", 21,
 			createSerializationMatchSteps(
-				66		/* assert |EnumerationCS::isSerializable| == 0 */,
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				268		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
-				271		/* check-rule basecs::EnumerationCS.ownedLiterals : EnumerationLiteralCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				240		/* assign V5 = |ClassCS::ownedConstraints| */,
-				228		/* assign V4 = |EnumerationCS::ownedLiterals| */,
-				218		/* assign V3 = |ModelElementCS::ownedAnnotations| */,
-				157		/* assign V1 = |ClassCS::instanceClassName| */,
-				139		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				197		/* assign V2 = 0 */
+				65		/* assert |EnumerationCS::isSerializable| == 0 */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				267		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
+				270		/* check-rule basecs::EnumerationCS.ownedLiterals : EnumerationLiteralCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				239		/* assign V5 = |ClassCS::ownedConstraints| */,
+				227		/* assign V4 = |EnumerationCS::ownedLiterals| */,
+				217		/* assign V3 = |ModelElementCS::ownedAnnotations| */,
+				156		/* assign V1 = |ClassCS::instanceClassName| */,
+				138		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				196		/* assign V2 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6888,14 +6886,14 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::EnumerationCS-2(basecs::EnumerationCS): { "enum" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" isSerializable?="serializable" "}" }[?] ";" }
 		serializationRules[101] = createSerializationRule("EnumerationCS-2", 21,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				60		/* assert |ClassCS::ownedConstraints| == 0 */,
-				67		/* assert |EnumerationCS::ownedLiterals| == 0 */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				202		/* assign V2 = |EnumerationCS::isSerializable.'serializable'| */,
-				157		/* assign V1 = |ClassCS::instanceClassName| */,
-				139		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				59		/* assert |ClassCS::ownedConstraints| == 0 */,
+				66		/* assert |EnumerationCS::ownedLiterals| == 0 */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				201		/* assign V2 = |EnumerationCS::isSerializable.'serializable'| */,
+				156		/* assign V1 = |ClassCS::instanceClassName| */,
+				138		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6925,17 +6923,17 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::EnumerationCS-3(basecs::EnumerationCS): { "enum" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" isSerializable?="serializable" "}" }[?] { "{" { ownedAnnotations+=AnnotationElementCS[*] ownedLiterals+=EnumerationLiteralCS[*] ownedConstraints+=InvariantConstraintCS[*] } "}" } }
 		serializationRules[102] = createSerializationRule("EnumerationCS-3", 21,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				268		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
-				271		/* check-rule basecs::EnumerationCS.ownedLiterals : EnumerationLiteralCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				240		/* assign V5 = |ClassCS::ownedConstraints| */,
-				228		/* assign V4 = |EnumerationCS::ownedLiterals| */,
-				218		/* assign V3 = |ModelElementCS::ownedAnnotations| */,
-				202		/* assign V2 = |EnumerationCS::isSerializable.'serializable'| */,
-				157		/* assign V1 = |ClassCS::instanceClassName| */,
-				139		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				267		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
+				270		/* check-rule basecs::EnumerationCS.ownedLiterals : EnumerationLiteralCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				239		/* assign V5 = |ClassCS::ownedConstraints| */,
+				227		/* assign V4 = |EnumerationCS::ownedLiterals| */,
+				217		/* assign V3 = |ModelElementCS::ownedAnnotations| */,
+				201		/* assign V2 = |EnumerationCS::isSerializable.'serializable'| */,
+				156		/* assign V1 = |ClassCS::instanceClassName| */,
+				138		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -6981,15 +6979,15 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::EnumerationCS-4(basecs::EnumerationCS): { "enum" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" "}" }[?] ";" }
 		serializationRules[103] = createSerializationRule("EnumerationCS-4", 21,
 			createSerializationMatchSteps(
-				66		/* assert |EnumerationCS::isSerializable| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				60		/* assert |ClassCS::ownedConstraints| == 0 */,
-				67		/* assert |EnumerationCS::ownedLiterals| == 0 */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				157		/* assign V1 = |ClassCS::instanceClassName| */,
-				139		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				197		/* assign V2 = 0 */
+				65		/* assert |EnumerationCS::isSerializable| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				59		/* assert |ClassCS::ownedConstraints| == 0 */,
+				66		/* assert |EnumerationCS::ownedLiterals| == 0 */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				156		/* assign V1 = |ClassCS::instanceClassName| */,
+				138		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				196		/* assign V2 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7015,18 +7013,18 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::EnumerationCS-5(basecs::EnumerationCS): { "enum" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" "}" }[?] { "{" { ownedAnnotations+=AnnotationElementCS[*] ownedLiterals+=EnumerationLiteralCS[*] ownedConstraints+=InvariantConstraintCS[*] } "}" } }
 		serializationRules[104] = createSerializationRule("EnumerationCS-5", 21,
 			createSerializationMatchSteps(
-				66		/* assert |EnumerationCS::isSerializable| == 0 */,
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				268		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
-				271		/* check-rule basecs::EnumerationCS.ownedLiterals : EnumerationLiteralCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				240		/* assign V5 = |ClassCS::ownedConstraints| */,
-				228		/* assign V4 = |EnumerationCS::ownedLiterals| */,
-				218		/* assign V3 = |ModelElementCS::ownedAnnotations| */,
-				157		/* assign V1 = |ClassCS::instanceClassName| */,
-				139		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				197		/* assign V2 = 0 */
+				65		/* assert |EnumerationCS::isSerializable| == 0 */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				267		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
+				270		/* check-rule basecs::EnumerationCS.ownedLiterals : EnumerationLiteralCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				239		/* assign V5 = |ClassCS::ownedConstraints| */,
+				227		/* assign V4 = |EnumerationCS::ownedLiterals| */,
+				217		/* assign V3 = |ModelElementCS::ownedAnnotations| */,
+				156		/* assign V1 = |ClassCS::instanceClassName| */,
+				138		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				196		/* assign V2 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7068,10 +7066,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::EnumerationLiteralCS-0(basecs::EnumerationLiteralCS): { { "literal" name=UnrestrictedName } { ":" literal=SINGLE_QUOTED_STRING }[?] { "=" value=SIGNED }[?] ";" }
 		serializationRules[105] = createSerializationRule("EnumerationLiteralCS-0", 22,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				160		/* assign V1 = |EnumerationLiteralCS::value| */,
-				124		/* assign V0 = |EnumerationLiteralCS::literal| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				159		/* assign V1 = |EnumerationLiteralCS::value| */,
+				123		/* assign V0 = |EnumerationLiteralCS::literal| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7093,11 +7091,11 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::EnumerationLiteralCS-1(basecs::EnumerationLiteralCS): { { "literal" name=UnrestrictedName } { ":" literal=SINGLE_QUOTED_STRING }[?] { "=" value=SIGNED }[?] { "{" ownedAnnotations+=AnnotationElementCS[*] "}" } }
 		serializationRules[106] = createSerializationRule("EnumerationLiteralCS-1", 22,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				203		/* assign V2 = |ModelElementCS::ownedAnnotations| */,
-				160		/* assign V1 = |EnumerationLiteralCS::value| */,
-				124		/* assign V0 = |EnumerationLiteralCS::literal| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				202		/* assign V2 = |ModelElementCS::ownedAnnotations| */,
+				159		/* assign V1 = |EnumerationLiteralCS::value| */,
+				123		/* assign V0 = |EnumerationLiteralCS::literal| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7125,10 +7123,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::EnumerationLiteralCS-2(basecs::EnumerationLiteralCS): { name=EnumerationLiteralName { ":" literal=SINGLE_QUOTED_STRING }[?] { "=" value=SIGNED }[?] ";" }
 		serializationRules[107] = createSerializationRule("EnumerationLiteralCS-2", 22,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				160		/* assign V1 = |EnumerationLiteralCS::value| */,
-				124		/* assign V0 = |EnumerationLiteralCS::literal| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				159		/* assign V1 = |EnumerationLiteralCS::value| */,
+				123		/* assign V0 = |EnumerationLiteralCS::literal| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7149,11 +7147,11 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::EnumerationLiteralCS-3(basecs::EnumerationLiteralCS): { name=EnumerationLiteralName { ":" literal=SINGLE_QUOTED_STRING }[?] { "=" value=SIGNED }[?] { "{" ownedAnnotations+=AnnotationElementCS[*] "}" } }
 		serializationRules[108] = createSerializationRule("EnumerationLiteralCS-3", 22,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				203		/* assign V2 = |ModelElementCS::ownedAnnotations| */,
-				160		/* assign V1 = |EnumerationLiteralCS::value| */,
-				124		/* assign V0 = |EnumerationLiteralCS::literal| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				202		/* assign V2 = |ModelElementCS::ownedAnnotations| */,
+				159		/* assign V1 = |EnumerationLiteralCS::value| */,
+				123		/* assign V0 = |EnumerationLiteralCS::literal| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7180,11 +7178,11 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::ImplicitOppositeCS-0(basecs::ImplicitOppositeCS): { "opposite" name=UnrestrictedName ":" ownedType=TypedMultiplicityRefCS { "{" { qualifiers+={'!ordered|!unique|ordered|unique'} }[+] "}" }[?] }
 		serializationRules[109] = createSerializationRule("ImplicitOppositeCS-0", 37,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				52		/* assert (|TypedElementCS::ownedType| - 1) == 0 */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				114		/* assign V0 = (|TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| > 0) */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				51		/* assert (|TypedElementCS::ownedType| - 1) == 0 */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				113		/* assign V0 = (|TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| > 0) */,
 				173		/* assign V1 = |TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| */
 			),
 			createSerializationSteps(
@@ -7211,11 +7209,11 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::ImportCS-0(basecs::ImportCS): { {"import"|"library"} { name=UnrestrictedName ":" }[?] ownedPathName=URIPathNameCS isAll?="::*"[?] ";" }
 		serializationRules[110] = createSerializationRule("ImportCS-0", 38,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				272		/* check-rule basecs::ImportCS.ownedPathName : URIPathNameCS */,
-				161		/* assign V1 = |ImportCS::isAll.'::*'| */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				271		/* check-rule basecs::ImportCS.ownedPathName : URIPathNameCS */,
+				160		/* assign V1 = |ImportCS::isAll.'::*'| */,
 				17		/* assert (|ImportCS::ownedPathName| - 1) == 0 */,
-				129		/* assign V0 = |NamedElementCS::name| */
+				128		/* assign V0 = |NamedElementCS::name| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7240,13 +7238,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::InvariantConstraintCS-0(oclinecorecs::OCLinEcoreConstraintCS): { isCallable?="callable"[?] stereotype="invariant" { name=UnrestrictedName { "(" ownedMessageSpecification=SpecificationCS ")" }[?] }[?] ";" }
 		serializationRules[111] = createSerializationRule("InvariantConstraintCS-0", 41,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				63		/* assert |ConstraintCS::ownedSpecification| == 0 */,
-				269		/* check-rule basecs::ConstraintCS.ownedMessageSpecification : SpecificationCS */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				62		/* assert |ConstraintCS::ownedSpecification| == 0 */,
+				268		/* check-rule basecs::ConstraintCS.ownedMessageSpecification : SpecificationCS */,
 				162		/* assign V1 = |NamedElementCS::name| */,
 				7		/* assert (|ConstraintCS::stereotype.'invariant'| - 1) == 0 */,
-				133		/* assign V0 = |OCLinEcoreConstraintCS::isCallable.'callable'| */,
-				200		/* assign V2 = |ConstraintCS::ownedMessageSpecification| */
+				132		/* assign V0 = |OCLinEcoreConstraintCS::isCallable.'callable'| */,
+				199		/* assign V2 = |ConstraintCS::ownedMessageSpecification| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7276,14 +7274,14 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::InvariantConstraintCS-1(oclinecorecs::OCLinEcoreConstraintCS): { isCallable?="callable"[?] stereotype="invariant" { name=UnrestrictedName { "(" ownedMessageSpecification=SpecificationCS ")" }[?] }[?] { ":" ownedSpecification=SpecificationCS[?] ";" } }
 		serializationRules[112] = createSerializationRule("InvariantConstraintCS-1", 41,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				269		/* check-rule basecs::ConstraintCS.ownedMessageSpecification : SpecificationCS */,
-				270		/* check-rule basecs::ConstraintCS.ownedSpecification : SpecificationCS */,
-				216		/* assign V3 = |ConstraintCS::ownedSpecification| */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				268		/* check-rule basecs::ConstraintCS.ownedMessageSpecification : SpecificationCS */,
+				269		/* check-rule basecs::ConstraintCS.ownedSpecification : SpecificationCS */,
+				215		/* assign V3 = |ConstraintCS::ownedSpecification| */,
 				162		/* assign V1 = |NamedElementCS::name| */,
 				7		/* assert (|ConstraintCS::stereotype.'invariant'| - 1) == 0 */,
-				133		/* assign V0 = |OCLinEcoreConstraintCS::isCallable.'callable'| */,
-				200		/* assign V2 = |ConstraintCS::ownedMessageSpecification| */
+				132		/* assign V0 = |OCLinEcoreConstraintCS::isCallable.'callable'| */,
+				199		/* assign V2 = |ConstraintCS::ownedMessageSpecification| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7319,8 +7317,8 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::ModelElementRefCS-0(basecs::ModelElementRefCS): { "reference" ownedPathName=PathNameCS ";" }
 		serializationRules[113] = createSerializationRule("ModelElementRefCS-0", 54,
 			createSerializationMatchSteps(
-				274		/* check-rule basecs::ModelElementRefCS.ownedPathName : PathNameCS */,
-				26		/* assert (|ModelElementRefCS::ownedPathName| - 1) == 0 */
+				273		/* check-rule basecs::ModelElementRefCS.ownedPathName : PathNameCS */,
+				25		/* assert (|ModelElementRefCS::ownedPathName| - 1) == 0 */
 			),
 			createSerializationSteps(
 				171		/* 'reference' || soft-space value soft-space */,
@@ -7335,25 +7333,25 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::OperationCS-0(basecs::OperationCS): { { qualifiers+="definition" qualifiers+="static"[?] } "operation" ownedSignature=TemplateSignatureCS[?] name=UnrestrictedName "(" { ownedParameters+=ParameterCS { "," ownedParameters+=ParameterCS }[*] }[?] ")" { ":" ownedType=TypedMultiplicityRefCS }[?] { "throws" ownedExceptions+=TypedRefCS { "," ownedExceptions+=TypedRefCS }[*] }[?] { "{" { qualifiers+={'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'} }[+] "}" }[?] ";" }
 		serializationRules[114] = createSerializationRule("OperationCS-0", 70,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				80		/* assert |OperationCS::ownedBodyExpressions| == 0 */,
-				81		/* assert |OperationCS::ownedPostconditions| == 0 */,
-				82		/* assert |OperationCS::ownedPreconditions| == 0 */,
-				276		/* check-rule basecs::OperationCS.ownedExceptions : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
-				277		/* check-rule basecs::OperationCS.ownedParameters : ParameterCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				232		/* assign V4 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				79		/* assert |OperationCS::ownedBodyExpressions| == 0 */,
+				80		/* assert |OperationCS::ownedPostconditions| == 0 */,
+				81		/* assert |OperationCS::ownedPreconditions| == 0 */,
+				275		/* check-rule basecs::OperationCS.ownedExceptions : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
+				276		/* check-rule basecs::OperationCS.ownedParameters : ParameterCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				231		/* assign V4 = |TypedElementCS::ownedType| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
 				170		/* assign V1 = |TemplateableElementCS::ownedSignature| */,
-				143		/* assign V0 = |TypedElementCS::qualifiers.'static'| */,
-				53		/* assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0 */,
-				236		/* assign V5 = (|OperationCS::ownedExceptions| > 0) */,
-				243		/* assign V6 = (|OperationCS::ownedExceptions| - 1) */,
-				193		/* assign V2 = (|OperationCS::ownedParameters| > 0) */,
-				210		/* assign V3 = (|OperationCS::ownedParameters| - 1) */,
-				250		/* assign V7 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0) */,
-				258		/* assign V8 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| */
+				142		/* assign V0 = |TypedElementCS::qualifiers.'static'| */,
+				52		/* assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0 */,
+				235		/* assign V5 = (|OperationCS::ownedExceptions| > 0) */,
+				242		/* assign V6 = (|OperationCS::ownedExceptions| - 1) */,
+				192		/* assign V2 = (|OperationCS::ownedParameters| > 0) */,
+				209		/* assign V3 = (|OperationCS::ownedParameters| - 1) */,
+				249		/* assign V7 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0) */,
+				257		/* assign V8 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7410,30 +7408,30 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::OperationCS-1(basecs::OperationCS): { { qualifiers+="definition" qualifiers+="static"[?] } "operation" ownedSignature=TemplateSignatureCS[?] name=UnrestrictedName "(" { ownedParameters+=ParameterCS { "," ownedParameters+=ParameterCS }[*] }[?] ")" { ":" ownedType=TypedMultiplicityRefCS }[?] { "throws" ownedExceptions+=TypedRefCS { "," ownedExceptions+=TypedRefCS }[*] }[?] { "{" { qualifiers+={'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'} }[+] "}" }[?] { "{" { { "body" ":" ownedBodyExpressions+=SpecificationCS[?] ";" }[*] ownedAnnotations+=AnnotationElementCS[*] ownedPreconditions+=PreconditionConstraintCS[*] ownedPostconditions+=PostconditionConstraintCS[*] } "}" } }
 		serializationRules[115] = createSerializationRule("OperationCS-1", 70,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				275		/* check-rule basecs::OperationCS.ownedBodyExpressions : SpecificationCS */,
-				276		/* check-rule basecs::OperationCS.ownedExceptions : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
-				277		/* check-rule basecs::OperationCS.ownedParameters : ParameterCS */,
-				278		/* check-rule basecs::OperationCS.ownedPostconditions : PostconditionConstraintCS */,
-				279		/* check-rule basecs::OperationCS.ownedPreconditions : PreconditionConstraintCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				190		/* assign V13 = |OperationCS::ownedPostconditions| */,
-				187		/* assign V12 = |OperationCS::ownedPreconditions| */,
-				182		/* assign V11 = |ModelElementCS::ownedAnnotations| */,
-				232		/* assign V4 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				274		/* check-rule basecs::OperationCS.ownedBodyExpressions : SpecificationCS */,
+				275		/* check-rule basecs::OperationCS.ownedExceptions : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
+				276		/* check-rule basecs::OperationCS.ownedParameters : ParameterCS */,
+				277		/* check-rule basecs::OperationCS.ownedPostconditions : PostconditionConstraintCS */,
+				278		/* check-rule basecs::OperationCS.ownedPreconditions : PreconditionConstraintCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				189		/* assign V13 = |OperationCS::ownedPostconditions| */,
+				186		/* assign V12 = |OperationCS::ownedPreconditions| */,
+				181		/* assign V11 = |ModelElementCS::ownedAnnotations| */,
+				231		/* assign V4 = |TypedElementCS::ownedType| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
 				170		/* assign V1 = |TemplateableElementCS::ownedSignature| */,
-				143		/* assign V0 = |TypedElementCS::qualifiers.'static'| */,
-				53		/* assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0 */,
-				259		/* assign V9 = (|OperationCS::ownedBodyExpressions| > 0) */,
-				180		/* assign V10 = |OperationCS::ownedBodyExpressions| */,
-				236		/* assign V5 = (|OperationCS::ownedExceptions| > 0) */,
-				243		/* assign V6 = (|OperationCS::ownedExceptions| - 1) */,
-				193		/* assign V2 = (|OperationCS::ownedParameters| > 0) */,
-				210		/* assign V3 = (|OperationCS::ownedParameters| - 1) */,
-				250		/* assign V7 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0) */,
-				258		/* assign V8 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| */
+				142		/* assign V0 = |TypedElementCS::qualifiers.'static'| */,
+				52		/* assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0 */,
+				258		/* assign V9 = (|OperationCS::ownedBodyExpressions| > 0) */,
+				179		/* assign V10 = |OperationCS::ownedBodyExpressions| */,
+				235		/* assign V5 = (|OperationCS::ownedExceptions| > 0) */,
+				242		/* assign V6 = (|OperationCS::ownedExceptions| - 1) */,
+				192		/* assign V2 = (|OperationCS::ownedParameters| > 0) */,
+				209		/* assign V3 = (|OperationCS::ownedParameters| - 1) */,
+				249		/* assign V7 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0) */,
+				257		/* assign V8 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7515,25 +7513,25 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::OperationCS-2(basecs::OperationCS): { { qualifiers+="static" qualifiers+="definition"[?] } "operation" ownedSignature=TemplateSignatureCS[?] name=UnrestrictedName "(" { ownedParameters+=ParameterCS { "," ownedParameters+=ParameterCS }[*] }[?] ")" { ":" ownedType=TypedMultiplicityRefCS }[?] { "throws" ownedExceptions+=TypedRefCS { "," ownedExceptions+=TypedRefCS }[*] }[?] { "{" { qualifiers+={'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'} }[+] "}" }[?] ";" }
 		serializationRules[116] = createSerializationRule("OperationCS-2", 70,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				80		/* assert |OperationCS::ownedBodyExpressions| == 0 */,
-				81		/* assert |OperationCS::ownedPostconditions| == 0 */,
-				82		/* assert |OperationCS::ownedPreconditions| == 0 */,
-				276		/* check-rule basecs::OperationCS.ownedExceptions : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
-				277		/* check-rule basecs::OperationCS.ownedParameters : ParameterCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				232		/* assign V4 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				79		/* assert |OperationCS::ownedBodyExpressions| == 0 */,
+				80		/* assert |OperationCS::ownedPostconditions| == 0 */,
+				81		/* assert |OperationCS::ownedPreconditions| == 0 */,
+				275		/* check-rule basecs::OperationCS.ownedExceptions : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
+				276		/* check-rule basecs::OperationCS.ownedParameters : ParameterCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				231		/* assign V4 = |TypedElementCS::ownedType| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
 				170		/* assign V1 = |TemplateableElementCS::ownedSignature| */,
-				142		/* assign V0 = |TypedElementCS::qualifiers.'definition'| */,
-				54		/* assert (|TypedElementCS::qualifiers.'static'| - 1) == 0 */,
-				236		/* assign V5 = (|OperationCS::ownedExceptions| > 0) */,
-				243		/* assign V6 = (|OperationCS::ownedExceptions| - 1) */,
-				193		/* assign V2 = (|OperationCS::ownedParameters| > 0) */,
-				210		/* assign V3 = (|OperationCS::ownedParameters| - 1) */,
-				250		/* assign V7 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0) */,
-				258		/* assign V8 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| */
+				141		/* assign V0 = |TypedElementCS::qualifiers.'definition'| */,
+				53		/* assert (|TypedElementCS::qualifiers.'static'| - 1) == 0 */,
+				235		/* assign V5 = (|OperationCS::ownedExceptions| > 0) */,
+				242		/* assign V6 = (|OperationCS::ownedExceptions| - 1) */,
+				192		/* assign V2 = (|OperationCS::ownedParameters| > 0) */,
+				209		/* assign V3 = (|OperationCS::ownedParameters| - 1) */,
+				249		/* assign V7 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0) */,
+				257		/* assign V8 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7590,30 +7588,30 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::OperationCS-3(basecs::OperationCS): { { qualifiers+="static" qualifiers+="definition"[?] } "operation" ownedSignature=TemplateSignatureCS[?] name=UnrestrictedName "(" { ownedParameters+=ParameterCS { "," ownedParameters+=ParameterCS }[*] }[?] ")" { ":" ownedType=TypedMultiplicityRefCS }[?] { "throws" ownedExceptions+=TypedRefCS { "," ownedExceptions+=TypedRefCS }[*] }[?] { "{" { qualifiers+={'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'} }[+] "}" }[?] { "{" { { "body" ":" ownedBodyExpressions+=SpecificationCS[?] ";" }[*] ownedAnnotations+=AnnotationElementCS[*] ownedPreconditions+=PreconditionConstraintCS[*] ownedPostconditions+=PostconditionConstraintCS[*] } "}" } }
 		serializationRules[117] = createSerializationRule("OperationCS-3", 70,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				275		/* check-rule basecs::OperationCS.ownedBodyExpressions : SpecificationCS */,
-				276		/* check-rule basecs::OperationCS.ownedExceptions : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
-				277		/* check-rule basecs::OperationCS.ownedParameters : ParameterCS */,
-				278		/* check-rule basecs::OperationCS.ownedPostconditions : PostconditionConstraintCS */,
-				279		/* check-rule basecs::OperationCS.ownedPreconditions : PreconditionConstraintCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				190		/* assign V13 = |OperationCS::ownedPostconditions| */,
-				187		/* assign V12 = |OperationCS::ownedPreconditions| */,
-				182		/* assign V11 = |ModelElementCS::ownedAnnotations| */,
-				232		/* assign V4 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				274		/* check-rule basecs::OperationCS.ownedBodyExpressions : SpecificationCS */,
+				275		/* check-rule basecs::OperationCS.ownedExceptions : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
+				276		/* check-rule basecs::OperationCS.ownedParameters : ParameterCS */,
+				277		/* check-rule basecs::OperationCS.ownedPostconditions : PostconditionConstraintCS */,
+				278		/* check-rule basecs::OperationCS.ownedPreconditions : PreconditionConstraintCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				189		/* assign V13 = |OperationCS::ownedPostconditions| */,
+				186		/* assign V12 = |OperationCS::ownedPreconditions| */,
+				181		/* assign V11 = |ModelElementCS::ownedAnnotations| */,
+				231		/* assign V4 = |TypedElementCS::ownedType| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
 				170		/* assign V1 = |TemplateableElementCS::ownedSignature| */,
-				142		/* assign V0 = |TypedElementCS::qualifiers.'definition'| */,
-				54		/* assert (|TypedElementCS::qualifiers.'static'| - 1) == 0 */,
-				259		/* assign V9 = (|OperationCS::ownedBodyExpressions| > 0) */,
-				180		/* assign V10 = |OperationCS::ownedBodyExpressions| */,
-				236		/* assign V5 = (|OperationCS::ownedExceptions| > 0) */,
-				243		/* assign V6 = (|OperationCS::ownedExceptions| - 1) */,
-				193		/* assign V2 = (|OperationCS::ownedParameters| > 0) */,
-				210		/* assign V3 = (|OperationCS::ownedParameters| - 1) */,
-				250		/* assign V7 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0) */,
-				258		/* assign V8 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| */
+				141		/* assign V0 = |TypedElementCS::qualifiers.'definition'| */,
+				53		/* assert (|TypedElementCS::qualifiers.'static'| - 1) == 0 */,
+				258		/* assign V9 = (|OperationCS::ownedBodyExpressions| > 0) */,
+				179		/* assign V10 = |OperationCS::ownedBodyExpressions| */,
+				235		/* assign V5 = (|OperationCS::ownedExceptions| > 0) */,
+				242		/* assign V6 = (|OperationCS::ownedExceptions| - 1) */,
+				192		/* assign V2 = (|OperationCS::ownedParameters| > 0) */,
+				209		/* assign V3 = (|OperationCS::ownedParameters| - 1) */,
+				249		/* assign V7 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0) */,
+				257		/* assign V8 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7695,23 +7693,23 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::OperationCS-4(basecs::OperationCS): { "operation" ownedSignature=TemplateSignatureCS[?] name=UnrestrictedName "(" { ownedParameters+=ParameterCS { "," ownedParameters+=ParameterCS }[*] }[?] ")" { ":" ownedType=TypedMultiplicityRefCS }[?] { "throws" ownedExceptions+=TypedRefCS { "," ownedExceptions+=TypedRefCS }[*] }[?] { "{" { qualifiers+={'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'} }[+] "}" }[?] ";" }
 		serializationRules[118] = createSerializationRule("OperationCS-4", 70,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				80		/* assert |OperationCS::ownedBodyExpressions| == 0 */,
-				81		/* assert |OperationCS::ownedPostconditions| == 0 */,
-				82		/* assert |OperationCS::ownedPreconditions| == 0 */,
-				276		/* check-rule basecs::OperationCS.ownedExceptions : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
-				277		/* check-rule basecs::OperationCS.ownedParameters : ParameterCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				221		/* assign V3 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				139		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
-				245		/* assign V6 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0) */,
-				253		/* assign V7 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| */,
-				224		/* assign V4 = (|OperationCS::ownedExceptions| > 0) */,
-				235		/* assign V5 = (|OperationCS::ownedExceptions| - 1) */,
-				152		/* assign V1 = (|OperationCS::ownedParameters| > 0) */,
-				192		/* assign V2 = (|OperationCS::ownedParameters| - 1) */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				79		/* assert |OperationCS::ownedBodyExpressions| == 0 */,
+				80		/* assert |OperationCS::ownedPostconditions| == 0 */,
+				81		/* assert |OperationCS::ownedPreconditions| == 0 */,
+				275		/* check-rule basecs::OperationCS.ownedExceptions : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
+				276		/* check-rule basecs::OperationCS.ownedParameters : ParameterCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				220		/* assign V3 = |TypedElementCS::ownedType| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				138		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
+				244		/* assign V6 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0) */,
+				252		/* assign V7 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| */,
+				223		/* assign V4 = (|OperationCS::ownedExceptions| > 0) */,
+				234		/* assign V5 = (|OperationCS::ownedExceptions| - 1) */,
+				151		/* assign V1 = (|OperationCS::ownedParameters| > 0) */,
+				191		/* assign V2 = (|OperationCS::ownedParameters| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7763,28 +7761,28 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::OperationCS-5(basecs::OperationCS): { "operation" ownedSignature=TemplateSignatureCS[?] name=UnrestrictedName "(" { ownedParameters+=ParameterCS { "," ownedParameters+=ParameterCS }[*] }[?] ")" { ":" ownedType=TypedMultiplicityRefCS }[?] { "throws" ownedExceptions+=TypedRefCS { "," ownedExceptions+=TypedRefCS }[*] }[?] { "{" { qualifiers+={'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'} }[+] "}" }[?] { "{" { { "body" ":" ownedBodyExpressions+=SpecificationCS[?] ";" }[*] ownedAnnotations+=AnnotationElementCS[*] ownedPreconditions+=PreconditionConstraintCS[*] ownedPostconditions+=PostconditionConstraintCS[*] } "}" } }
 		serializationRules[119] = createSerializationRule("OperationCS-5", 70,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				275		/* check-rule basecs::OperationCS.ownedBodyExpressions : SpecificationCS */,
-				276		/* check-rule basecs::OperationCS.ownedExceptions : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
-				277		/* check-rule basecs::OperationCS.ownedParameters : ParameterCS */,
-				278		/* check-rule basecs::OperationCS.ownedPostconditions : PostconditionConstraintCS */,
-				279		/* check-rule basecs::OperationCS.ownedPreconditions : PreconditionConstraintCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				186		/* assign V12 = |OperationCS::ownedPostconditions| */,
-				183		/* assign V11 = |OperationCS::ownedPreconditions| */,
-				179		/* assign V10 = |ModelElementCS::ownedAnnotations| */,
-				221		/* assign V3 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				139		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
-				254		/* assign V8 = (|OperationCS::ownedBodyExpressions| > 0) */,
-				263		/* assign V9 = |OperationCS::ownedBodyExpressions| */,
-				245		/* assign V6 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0) */,
-				253		/* assign V7 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| */,
-				224		/* assign V4 = (|OperationCS::ownedExceptions| > 0) */,
-				235		/* assign V5 = (|OperationCS::ownedExceptions| - 1) */,
-				152		/* assign V1 = (|OperationCS::ownedParameters| > 0) */,
-				192		/* assign V2 = (|OperationCS::ownedParameters| - 1) */
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				274		/* check-rule basecs::OperationCS.ownedBodyExpressions : SpecificationCS */,
+				275		/* check-rule basecs::OperationCS.ownedExceptions : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
+				276		/* check-rule basecs::OperationCS.ownedParameters : ParameterCS */,
+				277		/* check-rule basecs::OperationCS.ownedPostconditions : PostconditionConstraintCS */,
+				278		/* check-rule basecs::OperationCS.ownedPreconditions : PreconditionConstraintCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				185		/* assign V12 = |OperationCS::ownedPostconditions| */,
+				182		/* assign V11 = |OperationCS::ownedPreconditions| */,
+				178		/* assign V10 = |ModelElementCS::ownedAnnotations| */,
+				220		/* assign V3 = |TypedElementCS::ownedType| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				138		/* assign V0 = |TemplateableElementCS::ownedSignature| */,
+				253		/* assign V8 = (|OperationCS::ownedBodyExpressions| > 0) */,
+				262		/* assign V9 = |OperationCS::ownedBodyExpressions| */,
+				244		/* assign V6 = (|TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| > 0) */,
+				252		/* assign V7 = |TypedElementCS::qualifiers.'!derived|!ordered|!transient|!unique|derived|ordered|transient|unique'| */,
+				223		/* assign V4 = (|OperationCS::ownedExceptions| > 0) */,
+				234		/* assign V5 = (|OperationCS::ownedExceptions| - 1) */,
+				151		/* assign V1 = (|OperationCS::ownedParameters| > 0) */,
+				191		/* assign V2 = (|OperationCS::ownedParameters| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7861,12 +7859,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::PackageCS-0(basecs::PackageCS): { "package" name=UnrestrictedName { ":" nsPrefix=UnrestrictedName }[?] { "=" nsURI=URI }[?] ";" }
 		serializationRules[120] = createSerializationRule("PackageCS-0", 71,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				83		/* assert |PackageCS::ownedClasses| == 0 */,
-				84		/* assert |PackageOwnerCS::ownedPackages| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				82		/* assert |PackageCS::ownedClasses| == 0 */,
+				83		/* assert |PackageOwnerCS::ownedPackages| == 0 */,
 				165		/* assign V1 = |PackageCS::nsURI| */,
-				134		/* assign V0 = |PackageCS::nsPrefix| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				133		/* assign V0 = |PackageCS::nsPrefix| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7888,15 +7886,15 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::PackageCS-1(basecs::PackageCS): { "package" name=UnrestrictedName { ":" nsPrefix=UnrestrictedName }[?] { "=" nsURI=URI }[?] { "{" { ownedAnnotations+=AnnotationElementCS[*] ownedPackages+=PackageCS[*] ownedClasses+=ClassCS[*] } "}" } }
 		serializationRules[121] = createSerializationRule("PackageCS-1", 71,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				280		/* check-rule basecs::PackageCS.ownedClasses : ClassCS|DataTypeCS|EnumerationCS|StructuredClassCS */,
-				281		/* check-rule basecs::PackageOwnerCS.ownedPackages : PackageCS */,
-				230		/* assign V4 = |PackageCS::ownedClasses| */,
-				219		/* assign V3 = |PackageOwnerCS::ownedPackages| */,
-				203		/* assign V2 = |ModelElementCS::ownedAnnotations| */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				279		/* check-rule basecs::PackageCS.ownedClasses : ClassCS|DataTypeCS|EnumerationCS|StructuredClassCS */,
+				280		/* check-rule basecs::PackageOwnerCS.ownedPackages : PackageCS */,
+				229		/* assign V4 = |PackageCS::ownedClasses| */,
+				218		/* assign V3 = |PackageOwnerCS::ownedPackages| */,
+				202		/* assign V2 = |ModelElementCS::ownedAnnotations| */,
 				165		/* assign V1 = |PackageCS::nsURI| */,
-				134		/* assign V0 = |PackageCS::nsPrefix| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */
+				133		/* assign V0 = |PackageCS::nsPrefix| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7934,14 +7932,14 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::ParameterCS-0(basecs::ParameterCS): { name=UnrestrictedName { ":" ownedType=TypedMultiplicityRefCS }[?] { "{" { qualifiers+={'!ordered|!unique|ordered|unique'} }[+] "}" }[?] { "{" ownedAnnotations+=AnnotationElementCS[*] "}" }[?] }
 		serializationRules[122] = createSerializationRule("ParameterCS-0", 72,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				141		/* assign V0 = |TypedElementCS::ownedType| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				209		/* assign V3 = (|ModelElementCS::ownedAnnotations| > 0) */,
-				229		/* assign V4 = |ModelElementCS::ownedAnnotations| */,
-				155		/* assign V1 = (|TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| > 0) */,
-				207		/* assign V2 = |TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| */
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				140		/* assign V0 = |TypedElementCS::ownedType| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				208		/* assign V3 = (|ModelElementCS::ownedAnnotations| > 0) */,
+				228		/* assign V4 = |ModelElementCS::ownedAnnotations| */,
+				154		/* assign V1 = (|TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| > 0) */,
+				206		/* assign V2 = |TypedElementCS::qualifiers.'!ordered|!unique|ordered|unique'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -7975,14 +7973,14 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::PostconditionConstraintCS-0(oclinecorecs::OCLinEcoreConstraintCS): { stereotype="postcondition" { name=UnrestrictedName { "(" ownedMessageSpecification=SpecificationCS ")" }[?] }[?] ":" ownedSpecification=SpecificationCS[?] ";" }
 		serializationRules[123] = createSerializationRule("PostconditionConstraintCS-0", 75,
 			createSerializationMatchSteps(
-				79		/* assert |OCLinEcoreConstraintCS::isCallable| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				269		/* check-rule basecs::ConstraintCS.ownedMessageSpecification : SpecificationCS */,
-				270		/* check-rule basecs::ConstraintCS.ownedSpecification : SpecificationCS */,
-				201		/* assign V2 = |ConstraintCS::ownedSpecification| */,
-				129		/* assign V0 = |NamedElementCS::name| */,
+				78		/* assert |OCLinEcoreConstraintCS::isCallable| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				268		/* check-rule basecs::ConstraintCS.ownedMessageSpecification : SpecificationCS */,
+				269		/* check-rule basecs::ConstraintCS.ownedSpecification : SpecificationCS */,
+				200		/* assign V2 = |ConstraintCS::ownedSpecification| */,
+				128		/* assign V0 = |NamedElementCS::name| */,
 				8		/* assert (|ConstraintCS::stereotype.'postcondition'| - 1) == 0 */,
-				159		/* assign V1 = |ConstraintCS::ownedMessageSpecification| */
+				158		/* assign V1 = |ConstraintCS::ownedMessageSpecification| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8013,14 +8011,14 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::PreconditionConstraintCS-0(oclinecorecs::OCLinEcoreConstraintCS): { stereotype="precondition" { name=UnrestrictedName { "(" ownedMessageSpecification=SpecificationCS ")" }[?] }[?] ":" ownedSpecification=SpecificationCS[?] ";" }
 		serializationRules[124] = createSerializationRule("PreconditionConstraintCS-0", 76,
 			createSerializationMatchSteps(
-				79		/* assert |OCLinEcoreConstraintCS::isCallable| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				269		/* check-rule basecs::ConstraintCS.ownedMessageSpecification : SpecificationCS */,
-				270		/* check-rule basecs::ConstraintCS.ownedSpecification : SpecificationCS */,
-				201		/* assign V2 = |ConstraintCS::ownedSpecification| */,
-				129		/* assign V0 = |NamedElementCS::name| */,
+				78		/* assert |OCLinEcoreConstraintCS::isCallable| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				268		/* check-rule basecs::ConstraintCS.ownedMessageSpecification : SpecificationCS */,
+				269		/* check-rule basecs::ConstraintCS.ownedSpecification : SpecificationCS */,
+				200		/* assign V2 = |ConstraintCS::ownedSpecification| */,
+				128		/* assign V0 = |NamedElementCS::name| */,
 				9		/* assert (|ConstraintCS::stereotype.'precondition'| - 1) == 0 */,
-				159		/* assign V1 = |ConstraintCS::ownedMessageSpecification| */
+				158		/* assign V1 = |ConstraintCS::ownedMessageSpecification| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8051,19 +8049,19 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::ReferenceCS-0(basecs::ReferenceCS): { { qualifiers+="definition" qualifiers+="static"[?] } "property" name=UnrestrictedName { "#" referredOpposite=UnrestrictedName }[?] { ":" ownedType=TypedMultiplicityRefCS }[?] { "=" default=SINGLE_QUOTED_STRING }[?] { "{" { qualifiers+={'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'} }[+] "}" }[?] ";" }
 		serializationRules[125] = createSerializationRule("ReferenceCS-0", 83,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				91		/* assert |StructuralFeatureCS::ownedDefaultExpressions| == 0 */,
-				85		/* assert |ReferenceCS::ownedImplicitOpposites| == 0 */,
-				86		/* assert |ReferenceCS::referredKeys| == 0 */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				220		/* assign V3 = |StructuralFeatureCS::default| */,
-				206		/* assign V2 = |TypedElementCS::ownedType| */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				90		/* assert |StructuralFeatureCS::ownedDefaultExpressions| == 0 */,
+				84		/* assert |ReferenceCS::ownedImplicitOpposites| == 0 */,
+				85		/* assert |ReferenceCS::referredKeys| == 0 */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				219		/* assign V3 = |StructuralFeatureCS::default| */,
+				205		/* assign V2 = |TypedElementCS::ownedType| */,
 				166		/* assign V1 = |ReferenceCS::referredOpposite| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				143		/* assign V0 = |TypedElementCS::qualifiers.'static'| */,
-				53		/* assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0 */,
-				225		/* assign V4 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0) */,
-				242		/* assign V5 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				142		/* assign V0 = |TypedElementCS::qualifiers.'static'| */,
+				52		/* assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0 */,
+				224		/* assign V4 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0) */,
+				241		/* assign V5 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8105,26 +8103,26 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::ReferenceCS-1(basecs::ReferenceCS): { { qualifiers+="definition" qualifiers+="static"[?] } "property" name=UnrestrictedName { "#" referredOpposite=UnrestrictedName }[?] { ":" ownedType=TypedMultiplicityRefCS }[?] { "=" default=SINGLE_QUOTED_STRING }[?] { "{" { qualifiers+={'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'} }[+] "}" }[?] { "{" { { "derivation" ":" ownedDefaultExpressions+=SpecificationCS[?] ";" }[*] { "initial" ":" ownedDefaultExpressions+=SpecificationCS[?] ";" }[*] { "key" referredKeys+=UnrestrictedName { "," referredKeys+=UnrestrictedName }[*] ";" }[*] { ownedImplicitOpposites+=ImplicitOppositeCS ";" }[*] ownedAnnotations+=AnnotationElementCS[*] } "}" } }
 		serializationRules[126] = createSerializationRule("ReferenceCS-1", 83,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				286		/* check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : SpecificationCS */,
-				284		/* check-rule basecs::ReferenceCS.ownedImplicitOpposites : ImplicitOppositeCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				189		/* assign V13 = |ModelElementCS::ownedAnnotations| */,
-				188		/* assign V12 = |ReferenceCS::ownedImplicitOpposites| */,
-				220		/* assign V3 = |StructuralFeatureCS::default| */,
-				206		/* assign V2 = |TypedElementCS::ownedType| */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				285		/* check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : SpecificationCS */,
+				283		/* check-rule basecs::ReferenceCS.ownedImplicitOpposites : ImplicitOppositeCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				188		/* assign V13 = |ModelElementCS::ownedAnnotations| */,
+				187		/* assign V12 = |ReferenceCS::ownedImplicitOpposites| */,
+				219		/* assign V3 = |StructuralFeatureCS::default| */,
+				205		/* assign V2 = |TypedElementCS::ownedType| */,
 				166		/* assign V1 = |ReferenceCS::referredOpposite| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				143		/* assign V0 = |TypedElementCS::qualifiers.'static'| */,
-				53		/* assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0 */,
-				177		/* assign V10 = (|ReferenceCS::referredKeys| > 0) */,
-				181		/* assign V11 = (|ReferenceCS::referredKeys| - 1) */,
-				225		/* assign V4 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0) */,
-				242		/* assign V5 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| */,
-				247		/* assign V6 = |StructuralFeatureCS::ownedDefaultExpressions| */,
-				249		/* assign V7 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0) */,
-				255		/* assign V8 = 0 */,
-				261		/* assign V9 = 0 */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				142		/* assign V0 = |TypedElementCS::qualifiers.'static'| */,
+				52		/* assert (|TypedElementCS::qualifiers.'definition'| - 1) == 0 */,
+				176		/* assign V10 = (|ReferenceCS::referredKeys| > 0) */,
+				180		/* assign V11 = (|ReferenceCS::referredKeys| - 1) */,
+				224		/* assign V4 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0) */,
+				241		/* assign V5 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| */,
+				246		/* assign V6 = |StructuralFeatureCS::ownedDefaultExpressions| */,
+				248		/* assign V7 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0) */,
+				254		/* assign V8 = 0 */,
+				260		/* assign V9 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8202,19 +8200,19 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::ReferenceCS-2(basecs::ReferenceCS): { { qualifiers+="static" qualifiers+="definition"[?] } "property" name=UnrestrictedName { "#" referredOpposite=UnrestrictedName }[?] { ":" ownedType=TypedMultiplicityRefCS }[?] { "=" default=SINGLE_QUOTED_STRING }[?] { "{" { qualifiers+={'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'} }[+] "}" }[?] ";" }
 		serializationRules[127] = createSerializationRule("ReferenceCS-2", 83,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				91		/* assert |StructuralFeatureCS::ownedDefaultExpressions| == 0 */,
-				85		/* assert |ReferenceCS::ownedImplicitOpposites| == 0 */,
-				86		/* assert |ReferenceCS::referredKeys| == 0 */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				220		/* assign V3 = |StructuralFeatureCS::default| */,
-				206		/* assign V2 = |TypedElementCS::ownedType| */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				90		/* assert |StructuralFeatureCS::ownedDefaultExpressions| == 0 */,
+				84		/* assert |ReferenceCS::ownedImplicitOpposites| == 0 */,
+				85		/* assert |ReferenceCS::referredKeys| == 0 */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				219		/* assign V3 = |StructuralFeatureCS::default| */,
+				205		/* assign V2 = |TypedElementCS::ownedType| */,
 				166		/* assign V1 = |ReferenceCS::referredOpposite| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				142		/* assign V0 = |TypedElementCS::qualifiers.'definition'| */,
-				54		/* assert (|TypedElementCS::qualifiers.'static'| - 1) == 0 */,
-				225		/* assign V4 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0) */,
-				242		/* assign V5 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				141		/* assign V0 = |TypedElementCS::qualifiers.'definition'| */,
+				53		/* assert (|TypedElementCS::qualifiers.'static'| - 1) == 0 */,
+				224		/* assign V4 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0) */,
+				241		/* assign V5 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8258,26 +8256,26 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::ReferenceCS-3(basecs::ReferenceCS): { { qualifiers+="static" qualifiers+="definition"[?] } "property" name=UnrestrictedName { "#" referredOpposite=UnrestrictedName }[?] { ":" ownedType=TypedMultiplicityRefCS }[?] { "=" default=SINGLE_QUOTED_STRING }[?] { "{" { qualifiers+={'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'} }[+] "}" }[?] { "{" { { "derivation" ":" ownedDefaultExpressions+=SpecificationCS[?] ";" }[*] { "initial" ":" ownedDefaultExpressions+=SpecificationCS[?] ";" }[*] { "key" referredKeys+=UnrestrictedName { "," referredKeys+=UnrestrictedName }[*] ";" }[*] { ownedImplicitOpposites+=ImplicitOppositeCS ";" }[*] ownedAnnotations+=AnnotationElementCS[*] } "}" } }
 		serializationRules[128] = createSerializationRule("ReferenceCS-3", 83,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				286		/* check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : SpecificationCS */,
-				284		/* check-rule basecs::ReferenceCS.ownedImplicitOpposites : ImplicitOppositeCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				189		/* assign V13 = |ModelElementCS::ownedAnnotations| */,
-				188		/* assign V12 = |ReferenceCS::ownedImplicitOpposites| */,
-				220		/* assign V3 = |StructuralFeatureCS::default| */,
-				206		/* assign V2 = |TypedElementCS::ownedType| */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				285		/* check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : SpecificationCS */,
+				283		/* check-rule basecs::ReferenceCS.ownedImplicitOpposites : ImplicitOppositeCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				188		/* assign V13 = |ModelElementCS::ownedAnnotations| */,
+				187		/* assign V12 = |ReferenceCS::ownedImplicitOpposites| */,
+				219		/* assign V3 = |StructuralFeatureCS::default| */,
+				205		/* assign V2 = |TypedElementCS::ownedType| */,
 				166		/* assign V1 = |ReferenceCS::referredOpposite| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				142		/* assign V0 = |TypedElementCS::qualifiers.'definition'| */,
-				54		/* assert (|TypedElementCS::qualifiers.'static'| - 1) == 0 */,
-				177		/* assign V10 = (|ReferenceCS::referredKeys| > 0) */,
-				181		/* assign V11 = (|ReferenceCS::referredKeys| - 1) */,
-				225		/* assign V4 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0) */,
-				242		/* assign V5 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| */,
-				247		/* assign V6 = |StructuralFeatureCS::ownedDefaultExpressions| */,
-				249		/* assign V7 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0) */,
-				255		/* assign V8 = 0 */,
-				261		/* assign V9 = 0 */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				141		/* assign V0 = |TypedElementCS::qualifiers.'definition'| */,
+				53		/* assert (|TypedElementCS::qualifiers.'static'| - 1) == 0 */,
+				176		/* assign V10 = (|ReferenceCS::referredKeys| > 0) */,
+				180		/* assign V11 = (|ReferenceCS::referredKeys| - 1) */,
+				224		/* assign V4 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0) */,
+				241		/* assign V5 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| */,
+				246		/* assign V6 = |StructuralFeatureCS::ownedDefaultExpressions| */,
+				248		/* assign V7 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0) */,
+				254		/* assign V8 = 0 */,
+				260		/* assign V9 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8355,17 +8353,17 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::ReferenceCS-4(basecs::ReferenceCS): { "property" name=UnrestrictedName { "#" referredOpposite=UnrestrictedName }[?] { ":" ownedType=TypedMultiplicityRefCS }[?] { "=" default=SINGLE_QUOTED_STRING }[?] { "{" { qualifiers+={'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'} }[+] "}" }[?] ";" }
 		serializationRules[129] = createSerializationRule("ReferenceCS-4", 83,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				91		/* assert |StructuralFeatureCS::ownedDefaultExpressions| == 0 */,
-				85		/* assert |ReferenceCS::ownedImplicitOpposites| == 0 */,
-				86		/* assert |ReferenceCS::referredKeys| == 0 */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				205		/* assign V2 = |StructuralFeatureCS::default| */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				90		/* assert |StructuralFeatureCS::ownedDefaultExpressions| == 0 */,
+				84		/* assert |ReferenceCS::ownedImplicitOpposites| == 0 */,
+				85		/* assert |ReferenceCS::referredKeys| == 0 */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				204		/* assign V2 = |StructuralFeatureCS::default| */,
 				172		/* assign V1 = |TypedElementCS::ownedType| */,
-				136		/* assign V0 = |ReferenceCS::referredOpposite| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				212		/* assign V3 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0) */,
-				233		/* assign V4 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| */
+				135		/* assign V0 = |ReferenceCS::referredOpposite| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				211		/* assign V3 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0) */,
+				232		/* assign V4 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8402,24 +8400,24 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::ReferenceCS-5(basecs::ReferenceCS): { "property" name=UnrestrictedName { "#" referredOpposite=UnrestrictedName }[?] { ":" ownedType=TypedMultiplicityRefCS }[?] { "=" default=SINGLE_QUOTED_STRING }[?] { "{" { qualifiers+={'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'} }[+] "}" }[?] { "{" { { "derivation" ":" ownedDefaultExpressions+=SpecificationCS[?] ";" }[*] { "initial" ":" ownedDefaultExpressions+=SpecificationCS[?] ";" }[*] { "key" referredKeys+=UnrestrictedName { "," referredKeys+=UnrestrictedName }[*] ";" }[*] { ownedImplicitOpposites+=ImplicitOppositeCS ";" }[*] ownedAnnotations+=AnnotationElementCS[*] } "}" } }
 		serializationRules[130] = createSerializationRule("ReferenceCS-5", 83,
 			createSerializationMatchSteps(
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				286		/* check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : SpecificationCS */,
-				284		/* check-rule basecs::ReferenceCS.ownedImplicitOpposites : ImplicitOppositeCS */,
-				298		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
-				185		/* assign V12 = |ModelElementCS::ownedAnnotations| */,
-				184		/* assign V11 = |ReferenceCS::ownedImplicitOpposites| */,
-				205		/* assign V2 = |StructuralFeatureCS::default| */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				285		/* check-rule basecs::StructuralFeatureCS.ownedDefaultExpressions : SpecificationCS */,
+				283		/* check-rule basecs::ReferenceCS.ownedImplicitOpposites : ImplicitOppositeCS */,
+				297		/* check-rule basecs::TypedElementCS.ownedType : TypedMultiplicityRefCS */,
+				184		/* assign V12 = |ModelElementCS::ownedAnnotations| */,
+				183		/* assign V11 = |ReferenceCS::ownedImplicitOpposites| */,
+				204		/* assign V2 = |StructuralFeatureCS::default| */,
 				172		/* assign V1 = |TypedElementCS::ownedType| */,
-				136		/* assign V0 = |ReferenceCS::referredOpposite| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				260		/* assign V9 = (|ReferenceCS::referredKeys| > 0) */,
-				176		/* assign V10 = (|ReferenceCS::referredKeys| - 1) */,
-				212		/* assign V3 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0) */,
-				233		/* assign V4 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| */,
-				241		/* assign V5 = |StructuralFeatureCS::ownedDefaultExpressions| */,
-				244		/* assign V6 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0) */,
-				251		/* assign V7 = 0 */,
-				255		/* assign V8 = 0 */
+				135		/* assign V0 = |ReferenceCS::referredOpposite| */,
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				259		/* assign V9 = (|ReferenceCS::referredKeys| > 0) */,
+				175		/* assign V10 = (|ReferenceCS::referredKeys| - 1) */,
+				211		/* assign V3 = (|TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| > 0) */,
+				232		/* assign V4 = |TypedElementCS::qualifiers.'!composes|!derived|!ordered|!readonly|!resolve|!transient|!unique|!unsettable|!volatile|composes|derived|ordered|readonly|resolve|transient|unique|unsettable|volatile'| */,
+				240		/* assign V5 = |StructuralFeatureCS::ownedDefaultExpressions| */,
+				243		/* assign V6 = (|StructuralFeatureCS::ownedDefaultExpressions| > 0) */,
+				250		/* assign V7 = 0 */,
+				254		/* assign V8 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8492,9 +8490,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::SpecificationCS-0(essentialoclcs::ExpSpecificationCS): ownedExpression=ExpCS
 		serializationRules[131] = createSerializationRule("SpecificationCS-0", 92,
 			createSerializationMatchSteps(
-				90		/* assert |SpecificationCS::exprString| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				318		/* check-rule essentialoclcs::ExpSpecificationCS.ownedExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
+				89		/* assert |SpecificationCS::exprString| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				317		/* check-rule essentialoclcs::ExpSpecificationCS.ownedExpression : BooleanLiteralExpCS|CollectionLiteralExpCS|ExpCS|IfExpCS|InvalidLiteralExpCS|LambdaLiteralExpCS|LetExpCS|MapLiteralExpCS|NameExpCS|NestedExpCS|NullLiteralExpCS|NumberLiteralExpCS|PrefixedLetExpCS|PrefixedPrimaryExpCS|PrimaryExpCS|PrimitiveLiteralExpCS|SelfExpCS|StringLiteralExpCS|TupleLiteralExpCS|TypeLiteralExpCS|UnlimitedNaturalLiteralExpCS */,
 				11		/* assert (|ExpSpecificationCS::ownedExpression| - 1) == 0 */
 			),
 			createSerializationSteps(
@@ -8508,9 +8506,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::SpecificationCS-1(essentialoclcs::ExpSpecificationCS): exprString=UNQUOTED_STRING
 		serializationRules[132] = createSerializationRule("SpecificationCS-1", 92,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				68		/* assert |ExpSpecificationCS::ownedExpression| == 0 */,
-				47		/* assert (|SpecificationCS::exprString| - 1) == 0 */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				67		/* assert |ExpSpecificationCS::ownedExpression| == 0 */,
+				46		/* assert (|SpecificationCS::exprString| - 1) == 0 */
 			),
 			createSerializationSteps(
 				1		/* SpecificationCS::exprString=UNQUOTED_STRING || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */
@@ -8521,21 +8519,21 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::StructuredClassCS-0(basecs::StructuredClassCS): { isAbstract?="abstract"[?] "class" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { "extends" ownedSuperTypes+=TypedRefCS { "," ownedSuperTypes+=TypedRefCS }[*] }[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" isInterface?="interface"[?] "}" }[?] ";" }
 		serializationRules[133] = createSerializationRule("StructuredClassCS-0", 97,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				60		/* assert |ClassCS::ownedConstraints| == 0 */,
-				92		/* assert |StructuredClassCS::ownedMetaclass| == 0 */,
-				93		/* assert |StructuredClassCS::ownedOperations| == 0 */,
-				94		/* assert |StructuredClassCS::ownedProperties| == 0 */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				289		/* check-rule basecs::StructuredClassCS.ownedSuperTypes : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
-				227		/* assign V4 = |ClassCS::instanceClassName| */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				59		/* assert |ClassCS::ownedConstraints| == 0 */,
+				91		/* assert |StructuredClassCS::ownedMetaclass| == 0 */,
+				92		/* assert |StructuredClassCS::ownedOperations| == 0 */,
+				93		/* assert |StructuredClassCS::ownedProperties| == 0 */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				288		/* check-rule basecs::StructuredClassCS.ownedSuperTypes : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
+				226		/* assign V4 = |ClassCS::instanceClassName| */,
 				170		/* assign V1 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				138		/* assign V0 = |StructuredClassCS::isAbstract.'abstract'| */,
-				238		/* assign V5 = (|StructuredClassCS::isInterface.'interface'| > 0) */,
-				248		/* assign V6 = |StructuredClassCS::isInterface.'interface'| */,
-				194		/* assign V2 = (|StructuredClassCS::ownedSuperTypes| > 0) */,
-				211		/* assign V3 = (|StructuredClassCS::ownedSuperTypes| - 1) */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				137		/* assign V0 = |StructuredClassCS::isAbstract.'abstract'| */,
+				237		/* assign V5 = (|StructuredClassCS::isInterface.'interface'| > 0) */,
+				247		/* assign V6 = |StructuredClassCS::isInterface.'interface'| */,
+				193		/* assign V2 = (|StructuredClassCS::ownedSuperTypes| > 0) */,
+				210		/* assign V3 = (|StructuredClassCS::ownedSuperTypes| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8580,25 +8578,25 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::StructuredClassCS-1(basecs::StructuredClassCS): { isAbstract?="abstract"[?] "class" name=UnrestrictedName ownedSignature=TemplateSignatureCS[?] { "extends" ownedSuperTypes+=TypedRefCS { "," ownedSuperTypes+=TypedRefCS }[*] }[?] { ":" instanceClassName=SINGLE_QUOTED_STRING }[?] { "{" isInterface?="interface"[?] "}" }[?] { "{" { ownedAnnotations+=AnnotationElementCS[*] ownedOperations+=OperationCS[*] ownedProperties+=StructuralFeatureCS[*] ownedConstraints+=InvariantConstraintCS[*] } "}" } }
 		serializationRules[134] = createSerializationRule("StructuredClassCS-1", 97,
 			createSerializationMatchSteps(
-				92		/* assert |StructuredClassCS::ownedMetaclass| == 0 */,
-				273		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
-				268		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
-				287		/* check-rule basecs::StructuredClassCS.ownedOperations : OperationCS */,
-				288		/* check-rule basecs::StructuredClassCS.ownedProperties : AttributeCS|ReferenceCS|StructuralFeatureCS */,
-				294		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
-				289		/* check-rule basecs::StructuredClassCS.ownedSuperTypes : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
-				178		/* assign V10 = |ClassCS::ownedConstraints| */,
-				264		/* assign V9 = |StructuredClassCS::ownedProperties| */,
-				257		/* assign V8 = |StructuredClassCS::ownedOperations| */,
-				252		/* assign V7 = |ModelElementCS::ownedAnnotations| */,
-				227		/* assign V4 = |ClassCS::instanceClassName| */,
+				91		/* assert |StructuredClassCS::ownedMetaclass| == 0 */,
+				272		/* check-rule basecs::ModelElementCS.ownedAnnotations : AnnotationCS|AnnotationElementCS|DocumentationCS|SysMLCS */,
+				267		/* check-rule basecs::ClassCS.ownedConstraints : InvariantConstraintCS */,
+				286		/* check-rule basecs::StructuredClassCS.ownedOperations : OperationCS */,
+				287		/* check-rule basecs::StructuredClassCS.ownedProperties : AttributeCS|ReferenceCS|StructuralFeatureCS */,
+				293		/* check-rule basecs::TemplateableElementCS.ownedSignature : TemplateSignatureCS */,
+				288		/* check-rule basecs::StructuredClassCS.ownedSuperTypes : CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeLiteralCS|TypedRefCS|TypedTypeRefCS */,
+				177		/* assign V10 = |ClassCS::ownedConstraints| */,
+				263		/* assign V9 = |StructuredClassCS::ownedProperties| */,
+				256		/* assign V8 = |StructuredClassCS::ownedOperations| */,
+				251		/* assign V7 = |ModelElementCS::ownedAnnotations| */,
+				226		/* assign V4 = |ClassCS::instanceClassName| */,
 				170		/* assign V1 = |TemplateableElementCS::ownedSignature| */,
-				30		/* assert (|NamedElementCS::name| - 1) == 0 */,
-				138		/* assign V0 = |StructuredClassCS::isAbstract.'abstract'| */,
-				238		/* assign V5 = (|StructuredClassCS::isInterface.'interface'| > 0) */,
-				248		/* assign V6 = |StructuredClassCS::isInterface.'interface'| */,
-				194		/* assign V2 = (|StructuredClassCS::ownedSuperTypes| > 0) */,
-				211		/* assign V3 = (|StructuredClassCS::ownedSuperTypes| - 1) */
+				29		/* assert (|NamedElementCS::name| - 1) == 0 */,
+				137		/* assign V0 = |StructuredClassCS::isAbstract.'abstract'| */,
+				237		/* assign V5 = (|StructuredClassCS::isInterface.'interface'| > 0) */,
+				247		/* assign V6 = |StructuredClassCS::isInterface.'interface'| */,
+				193		/* assign V2 = (|StructuredClassCS::ownedSuperTypes| > 0) */,
+				210		/* assign V3 = (|StructuredClassCS::ownedSuperTypes| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8664,11 +8662,11 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::SysMLCS-0(oclinecorecs::SysMLCS): { "sysml" { "{" { ownedDetails+=DetailCS ";" }[*] "}" } }
 		serializationRules[135] = createSerializationRule("SysMLCS-0", 98,
 			createSerializationMatchSteps(
-				73		/* assert |NamedElementCS::name| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				95		/* assert |SysMLCS::value| == 0 */,
-				267		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
-				117		/* assign V0 = |AnnotationElementCS::ownedDetails| */
+				72		/* assert |NamedElementCS::name| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				94		/* assert |SysMLCS::value| == 0 */,
+				266		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
+				116		/* assign V0 = |AnnotationElementCS::ownedDetails| */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8687,10 +8685,10 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::SysMLCS-1(oclinecorecs::SysMLCS): { "sysml" { ownedDetails+=DetailCS ";" } }
 		serializationRules[136] = createSerializationRule("SysMLCS-1", 98,
 			createSerializationMatchSteps(
-				73		/* assert |NamedElementCS::name| == 0 */,
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				95		/* assert |SysMLCS::value| == 0 */,
-				267		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
+				72		/* assert |NamedElementCS::name| == 0 */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				94		/* assert |SysMLCS::value| == 0 */,
+				266		/* check-rule basecs::AnnotationElementCS.ownedDetails : DetailCS */,
 				1		/* assert (|AnnotationElementCS::ownedDetails| - 1) == 0 */
 			),
 			createSerializationSteps(
@@ -8707,9 +8705,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::TemplateSignatureCS-0(basecs::TemplateSignatureCS): { "(" ownedParameters+=TypeParameterCS { "," ownedParameters+=TypeParameterCS }[*] ")" }
 		serializationRules[137] = createSerializationRule("TemplateSignatureCS-0", 101,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				293		/* check-rule basecs::TemplateSignatureCS.ownedParameters : TypeParameterCS */,
-				110		/* assign V0 = (|TemplateSignatureCS::ownedParameters| - 1) */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				292		/* check-rule basecs::TemplateSignatureCS.ownedParameters : TypeParameterCS */,
+				109		/* assign V0 = (|TemplateSignatureCS::ownedParameters| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8728,9 +8726,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::TemplateSignatureCS-1(basecs::TemplateSignatureCS): { "<" ownedParameters+=TypeParameterCS { "," ownedParameters+=TypeParameterCS }[*] ">" }
 		serializationRules[138] = createSerializationRule("TemplateSignatureCS-1", 101,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				293		/* check-rule basecs::TemplateSignatureCS.ownedParameters : TypeParameterCS */,
-				110		/* assign V0 = (|TemplateSignatureCS::ownedParameters| - 1) */
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				292		/* check-rule basecs::TemplateSignatureCS.ownedParameters : TypeParameterCS */,
+				109		/* assign V0 = (|TemplateSignatureCS::ownedParameters| - 1) */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8749,12 +8747,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::TopLevelCS-0(oclinecorecs::TopLevelCS): { { "module" }[?] ownedImports+=ImportCS[*] ownedPackages+=PackageCS[*] }
 		serializationRules[139] = createSerializationRule("TopLevelCS-0", 102,
 			createSerializationMatchSteps(
-				71		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
-				285		/* check-rule basecs::RootCS.ownedImports : ImportCS */,
-				281		/* check-rule basecs::PackageOwnerCS.ownedPackages : PackageCS */,
-				204		/* assign V2 = |PackageOwnerCS::ownedPackages| */,
+				70		/* assert |ModelElementCS::ownedAnnotations| == 0 */,
+				284		/* check-rule basecs::RootCS.ownedImports : ImportCS */,
+				280		/* check-rule basecs::PackageOwnerCS.ownedPackages : PackageCS */,
+				203		/* assign V2 = |PackageOwnerCS::ownedPackages| */,
 				167		/* assign V1 = |RootCS::ownedImports| */,
-				115		/* assign V0 = 0 */
+				114		/* assign V0 = 0 */
 			),
 			createSerializationSteps(
 				259		/* wrapper || org.eclipse.ocl.xtext.base.serializer.BaseCommentSegmentSupport value */,
@@ -8776,9 +8774,9 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::TypedMultiplicityRefCS-0(basecs::PrimitiveTypeRefCS): { name=PrimitiveTypeIdentifier ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[140] = createSerializationRule("TypedMultiplicityRefCS-0", 116,
 			createSerializationMatchSteps(
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				144		/* assign V0 = |TypedRefCS::ownedMultiplicity| */,
-				44		/* assert (|PrimitiveTypeRefCS::name| - 1) == 0 */
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				143		/* assign V0 = |TypedRefCS::ownedMultiplicity| */,
+				43		/* assert (|PrimitiveTypeRefCS::name| - 1) == 0 */
 			),
 			createSerializationSteps(
 				16		/* PrimitiveTypeRefCS::name=PrimitiveTypeIdentifier || soft-space value soft-space */,
@@ -8794,12 +8792,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::TypedMultiplicityRefCS-1(basecs::TypedTypeRefCS): { ownedPathName=PathNameCS ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[141] = createSerializationRule("TypedMultiplicityRefCS-1", 116,
 			createSerializationMatchSteps(
-				99		/* assert |TypedTypeRefCS::isTypeof| == 0 */,
-				100		/* assert |TypedTypeRefCS::ownedBinding| == 0 */,
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				301		/* check-rule basecs::TypedTypeRefCS.ownedPathName : PathNameCS */,
-				144		/* assign V0 = |TypedRefCS::ownedMultiplicity| */,
-				56		/* assert (|TypedTypeRefCS::ownedPathName| - 1) == 0 */
+				98		/* assert |TypedTypeRefCS::isTypeof| == 0 */,
+				99		/* assert |TypedTypeRefCS::ownedBinding| == 0 */,
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				300		/* check-rule basecs::TypedTypeRefCS.ownedPathName : PathNameCS */,
+				143		/* assign V0 = |TypedRefCS::ownedMultiplicity| */,
+				55		/* assert (|TypedTypeRefCS::ownedPathName| - 1) == 0 */
 			),
 			createSerializationSteps(
 				77		/* TypedTypeRefCS::ownedPathName=PathNameCS || value */,
@@ -8817,13 +8815,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::TypedMultiplicityRefCS-2(basecs::TypedTypeRefCS): { { ownedPathName=PathNameCS { "(" ownedBinding=TemplateBindingCS ")" } } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[142] = createSerializationRule("TypedMultiplicityRefCS-2", 116,
 			createSerializationMatchSteps(
-				99		/* assert |TypedTypeRefCS::isTypeof| == 0 */,
-				300		/* check-rule basecs::TypedTypeRefCS.ownedBinding : TemplateBindingCS */,
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				301		/* check-rule basecs::TypedTypeRefCS.ownedPathName : PathNameCS */,
-				144		/* assign V0 = |TypedRefCS::ownedMultiplicity| */,
-				55		/* assert (|TypedTypeRefCS::ownedBinding| - 1) == 0 */,
-				56		/* assert (|TypedTypeRefCS::ownedPathName| - 1) == 0 */
+				98		/* assert |TypedTypeRefCS::isTypeof| == 0 */,
+				299		/* check-rule basecs::TypedTypeRefCS.ownedBinding : TemplateBindingCS */,
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				300		/* check-rule basecs::TypedTypeRefCS.ownedPathName : PathNameCS */,
+				143		/* assign V0 = |TypedRefCS::ownedMultiplicity| */,
+				54		/* assert (|TypedTypeRefCS::ownedBinding| - 1) == 0 */,
+				55		/* assert (|TypedTypeRefCS::ownedPathName| - 1) == 0 */
 			),
 			createSerializationSteps(
 				77		/* TypedTypeRefCS::ownedPathName=PathNameCS || value */,
@@ -8847,13 +8845,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::TypedMultiplicityRefCS-3(basecs::TypedTypeRefCS): { { ownedPathName=PathNameCS { "<" ownedBinding=TemplateBindingCS ">" } } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[143] = createSerializationRule("TypedMultiplicityRefCS-3", 116,
 			createSerializationMatchSteps(
-				99		/* assert |TypedTypeRefCS::isTypeof| == 0 */,
-				300		/* check-rule basecs::TypedTypeRefCS.ownedBinding : TemplateBindingCS */,
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				301		/* check-rule basecs::TypedTypeRefCS.ownedPathName : PathNameCS */,
-				144		/* assign V0 = |TypedRefCS::ownedMultiplicity| */,
-				55		/* assert (|TypedTypeRefCS::ownedBinding| - 1) == 0 */,
-				56		/* assert (|TypedTypeRefCS::ownedPathName| - 1) == 0 */
+				98		/* assert |TypedTypeRefCS::isTypeof| == 0 */,
+				299		/* check-rule basecs::TypedTypeRefCS.ownedBinding : TemplateBindingCS */,
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				300		/* check-rule basecs::TypedTypeRefCS.ownedPathName : PathNameCS */,
+				143		/* assign V0 = |TypedRefCS::ownedMultiplicity| */,
+				54		/* assert (|TypedTypeRefCS::ownedBinding| - 1) == 0 */,
+				55		/* assert (|TypedTypeRefCS::ownedPathName| - 1) == 0 */
 			),
 			createSerializationSteps(
 				77		/* TypedTypeRefCS::ownedPathName=PathNameCS || value */,
@@ -8877,13 +8875,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::TypedMultiplicityRefCS-4(essentialoclcs::CollectionTypeCS): { { name=CollectionTypeIdentifier { "(" ownedType=TypeExpWithoutMultiplicityCS ownedCollectionMultiplicity=MultiplicityCS[?] ")" }[?] } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[144] = createSerializationRule("TypedMultiplicityRefCS-4", 116,
 			createSerializationMatchSteps(
-				314		/* check-rule essentialoclcs::CollectionTypeCS.ownedCollectionMultiplicity : MultiplicityCS */,
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				315		/* check-rule essentialoclcs::CollectionTypeCS.ownedType : CollectionPatternCS|CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeExpWithoutMultiplicityCS|TypeLiteralCS|TypeNameExpCS */,
-				208		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
-				120		/* assign V0 = |CollectionTypeCS::ownedType| */,
+				313		/* check-rule essentialoclcs::CollectionTypeCS.ownedCollectionMultiplicity : MultiplicityCS */,
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				314		/* check-rule essentialoclcs::CollectionTypeCS.ownedType : CollectionPatternCS|CollectionTypeCS|MapTypeCS|PrimitiveTypeCS|TupleTypeCS|TypeExpWithoutMultiplicityCS|TypeLiteralCS|TypeNameExpCS */,
+				207		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
+				119		/* assign V0 = |CollectionTypeCS::ownedType| */,
 				6		/* assert (|CollectionTypeCS::name| - 1) == 0 */,
-				158		/* assign V1 = |CollectionTypeCS::ownedCollectionMultiplicity| */
+				157		/* assign V1 = |CollectionTypeCS::ownedCollectionMultiplicity| */
 			),
 			createSerializationSteps(
 				14		/* CollectionTypeCS::name=CollectionTypeIdentifier || soft-space value soft-space */,
@@ -8908,26 +8906,27 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 					(108/*TypeExpWithoutMultiplicityCS*/ << 4) | 1 /*[?]*/
 				)
 			});
-		// OCLinEcore::TypedMultiplicityRefCS-5(essentialoclcs::MapTypeCS): { { name="Map" { "(" ownedKeyType=TypeExpCS "," ownedValueType=TypeExpCS ")" }[?] } ownedMultiplicity=MultiplicityCS[?] }
+		// OCLinEcore::TypedMultiplicityRefCS-5(essentialoclcs::MapTypeCS): { { name="Map" { "(" ownedKeyType=TypeExpCS { "," ownedValueType=TypeExpCS }[?] ")" }[?] } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[145] = createSerializationRule("TypedMultiplicityRefCS-5", 116,
 			createSerializationMatchSteps(
-				334		/* check-rule essentialoclcs::MapTypeCS.ownedKeyType : TypeExpCS */,
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				335		/* check-rule essentialoclcs::MapTypeCS.ownedValueType : TypeExpCS */,
-				174		/* assign V1 = |TypedRefCS::ownedMultiplicity| */,
-				127		/* assign V0 = |MapTypeCS::ownedValueType| */,
-				25		/* assert (|MapTypeCS::ownedKeyType| - V0) == 0 */,
-				24		/* assert (|MapTypeCS::name.'Map'| - 1) == 0 */
+				333		/* check-rule essentialoclcs::MapTypeCS.ownedKeyType : TypeExpCS */,
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				334		/* check-rule essentialoclcs::MapTypeCS.ownedValueType : TypeExpCS */,
+				207		/* assign V2 = |TypedRefCS::ownedMultiplicity| */,
+				126		/* assign V0 = |MapTypeCS::ownedKeyType| */,
+				24		/* assert (|MapTypeCS::name.'Map'| - 1) == 0 */,
+				161		/* assign V1 = |MapTypeCS::ownedValueType| */
 			),
 			createSerializationSteps(
 				15		/* MapTypeCS::name='Map' || soft-space value soft-space */,
-				193		/* V00*5-steps || value */,
+				194		/* V00*6-steps || value */,
 				124		/* '(' || no-space value no-space */,
 				54		/* MapTypeCS::ownedKeyType=TypeExpCS || value */,
+				199		/* V01*2-steps || value */,
 				129		/* ',' || no-space value soft-space */,
 				102		/* MapTypeCS::ownedValueType=TypeExpCS || value */,
 				125		/* ')' || no-space value */,
-				196		/* V01*1-steps || value */,
+				214		/* V02*1-steps || value */,
 				60		/* TypedRefCS::ownedMultiplicity=MultiplicityCS || value */
 			),
 			new @NonNull SerializationFeature [] {
@@ -8947,13 +8946,13 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::TypedMultiplicityRefCS-6(basecs::TupleTypeCS): { { name="Tuple" { "(" { ownedParts+=TuplePartCS { "," ownedParts+=TuplePartCS }[*] }[?] ")" }[?] } ownedMultiplicity=MultiplicityCS[?] }
 		serializationRules[146] = createSerializationRule("TypedMultiplicityRefCS-6", 116,
 			createSerializationMatchSteps(
-				299		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
-				295		/* check-rule basecs::TupleTypeCS.ownedParts : TuplePartCS */,
-				223		/* assign V3 = |TypedRefCS::ownedMultiplicity| */,
-				49		/* assert (|TupleTypeCS::name.'Tuple'| - 1) == 0 */,
-				112		/* assign V0 = (|TupleTypeCS::ownedParts| > 0) */,
-				153		/* assign V1 = (|TupleTypeCS::ownedParts| > 0) */,
-				195		/* assign V2 = (|TupleTypeCS::ownedParts| - 1) */
+				298		/* check-rule basecs::TypedRefCS.ownedMultiplicity : MultiplicityCS */,
+				294		/* check-rule basecs::TupleTypeCS.ownedParts : TuplePartCS */,
+				222		/* assign V3 = |TypedRefCS::ownedMultiplicity| */,
+				48		/* assert (|TupleTypeCS::name.'Tuple'| - 1) == 0 */,
+				111		/* assign V0 = (|TupleTypeCS::ownedParts| > 0) */,
+				152		/* assign V1 = (|TupleTypeCS::ownedParts| > 0) */,
+				194		/* assign V2 = (|TupleTypeCS::ownedParts| - 1) */
 			),
 			createSerializationSteps(
 				17		/* TupleTypeCS::name='Tuple' || soft-space value soft-space */,
@@ -8982,12 +8981,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::TypedTypeRefCS-0(basecs::TypedTypeRefCS): { ownedPathName=PathNameCS { "(" ownedBinding=TemplateBindingCS ")" } }
 		serializationRules[147] = createSerializationRule("TypedTypeRefCS-0", 118,
 			createSerializationMatchSteps(
-				99		/* assert |TypedTypeRefCS::isTypeof| == 0 */,
-				98		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
-				300		/* check-rule basecs::TypedTypeRefCS.ownedBinding : TemplateBindingCS */,
-				301		/* check-rule basecs::TypedTypeRefCS.ownedPathName : PathNameCS */,
-				55		/* assert (|TypedTypeRefCS::ownedBinding| - 1) == 0 */,
-				56		/* assert (|TypedTypeRefCS::ownedPathName| - 1) == 0 */
+				98		/* assert |TypedTypeRefCS::isTypeof| == 0 */,
+				97		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
+				299		/* check-rule basecs::TypedTypeRefCS.ownedBinding : TemplateBindingCS */,
+				300		/* check-rule basecs::TypedTypeRefCS.ownedPathName : PathNameCS */,
+				54		/* assert (|TypedTypeRefCS::ownedBinding| - 1) == 0 */,
+				55		/* assert (|TypedTypeRefCS::ownedPathName| - 1) == 0 */
 			),
 			createSerializationSteps(
 				77		/* TypedTypeRefCS::ownedPathName=PathNameCS || value */,
@@ -9006,12 +9005,12 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::TypedTypeRefCS-1(basecs::TypedTypeRefCS): { ownedPathName=PathNameCS { "<" ownedBinding=TemplateBindingCS ">" } }
 		serializationRules[148] = createSerializationRule("TypedTypeRefCS-1", 118,
 			createSerializationMatchSteps(
-				99		/* assert |TypedTypeRefCS::isTypeof| == 0 */,
-				98		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
-				300		/* check-rule basecs::TypedTypeRefCS.ownedBinding : TemplateBindingCS */,
-				301		/* check-rule basecs::TypedTypeRefCS.ownedPathName : PathNameCS */,
-				55		/* assert (|TypedTypeRefCS::ownedBinding| - 1) == 0 */,
-				56		/* assert (|TypedTypeRefCS::ownedPathName| - 1) == 0 */
+				98		/* assert |TypedTypeRefCS::isTypeof| == 0 */,
+				97		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
+				299		/* check-rule basecs::TypedTypeRefCS.ownedBinding : TemplateBindingCS */,
+				300		/* check-rule basecs::TypedTypeRefCS.ownedPathName : PathNameCS */,
+				54		/* assert (|TypedTypeRefCS::ownedBinding| - 1) == 0 */,
+				55		/* assert (|TypedTypeRefCS::ownedPathName| - 1) == 0 */
 			),
 			createSerializationSteps(
 				77		/* TypedTypeRefCS::ownedPathName=PathNameCS || value */,
@@ -9030,11 +9029,11 @@ public class OCLinEcoreSerializationMetaData extends AbstractSerializationMetaDa
 		// OCLinEcore::TypedTypeRefCS-2(basecs::TypedTypeRefCS): ownedPathName=PathNameCS
 		serializationRules[149] = createSerializationRule("TypedTypeRefCS-2", 118,
 			createSerializationMatchSteps(
-				99		/* assert |TypedTypeRefCS::isTypeof| == 0 */,
-				100		/* assert |TypedTypeRefCS::ownedBinding| == 0 */,
-				98		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
-				301		/* check-rule basecs::TypedTypeRefCS.ownedPathName : PathNameCS */,
-				56		/* assert (|TypedTypeRefCS::ownedPathName| - 1) == 0 */
+				98		/* assert |TypedTypeRefCS::isTypeof| == 0 */,
+				99		/* assert |TypedTypeRefCS::ownedBinding| == 0 */,
+				97		/* assert |TypedRefCS::ownedMultiplicity| == 0 */,
+				300		/* check-rule basecs::TypedTypeRefCS.ownedPathName : PathNameCS */,
+				55		/* assert (|TypedTypeRefCS::ownedPathName| - 1) == 0 */
 			),
 			createSerializationSteps(
 				77		/* TypedTypeRefCS::ownedPathName=PathNameCS || value */

@@ -120,7 +120,7 @@ CollectionTypeCS returns CollectionTypeCS:
 	name=CollectionTypeIdentifier ('(' ownedType=TypeExpWithoutMultiplicityCS ownedCollectionMultiplicity=MultiplicityCS? ')')?;
 
 MapTypeCS returns MapTypeCS:
-	name='Map' ('(' ownedKeyType=TypeExpCS ',' ownedValueType=TypeExpCS ')')?;
+	name='Map' ('(' ownedKeyType=TypeExpCS (',' ownedValueType=TypeExpCS)? ')')?;	// Single argument is 'MapOfEntry'
 
 TupleTypeCS returns base::TupleTypeCS:
 	name='Tuple' ('(' (ownedParts+=TuplePartCS (',' ownedParts+=TuplePartCS)*)? ')')?;

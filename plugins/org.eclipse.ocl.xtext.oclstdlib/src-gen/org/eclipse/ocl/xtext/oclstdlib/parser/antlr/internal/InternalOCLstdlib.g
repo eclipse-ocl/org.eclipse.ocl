@@ -5039,32 +5039,34 @@ ruleMapTypeCS returns [EObject current=null]
 					}
 				)
 			)
-			otherlv_3=','
-			{
-				newLeafNode(otherlv_3, grammarAccess.getMapTypeCSAccess().getCommaKeyword_1_2());
-			}
 			(
+				otherlv_3=','
+				{
+					newLeafNode(otherlv_3, grammarAccess.getMapTypeCSAccess().getCommaKeyword_1_2_0());
+				}
 				(
-					{
-						newCompositeNode(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_3_0());
-					}
-					lv_ownedValueType_4_0=ruleTypeExpCS
-					{
-						if ($current==null) {
-							$current = createModelElementForParent(grammarAccess.getMapTypeCSRule());
+					(
+						{
+							newCompositeNode(grammarAccess.getMapTypeCSAccess().getOwnedValueTypeTypeExpCSParserRuleCall_1_2_1_0());
 						}
-						set(
-							$current,
-							"ownedValueType",
-							lv_ownedValueType_4_0,
-							"org.eclipse.ocl.xtext.essentialocl.EssentialOCL.TypeExpCS");
-						afterParserOrEnumRuleCall();
-					}
+						lv_ownedValueType_4_0=ruleTypeExpCS
+						{
+							if ($current==null) {
+								$current = createModelElementForParent(grammarAccess.getMapTypeCSRule());
+							}
+							set(
+								$current,
+								"ownedValueType",
+								lv_ownedValueType_4_0,
+								"org.eclipse.ocl.xtext.essentialocl.EssentialOCL.TypeExpCS");
+							afterParserOrEnumRuleCall();
+						}
+					)
 				)
-			)
+			)?
 			otherlv_5=')'
 			{
-				newLeafNode(otherlv_5, grammarAccess.getMapTypeCSAccess().getRightParenthesisKeyword_1_4());
+				newLeafNode(otherlv_5, grammarAccess.getMapTypeCSAccess().getRightParenthesisKeyword_1_3());
 			}
 		)?
 	)

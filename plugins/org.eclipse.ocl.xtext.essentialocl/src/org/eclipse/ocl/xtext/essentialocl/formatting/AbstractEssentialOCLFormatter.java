@@ -102,8 +102,8 @@ public abstract class AbstractEssentialOCLFormatter extends BaseFormatter
 
 	protected void configureMapTypeCS(FormattingConfig c, MapTypeCSElements a) {
 		c.setNoSpace().around(a.getLeftParenthesisKeyword_1_0());
-		c.setNoSpace().before(a.getCommaKeyword_1_2());
-		c.setNoSpace().before(a.getRightParenthesisKeyword_1_4());
+		c.setNoSpace().before(a.getCommaKeyword_1_2_0());
+		c.setNoSpace().before(a.getRightParenthesisKeyword_1_3());
 	}
 
 	protected void configureNameExpCS(FormattingConfig c, NameExpCSElements a) {

@@ -2144,7 +2144,7 @@ public class CompleteOCLGrammarAccess extends AbstractElementFinder.AbstractGram
 	}
 
 	//MapTypeCS returns MapTypeCS:
-	//    name='Map' ('(' ownedKeyType=TypeExpCS ',' ownedValueType=TypeExpCS ')')?;
+	//    name='Map' ('(' ownedKeyType=TypeExpCS (',' ownedValueType=TypeExpCS)? ')')?;
 	public EssentialOCLGrammarAccess.MapTypeCSElements getMapTypeCSAccess() {
 		return gaEssentialOCL.getMapTypeCSAccess();
 	}
@@ -2153,6 +2153,7 @@ public class CompleteOCLGrammarAccess extends AbstractElementFinder.AbstractGram
 		return getMapTypeCSAccess().getRule();
 	}
 
+	//    // Single argument is 'MapOfEntry'
 	//TupleTypeCS returns base::TupleTypeCS:
 	//    name='Tuple' ('(' (ownedParts+=TuplePartCS (',' ownedParts+=TuplePartCS)*)? ')')?;
 	public EssentialOCLGrammarAccess.TupleTypeCSElements getTupleTypeCSAccess() {
