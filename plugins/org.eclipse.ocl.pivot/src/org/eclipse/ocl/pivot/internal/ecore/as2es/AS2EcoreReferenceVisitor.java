@@ -374,8 +374,6 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 			if (entryType != null) {									// Explicit EntryType available for Ecore Collection of Entry idiom
 				TypedElement entryTyping = PivotUtil.createTyping(entryType, isRequired);
 				setEType(eTypedElement, entryTyping);
-				EAnnotation eAnnotation = context.getEAnnotation(eTypedElement.getEGenericType());
-				eAnnotation.getDetails().put(PivotConstants.AGGREGATE_MAP_OF_ENTRY, Boolean.TRUE.toString());
 			}
 			else {
 				Type keyType = PivotUtil.getKeyType(mapType);
@@ -388,6 +386,8 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 				EClassifier eEntryType = OCLstdlibPackage.Literals.ENTRY; //(EClassifier) typeRefVisitor.safeVisit(asEntryType);			// OCLstdlibPackage.Literals.ENTRY or asEntryTYpe.esObject
 				EGenericType rootEGenericType = EcoreFactory.eINSTANCE.createEGenericType();
 				rootEGenericType.setEClassifier(eEntryType);
+				EAnnotation eAnnotation2 = context.getEAnnotation(rootEGenericType);
+// XXX propagate from CS2AS				eAnnotation2.getDetails().put(PivotConstants.AGGREGATE_MAP_OF_ENTRY, Boolean.FALSE.toString());
 				//
 				//	Create K ETypeArgument
 				//
