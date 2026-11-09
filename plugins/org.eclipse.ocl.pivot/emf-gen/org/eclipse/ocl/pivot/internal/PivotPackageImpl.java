@@ -9639,14 +9639,14 @@ implements PivotPackage  {
 		   source,
 		   new String[]
 		   {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getLoopExp_OwnedCoIterators(),
 		   source,
 		   new String[]
 		   {
-			   "nullFree", "false" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "false" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 	}
 

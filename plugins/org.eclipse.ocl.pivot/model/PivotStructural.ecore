@@ -3,7 +3,7 @@
     xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="pivot" nsURI="http://www.eclipse.org/ocl/2015/Pivot" nsPrefix="pivot">
   <eAnnotations source="http://www.eclipse.org/OCL/ASMetamodel"/>
   <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-    <details key="nullFree" value="true"/>
+    <details key="nonNull" value="true"/>
   </eAnnotations>
   <eClassifiers xsi:type="ecore:EDataType" name="Boolean" instanceClassName="boolean">
     <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
@@ -572,7 +572,7 @@
     <eStructuralFeatures xsi:type="ecore:EReference" name="ownedCoIterators" upperBound="-1"
         eType="#//IteratorVariable" containment="true">
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="false"/>
+        <details key="nonNull" value="false"/>
       </eAnnotations>
     </eStructuralFeatures>
     <eStructuralFeatures xsi:type="ecore:EReference" name="ownedIterators" upperBound="-1"

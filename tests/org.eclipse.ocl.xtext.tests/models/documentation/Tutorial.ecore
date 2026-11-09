@@ -15,19 +15,19 @@
     <eStructuralFeatures xsi:type="ecore:EReference" name="books" ordered="false"
         upperBound="-1" eType="#//Book" containment="true" eOpposite="#//Book/library">
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="false"/>
+        <details key="nonNull" value="false"/>
       </eAnnotations>
     </eStructuralFeatures>
     <eStructuralFeatures xsi:type="ecore:EReference" name="loans" ordered="false"
         upperBound="-1" eType="#//Loan" containment="true">
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="false"/>
+        <details key="nonNull" value="false"/>
       </eAnnotations>
     </eStructuralFeatures>
     <eStructuralFeatures xsi:type="ecore:EReference" name="members" ordered="false"
         upperBound="-1" eType="#//Member" containment="true" eOpposite="#//Member/library">
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="false"/>
+        <details key="nonNull" value="false"/>
       </eAnnotations>
     </eStructuralFeatures>
   </eClassifiers>

@@ -49,7 +49,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.iterator.ClosureIteration"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eGenericType eTypeParameter="#//Bag/closure/E"/>
       <eTypeParameters name="E"/>
@@ -194,7 +194,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.collection.CollectionSelectByKindOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eGenericType eTypeParameter="#//Bag/selectByKind/TT"/>
       <eTypeParameters name="TT"/>
@@ -213,7 +213,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.collection.CollectionSelectByTypeOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eGenericType eTypeParameter="#//Bag/selectByType/TT"/>
       <eTypeParameters name="TT"/>
@@ -998,7 +998,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.collection.CollectionProductOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eTypeParameters name="T2"/>
       <eParameters name="c2" lowerBound="1">
@@ -2198,7 +2198,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.oclany.OclAnyOclAsSetOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
     </eOperations>
     <eOperations name="oclAsType" lowerBound="1">
@@ -2456,7 +2456,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.classifier.ClassifierOclContentsOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
     </eOperations>
     <eOperations name="oclExtension" eType="#//OclElement">
@@ -2479,7 +2479,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.oclany.OclElementOclExtensionsOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
     </eOperations>
     <eOperations name="oclExtensions" ordered="false" upperBound="-1" eType="#//OclElement">
@@ -2490,7 +2490,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.oclany.OclElementOclExtensionsOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eParameters name="stereotype" lowerBound="1" eType="#//OclStereotype"/>
     </eOperations>
@@ -2539,7 +2539,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.oclany.OclElementOclContentsProperty"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
     </eStructuralFeatures>
   </eClassifiers>
@@ -2609,7 +2609,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.oclany.OclAnyOclAsSetOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
     </eOperations>
     <eOperations name="oclAsType" lowerBound="1">
@@ -2903,7 +2903,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.oclany.OclAnyOclAsSetOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
     </eOperations>
     <eOperations name="oclAsType">
@@ -3151,7 +3151,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.iterator.ClosureIteration"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eGenericType eTypeParameter="#//OrderedSet/closure/E"/>
       <eTypeParameters name="E"/>
@@ -3348,7 +3348,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.collection.CollectionSelectByKindOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eGenericType eTypeParameter="#//OrderedSet/selectByKind/TT"/>
       <eTypeParameters name="TT"/>
@@ -3367,7 +3367,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.collection.CollectionSelectByTypeOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eGenericType eTypeParameter="#//OrderedSet/selectByType/TT"/>
       <eTypeParameters name="TT"/>
@@ -3645,7 +3645,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.iterator.ClosureIteration"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eGenericType eTypeParameter="#//Sequence/closure/E"/>
       <eTypeParameters name="E"/>
@@ -3842,7 +3842,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.collection.CollectionSelectByKindOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eGenericType eTypeParameter="#//Sequence/selectByKind/TT"/>
       <eTypeParameters name="TT"/>
@@ -3861,7 +3861,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.collection.CollectionSelectByTypeOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eGenericType eTypeParameter="#//Sequence/selectByType/TT"/>
       <eTypeParameters name="TT"/>
@@ -3963,7 +3963,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.iterator.ClosureIteration"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eGenericType eTypeParameter="#//Set/closure/E"/>
       <eTypeParameters name="E"/>
@@ -4111,7 +4111,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.collection.CollectionSelectByKindOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eGenericType eTypeParameter="#//Set/selectByKind/TT"/>
       <eTypeParameters name="TT"/>
@@ -4130,7 +4130,7 @@
         <details key="class" value="org.eclipse.ocl.pivot.library.collection.CollectionSelectByTypeOperation"/>
       </eAnnotations>
       <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-        <details key="nullFree" value="true"/>
+        <details key="nonNull" value="true"/>
       </eAnnotations>
       <eGenericType eTypeParameter="#//Set/selectByType/TT"/>
       <eTypeParameters name="TT"/>
@@ -4286,7 +4286,7 @@
           <details key="class" value="org.eclipse.ocl.pivot.library.string.StringCharactersOperation"/>
         </eAnnotations>
         <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-          <details key="nullFree" value="true"/>
+          <details key="nonNull" value="true"/>
         </eAnnotations>
       </contents>
       <contents xsi:type="ecore:EOperation" name="compareTo" lowerBound="1" eType="#//Integer">
@@ -4497,7 +4497,7 @@
           <details key="class" value="org.eclipse.ocl.pivot.library.string.StringTokenizeOperation"/>
         </eAnnotations>
         <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-          <details key="nullFree" value="true"/>
+          <details key="nonNull" value="true"/>
         </eAnnotations>
       </contents>
       <contents xsi:type="ecore:EOperation" name="tokenize" unique="false" upperBound="-1"
@@ -4509,7 +4509,7 @@
           <details key="class" value="org.eclipse.ocl.pivot.library.string.StringTokenizeOperation"/>
         </eAnnotations>
         <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-          <details key="nullFree" value="true"/>
+          <details key="nonNull" value="true"/>
         </eAnnotations>
         <eParameters name="delimiters" lowerBound="1" eType="#//String"/>
       </contents>
@@ -4522,7 +4522,7 @@
           <details key="class" value="org.eclipse.ocl.pivot.library.string.StringTokenizeOperation"/>
         </eAnnotations>
         <eAnnotations source="http://www.eclipse.org/OCL/Collection">
-          <details key="nullFree" value="true"/>
+          <details key="nonNull" value="true"/>
         </eAnnotations>
         <eParameters name="delimiters" lowerBound="1" eType="#//String"/>
         <eParameters name="returnDelimiters" lowerBound="1" eType="#//Boolean"/>

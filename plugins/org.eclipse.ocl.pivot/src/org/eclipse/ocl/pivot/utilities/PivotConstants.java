@@ -208,7 +208,7 @@ public interface PivotConstants
 	 * ETypedElement annotation referencing an EGenericType whose (element) type is non-null if true (omitted default is false).
 	 * @since 7.0
 	 */
-	static final @NonNull String AGGREGATE_NON_NULL = "nullFree";			// XXX respell
+	static final @NonNull String AGGREGATE_NON_NULL = "nonNull";
 	/**
 	 * ETypedElement annotation referencing an EGenericType to specify the upper bound of a nested collection.
 	 * @since 7.0

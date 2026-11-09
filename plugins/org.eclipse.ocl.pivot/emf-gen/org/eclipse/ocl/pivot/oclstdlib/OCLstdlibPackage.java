@@ -8237,121 +8237,121 @@ public class OCLstdlibPackage extends EPackageImpl {
 		  (getBag__Closure__Object_Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getBag__SelectByKind__Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getBag__SelectByType__Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getCollection__Product__Collection(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getOclAny__OclAsSet(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getOclElement__OclContents(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getOclElement__OclExtensions(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getOclElement__OclExtensions__Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getOclElement_OclContents(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getOclInvalid__OclAsSet(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getOclVoid__OclAsSet(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getOrderedSet__Closure__Object_Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getOrderedSet__SelectByKind__Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getOrderedSet__SelectByType__Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getSequence__Closure__Object_Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getSequence__SelectByKind__Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getSequence__SelectByType__Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getSet__Closure__Object_Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getSet__SelectByKind__Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 		addAnnotation
 		  (getSet__SelectByType__Object(),
 		   source,
 		   new String[] {
-			   "nullFree", "true" //$NON-NLS-1$ //$NON-NLS-2$
+			   "nonNull", "true" //$NON-NLS-1$ //$NON-NLS-2$
 		   });
 	}
 

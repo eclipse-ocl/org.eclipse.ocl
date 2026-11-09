@@ -29,7 +29,7 @@
         references="http://www.eclipse.org/emf/2002/Ecore#//EClass"/>
     <eStructuralFeatures
         xsi:type="ecore:EAttribute"
-        name="nullFree"
+        name="nonNull"
         eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
   </eClassifiers>
   <eClassifiers
@@ -40,7 +40,7 @@
         references="http://www.eclipse.org/emf/2002/Ecore#//EPackage"/>
     <eStructuralFeatures
         xsi:type="ecore:EAttribute"
-        name="nullFree"
+        name="nonNull"
         eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
   </eClassifiers>
   <eClassifiers
@@ -51,7 +51,7 @@
         references="http://www.eclipse.org/emf/2002/Ecore#//ETypedElement"/>
     <eStructuralFeatures
         xsi:type="ecore:EAttribute"
-        name="nullFree"
+        name="nonNull"
         eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
   </eClassifiers>
   <eClassifiers
