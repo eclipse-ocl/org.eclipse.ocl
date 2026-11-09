@@ -433,6 +433,15 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 		if (pivotElement == null) {
 			return getOclInvalidProperty();
 		}
+		if ("ownedCoIterators".equals(pivotElement.getName())) {
+			getClass();			// XXX
+		}
+		if ("ownedIterators".equals(pivotElement.getName())) {
+			getClass();			// XXX
+		}
+		if ("ownedContents".equals(pivotElement.getName())) {
+			getClass();			// XXX
+		}
 		boolean isRequired = false;
 		Type pivotType = null;
 		EGenericType eType = eTypedElement.getEGenericType();

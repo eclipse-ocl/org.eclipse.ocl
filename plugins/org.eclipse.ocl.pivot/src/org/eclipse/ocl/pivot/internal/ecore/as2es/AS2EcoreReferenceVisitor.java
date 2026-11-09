@@ -290,6 +290,15 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 	 * @since 7.0
 	 */
 	protected void setETypeAndMultiplicity(@NonNull ETypedElement eTypedElement, final @NonNull TypedElement asTypedElement) {
+		if ("ownedCoIterators".equals(asTypedElement.getName())) {
+			getClass();			// XXX
+		}
+		if ("ownedIterators".equals(asTypedElement.getName())) {
+			getClass();			// XXX
+		}
+		if ("ownedContents".equals(asTypedElement.getName())) {
+			getClass();			// XXX
+		}
 		final @Nullable Type pivotType = asTypedElement.getType();
 		final boolean isRequired = asTypedElement.isIsRequired();
 		if ((pivotType == null) || (pivotType instanceof VoidType)) {				// Occurs for Operation return type
