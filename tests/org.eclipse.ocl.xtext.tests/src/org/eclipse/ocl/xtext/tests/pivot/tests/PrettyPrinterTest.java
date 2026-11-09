@@ -105,7 +105,7 @@ public class PrettyPrinterTest extends PivotTestSuite
 	 */
 	public void test_SetDifference() {
 		MyOCL ocl = createOCL();
-		ocl.assertPrintResults(null, "let a : Set(Integer) = Set{1} in let b : Set(Integer) = Set{1} in a - b");
+		ocl.assertPrintResults(null, "let a : Set(Integer[*|?]) = Set{1} in let b : Set(Integer[*|?]) = Set{1} in a - b");
 		ocl.dispose();
 	}
 
@@ -114,10 +114,10 @@ public class PrettyPrinterTest extends PivotTestSuite
 	 */
 	public void test_SourceNavigationPrecedence() {
 		MyOCL ocl = createOCL();
-		ocl.assertPrintResults(null, "let a : Set(Integer) = Set{1} in (a - a)->isEmpty()");
-		ocl.assertPrintResults(null, "let a : Set(Integer) = Set{1} in a->isEmpty()");
-		ocl.assertPrintResults(null, "let a : Set(Integer) = Set{1} in a->asSet()->asSet()");
-		ocl.assertPrintResults(null, "let a : Set(Integer) = Set{1} in a->select(true)->asSet()");
+		ocl.assertPrintResults(null, "let a : Set(Integer[*|?]) = Set{1} in (a - a)->isEmpty()");
+		ocl.assertPrintResults(null, "let a : Set(Integer[*|?]) = Set{1} in a->isEmpty()");
+		ocl.assertPrintResults(null, "let a : Set(Integer[*|?]) = Set{1} in a->asSet()->asSet()");
+		ocl.assertPrintResults(null, "let a : Set(Integer[*|?]) = Set{1} in a->select(true)->asSet()");
 		ocl.dispose();
 	}
 

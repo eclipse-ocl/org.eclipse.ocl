@@ -1272,7 +1272,7 @@ public class EvaluateCollectionOperationsTest4 extends PivotTestSuite
 
 	@Test public void testCollectionLower() {
 		TestOCL ocl = createOCL();
-		String string2 = useCodeGen ? "Set(OclAny)" : "Set(OclAny)"; 		// FIXME See Bug 578117
+		String string2 = useCodeGen ? "Set(OclAny[*|?])" : "Set(OclAny[*|?])"; 		// FIXME See Bug 578117
 		ocl.assertQueryInvalid(null, "Sequence{1, 2.0, '3'}->oclAsType(Set(OclAny))->oclType().lower",
 			StringUtil.bind(PivotMessages.IncompatibleOclAsTypeSourceType, "Sequence(OclAny[3|1])", string2), InvalidValueException.class);
 		ocl.assertQueryEquals(null, 3, "Sequence{1, 2.0, '3'}->oclType().lower");
@@ -1281,7 +1281,7 @@ public class EvaluateCollectionOperationsTest4 extends PivotTestSuite
 		ocl.assertQueryEquals(null, 3, "Sequence{1, 2.0, '3'}->oclAsType(Collection(OclAny))->oclType().lower");
 		ocl.assertQueryEquals(null, 3, "Sequence{1, 2.0, '3'}->oclAsType(Sequence(OclAny))->oclType().lower");
 		ocl.assertQueryInvalid(null, "Sequence{1, 2.0, '3'}->oclAsType(Set(OclAny))->oclType().lower",
-			StringUtil.bind(PivotMessages.IncompatibleOclAsTypeSourceType, "Sequence(OclAny[3|1])", "Set(OclAny)"), InvalidValueException.class);
+			StringUtil.bind(PivotMessages.IncompatibleOclAsTypeSourceType, "Sequence(OclAny[3|1])", "Set(OclAny[*|?])"), InvalidValueException.class);
 		ocl.assertSemanticErrorQuery(null, "Sequence{1, 2.0, '3'}->oclAsType(OclVoid).oclType().lower",
 			PivotMessagesInternal.UnresolvedProperty_ERROR_, "OclVoid", "lower");
 		ocl.assertSemanticErrorQuery(null, "Sequence{1, 2.0, '3'}->oclAsType(OclAny).oclType().lower",
@@ -1657,7 +1657,7 @@ public class EvaluateCollectionOperationsTest4 extends PivotTestSuite
 
 	@Test public void testCollectionReverse() {
 		TestOCL ocl = createOCL();
-		ocl.assertSemanticErrorQuery(null, "Bag{1,3,null,2}->reverse()", PivotMessagesInternal.UnresolvedOperation_ERROR_, "Bag(Integer)", "reverse");
+		ocl.assertSemanticErrorQuery(null, "Bag{1,3,null,2}->reverse()", PivotMessagesInternal.UnresolvedOperation_ERROR_, "Bag(Integer[*|?])", "reverse");
 		ocl.assertQueryResults(null, "OrderedSet{}", "OrderedSet{}->reverse()");
 		ocl.assertQueryResults(null, "OrderedSet{null}", "OrderedSet{null}->reverse()");
 		ocl.assertQueryResults(null, "OrderedSet{2,1}", "OrderedSet{1,2}->reverse()");

@@ -72,9 +72,9 @@ public class StringUtil
 	 * A -ve upper signals unlimited.
 	 */
 	public static void appendMultiplicity(@NonNull StringBuilder s, long lower, long upper, boolean isNullFree) {
-		if ((lower == 0) && (upper == -1) && (isNullFree == PivotConstants.DEFAULT_IS_NULL_FREE)) {
-			return;
-		}
+	//	if ((lower == 0) && (upper == -1) && (isNullFree == PivotConstants.DEFAULT_IS_NULL_FREE)) {
+	//		return;
+	//	}
 		s.append("[");
 		if (upper < 0) {
 			if (lower == 1) {
@@ -98,10 +98,10 @@ public class StringUtil
 				s.append(upper);
 			}
 		}
-		if (isNullFree && !PivotConstants.DEFAULT_IS_NULL_FREE) {
+		if (isNullFree) { // && !PivotConstants.DEFAULT_IS_NULL_FREE) {
 			s.append("|1");
 		}
-		else if (!isNullFree && PivotConstants.DEFAULT_IS_NULL_FREE) {
+		else { //if (!isNullFree && PivotConstants.DEFAULT_IS_NULL_FREE) {
 			s.append("|?");
 		}
 		s.append("]");
