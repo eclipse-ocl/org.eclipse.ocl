@@ -12,6 +12,7 @@ package org.eclipse.ocl.xtext.essentialocl.cs2as;
 
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.ocl.pivot.Element;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.Precedence;
 import org.eclipse.ocl.pivot.Type;
 import org.eclipse.ocl.pivot.ids.CollectionTypeId;
@@ -158,20 +159,30 @@ public class EssentialOCLCSPreOrderVisitor extends AbstractEssentialOCLCSPreOrde
 			Type type = null;
 			String name = csElement.getName();
 			assert name != null;
-			if ((csKeyType != null) && (csValueType != null)) {
+			if (csKeyType != null) {
 				Boolean keysAreNullFree = context.isRequired(csKeyType);
-				Boolean valuesAreNullFree = context.isRequired(csValueType);
 				Type keyType = PivotUtil.basicGetPivot(Type.class, csKeyType);
-				Type valueType = PivotUtil.basicGetPivot(Type.class, csValueType);
 				keyType = context.getNormalizedType(keyType);
-				valueType = context.getNormalizedType(valueType);
-				if ((keyType != null) && (valueType != null)) {
-					if (keyType.eIsProxy() || valueType.eIsProxy()) {
+				if (keyType != null) {
+					if (keyType.eIsProxy()) {
 						type = standardLibrary.getOclInvalidType();
 					}
-					else {
-						MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree != Boolean.FALSE, valueType, valuesAreNullFree != Boolean.FALSE);
-						type = standardLibrary.getMapType(typeArguments);
+					else if (csValueType != null) {			// Map(Key,Value)
+						Boolean valuesAreNullFree = context.isRequired(csValueType);
+						Type valueType = PivotUtil.basicGetPivot(Type.class, csValueType);
+						valueType = context.getNormalizedType(valueType);
+						if (valueType != null) {
+							if (valueType.eIsProxy()) {
+								type = standardLibrary.getOclInvalidType();
+							}
+							else {
+								MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(keyType, keysAreNullFree != Boolean.FALSE, valueType, valuesAreNullFree != Boolean.FALSE);
+								type = standardLibrary.getMapType(typeArguments);
+							}
+						}
+					}
+					else if (type instanceof EntryType) {	// Map(EntryType)
+						type = standardLibrary.getMapOfEntryType((EntryType)type);
 					}
 				}
 			}
