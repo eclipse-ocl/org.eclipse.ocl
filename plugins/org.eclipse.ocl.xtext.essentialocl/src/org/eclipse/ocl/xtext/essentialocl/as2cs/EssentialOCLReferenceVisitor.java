@@ -93,7 +93,7 @@ public class EssentialOCLReferenceVisitor extends BaseReferenceVisitor
 
 	@Override
 	public ElementCS visitEntryType(@NonNull EntryType object) {
-		return super.visitClass(object);						// XXX Fix to OCLinEcore Class irregularity
+		return visitType(object);						// XXX Fix to OCLinEcore Class irregularity
 	}
 
 	@Override
@@ -109,32 +109,46 @@ public class EssentialOCLReferenceVisitor extends BaseReferenceVisitor
 		MapTypeCS csRef = EssentialOCLCSFactory.eINSTANCE.createMapTypeCS();
 		csRef.setPivot(object);
 		csRef.setName(object.getName());
-		Type keyType = PivotUtil.getKeyType(object);
-		Type valueType = PivotUtil.getValueType(object);
-		TypedRefCS csKeyType = (TypedRefCS) keyType.accept(this);
-		TypedRefCS csValueType = (TypedRefCS) valueType.accept(this);
-		if (!object.isKeysAreNullFree()) {
-			MultiplicityStringCS csMultiplicity = BaseCSFactory.eINSTANCE.createMultiplicityStringCS();
-			csMultiplicity.setStringBounds("?");
-			csKeyType.setOwnedMultiplicity(csMultiplicity);
-		}
-		if (!object.isValuesAreNullFree()) {
-			MultiplicityStringCS csMultiplicity = BaseCSFactory.eINSTANCE.createMultiplicityStringCS();
-			csMultiplicity.setStringBounds("?");
-			csValueType.setOwnedMultiplicity(csMultiplicity);
-		}
-		csRef.setOwnedKeyType(csKeyType);
-		csRef.setOwnedValueType(csValueType);
-		if (keyType instanceof org.eclipse.ocl.pivot.Class) {
-			org.eclipse.ocl.pivot.Package typePackage = ((org.eclipse.ocl.pivot.Class)keyType).getOwningPackage();
+		EntryType entryType = object.getEntryType();
+		if (entryType != null) {
+			TypedRefCS csEntryType = (TypedRefCS) entryType.accept(this);
+			csRef.setOwnedKeyType(csEntryType);
+		//	MultiplicityStringCS csMultiplicity = BaseCSFactory.eINSTANCE.createMultiplicityStringCS();
+		//	csMultiplicity.setStringBounds("?");
+		//	csEntryType.setOwnedMultiplicity(csMultiplicity);
+			org.eclipse.ocl.pivot.Package typePackage = entryType.getOwningPackage();
 			if (typePackage != null) {
 				context.importNamespace(typePackage, null);
 			}
 		}
-		if (valueType instanceof org.eclipse.ocl.pivot.Class) {
-			org.eclipse.ocl.pivot.Package typePackage = ((org.eclipse.ocl.pivot.Class)valueType).getOwningPackage();
-			if (typePackage != null) {
-				context.importNamespace(typePackage, null);
+		else {
+			Type keyType = PivotUtil.getKeyType(object);
+			Type valueType = PivotUtil.getValueType(object);
+			TypedRefCS csKeyType = (TypedRefCS) keyType.accept(this);
+			TypedRefCS csValueType = (TypedRefCS) valueType.accept(this);
+			if (!object.isKeysAreNullFree()) {
+				MultiplicityStringCS csMultiplicity = BaseCSFactory.eINSTANCE.createMultiplicityStringCS();
+				csMultiplicity.setStringBounds("?");
+				csKeyType.setOwnedMultiplicity(csMultiplicity);
+			}
+			if (!object.isValuesAreNullFree()) {
+				MultiplicityStringCS csMultiplicity = BaseCSFactory.eINSTANCE.createMultiplicityStringCS();
+				csMultiplicity.setStringBounds("?");
+				csValueType.setOwnedMultiplicity(csMultiplicity);
+			}
+			csRef.setOwnedKeyType(csKeyType);
+			csRef.setOwnedValueType(csValueType);
+			if (keyType instanceof org.eclipse.ocl.pivot.Class) {
+				org.eclipse.ocl.pivot.Package typePackage = ((org.eclipse.ocl.pivot.Class)keyType).getOwningPackage();
+				if (typePackage != null) {
+					context.importNamespace(typePackage, null);
+				}
+			}
+			if (valueType instanceof org.eclipse.ocl.pivot.Class) {
+				org.eclipse.ocl.pivot.Package typePackage = ((org.eclipse.ocl.pivot.Class)valueType).getOwningPackage();
+				if (typePackage != null) {
+					context.importNamespace(typePackage, null);
+				}
 			}
 		}
 		return csRef;
