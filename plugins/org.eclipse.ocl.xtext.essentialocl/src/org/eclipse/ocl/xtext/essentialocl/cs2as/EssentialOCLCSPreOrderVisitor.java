@@ -63,7 +63,11 @@ public class EssentialOCLCSPreOrderVisitor extends AbstractEssentialOCLCSPreOrde
 			if (!super.canExecute()) {
 				return false;
 			}
-			return isReady(csElement.getOwnedType());
+			TypedRefCS csType = csElement.getOwnedType();
+			if (csType == null) {
+				return true;
+			}
+			return isReady(csType);
 		}
 
 		@Override
@@ -148,7 +152,24 @@ public class EssentialOCLCSPreOrderVisitor extends AbstractEssentialOCLCSPreOrde
 			if (!super.canExecute()) {
 				return false;
 			}
-			return isReady(csElement.getOwnedKeyType()) && isReady(csElement.getOwnedValueType());
+			TypedRefCS csKeyType = csElement.getOwnedKeyType();
+			if (csKeyType == null) {
+				return true;							// Map
+			}
+			if (!isReady(csKeyType)) {
+				return false;
+			}
+			TypedRefCS csValueType = csElement.getOwnedValueType();
+			if (csValueType != null) {					// Map(K,V)
+				return isReady(csValueType);
+			}
+			else {
+				EntryType entryType = PivotUtil.basicGetPivot(EntryType.class, csKeyType);
+				if (entryType == null) {
+					return false;
+				}
+				return (entryType.getKeyType() != null) && (entryType.getValueType() != null);			// Map(Entry)
+			}
 		}
 
 		@Override
@@ -181,8 +202,8 @@ public class EssentialOCLCSPreOrderVisitor extends AbstractEssentialOCLCSPreOrde
 							}
 						}
 					}
-					else if (type instanceof EntryType) {	// Map(EntryType)
-						type = standardLibrary.getMapOfEntryType((EntryType)type);
+					else if (keyType instanceof EntryType) {	// Map(EntryType)
+						type = standardLibrary.getMapOfEntryType((EntryType)keyType);
 					}
 				}
 			}
@@ -235,10 +256,7 @@ public class EssentialOCLCSPreOrderVisitor extends AbstractEssentialOCLCSPreOrde
 		}
 	}
 
-	protected static boolean isReady(TypedRefCS csTypedRef) {
-		if (csTypedRef == null) {
-			return true;
-		}
+	protected static boolean isReady(@NonNull TypedRefCS csTypedRef) {
 		if (csTypedRef instanceof TypedTypeRefCS) {
 			Element unspecializedPivotElement = CS2AS.basicGetType((TypedTypeRefCS)csTypedRef);
 			if (unspecializedPivotElement == null) {
