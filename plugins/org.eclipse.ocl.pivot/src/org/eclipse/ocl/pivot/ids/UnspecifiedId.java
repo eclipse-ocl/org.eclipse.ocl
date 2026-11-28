@@ -15,7 +15,7 @@ import org.eclipse.jdt.annotation.NonNull;
 /**
  * A UnspecifiedTypeId provides a unique identifier for an unspecified type such as an under-specified type.
  */
-public interface UnspecifiedId extends TypeId
+public interface UnspecifiedId extends ClassId, DataTypeId
 {
 	@NonNull Object getSpecifier();
 }

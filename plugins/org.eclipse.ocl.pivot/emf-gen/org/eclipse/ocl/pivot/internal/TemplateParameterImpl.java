@@ -36,8 +36,10 @@ import org.eclipse.ocl.pivot.TemplateParameter;
 import org.eclipse.ocl.pivot.TemplateableElement;
 import org.eclipse.ocl.pivot.Type;
 import org.eclipse.ocl.pivot.flat.FlatClass;
+import org.eclipse.ocl.pivot.ids.IdManager;
 import org.eclipse.ocl.pivot.ids.TemplateParameterId;
 import org.eclipse.ocl.pivot.ids.TypeId;
+import org.eclipse.ocl.pivot.ids.UnspecifiedId;
 import org.eclipse.ocl.pivot.internal.ids.AbstractGeneralizedIdImpl;
 import org.eclipse.ocl.pivot.internal.manager.TemplateArgumentVisitor;
 import org.eclipse.ocl.pivot.internal.manager.TemplateParameterization;
@@ -406,7 +408,17 @@ public class TemplateParameterImpl
 		@NonNull TypeId [] constrainingTypeIds = new @NonNull TypeId [iMax];
 		for (int i = 0; i < iMax; i++) {
 			org.eclipse.ocl.pivot.@NonNull Class constrainingClass = constrainingClasses.get(i);
-			constrainingTypeIds[i] = constrainingClass.getTypeId();
+			TypeId constrainingTypeId;
+			TemplateableElement asTemplateableElement = getOwningTemplateableElement();
+			if (constrainingClass.getGeneric() == asTemplateableElement) {
+				int j = asTemplateableElement.getOwnedTemplateParameters().indexOf(this);
+				UnspecifiedId unspecifiedTypeId = IdManager.getUnspecifiedTypeId(constrainingClass);
+				constrainingTypeId = IdManager.getNormalizedTemplateParameterId(j, new @NonNull TypeId[] {unspecifiedTypeId});
+			}
+			else {
+				constrainingTypeId = constrainingClass.getTypeId();
+			}
+			constrainingTypeIds[i] = constrainingTypeId;
 		}
 		return constrainingTypeIds;
 	}

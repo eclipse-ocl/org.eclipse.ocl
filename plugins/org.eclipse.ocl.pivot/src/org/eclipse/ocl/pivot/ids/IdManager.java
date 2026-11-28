@@ -248,7 +248,7 @@ public final class IdManager
 			return bindingsId != null ? (ClassId)unspecializedClassId.getSpecializedId(bindingsId) : unspecializedClassId;
 		}
 		else {
-			return getUnspecifiedTypeId(aType);		// FIXME This occurs for underspecified/wildcard types
+			return getUnspecifiedTypeId(aType);		// FIXME This occurs for underspecified/wildcard types -- testBug516274_oclinecore
 		}
 	}
 
@@ -740,9 +740,11 @@ public final class IdManager
 	}
 
 	/**
-	 * Return the typeId for aType.
+	 * Return a typeId when no TypeId can be resolved for aType. Perhaps a proxy or wildcard or cyclic template parameter constraining class.
+	 *
+	 * @since 7.0
 	 */
-	public static @NonNull UnspecifiedIdImpl getUnspecifiedTypeId(@NonNull Type aType) {
+	public static @NonNull UnspecifiedId getUnspecifiedTypeId(@NonNull Type aType) {
 		UnspecifiedIdImpl newId = new UnspecifiedIdImpl(PRIVATE_INSTANCE, aType);
 		//		System.out.println("Create " + newId.getClass().getSimpleName() + " " + newId + " => @" + Integer.toHexString(newId.hashCode()));
 		return newId;

@@ -295,6 +295,8 @@ public class RoundTripTests extends XtextTestCase
 		OCLInternal ocl2 = OCLInternal.newInstance(getProjectMap(), null);
 		EnvironmentFactory environmentFactory2 = ocl2.getEnvironmentFactory();
 		ASResource pivotResource2 = createPivotFromEcore(environmentFactory2, ecoreResource);
+		pivotResource2.setSaveable(true);
+		pivotResource2.save(XMIUtil.createSaveOptions(pivotResource2));
 		@SuppressWarnings("unused")
 		BaseCSResource xtextResource2 = createXtextFromPivot(environmentFactory2, pivotResource2, outputURI);
 		ocl2.dispose();
