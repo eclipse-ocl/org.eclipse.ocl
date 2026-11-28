@@ -22,6 +22,7 @@ import org.eclipse.emf.ecore.impl.ENotificationImpl;
 import org.eclipse.emf.ecore.resource.Resource;
 import org.eclipse.emf.ecore.util.EcoreUtil;
 import org.eclipse.jdt.annotation.NonNull;
+import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.ExpressionInOCL;
@@ -42,6 +43,7 @@ import org.eclipse.ocl.xtext.basecs.PathElementCS;
 import org.eclipse.ocl.xtext.basecs.PathNameCS;
 import org.eclipse.ocl.xtext.basecs.PathRole;
 import org.eclipse.ocl.xtext.basecs.util.BaseCSVisitor;
+import org.eclipse.xtext.nodemodel.ICompositeNode;
 
 /**
  * <!-- begin-user-doc -->
@@ -474,6 +476,16 @@ public class PathElementCSImpl extends ElementCSImpl implements PathElementCS
 	@Override
 	public String toString() {
 		return super.toString();
+	}
+
+	@Override
+	protected String toString(@Nullable ICompositeNode parserNode) {
+		if ((parserNode != null) || (referredElement == null)) {
+			return super.toString(parserNode);
+		}
+		else {
+			return referredElement.toString();
+		}
 	}
 
 	/**

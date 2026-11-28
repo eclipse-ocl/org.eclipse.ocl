@@ -232,6 +232,10 @@ public abstract class ElementCSImpl extends EObjectImpl implements ElementCS {
 	@Override
 	public String toString() {
 		ICompositeNode parserNode = NodeModelUtils.getNode(this);
+		return toString(parserNode);
+	}
+
+	protected String toString(@Nullable ICompositeNode parserNode) {
 		if (parserNode != null) {
 			String text = parserNode.getText();
 			return text.trim();

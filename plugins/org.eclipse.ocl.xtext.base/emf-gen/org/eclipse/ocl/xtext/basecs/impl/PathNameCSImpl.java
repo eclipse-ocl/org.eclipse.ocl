@@ -21,6 +21,7 @@ import org.eclipse.emf.ecore.impl.ENotificationImpl;
 import org.eclipse.emf.ecore.util.EObjectContainmentWithInverseEList;
 import org.eclipse.emf.ecore.util.InternalEList;
 import org.eclipse.jdt.annotation.NonNull;
+import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.internal.scoping.ScopeFilter;
 import org.eclipse.ocl.xtext.basecs.BaseCSPackage;
@@ -28,6 +29,7 @@ import org.eclipse.ocl.xtext.basecs.ElementCS;
 import org.eclipse.ocl.xtext.basecs.PathElementCS;
 import org.eclipse.ocl.xtext.basecs.PathNameCS;
 import org.eclipse.ocl.xtext.basecs.util.BaseCSVisitor;
+import org.eclipse.xtext.nodemodel.ICompositeNode;
 
 /**
  * <!-- begin-user-doc -->
@@ -325,6 +327,16 @@ public class PathNameCSImpl extends ElementCSImpl implements PathNameCS
 	@Override
 	public String toString() {
 		return super.toString();
+	}
+
+	@Override
+	protected String toString(@Nullable ICompositeNode parserNode) {
+		if ((parserNode != null) || (basicGetReferredElement() == null)) {
+			return super.toString(parserNode);
+		}
+		else {
+			return basicGetReferredElement().toString();
+		}
 	}
 
 	/**
