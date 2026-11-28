@@ -32,7 +32,6 @@ import org.eclipse.ocl.xtext.base.as2cs.BaseReferenceVisitor;
 import org.eclipse.ocl.xtext.basecs.BaseCSFactory;
 import org.eclipse.ocl.xtext.basecs.ElementCS;
 import org.eclipse.ocl.xtext.basecs.MultiplicityCS;
-import org.eclipse.ocl.xtext.basecs.MultiplicityStringCS;
 import org.eclipse.ocl.xtext.basecs.PathNameCS;
 import org.eclipse.ocl.xtext.basecs.PrimitiveTypeRefCS;
 import org.eclipse.ocl.xtext.basecs.TuplePartCS;
@@ -49,6 +48,27 @@ public class EssentialOCLReferenceVisitor extends BaseReferenceVisitor
 
 	public EssentialOCLReferenceVisitor(@NonNull AS2CSConversion context) {
 		super(context);		// NB this class is stateless since separate instances exist per CS package
+	}
+
+	protected @NonNull TypeNameExpCS createTypeNameRefCS(@NonNull Type asType) {
+		TypeNameExpCS csRef = EssentialOCLCSFactory.eINSTANCE.createTypeNameExpCS();
+		csRef.setPivot(asType);
+		//		csRef.setElement(object);
+		PathNameCS csPathName = csRef.getOwnedPathName();
+		if (csPathName == null) {
+			csPathName = BaseCSFactory.eINSTANCE.createPathNameCS();
+			assert csPathName != null;
+			csRef.setOwnedPathName(csPathName);
+		}
+		org.eclipse.ocl.pivot.Class scope = context.getScope();
+		context.refreshPathName(csPathName, asType, scope);
+		if (asType instanceof org.eclipse.ocl.pivot.Class) {
+			org.eclipse.ocl.pivot.Package typePackage = ((org.eclipse.ocl.pivot.Class)asType).getOwningPackage();
+			if (typePackage != null) {
+				context.importNamespace(typePackage, null);
+			}
+		}
+		return csRef;
 	}
 
 	@Override
@@ -93,7 +113,7 @@ public class EssentialOCLReferenceVisitor extends BaseReferenceVisitor
 
 	@Override
 	public ElementCS visitEntryType(@NonNull EntryType object) {
-		return visitType(object);						// XXX Fix to OCLinEcore Class irregularity
+		return super.visitClass(object);		// XXX Fix to OCLinEcore Class irregularity -- for property eMap3 : KeyToValue[3..5|1] { ordered, unique }; -- AS: OrderedSet(KeyToValue[3..5|1])
 	}
 
 	@Override
@@ -111,11 +131,8 @@ public class EssentialOCLReferenceVisitor extends BaseReferenceVisitor
 		csRef.setName(object.getName());
 		EntryType entryType = object.getEntryType();
 		if (entryType != null) {
-			TypedRefCS csEntryType = (TypedRefCS) entryType.accept(this);
+			TypedRefCS csEntryType = createTypeNameRefCS(entryType);
 			csRef.setOwnedKeyType(csEntryType);
-		//	MultiplicityStringCS csMultiplicity = BaseCSFactory.eINSTANCE.createMultiplicityStringCS();
-		//	csMultiplicity.setStringBounds("?");
-		//	csEntryType.setOwnedMultiplicity(csMultiplicity);
 			org.eclipse.ocl.pivot.Package typePackage = entryType.getOwningPackage();
 			if (typePackage != null) {
 				context.importNamespace(typePackage, null);
@@ -126,16 +143,10 @@ public class EssentialOCLReferenceVisitor extends BaseReferenceVisitor
 			Type valueType = PivotUtil.getValueType(object);
 			TypedRefCS csKeyType = (TypedRefCS) keyType.accept(this);
 			TypedRefCS csValueType = (TypedRefCS) valueType.accept(this);
-			if (!object.isKeysAreNullFree()) {
-				MultiplicityStringCS csMultiplicity = BaseCSFactory.eINSTANCE.createMultiplicityStringCS();
-				csMultiplicity.setStringBounds("?");
-				csKeyType.setOwnedMultiplicity(csMultiplicity);
-			}
-			if (!object.isValuesAreNullFree()) {
-				MultiplicityStringCS csMultiplicity = BaseCSFactory.eINSTANCE.createMultiplicityStringCS();
-				csMultiplicity.setStringBounds("?");
-				csValueType.setOwnedMultiplicity(csMultiplicity);
-			}
+			MultiplicityCS csKeyMultiplicity = context.createMultiplicityCS(object.isKeysAreNullFree() ? 1 : 0, 1, false);
+			csKeyType.setOwnedMultiplicity(csKeyMultiplicity);
+			MultiplicityCS csValueMultiplicity = context.createMultiplicityCS(object.isValuesAreNullFree() ? 1 : 0, 1, false);
+			csValueType.setOwnedMultiplicity(csValueMultiplicity);
 			csRef.setOwnedKeyType(csKeyType);
 			csRef.setOwnedValueType(csValueType);
 			if (keyType instanceof org.eclipse.ocl.pivot.Class) {
@@ -193,23 +204,7 @@ public class EssentialOCLReferenceVisitor extends BaseReferenceVisitor
 
 	@Override
 	public ElementCS visitType(@NonNull Type object) {
-		TypeNameExpCS csRef = EssentialOCLCSFactory.eINSTANCE.createTypeNameExpCS();
-		csRef.setPivot(object);
-		//		csRef.setElement(object);
-		PathNameCS csPathName = csRef.getOwnedPathName();
-		if (csPathName == null) {
-			csPathName = BaseCSFactory.eINSTANCE.createPathNameCS();
-			assert csPathName != null;
-			csRef.setOwnedPathName(csPathName);
-		}
-		context.refreshPathName(csPathName, object, null);
-		if (object instanceof org.eclipse.ocl.pivot.Class) {
-			org.eclipse.ocl.pivot.Package typePackage = ((org.eclipse.ocl.pivot.Class)object).getOwningPackage();
-			if (typePackage != null) {
-				context.importNamespace(typePackage, null);
-			}
-		}
-		return csRef;
+		return createTypeNameRefCS(object);
 	}
 
 	@Override

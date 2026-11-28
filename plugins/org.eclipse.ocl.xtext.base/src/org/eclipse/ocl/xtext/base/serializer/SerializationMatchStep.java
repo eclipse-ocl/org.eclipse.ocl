@@ -276,7 +276,7 @@ public abstract class SerializationMatchStep
 			}
 			SerializationMetaData serializationMetaData = modelAnalysis.getSerializationMetaData();
 			DiagnosticStringBuilder s = new SerializationMetaDataDiagnosticStringBuilder(serializationMetaData);
-			s.append("is not any of");
+			s.append("does not match any of");
 			for (@NonNull Integer ruleValueIndex : ruleValueIndexes) {
 				s.append(" ");
 				s.appendRuleName(ruleValueIndex);
