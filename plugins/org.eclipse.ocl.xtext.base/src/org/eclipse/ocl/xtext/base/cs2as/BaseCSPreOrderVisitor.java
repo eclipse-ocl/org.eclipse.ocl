@@ -129,21 +129,19 @@ public class BaseCSPreOrderVisitor extends AbstractExtendingBaseCSVisitor<Contin
 				return false;
 			}
 			Type pivotType = csElement.getReferredType();
-			if (pivotType instanceof org.eclipse.ocl.pivot.Class) {
-				org.eclipse.ocl.pivot.Class pivotClass = (org.eclipse.ocl.pivot.Class)pivotType;
-				if (java.util.Map.Entry.class.getName().equals(pivotClass.getInstanceClassName())) {
-					List<Property> ownedProperties = pivotClass.getOwnedProperties();
-					Property keyProperty = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_KEY_NAME);
-					Property valueProperty = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_VALUE_NAME);
-					if ((keyProperty != null) && (valueProperty != null)) {
-						Type keyType = keyProperty.getType();
-						if (keyType == null) {
-							return false;
-						}
-						Type valueType = valueProperty.getType();
-						if (valueType == null) {
-							return false;
-						}
+			if (pivotType instanceof EntryType) {
+				EntryType entryType = (EntryType)pivotType;
+				List<Property> ownedProperties = entryType.getOwnedProperties();
+				Property keyProperty = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_KEY_NAME);
+				Property valueProperty = NameUtil.getNameable(ownedProperties, PivotConstants.ENTRY_VALUE_NAME);
+				if ((keyProperty != null) && (valueProperty != null)) {
+					Type keyType = keyProperty.getType();
+					if (keyType == null) {
+						return false;
+					}
+					Type valueType = valueProperty.getType();
+					if (valueType == null) {
+						return false;
 					}
 				}
 			}
@@ -157,21 +155,19 @@ public class BaseCSPreOrderVisitor extends AbstractExtendingBaseCSVisitor<Contin
 				MultiplicityCS csMultiplicity = csElement.getOwnedMultiplicity();
 				if ((csMultiplicity != null) && (csMultiplicity.getLower() == 0) && (csMultiplicity.getUpper() < 0)) {			// 0..*
 					EntryType entryType = (EntryType)pivotType;
-					if (java.util.Map.Entry.class.getName().equals(entryType.getInstanceClassName())) {
-						StandardLibrary standardLibrary = context.getStandardLibrary();
-						@NonNull MapType mapType = standardLibrary.getMapOfEntryType(entryType);
-						List<Property> asProperties = entryType.getOwnedProperties();
-						Property keyProperty = NameUtil.getNameable(asProperties, PivotConstants.ENTRY_KEY_NAME);
-						if (keyProperty == null) {
-							context.addError(csElement, PivotMessages.EntryClassMustMaveA0Property, PivotConstants.ENTRY_KEY_NAME);
-						}
-						Property valueProperty = NameUtil.getNameable(asProperties, PivotConstants.ENTRY_VALUE_NAME);
-						if (valueProperty == null) {
-							context.addError(csElement, PivotMessages.EntryClassMustMaveA0Property, PivotConstants.ENTRY_VALUE_NAME);
-						}
-						context.installPivotReference(csElement, mapType, BaseCSPackage.Literals.PIVOTABLE_ELEMENT_CS__PIVOT);
-						return null;
+					StandardLibrary standardLibrary = context.getStandardLibrary();
+					@NonNull MapType mapType = standardLibrary.getMapOfEntryType(entryType);
+					List<Property> asProperties = entryType.getOwnedProperties();
+					Property keyProperty = NameUtil.getNameable(asProperties, PivotConstants.ENTRY_KEY_NAME);
+					if (keyProperty == null) {
+						context.addError(csElement, PivotMessages.EntryClassMustMaveA0Property, PivotConstants.ENTRY_KEY_NAME);
 					}
+					Property valueProperty = NameUtil.getNameable(asProperties, PivotConstants.ENTRY_VALUE_NAME);
+					if (valueProperty == null) {
+						context.addError(csElement, PivotMessages.EntryClassMustMaveA0Property, PivotConstants.ENTRY_VALUE_NAME);
+					}
+					context.installPivotReference(csElement, mapType, BaseCSPackage.Literals.PIVOTABLE_ELEMENT_CS__PIVOT);
+					return null;
 				}
 			}
 			pivotType = context.getNormalizedType(pivotType);
@@ -327,7 +323,7 @@ public class BaseCSPreOrderVisitor extends AbstractExtendingBaseCSVisitor<Contin
 		}
 	}
 
-	protected static class ParameterContinuation extends TypedElementContinuation
+	protected class ParameterContinuation extends TypedElementContinuation
 	{
 		public ParameterContinuation(@NonNull CS2ASConversion context, @NonNull ParameterCS csElement) {
 			super(context, csElement);
@@ -579,7 +575,7 @@ public class BaseCSPreOrderVisitor extends AbstractExtendingBaseCSVisitor<Contin
 		}
 	}
 
-	protected static class TypedElementContinuation extends SingleContinuation<@NonNull TypedElementCS>
+	protected class TypedElementContinuation extends SingleContinuation<@NonNull TypedElementCS>
 	{
 		public TypedElementContinuation(@NonNull CS2ASConversion context, @NonNull TypedElementCS csElement) {
 			super(context, null, null, csElement);
@@ -605,7 +601,7 @@ public class BaseCSPreOrderVisitor extends AbstractExtendingBaseCSVisitor<Contin
 		public BasicContinuation<?> execute() {
 			TypedElement pivotElement = PivotUtil.basicGetPivot(TypedElement.class, csElement);
 			if (pivotElement != null) {
-				context.refreshRequiredType(pivotElement, csElement);
+				refreshRequiredType(pivotElement, csElement);
 			}
 			return null;
 		}
@@ -626,6 +622,10 @@ public class BaseCSPreOrderVisitor extends AbstractExtendingBaseCSVisitor<Contin
 	public BaseCSPreOrderVisitor(@NonNull CS2ASConversion context) {
 		super(context);
 		this.helper = context.getHelper();
+	}
+
+	protected Type refreshRequiredType(@NonNull TypedElement pivotElement, @NonNull TypedElementCS csTypedElement) {
+		return context.refreshRequiredType(pivotElement, csTypedElement);		// Overridden for MapTyeCS Ecore idiom
 	}
 
 	@Override

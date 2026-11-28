@@ -290,15 +290,6 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 	 * @since 7.0
 	 */
 	protected void setETypeAndMultiplicity(@NonNull ETypedElement eTypedElement, final @NonNull TypedElement asTypedElement) {
-		if ("ownedCoIterators".equals(asTypedElement.getName())) {
-			getClass();			// XXX
-		}
-		if ("ownedIterators".equals(asTypedElement.getName())) {
-			getClass();			// XXX
-		}
-		if ("ownedContents".equals(asTypedElement.getName())) {
-			getClass();			// XXX
-		}
 		final @Nullable Type pivotType = asTypedElement.getType();
 		final boolean isRequired = asTypedElement.isIsRequired();
 		if ((pivotType == null) || (pivotType instanceof VoidType)) {				// Occurs for Operation return type
@@ -395,8 +386,6 @@ public class AS2EcoreReferenceVisitor extends AbstractExtendingVisitor<EObject, 
 				EClassifier eEntryType = OCLstdlibPackage.Literals.ENTRY; //(EClassifier) typeRefVisitor.safeVisit(asEntryType);			// OCLstdlibPackage.Literals.ENTRY or asEntryTYpe.esObject
 				EGenericType rootEGenericType = EcoreFactory.eINSTANCE.createEGenericType();
 				rootEGenericType.setEClassifier(eEntryType);
-				EAnnotation eAnnotation2 = context.getEAnnotation(rootEGenericType);
-// XXX propagate from CS2AS				eAnnotation2.getDetails().put(PivotConstants.AGGREGATE_MAP_OF_ENTRY, Boolean.FALSE.toString());
 				//
 				//	Create K ETypeArgument
 				//

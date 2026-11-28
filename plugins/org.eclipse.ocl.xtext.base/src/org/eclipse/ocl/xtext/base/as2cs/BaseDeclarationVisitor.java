@@ -15,8 +15,10 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Map;
 
+import org.eclipse.emf.ecore.EObject;
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
+import org.eclipse.ocl.pivot.Annotation;
 import org.eclipse.ocl.pivot.CollectionType;
 import org.eclipse.ocl.pivot.Constraint;
 import org.eclipse.ocl.pivot.DataType;
@@ -43,6 +45,7 @@ import org.eclipse.ocl.pivot.internal.utilities.OppositePropertyDetails;
 import org.eclipse.ocl.pivot.util.AbstractExtendingVisitor;
 import org.eclipse.ocl.pivot.util.Visitable;
 import org.eclipse.ocl.pivot.utilities.ClassUtil;
+import org.eclipse.ocl.pivot.utilities.PivotConstants;
 import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.xtext.base.utilities.BaseCSResource;
 import org.eclipse.ocl.xtext.basecs.AnnotationCS;
@@ -105,6 +108,9 @@ public class BaseDeclarationVisitor extends AbstractExtendingVisitor<ElementCS, 
 		else {
 			csElement.getOwnedReferences().clear();
 		}
+		if (csElement.getOwnedContents().isEmpty() && csElement.getOwnedDetails().isEmpty() && csElement.getOwnedReferences().isEmpty()) {
+			return null;
+		}
 		return csElement;
 	}
 
@@ -159,6 +165,15 @@ public class BaseDeclarationVisitor extends AbstractExtendingVisitor<ElementCS, 
 
 	@Override
 	public ElementCS visitDetail(@NonNull Detail object) {
+		if (PivotConstants.AGGREGATE_MAP_OF_ENTRY.equals(object.getName())) {
+			EObject eContainer = object.eContainer();
+			if (eContainer instanceof Annotation) {
+				Annotation asAnnotation = (Annotation)eContainer;
+				if (PivotConstants.COLLECTION_ANNOTATION_SOURCE.equals(asAnnotation.getName())) {
+					return null;
+				}
+			}
+		}
 		DetailCS csElement = context.refreshNamedElement(DetailCS.class, BaseCSPackage.Literals.DETAIL_CS, object);
 		List<String> values = csElement.getValues();
 		values.clear();
@@ -271,6 +286,13 @@ public class BaseDeclarationVisitor extends AbstractExtendingVisitor<ElementCS, 
 			type = ((CollectionType)type).getElementType();
 		}
 		if (type instanceof MapType) {
+			ReferenceCS csReference = context.refreshStructuralFeature(ReferenceCS.class, BaseCSPackage.Literals.REFERENCE_CS, object);
+			List<@NonNull String> qualifiers = ClassUtil.nullFree(csReference.getQualifiers());
+			context.refreshQualifiers(qualifiers, "composes", object.isIsComposite());
+			context.refreshQualifiers(qualifiers, "resolve", "!resolve", object.isIsResolveProxies() ? null : Boolean.FALSE);
+			csElement = csReference;
+		}
+		else if (type instanceof EntryType) {			// XXX share
 			ReferenceCS csReference = context.refreshStructuralFeature(ReferenceCS.class, BaseCSPackage.Literals.REFERENCE_CS, object);
 			List<@NonNull String> qualifiers = ClassUtil.nullFree(csReference.getQualifiers());
 			context.refreshQualifiers(qualifiers, "composes", object.isIsComposite());

@@ -32,7 +32,9 @@ import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.ocl.pivot.CollectionType;
 import org.eclipse.ocl.pivot.CompleteClass;
 import org.eclipse.ocl.pivot.CompletePackage;
+import org.eclipse.ocl.pivot.Detail;
 import org.eclipse.ocl.pivot.Element;
+import org.eclipse.ocl.pivot.EntryType;
 import org.eclipse.ocl.pivot.Feature;
 import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.Model;
@@ -427,6 +429,32 @@ public class AS2CSConversion extends AbstractConversion implements PivotConstant
 		return csElement;
 	}
 
+	protected void refreshCollectionTypedElement(@NonNull TypedElementCS csElement, @NonNull TypedElement asTypedElement, @NonNull CollectionType asCollectionType) {
+		PivotUtil.debugWellContainedness(asCollectionType);
+		Type elementType = asCollectionType.getElementType();
+		if ((elementType != null) && (asCollectionType.getGeneric() != standardLibrary.getCollectionType())) {
+			if (elementType instanceof NormalizedTemplateParameter) {
+				elementType = TemplateParameterization.denormalize((NormalizedTemplateParameter)elementType, asTypedElement);
+			}
+			PivotUtil.debugWellContainedness(elementType);
+			TypedRefCS csTypeRef = visitReference(TypedRefCS.class, elementType);
+			csElement.setOwnedType(csTypeRef);
+			if (csTypeRef != null) {
+				boolean isNullFree = asCollectionType.isIsNullFree();
+				int	lower = asCollectionType.getLower().intValue();
+				Number upper2 = asCollectionType.getUpper();
+				int	upper = upper2 instanceof Unlimited ? -1 : upper2.intValue();
+				List<@NonNull String> qualifiers = ClassUtil.nullFree(csElement.getQualifiers());
+				refreshQualifiers(qualifiers, "ordered", "!ordered", asCollectionType.isOrdered() ? Boolean.TRUE : null);
+				refreshQualifiers(qualifiers, "unique", "!unique", asCollectionType.isUnique() ? null : Boolean.FALSE);
+				MultiplicityCS csMultiplicity = createMultiplicityCS(lower, upper, isNullFree);
+				csTypeRef.setOwnedMultiplicity(csMultiplicity);
+				return;
+			}
+		}
+		refreshSimpleTypedElement(csElement, asTypedElement, asCollectionType);
+	}
+
 	public <@NonNull T extends ModelElementCS> T refreshElement(@NonNull Class<T> csClass, /*@NonNull*/ EClass csEClass, @NonNull Element object) {
 		assert csClass == csEClass.getInstanceClass();
 		EFactory eFactoryInstance = csEClass.getEPackage().getEFactoryInstance();
@@ -438,6 +466,23 @@ public class AS2CSConversion extends AbstractConversion implements PivotConstant
 		@SuppressWarnings("unchecked")
 		T castElement = (T) csElement;
 		return castElement;
+	}
+
+	protected void refreshMapTypedElement(@NonNull TypedElementCS csElement, @NonNull TypedElement asTypedElement, @NonNull MapType asMapType) {
+		PivotUtil.debugWellContainedness(asMapType);
+		EntryType asEntryType = asMapType.getEntryType();
+		Detail asDetail = PivotUtil.basicGetDetail(asTypedElement, PivotConstants.COLLECTION_ANNOTATION_SOURCE, PivotConstants.AGGREGATE_MAP_OF_ENTRY);
+		if ((asEntryType != null) && (asDetail != null) && Boolean.FALSE.toString().equals(asDetail.getValue())) {
+			PivotUtil.debugWellContainedness(asEntryType);
+			TypedRefCS csTypeRef = visitReference(TypedRefCS.class, asEntryType);
+			csElement.setOwnedType(csTypeRef);
+			if (csTypeRef != null) {
+				MultiplicityCS csMultiplicity = createMultiplicityCS(0, -1, false);
+				csTypeRef.setOwnedMultiplicity(csMultiplicity);
+				return;
+			}
+		}
+		refreshSimpleTypedElement(csElement, asTypedElement, asMapType);
 	}
 
 	public <@NonNull T extends NamedElementCS> T refreshNamedElement(@NonNull Class<T> csClass, /*@NonNull */EClass csEClass, @NonNull NamedElement object) {
@@ -607,6 +652,20 @@ public class AS2CSConversion extends AbstractConversion implements PivotConstant
 		}
 	}
 
+	protected void refreshSimpleTypedElement(@NonNull TypedElementCS csElement, @NonNull TypedElement asTypedElement, @NonNull Type asType) {
+		Type elementType = asType;
+		if (elementType instanceof NormalizedTemplateParameter) {
+			elementType = TemplateParameterization.denormalize((NormalizedTemplateParameter)elementType, asTypedElement);
+		}
+		PivotUtil.debugWellContainedness(elementType);
+		TypedRefCS csTypeRef = visitReference(TypedRefCS.class, elementType);
+		csElement.setOwnedType(csTypeRef);
+		if (csTypeRef != null) {
+			MultiplicityCS csMultiplicity = createMultiplicityCS(asTypedElement.isIsRequired() ? 1 : 0, 1, false);
+			csTypeRef.setOwnedMultiplicity(csMultiplicity);
+		}
+	}
+
 	// FIXME BUG 496148 this is biased to use of e.g. {ordered} for OCLinEcore
 	public <@NonNull T extends StructuralFeatureCS> T refreshStructuralFeature(@NonNull Class<T> csClass, /*@NonNull */EClass csEClass, @NonNull Property object) {
 		T csElement = refreshTypedElement(csClass, csEClass, object);
@@ -632,65 +691,22 @@ public class AS2CSConversion extends AbstractConversion implements PivotConstant
 	}
 
 	// FIXME BUG 496148 this is biased to use of e.g. {ordered} for OCLinEcore
-	public <@NonNull T extends TypedElementCS> T refreshTypedElement(@NonNull Class<T> csClass, /*@NonNull */EClass csEClass, @NonNull TypedElement object) {
-		T csElement = refreshNamedElement(csClass, csEClass, object);
-		final Type type = object.getType();
-		Type elementType;
-		boolean isEMap = false; // XXX (type instanceof MapType) && (((MapType)type).getEntryType() != null);
-		if (isEMap) {
-			elementType = ((MapType)type).getEntryType();
+	public <@NonNull T extends TypedElementCS> T refreshTypedElement(@NonNull Class<T> csClass, /*@NonNull */EClass csEClass, @NonNull TypedElement asTypedElement) {
+		final T csElement = refreshNamedElement(csClass, csEClass, asTypedElement);
+		final Type asType = asTypedElement.getType();
+		if (asType instanceof MapType) {		// Process the Ecore EMap idiom: ECollection of entry
+			refreshMapTypedElement(csElement, asTypedElement, (MapType)asType);
+			return csElement;
 		}
-		else if ((type instanceof CollectionType) && (((CollectionType)type).getGeneric() != standardLibrary.getCollectionType())) {
-			PivotUtil.debugWellContainedness(type);
-			elementType = ((CollectionType)type).getElementType();
+		else if (asType instanceof CollectionType) {		// Process the Ecore ECollection idiom: type with upper bound
+			refreshCollectionTypedElement(csElement, asTypedElement, (CollectionType)asType);
+			return csElement;
 		}
-		else if (type instanceof VoidType) {
-			elementType = null;
-		}
-		else {
-			elementType = type;
-		}
-		if (elementType instanceof NormalizedTemplateParameter) {
-			elementType = TemplateParameterization.denormalize((NormalizedTemplateParameter)elementType, object);
-		}
-		if (elementType != null) {
-			PivotUtil.debugWellContainedness(elementType);
-			TypedRefCS typeRef = visitReference(TypedRefCS.class, elementType);
-			csElement.setOwnedType(typeRef);
-		}
-		else {
+		else if ((asType instanceof VoidType) || (asType == null)) {
 			csElement.setOwnedType(null);
 		}
-		TypedRefCS csTypeRef = csElement.getOwnedType();
-		if (csTypeRef != null) {
-			boolean isNullFree ;
-			int lower;
-			int upper;
-			if (isEMap) {
-				isNullFree = true; //no null-entries // object.isIsRequired();
-				lower = 0;
-				upper = -1;
-				List<@NonNull String> qualifiers = ClassUtil.nullFree(csElement.getQualifiers());
-				refreshQualifiers(qualifiers, "ordered", "!ordered", Boolean.TRUE);		// sic; Ecore idiom
-				refreshQualifiers(qualifiers, "unique", "!unique", Boolean.TRUE);
-			}
-			else if ((type instanceof CollectionType) && (((CollectionType)type).getGeneric() != standardLibrary.getCollectionType())) {
-				CollectionType collectionType = (CollectionType)type;
-				isNullFree = collectionType.isIsNullFree();
-				lower = collectionType.getLower().intValue();
-				Number upper2 = collectionType.getUpper();
-				upper = upper2 instanceof Unlimited ? -1 : upper2.intValue();
-				List<@NonNull String> qualifiers = ClassUtil.nullFree(csElement.getQualifiers());
-				refreshQualifiers(qualifiers, "ordered", "!ordered", collectionType.isOrdered() ? Boolean.TRUE : null);
-				refreshQualifiers(qualifiers, "unique", "!unique", collectionType.isUnique() ? null : Boolean.FALSE);
-			}
-			else {
-				isNullFree = false;
-				lower = object.isIsRequired() ? 1 : 0;
-				upper = 1;
-			}
-			MultiplicityCS csMultiplicity = createMultiplicityCS(lower, upper, isNullFree);
-			csTypeRef.setOwnedMultiplicity(csMultiplicity);
+		else {
+			refreshSimpleTypedElement(csElement, asTypedElement, asType);
 		}
 		return csElement;
 	}

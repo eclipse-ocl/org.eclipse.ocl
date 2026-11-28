@@ -59,6 +59,7 @@ import org.eclipse.ocl.pivot.internal.manager.PrecedenceManager;
 import org.eclipse.ocl.pivot.internal.utilities.OppositePropertyDetails;
 import org.eclipse.ocl.pivot.internal.utilities.PivotConstantsInternal;
 import org.eclipse.ocl.pivot.library.LibraryConstants;
+import org.eclipse.ocl.pivot.oclstdlib.OCLstdlibPackage;
 import org.eclipse.ocl.pivot.utilities.ClassUtil;
 import org.eclipse.ocl.pivot.utilities.EnvironmentFactory;
 import org.eclipse.ocl.pivot.utilities.NameUtil;
@@ -67,6 +68,7 @@ import org.eclipse.ocl.pivot.utilities.PivotUtil;
 import org.eclipse.ocl.pivot.utilities.ValueUtil;
 import org.eclipse.ocl.pivot.values.CollectionTypeArguments;
 import org.eclipse.ocl.pivot.values.IntegerValue;
+import org.eclipse.ocl.pivot.values.MapTypeArguments;
 import org.eclipse.ocl.pivot.values.UnlimitedNaturalValue;
 
 /**
@@ -433,15 +435,6 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 		if (pivotElement == null) {
 			return getOclInvalidProperty();
 		}
-		if ("ownedCoIterators".equals(pivotElement.getName())) {
-			getClass();			// XXX
-		}
-		if ("ownedIterators".equals(pivotElement.getName())) {
-			getClass();			// XXX
-		}
-		if ("ownedContents".equals(pivotElement.getName())) {
-			getClass();			// XXX
-		}
 		boolean isRequired = false;
 		Type pivotType = null;
 		EGenericType eType = eTypedElement.getEGenericType();
@@ -450,16 +443,20 @@ public class Ecore2ASReferenceSwitch extends EcoreSwitch<Object>
 			EClassifier eClassifier = eType.getEClassifier();		// testStandaloneExecution_validate_BadEcore_filePath has a proxy
 			int lower = eTypedElement.getLowerBound();
 			int upper = eTypedElement.getUpperBound();
-			if ((lower == 0) && (upper == -1) && converter.isEntryClass(eClassifier)) {	// XXX nullable
+			if ((lower == 0) && (upper == -1) && converter.isEntryClass(eClassifier)) {
+				assert eClassifier != null;
+				String isMapOfEntry = EcoreUtil.getAnnotation(eTypedElement, PivotConstants.COLLECTION_ANNOTATION_SOURCE, PivotConstants.AGGREGATE_MAP_OF_ENTRY);
+				isRequired = (isMapOfEntry == null) || Boolean.FALSE.toString().equals(isMapOfEntry);
 				// XXX diagnose ordered / !unique
 				EntryType entryType = converter.getCreated(EntryType.class, eType);
 				assert entryType != null;
-				assert eClassifier != null;
-				isRequired = true;
-			//	for (EStructuralFeature  eStructuralFeature : ((EClass)eClassifier).getEStructuralFeatures()) {
-			//		doSwitch(eStructuralFeature);
-			//	}
-				pivotType = standardLibrary.getMapOfEntryType(entryType);
+				if (eClassifier != OCLstdlibPackage.Literals.ENTRY) {
+					pivotType = standardLibrary.getMapOfEntryType(entryType);
+				}
+				else {
+					MapTypeArguments typeArguments = standardLibrary.createMapTypeArguments(entryType.getKeyType(), entryType.isKeysAreNullFree(), entryType.getValueType(), entryType.isValuesAreNullFree());
+					pivotType = standardLibrary.getMapType(typeArguments);
+				}
 			}
 			else {
 				pivotType = converter.getASType(eType);			// May be null for proxy

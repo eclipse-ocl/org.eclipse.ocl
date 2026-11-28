@@ -11,10 +11,13 @@
 package org.eclipse.ocl.xtext.essentialocl.cs2as;
 
 import org.eclipse.jdt.annotation.NonNull;
+import org.eclipse.ocl.pivot.Annotation;
 import org.eclipse.ocl.pivot.Element;
 import org.eclipse.ocl.pivot.EntryType;
+import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.Precedence;
 import org.eclipse.ocl.pivot.Type;
+import org.eclipse.ocl.pivot.TypedElement;
 import org.eclipse.ocl.pivot.ids.CollectionTypeId;
 import org.eclipse.ocl.pivot.ids.IdManager;
 import org.eclipse.ocl.pivot.ids.TypeId;
@@ -35,6 +38,7 @@ import org.eclipse.ocl.xtext.base.cs2as.Continuation;
 import org.eclipse.ocl.xtext.base.cs2as.SingleContinuation;
 import org.eclipse.ocl.xtext.basecs.ContextLessElementCS;
 import org.eclipse.ocl.xtext.basecs.MultiplicityCS;
+import org.eclipse.ocl.xtext.basecs.TypedElementCS;
 import org.eclipse.ocl.xtext.basecs.TypedRefCS;
 import org.eclipse.ocl.xtext.basecs.TypedTypeRefCS;
 import org.eclipse.ocl.xtext.essentialocl.attributes.NavigationUtil;
@@ -274,6 +278,39 @@ public class EssentialOCLCSPreOrderVisitor extends AbstractEssentialOCLCSPreOrde
 
 	public EssentialOCLCSPreOrderVisitor(@NonNull CS2ASConversion context) {
 		super(context);
+	}
+
+	@Override
+	protected Type refreshRequiredType(@NonNull TypedElement asTypedElement, @NonNull TypedElementCS csTypedElement) {
+		Annotation asAnnotation = null;
+		Type asType = super.refreshRequiredType(asTypedElement, csTypedElement);
+		if (asType instanceof MapType) {
+			TypedRefCS csType = csTypedElement.getOwnedType();
+			if (!(csType instanceof MapTypeCS)) { // The Ecore Map idiom not using the Map keyword
+				asAnnotation = PivotUtil.basicGetAnnotation(asTypedElement, PivotConstants.COLLECTION_ANNOTATION_SOURCE);
+				if (asAnnotation == null) {
+					asAnnotation = PivotUtil.createAnnotation(PivotConstants.COLLECTION_ANNOTATION_SOURCE);
+				}
+				PivotUtil.addDetail(asAnnotation, PivotConstants.AGGREGATE_MAP_OF_ENTRY, Boolean.FALSE.toString());
+			}
+			else {
+				MultiplicityCS csMultiplicity = csType.getOwnedMultiplicity();
+				if ((csMultiplicity != null) && (csMultiplicity.getLower() == 0)) {
+					asAnnotation = PivotUtil.basicGetAnnotation(asTypedElement, PivotConstants.COLLECTION_ANNOTATION_SOURCE);
+					if (asAnnotation == null) {
+						asAnnotation = PivotUtil.createAnnotation(PivotConstants.COLLECTION_ANNOTATION_SOURCE);
+					}
+					PivotUtil.addDetail(asAnnotation, PivotConstants.AGGREGATE_MAP_OF_ENTRY, Boolean.TRUE.toString());
+				}
+			}
+		}
+		if (asAnnotation != null) {
+			context.addAnnotation(asTypedElement, asAnnotation);
+		}
+		else {
+			PivotUtil.removeDetail(asTypedElement, PivotConstants.COLLECTION_ANNOTATION_SOURCE, PivotConstants.AGGREGATE_MAP_OF_ENTRY);
+		}
+		return asType;
 	}
 
 	@Override

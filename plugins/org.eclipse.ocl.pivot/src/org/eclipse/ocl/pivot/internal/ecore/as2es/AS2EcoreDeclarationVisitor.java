@@ -54,6 +54,7 @@ import org.eclipse.ocl.pivot.Enumeration;
 import org.eclipse.ocl.pivot.EnumerationLiteral;
 import org.eclipse.ocl.pivot.Import;
 import org.eclipse.ocl.pivot.Iteration;
+import org.eclipse.ocl.pivot.KeyValueType;
 import org.eclipse.ocl.pivot.LanguageExpression;
 import org.eclipse.ocl.pivot.MapType;
 import org.eclipse.ocl.pivot.Model;
@@ -831,7 +832,7 @@ extends AbstractExtendingVisitor<Object, AS2Ecore>
 		if (ecoreCollectionType != null) {
 			type = ecoreCollectionType.getElementType();
 		}
-		if (type instanceof MapType) {
+		if (type instanceof KeyValueType) {
 			EReference eReference = EcoreFactory.eINSTANCE.createEReference();
 			eReference.setContainment(pivotProperty.isIsComposite());
 			eReference.setResolveProxies(pivotProperty.isIsResolveProxies());

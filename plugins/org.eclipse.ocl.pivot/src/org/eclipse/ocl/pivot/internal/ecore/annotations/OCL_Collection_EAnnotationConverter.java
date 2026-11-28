@@ -17,6 +17,7 @@ import org.eclipse.emf.ecore.EAnnotation;
 import org.eclipse.emf.ecore.EClassifier;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.EPackage;
+import org.eclipse.emf.ecore.ETypedElement;
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.ocl.pivot.Annotation;
@@ -87,15 +88,15 @@ public class OCL_Collection_EAnnotationConverter extends AbstractEAnnotationConv
 	}
 
 	@Override
-	public @Nullable Annotation createAnnotation(
-			@NonNull AbstractExternal2AS converter,
-			@NonNull EAnnotation eAnnotation) {
-		// TODO Auto-generated method stub
+	public @Nullable Annotation createAnnotation(@NonNull AbstractExternal2AS converter, @NonNull EAnnotation eAnnotation) {
 		EObject eContainer = eAnnotation.eContainer();
 		if (eContainer instanceof EPackage) {
 			return super.createAnnotation(converter, eAnnotation);
 		}
 		if (eContainer instanceof EClassifier) {
+			return super.createAnnotation(converter, eAnnotation);
+		}
+		if (eContainer instanceof ETypedElement) {
 			return super.createAnnotation(converter, eAnnotation);
 		}
 		return null;
