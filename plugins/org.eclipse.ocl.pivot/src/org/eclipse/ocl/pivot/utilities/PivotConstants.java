@@ -200,7 +200,7 @@ public interface PivotConstants
 	 */
 	static final @NonNull String AGGREGATE_LOWER = "lower";
 	/**
-	 * ETypedElement annotation referencing an EGenericType to specify the use of the Map Of Entry in the concrete syntax if true (omitted default is false).
+	 * (E)TypedElement annotation referencing an EGenericType to specify the use of the Map Of Entry in the concrete syntax if true (omitted default is false).
 	 * @since 7.0
 	 */
 	static final @NonNull String AGGREGATE_MAP_OF_ENTRY = "mapOfEntry";

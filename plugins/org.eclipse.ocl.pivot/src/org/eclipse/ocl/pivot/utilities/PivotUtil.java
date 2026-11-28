@@ -236,6 +236,30 @@ public class PivotUtil implements PivotConstants
 	/**
 	 * @since 7.0
 	 */
+	public static void addDetail(@NonNull Element asElement, @NonNull String annotationName, @NonNull String detailName, String value) {
+		Annotation asAnnotation = getAnnotation(asElement, annotationName);
+		addDetail(asAnnotation, detailName, value);
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	public static void addDetail(@NonNull Annotation asAnnotation, @NonNull String detailName, String value) {
+		List<@NonNull Detail> asDetails = getOwnedDetails(asAnnotation);
+		Detail asDetail = NameUtil.getNameable(asDetails, detailName);
+		if (asDetail == null) {
+			asDetail = createDetail(detailName, value);
+			asDetails.add(asDetail);
+		}
+		List<String> values = asDetail.getValues();
+		values.clear();
+		values.add(value);
+	}
+
+
+	/**
+	 * @since 7.0
+	 */
 	public static @NonNull URI appendASExtensionSuffix(@NonNull URI uri) {
 		String fileExtension = uri.fileExtension();
 		assert !fileExtension.endsWith(AS_EXTENSION_SUFFIX);
@@ -311,6 +335,21 @@ public class PivotUtil implements PivotConstants
 		}
 		assert (asType instanceof NormalizedTemplateParameter) || !(asType instanceof TemplateParameter) || !(asType.getESObject() instanceof ETypeParameter) || !((ETypeParameter)asType.getESObject()).getEBounds().isEmpty();
 		return true; */
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	public static @Nullable Annotation basicGetAnnotation(@NonNull Element asElement, @NonNull String annotationName) {
+		for (Element element : asElement.getOwnedAnnotations()) {
+			if (element instanceof Annotation) {
+				Annotation asAnnotation = (Annotation)element;
+				if (annotationName.equals(asAnnotation.getName())) {
+					return asAnnotation;
+				}
+			}
+		}
+		return null;
 	}
 
 	/**
@@ -491,6 +530,22 @@ public class PivotUtil implements PivotConstants
 					break;
 				}
 				eObject = eContainer;
+			}
+		}
+		return null;
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	public static @Nullable Detail basicGetDetail(@NonNull Element asElement, @NonNull String annotationName, @NonNull String detailName) {
+		Annotation asAnnotation = basicGetAnnotation(asElement, annotationName);
+		if (asAnnotation == null) {
+			return null;
+		}
+		for (@NonNull Detail asDetail : getOwnedDetails(asAnnotation)) {
+			if (detailName.equals(asDetail.getName())) {
+				return asDetail;
 			}
 		}
 		return null;
@@ -733,6 +788,15 @@ public class PivotUtil implements PivotConstants
 	}
 
 	/**
+	 * @since 7.0
+	 */
+	public static @NonNull Annotation createAnnotation(@NonNull String annotationName) {
+		Annotation asAnnotation = PivotFactory.eINSTANCE.createAnnotation();
+		asAnnotation.setName(annotationName);
+		return asAnnotation;
+	}
+
+	/**
 	 * @since 1.3
 	 */
 	public static @NonNull AnyType createAnyType(/*@NonNull*/ EClass eClass) {
@@ -824,6 +888,16 @@ public class PivotUtil implements PivotConstants
 		DataType pivotType = PivotFactory.eINSTANCE.createDataType();
 		pivotType.setName(name);
 		return pivotType;
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	public static @NonNull Detail createDetail(@NonNull String name, String value) {
+		Detail asDetail = PivotFactory.eINSTANCE.createDetail();
+		asDetail.setName(name);
+		asDetail.getValues().add(value);
+		return asDetail;
 	}
 
 	/**
@@ -1765,6 +1839,18 @@ public class PivotUtil implements PivotConstants
 	}
 
 	/**
+	 * @since 7.0
+	 */
+	public static @NonNull Annotation getAnnotation(@NonNull Element asElement, @NonNull String annotationName) {
+		Annotation asAnnotation = basicGetAnnotation(asElement, annotationName);
+		if (asAnnotation == null) {
+			asAnnotation = createAnnotation(annotationName);
+			asElement.getOwnedAnnotations().add(asAnnotation);
+		}
+		return asAnnotation;
+	}
+
+	/**
 	 * Analyze the eResource root contents and imports to identify known built-in AS models and other generated EPackages that have no corresponding generated AS tables.
 	 */
 	private static void gatherModels(@Nullable Resource eResource, @NonNull Set<@NonNull Model> asModels, @NonNull Set<@NonNull EPackage> ePackagesWithoutAS) {
@@ -2332,8 +2418,15 @@ public class PivotUtil implements PivotConstants
 	/**
 	 * @since 7.0
 	 */
-	public static @NonNull Iterable<@NonNull Element> getOwnedAnnotations(org.eclipse.ocl.pivot.@NonNull Package asPackage) {	// XXX Why Element ??
-		return ClassUtil.nullFree(asPackage.getOwnedAnnotations());
+	public static @NonNull Iterable<@NonNull Element> getOwnedAnnotations(org.eclipse.ocl.pivot.@NonNull Element asElement) {	// XXX Why Element return ??
+		return ClassUtil.nullFree(asElement.getOwnedAnnotations());
+	}
+
+	/**
+	 * @since 7.0
+	 */
+	public static @NonNull List<@NonNull Element> getOwnedAnnotationsList(org.eclipse.ocl.pivot.@NonNull Element asElement) {	// XXX Why Element return ??
+		return ClassUtil.nullFree(asElement.getOwnedAnnotations());
 	}
 
 	/**
@@ -3567,6 +3660,22 @@ public class PivotUtil implements PivotConstants
 		for (T newElement : newElements) {				// Add any newElements not in oldElements
 			if ((newElement != null) && !newElement.eIsProxy() && !oldElements.contains(newElement)) {
 				oldElements.add(newElement);
+			}
+		}
+	}
+	/**
+	 * @since 7.0
+	 */
+	public static void removeDetail(@NonNull TypedElement asTypedElement, @NonNull String annotationName, @NonNull String detailName) {
+		Annotation asAnnotation = basicGetAnnotation(asTypedElement, annotationName);
+		if (asAnnotation != null) {
+			List<@NonNull Detail> asDetails = getOwnedDetails(asAnnotation);
+			Detail asDetail = NameUtil.getNameable(asDetails, detailName);
+			if (asDetail != null) {
+				asDetails.remove(asDetail);
+			}
+			if (asDetails.isEmpty() && asAnnotation.getReferences().isEmpty() && asAnnotation.getOwnedContents().isEmpty()) {
+				asTypedElement.getOwnedAnnotations().remove(asAnnotation);
 			}
 		}
 	}

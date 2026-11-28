@@ -764,7 +764,7 @@ public class CS2ASConversion extends AbstractBase2ASConversion
 			refreshPivotList(Annotation.class, pivotAnnotations, csAnnotations);
 		}
 		else if (csAnnotations.isEmpty()) {
-			List<@NonNull Element> pivotAnnotations = pivotElement.getOwnedAnnotations();
+			List<@NonNull Element> pivotAnnotations = PivotUtil.getOwnedAnnotationsList(pivotElement);
 			PivotUtil.refreshList(pivotAnnotations, true, extraAnnotations);
 		}
 		else {

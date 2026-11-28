@@ -181,7 +181,7 @@ public class NameUtil
 	 */
 	public static final @NonNull ToStringComparator<@NonNull Object> TO_STRING_COMPARATOR = ToStringComparator.INSTANCE;
 
-	public static String debugFullName(Object object) {
+	public static @NonNull String debugFullName(Object object) {
 		if (object == null) {
 			return "null";
 		}
@@ -190,7 +190,7 @@ public class NameUtil
 		}
 	}
 
-	public static String debugSimpleName(Object object) {
+	public static @NonNull String debugSimpleName(Object object) {
 		if (object == null) {
 			return "null";
 		}

@@ -71,10 +71,7 @@ public abstract class AbstractEAnnotationConverter implements EAnnotationConvert
 
 	@Override
 	public @Nullable Detail convertEDetail(@NonNull Entry<String, String> eDetail) {
-		Detail asDetail = PivotFactory.eINSTANCE.createDetail();
-		asDetail.setName(eDetail.getKey());
-		asDetail.getValues().add(eDetail.getValue());
-		return asDetail;
+		return PivotUtil.createDetail(eDetail.getKey(), eDetail.getValue());
 	}
 
 	/*package*/ static @NonNull EAnnotationConverter getEAnnotationConverter(/*@NonNull*/ String source) {
