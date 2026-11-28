@@ -148,10 +148,14 @@ public class PivotTestCase extends AbstractPivotTestCase
 			DebugTimestamp debugTimestamp = new DebugTimestamp(ClassUtil.requireNonNull(xtextResource.getURI().toString()));
 			xtextResource.save(null);
 			debugTimestamp.log("Serialization save done");
+			URI xmiURI = outputURI.appendFileExtension("xmi");
+			Resource xmiResource = resourceSet.createResource(xmiURI);
+			xmiResource.getContents().addAll(xtextResource.getContents());
+			xmiResource.save(null);
 		}
 		catch (Exception e) {
 			e.printStackTrace();
-			URI xmiURI = outputURI.appendFileExtension(".xmi");
+			URI xmiURI = outputURI.appendFileExtension("xmi");
 			Resource xmiResource = resourceSet.createResource(xmiURI);
 			xmiResource.getContents().addAll(xtextResource.getContents());
 			xmiResource.save(null);
