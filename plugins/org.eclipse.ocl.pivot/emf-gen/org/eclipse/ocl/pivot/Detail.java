@@ -13,6 +13,7 @@ package org.eclipse.ocl.pivot;
 import java.util.List;
 
 import org.eclipse.jdt.annotation.NonNull;
+import org.eclipse.jdt.annotation.Nullable;
 
 /**
  * <!-- begin-user-doc -->
@@ -46,5 +47,13 @@ public interface Detail
 	 * @generated
 	 */
 	@NonNull List<String> getValues();
+
+	/**
+	 * Returns the single value of the '<em><b>Values</b></em>' attribute list else null.
+	 *
+	 * @generated NOT
+	 * @since 7.0
+	 */
+	@Nullable String getValue();
 
 } // Detail
