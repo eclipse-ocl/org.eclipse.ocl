@@ -50,7 +50,7 @@ public class BaseReferenceVisitor extends AbstractExtendingVisitor<ElementCS, AS
 	public ElementCS visitClass(org.eclipse.ocl.pivot.@NonNull Class object) {
 		org.eclipse.ocl.pivot.Class scopeClass = context.getScope();
 		org.eclipse.ocl.pivot.Package scopePackage = scopeClass != null ? PivotUtil.basicGetPackage(scopeClass) : null;
-		TypedTypeRefCS csRef = BaseCSFactory.eINSTANCE.createTypedTypeRefCS();
+		TypedTypeRefCS csRef = BaseCSFactory.eINSTANCE.createTypedTypeRefCS();				// ?? TypedTypeRefCS when no object in scopeClass's Model else TypeNameCS
 		Type type = PivotUtil.getGenericElement(object);
 		PathNameCS csPathName = csRef.getOwnedPathName();
 		if (csPathName == null) {
@@ -58,7 +58,7 @@ public class BaseReferenceVisitor extends AbstractExtendingVisitor<ElementCS, AS
 			csPathName = csPathName2;
 			csRef.setOwnedPathName(csPathName);
 		}
-		context.refreshPathName(csPathName, type, context.getScope());
+		context.refreshPathName(csPathName, type, scopeClass);
 		csRef.setPivot(type);		// FIXME object ??
 		if (!(type instanceof PrimitiveType)) {
 			org.eclipse.ocl.pivot.Package objectPackage = PivotUtil.basicGetPackage(type);
