@@ -12,6 +12,7 @@ package org.eclipse.ocl.pivot.library.oclany;
 
 import org.eclipse.jdt.annotation.NonNull;
 import org.eclipse.jdt.annotation.Nullable;
+import org.eclipse.ocl.pivot.StandardLibrary;
 import org.eclipse.ocl.pivot.Type;
 import org.eclipse.ocl.pivot.evaluation.Executor;
 import org.eclipse.ocl.pivot.library.AbstractUntypedBinaryOperation;
@@ -30,7 +31,8 @@ public class OclAnyOclIsTypeOfOperation extends AbstractUntypedBinaryOperation
 	public @NonNull Boolean evaluate(@NonNull Executor executor, @Nullable Object sourceVal, @Nullable Object argVal) {
 		Type sourceType = executor.getIdResolver().getDynamicClassOf(sourceVal);
 		Type argType = asType(argVal);
-		boolean result = executor.getStandardLibrary().isEqualTo(sourceType, argType);
+		StandardLibrary standardLibrary = executor.getStandardLibrary();
+		boolean result = standardLibrary.conformsTo(sourceType, argType) && standardLibrary.conformsTo(argType, sourceType);
 		return result;
 	}
 }

@@ -42,7 +42,7 @@ public class CollectionSelectByTypeOperation extends AbstractUntypedBinaryOperat
         IdResolver idResolver = executor.getIdResolver();
 		for (Object element : collectionValue.iterable()) {
 			Type elementType = idResolver.getDynamicClassOf(element);
-			if (standardLibrary.isEqualTo(elementType, requiredElementType)) {
+			if (standardLibrary.conformsTo(elementType, requiredElementType) && standardLibrary.conformsTo(requiredElementType, elementType)) {
         		newElements.add(element);
         	}
         	else {
