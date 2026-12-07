@@ -57,7 +57,7 @@ pipeline {
 
 	tools {
 		maven 'apache-maven-latest'
-		jdk 'openjdk-jdk11-latest'		// jdk21 gives an unknown SE for 'oxygen','photon' - weird
+		jdk 'openjdk-jdk17-latest'		// jdk21 gives an unknown SE for 'oxygen','photon' - weird
 	}									// jdk17 fails to create 'xtext' injector for '2025-12' - weird
 
 	environment {
