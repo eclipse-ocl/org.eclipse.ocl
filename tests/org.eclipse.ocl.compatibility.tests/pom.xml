@@ -38,7 +38,7 @@
     <buildTimestamp>${maven.build.timestamp}</buildTimestamp>
     <buildId>${buildType}${buildTimestamp}</buildId>
     <!-- Default for use till overridden for execution-->
-    <executionEnvironment>JavaSE-21</executionEnvironment>
+    <executionEnvironment>JavaSE-11</executionEnvironment>
     <targetRelease>unspecified</targetRelease>
     <targetPlatform>targetPlatforms/unspecified</targetPlatform>
 
