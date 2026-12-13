@@ -94,8 +94,7 @@
         <groupId>org.eclipse.tycho</groupId>
         <artifactId>target-platform-configuration</artifactId>
         <configuration>
-          <resolver>p2</resolver>
-          <!--executionEnvironment>JavaSE-1.8</executionEnvironment-->
+          <executionEnvironment>JavaSE-25</executionEnvironment>
           <target>
             <artifact>
               <groupId>org.eclipse.ocl</groupId>
